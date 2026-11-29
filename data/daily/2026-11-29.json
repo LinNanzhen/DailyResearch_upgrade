@@ -1,0 +1,1002 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T10:35:59+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 10,
+  "prompt_tokens": 32261,
+  "completion_tokens": 27855
+ },
+ "stats": {
+  "candidates": 146,
+  "raw": 143,
+  "fetched": 18,
+  "raw_dropped_type": 5,
+  "no_abstract": 3,
+  "gated": 18,
+  "scored": 7,
+  "shown": 10,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 10,
+  "quality_failed": 0,
+  "quality_repaired": 2
+ },
+ "must_read": {
+  "id": "10.1111/jcpe.70233",
+  "pmid": "43106032",
+  "doi": "10.1111/jcpe.70233",
+  "title": "Comparative Peri-Implant Tissue Responses of Zirconia and Titanium Implant Systems Under Functional Loading: An In Vivo Split-Mouth Study",
+  "title_zh": "氧化锆与钛种植系统在功能负载下种植体周组织反应的比较：一项体内分口研究",
+  "journal": "Journal of clinical periodontology",
+  "date": "2026-11-28",
+  "authors": [
+   "Kim K",
+   "Kim KH",
+   "Cha C",
+   "Kook J",
+   "Luong NP",
+   "Yeo IL",
+   "Koo KT",
+   "Seol YJ"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43106032/",
+  "pmcid": "",
+  "cited_by": 0,
+  "design": "rct",
+  "design_label": "随机对照",
+  "design_level": 6,
+  "sample_n": 3,
+  "sample_note": "n=3",
+  "tier": "A",
+  "domain": "种植与骨再生",
+  "methods": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "is_open_access": false,
+  "cluster": "种植体周材料",
+  "one_line": "4只比格犬分口置入Nbia-PSZ与钛植体，24周PD/BOP偏低但BIC无显著差异",
+  "so_what": "分口+GCF因子+菌+组织学的24周时间轴可直接套用到q1/q4",
+  "caution": "n=4犬、每组仅3枚，功效严重不足，阴性结果不可信",
+  "score": {
+   "final": 55.4,
+   "match": 72.0,
+   "novelty": 35.0,
+   "rigor": 25.0,
+   "impact": 30.0,
+   "transfer": 55.0
+  },
+  "heuristic": 76.6,
+  "breakdown": {
+   "topic": 35.0,
+   "journal": 15.0,
+   "design": 18,
+   "sample": 1.6,
+   "fresh": 7.0,
+   "method": 0.0
+  },
+  "abstract": "AIM: To compare peri-implant tissue responses around zirconia and titanium implant systems under functional loading in vivo. MATERIALS AND METHODS: In four male beagles with a split-mouth design, mandibular premolars were extracted and, after 8 weeks, two-piece bone-level titanium and one-piece tissue-level niobium-stabilised yttria-partially stabilised zirconia implants were placed contralaterally (n = 3/system/animal). Implant placement was at Week 0, restorations were delivered at Week 8 and final evaluation occurred at Week 24. Probing depth (PD) and bleeding on probing (BOP) were assessed at 20 and 24 weeks; implant stability, gingival crevicular fluid cytokines and subgingival microbiota were examined at Week 24; and bone-to-implant contact (BIC) and bone area (BA) within threads were checked histologically after sacrificing the animals. The animal was the statistical unit. RESULTS: Exploratory paired analyses showed lower mean PD and BOP around zirconia than titanium (p = 0.044 and p = 0.006, respectively) at the functional loading phase. No clear between-system differences were detected in implant stability or radiographic, cytokine/chemokine, targeted microbial or BIC outcomes. MCP-1, IL-6 and TNF-α were numerically lower around zirconia, with uncertain estimates. Higher mean BA was observed around zirconia and was exploratory. CONCLUSIONS: Exploratory differences in PD and BOP were observed between the systems; both demonstrated osseointegration under functional loading. The findings, however, do not establish material-specific clinical advantages.",
+  "tags": [
+   "cytokines",
+   "histomorphometry",
+   "microbiota",
+   "peri‐implant tissues",
+   "titanium",
+   "zirconia"
+  ],
+  "deep": {
+   "title_zh": "氧化锆与钛种植系统在功能负载下种植体周组织反应的比较：一项体内分口研究",
+   "one_sentence": "分口犬模型中氧化锆探诊深度与出血低于钛，但免疫、微生物与骨结合终点无差异，未证实材料特异优势。",
+   "question": "在同等功能负载条件下，种植体材料本身（氧化锆 vs 钛）是否是决定种植体周软组织炎症水平与骨结合成败的独立因果变量，而非宏观设计或宿主因素的替代解释？",
+   "design": "4只雄性比格犬分口（split-mouth）设计，双侧对侧分别植入两段式骨水平钛与一段式龈水平铌稳定钇部分稳定氧化锆种植体（每系统每动物3枚），0周植入、8周修复负载、20与24周临床评估、24周终评并处死取材，以动物为统计单位，采用探索性配对分析；摘要未说明随机化与盲法细节。",
+   "sample_desc": "4只雄性比格犬，每系统共12枚种植体（3枚/系统/动物）；样本量计算与随机、盲法分配摘要未说明。",
+   "findings": [
+    {
+     "claim": "功能负载期氧化锆周围平均探诊深度（PD）低于钛",
+     "evidence": "20与24周PD评估，配对分析 p = 0.044"
+    },
+    {
+     "claim": "功能负载期氧化锆周围平均探诊出血（BOP）低于钛",
+     "evidence": "配对分析 p = 0.006，为本研究中差异最明确的临床终点"
+    },
+    {
+     "claim": "两系统在种植体稳定性、影像学、龈沟液细胞因子/趋化因子、靶向微生物及骨-种植体接触（BIC）上无明确组间差异",
+     "evidence": "24周各终点组间比较未检出清晰差异"
+    },
+    {
+     "claim": "氧化锆周围 MCP-1、IL-6、TNF-α 数值上更低，但估计不确定",
+     "evidence": "方向性下降、统计不确定（摘要未给出具体浓度与区间）"
+    }
+   ],
+   "effect": "未报告（摘要未给出效应量点估计与95%置信区间）",
+   "relation": "主要对应 q4（生物材料如何编程宿主免疫决定再生结局）：提供反向/限定性证据——材料更换未带来可检出的免疫与微生物组差异；同时部分触及 q1（种植体周免疫微环境），但未测巨噬细胞极化、NETs、IL-1β 轴。",
+   "why": "它拆穿了一个被临床广泛接受的机制叙事：'氧化锆更低菌斑、更少炎症、更优骨结合'。在功能负载、同体对照条件下，材料差异只体现在PD/BOP这两个临床表型上，而在细胞因子、微生物、BIC等机制层终点全部无差异——提示观察到的软组织优势可能来自宏观设计（一段式龈水平 vs 两段式骨水平）或测量层面，而非材料对免疫微环境的'编程'。这直接改变你对q4因果链的判断：材料→免疫→结局这一环目前缺乏体内证据。",
+   "limitations": [
+    "样本极小且以动物为统计单位（n=4），多数机制终点为探索性、估计不确定，阴性结果不能等同于无差异（效能不足）",
+    "两系统在宏观设计上不等价（骨水平两段式钛 vs 龈水平一段式氧化锆），材料与设计/穿龈轮廓混杂，无法将PD/BOP差异归因于材料本身；摘要未说明是否对此校正",
+    "随访仅24周，PD/BOP仅20与24周两个时间点，且未测巨噬细胞极化、NETs、IL-1β等q1核心指标，机制解释力有限；摘要未说明随机化与盲法"
+   ],
+   "transferable": "① 分口（split-mouth）大动物设计＋以动物为统计单位的配对分析，适合你做材料/表面处理对比时控制个体免疫差异；② GCF细胞因子＋靶向微生物＋组织学BIC/BA三联终点在同一时间点并行采集的验证框架；③ 作者对阴性/探索性结果的诚实报告方式（明确标注exploratory、拒绝下材料优势结论），可作为你写作…",
+   "followups": [
+    "该研究是否预先做了样本量/效能计算？PD与BOP的配对差值效应量及95%CI分别是多少（p=0.044是否仅勉强过线）？",
+    "钛与氧化锆的宏观设计差异（骨水平两段式 vs 龈水平一段式）在方法或统计中是否被控制？若否，PD/BOP差异能否被穿龈轮廓解释？",
+    "GCF中MCP-1/IL-6/TNF-α的绝对浓度是多少、是否与巨噬细胞极化标志物（CD86/CD206、iNOS）或IL-1β/NETs轴同批检测？能否与q1的免疫微环境假说对接？"
+   ],
+   "glossary": [
+    {
+     "en": "split-mouth design",
+     "cn": "分口（同体双侧对照）设计"
+    },
+    {
+     "en": "bone-to-implant contact (BIC)",
+     "cn": "骨-种植体接触率"
+    },
+    {
+     "en": "bone area (BA)",
+     "cn": "螺纹内骨面积"
+    },
+    {
+     "en": "probing depth (PD)",
+     "cn": "探诊深度"
+    },
+    {
+     "en": "bleeding on probing (BOP)",
+     "cn": "探诊出血"
+    },
+    {
+     "en": "gingival crevicular fluid (GCF)",
+     "cn": "龈沟液"
+    }
+   ],
+   "reading_minutes": 12,
+   "quality": {
+    "passed": true,
+    "score": 100.0,
+    "judge_score": 90.0,
+    "problems": [
+     "transferable 似乎被截断",
+     "findings 中未纳入摘要提到的 BA（骨面积）氧化锆更高的探索性结果，覆盖略不全",
+     "transferable 字段末尾句子被截断，未写完"
+    ],
+    "repaired_by": "mimo-v2.6-flash",
+    "attempts": 1
+   }
+  }
+ },
+ "must_reads": [
+  {
+   "id": "10.1111/jcpe.70233",
+   "pmid": "43106032",
+   "doi": "10.1111/jcpe.70233",
+   "title": "Comparative Peri-Implant Tissue Responses of Zirconia and Titanium Implant Systems Under Functional Loading: An In Vivo Split-Mouth Study",
+   "title_zh": "氧化锆与钛种植系统在功能负载下种植体周组织反应的比较：一项体内分口研究",
+   "journal": "Journal of clinical periodontology",
+   "date": "2026-11-28",
+   "authors": [
+    "Kim K",
+    "Kim KH",
+    "Cha C",
+    "Kook J",
+    "Luong NP",
+    "Yeo IL",
+    "Koo KT",
+    "Seol YJ"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43106032/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": 3,
+   "sample_note": "n=3",
+   "tier": "A",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "种植体周材料",
+   "one_line": "4只比格犬分口置入Nbia-PSZ与钛植体，24周PD/BOP偏低但BIC无显著差异",
+   "so_what": "分口+GCF因子+菌+组织学的24周时间轴可直接套用到q1/q4",
+   "caution": "n=4犬、每组仅3枚，功效严重不足，阴性结果不可信",
+   "score": {
+    "final": 55.4,
+    "match": 72.0,
+    "novelty": 35.0,
+    "rigor": 25.0,
+    "impact": 30.0,
+    "transfer": 55.0
+   },
+   "heuristic": 76.6,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 15.0,
+    "design": 18,
+    "sample": 1.6,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "AIM: To compare peri-implant tissue responses around zirconia and titanium implant systems under functional loading in vivo. MATERIALS AND METHODS: In four male beagles with a split-mouth design, mandibular premolars were extracted and, after 8 weeks, two-piece bone-level titanium and one-piece tissue-level niobium-stabilised yttria-partially stabilised zirconia implants were placed contralaterally (n = 3/system/animal). Implant placement was at Week 0, restorations were delivered at Week 8 and final evaluation occurred at Week 24. Probing depth (PD) and bleeding on probing (BOP) were assessed at 20 and 24 weeks; implant stability, gingival crevicular fluid cytokines and subgingival microbiota were examined at Week 24; and bone-to-implant contact (BIC) and bone area (BA) within threads were checked histologically after sacrificing the animals. The animal was the statistical unit. RESULTS: Exploratory paired analyses showed lower mean PD and BOP around zirconia than titanium (p = 0.044 and p = 0.006, respectively) at the functional loading phase. No clear between-system differences were detected in implant stability or radiographic, cytokine/chemokine, targeted microbial or BIC outcomes. MCP-1, IL-6 and TNF-α were numerically lower around zirconia, with uncertain estimates. Higher mean BA was observed around zirconia and was exploratory. CONCLUSIONS: Exploratory differences in PD and BOP were observed between the systems; both demonstrated osseointegration under functional loading. The findings, however, do not establish material-specific clinical advantages.",
+   "tags": [
+    "cytokines",
+    "histomorphometry",
+    "microbiota",
+    "peri‐implant tissues",
+    "titanium",
+    "zirconia"
+   ],
+   "deep": {
+    "title_zh": "氧化锆与钛种植系统在功能负载下种植体周组织反应的比较：一项体内分口研究",
+    "one_sentence": "分口犬模型中氧化锆探诊深度与出血低于钛，但免疫、微生物与骨结合终点无差异，未证实材料特异优势。",
+    "question": "在同等功能负载条件下，种植体材料本身（氧化锆 vs 钛）是否是决定种植体周软组织炎症水平与骨结合成败的独立因果变量，而非宏观设计或宿主因素的替代解释？",
+    "design": "4只雄性比格犬分口（split-mouth）设计，双侧对侧分别植入两段式骨水平钛与一段式龈水平铌稳定钇部分稳定氧化锆种植体（每系统每动物3枚），0周植入、8周修复负载、20与24周临床评估、24周终评并处死取材，以动物为统计单位，采用探索性配对分析；摘要未说明随机化与盲法细节。",
+    "sample_desc": "4只雄性比格犬，每系统共12枚种植体（3枚/系统/动物）；样本量计算与随机、盲法分配摘要未说明。",
+    "findings": [
+     {
+      "claim": "功能负载期氧化锆周围平均探诊深度（PD）低于钛",
+      "evidence": "20与24周PD评估，配对分析 p = 0.044"
+     },
+     {
+      "claim": "功能负载期氧化锆周围平均探诊出血（BOP）低于钛",
+      "evidence": "配对分析 p = 0.006，为本研究中差异最明确的临床终点"
+     },
+     {
+      "claim": "两系统在种植体稳定性、影像学、龈沟液细胞因子/趋化因子、靶向微生物及骨-种植体接触（BIC）上无明确组间差异",
+      "evidence": "24周各终点组间比较未检出清晰差异"
+     },
+     {
+      "claim": "氧化锆周围 MCP-1、IL-6、TNF-α 数值上更低，但估计不确定",
+      "evidence": "方向性下降、统计不确定（摘要未给出具体浓度与区间）"
+     }
+    ],
+    "effect": "未报告（摘要未给出效应量点估计与95%置信区间）",
+    "relation": "主要对应 q4（生物材料如何编程宿主免疫决定再生结局）：提供反向/限定性证据——材料更换未带来可检出的免疫与微生物组差异；同时部分触及 q1（种植体周免疫微环境），但未测巨噬细胞极化、NETs、IL-1β 轴。",
+    "why": "它拆穿了一个被临床广泛接受的机制叙事：'氧化锆更低菌斑、更少炎症、更优骨结合'。在功能负载、同体对照条件下，材料差异只体现在PD/BOP这两个临床表型上，而在细胞因子、微生物、BIC等机制层终点全部无差异——提示观察到的软组织优势可能来自宏观设计（一段式龈水平 vs 两段式骨水平）或测量层面，而非材料对免疫微环境的'编程'。这直接改变你对q4因果链的判断：材料→免疫→结局这一环目前缺乏体内证据。",
+    "limitations": [
+     "样本极小且以动物为统计单位（n=4），多数机制终点为探索性、估计不确定，阴性结果不能等同于无差异（效能不足）",
+     "两系统在宏观设计上不等价（骨水平两段式钛 vs 龈水平一段式氧化锆），材料与设计/穿龈轮廓混杂，无法将PD/BOP差异归因于材料本身；摘要未说明是否对此校正",
+     "随访仅24周，PD/BOP仅20与24周两个时间点，且未测巨噬细胞极化、NETs、IL-1β等q1核心指标，机制解释力有限；摘要未说明随机化与盲法"
+    ],
+    "transferable": "① 分口（split-mouth）大动物设计＋以动物为统计单位的配对分析，适合你做材料/表面处理对比时控制个体免疫差异；② GCF细胞因子＋靶向微生物＋组织学BIC/BA三联终点在同一时间点并行采集的验证框架；③ 作者对阴性/探索性结果的诚实报告方式（明确标注exploratory、拒绝下材料优势结论），可作为你写作…",
+    "followups": [
+     "该研究是否预先做了样本量/效能计算？PD与BOP的配对差值效应量及95%CI分别是多少（p=0.044是否仅勉强过线）？",
+     "钛与氧化锆的宏观设计差异（骨水平两段式 vs 龈水平一段式）在方法或统计中是否被控制？若否，PD/BOP差异能否被穿龈轮廓解释？",
+     "GCF中MCP-1/IL-6/TNF-α的绝对浓度是多少、是否与巨噬细胞极化标志物（CD86/CD206、iNOS）或IL-1β/NETs轴同批检测？能否与q1的免疫微环境假说对接？"
+    ],
+    "glossary": [
+     {
+      "en": "split-mouth design",
+      "cn": "分口（同体双侧对照）设计"
+     },
+     {
+      "en": "bone-to-implant contact (BIC)",
+      "cn": "骨-种植体接触率"
+     },
+     {
+      "en": "bone area (BA)",
+      "cn": "螺纹内骨面积"
+     },
+     {
+      "en": "probing depth (PD)",
+      "cn": "探诊深度"
+     },
+     {
+      "en": "bleeding on probing (BOP)",
+      "cn": "探诊出血"
+     },
+     {
+      "en": "gingival crevicular fluid (GCF)",
+      "cn": "龈沟液"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": 90.0,
+     "problems": [
+      "transferable 似乎被截断",
+      "findings 中未纳入摘要提到的 BA（骨面积）氧化锆更高的探索性结果，覆盖略不全",
+      "transferable 字段末尾句子被截断，未写完"
+     ],
+     "repaired_by": "mimo-v2.6-flash",
+     "attempts": 1
+    }
+   }
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107207",
+   "pmid": "43098475",
+   "doi": "10.1016/j.jdent.2026.107207",
+   "title": "Detection of Early Enamel Optical Changes Following Erosive-Abrasive Challenges and Treatment Effects Using the Optipen Reflectometer: a Randomized Clinical Trial",
+   "title_zh": "使用 Optipen 反射仪检测侵蚀-磨损挑战后早期牙釉质光学变化及治疗效果：一项随机临床试验",
+   "journal": "Journal of dentistry",
+   "date": "2026-11-26",
+   "authors": [
+    "Debortolli ALB",
+    "Ionta FQ",
+    "Martins DDS",
+    "Carvalho TS",
+    "Lussi A",
+    "Buzalaf MAR",
+    "Honório HM",
+    "Rios D"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098475/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": 72,
+   "sample_note": "n=72 participants",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙体牙髓与龋病",
+   "one_line": "便携反射仪可检出侵蚀-磨损后早期釉质光学改变，抗蚀处理提高反射强度。",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 44.7
+   },
+   "heuristic": 52.6,
+   "breakdown": {
+    "topic": 12.4,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 5.0,
+    "fresh": 5.0,
+    "method": 2.2
+   },
+   "abstract": "OBJECTIVES: This study aimed to evaluate the ability of a portable optical reflectometer to clinically detect early enamel optical changes caused by combined erosive-abrasive challenges, as well as to evaluate the effects of a standard treatment applied to previously eroded enamel. METHODS: In this short-term randomized clinical trial, 72 participants were allocated to six groups according to treatment (water or Elmex® Erosion Protection) and challenge condition (control, erosion, or erosion+abrasion). After baseline measurements, all participants underwent a standardized erosive challenge, which consisted of rinsing with 30 ml of cola-based soft drink to create a comparable erosive condition. Enamel surface reflection intensity (%SRI) was measured on maxillary central incisors using a portable optical reflectometer (Optipen) before and after treatment application, after two hours of salivary exposure, and after final challenge. The final challenge consisted of water rinsing, cola rinsing, or cola rinsing followed by toothbrushing, according to group allocation. Data were analyzed using repeated-measures ANOVA and Tukey's test (p<0.05). RESULTS: Significant effects were observed for treatment (p=0.001), condition (p=0.038), and moment (p=0.001), as well as for the interactions treatment × moment (p=0.035) and condition × moment (p=0.001). The erosive-abrasive condition resulted in the lowest %SRI values after the final challenge, regardless of treatment (p<0.05). Elmex® resulted in higher %SRI values than water immediately after treatment and after final challenge (p<0.05). CONCLUSION: The Optipen Reflectometer was able to detect early changes in enamel surface optical properties associated with erosive-abrasive challenges, as well as treatment-related differences in surface reflectance under clinical conditions. CLINICAL SIGNIFICANCE: Portable optical reflectometry may provide a useful noninvasive approach for assessing early enamel optical changes associated with erosive-abrasive challenges, as well as treatment responses in vivo, supporting preventive research.",
+   "tags": [
+    "Dental Diagnostic Techniques",
+    "Dental Erosion",
+    "Optical Devices",
+    "Randomized Controlled Trial",
+    "Stannous Fluoride",
+    "Tooth Enamel"
+   ],
+   "deep": {
+    "title_zh": "使用 Optipen 反射仪检测侵蚀-磨损挑战后早期牙釉质光学变化及治疗效果：一项随机临床试验",
+    "one_sentence": "便携反射仪可检出侵蚀-磨损后早期釉质光学改变，抗蚀处理提高反射强度。",
+    "question": "在活体临床条件下，无创光学读出能否早于宏观缺损检出侵蚀-磨损造成的釉质表面早期改变，并区分不同处理的效果？",
+    "design": "短期随机临床试验，72名参与者按处理（水或 Elmex 抗蚀）与挑战条件（对照、侵蚀、侵蚀+磨损）分为六组，于基线、处理后、2小时唾液暴露后、最终挑战后重复测量 %SRI；最终挑战分别为清水漱口、可乐漱口或可乐漱口后刷牙。",
+    "sample_desc": "72名参与者，人群来源摘要未说明",
+    "findings": [
+     {
+      "claim": "处理、条件、时间点三者对 %SRI 均有显著主效应",
+      "evidence": "处理 p=0.001，条件 p=0.038，时间点 p=0.001"
+     },
+     {
+      "claim": "处理效应与条件效应随时间点变化，即读出能反映动态过程",
+      "evidence": "处理×时间点交互 p=0.035，条件×时间点交互 p=0.001"
+     },
+     {
+      "claim": "侵蚀+磨损条件在最终挑战后 %SRI 最低，且不因处理而改变这一排序",
+      "evidence": "侵蚀+磨损组最终挑战后 %SRI 显著低于其他条件（p<0.05），无论处理方式"
+     },
+     {
+      "claim": "Elmex 处理组 %SRI 高于水处理组",
+      "evidence": "处理后即刻及最终挑战后，Elmex 组 %SRI 均显著高于水组（p<0.05）"
+     }
+    ],
+    "effect": "未报告",
+    "relation": "与 q1–q5 无直接关系；最接近 q4（生物材料编程宿主/组织界面反应），提供新解释：非侵入光学读出可在体内早期量化材料处理对硬组织表面的保护效应，可作为材料-组织界面的替代终点",
+    "why": "它把侵蚀/磨损研究的终点从体外 SEM、表面硬度等离体指标，前移到可重复的体内无创光学读出，改变了实验设计思路：早期表面改变可在活体、纵向、同一牙位上追踪，且能区分处理与挑战条件的交互，而非只看终点缺损",
+    "limitations": [
+     "短期试验，随访时长与远期结局摘要未说明，无法推及临床硬组织缺损风险",
+     "对照组的具体含义（是否完全无酸蚀）摘要未说明，分组与挑战条件的对应关系不完全清晰",
+     "仅报告 p 值，未报告效应量与置信区间；盲法与分配隐藏摘要未说明"
+    ],
+    "transferable": "把'非侵入、可重复、纵向同一部位'的光学/物理读出作为早期终点的思路，搬到 q4 中评估材料表面或降解产物对骨/软组织界面的早期作用，替代仅靠终点组织学；重复测量+处理×条件×时间点的三因素设计也可直接复用",
+    "followups": [
+     "Optipen 的 %SRI 变化与釉质表面显微结构、表面硬度或粗糙度的相关性如何，是否已验证其最小可检测变化与组内相关系数？",
+     "Elmex Erosion Protection 的有效成分是什么，其提高 %SRI 的机制是形成保护膜、促进再矿化还是改变表面折射？",
+     "该试验是否实施盲法与分配隐藏，%SRI 测量的重复性（ICC/MDC）在活体条件下是多少？"
+    ],
+    "glossary": [
+     {
+      "en": "reflectometer",
+      "cn": "反射仪"
+     },
+     {
+      "en": "erosive-abrasive challenge",
+      "cn": "侵蚀-磨损联合挑战"
+     },
+     {
+      "en": "%SRI",
+      "cn": "表面反射强度百分比"
+     },
+     {
+      "en": "enamel",
+      "cn": "牙釉质"
+     },
+     {
+      "en": "salivary exposure",
+      "cn": "唾液暴露"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 98.0,
+     "judge_score": 90.0,
+     "problems": [
+      "效应量只有占位符"
+     ],
+     "repaired_by": "mimo-v2.6-flash",
+     "attempts": 1
+    }
+   }
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1111/odi.70589",
+   "pmid": "43104789",
+   "doi": "10.1111/odi.70589",
+   "title": "Blood Single-Cell eQTL Atlas Reveals Immune Cell-Specific Targets for Oral Cancer",
+   "title_zh": null,
+   "journal": "Oral diseases",
+   "date": "2026-11-28",
+   "authors": [
+    "Lin J",
+    "Jun H"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43104789/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "方法与交叉",
+   "methods": [
+    "single-cell",
+    "gwas",
+    "causal"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "方法与交叉",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 43.7
+   },
+   "heuristic": 51.4,
+   "breakdown": {
+    "topic": 12.8,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 6.6
+   },
+   "abstract": "OBJECTIVE: To identify drug targets affecting oral cancer (OC) susceptibility via immune cell-specific gene expression, offering genetic evidence for OC precision immunotherapy. METHODS: Cis-eQTLs of 15 peripheral blood immune cells from the DICE database were exposures; two independent OC GWAS datasets served as outcomes. Significant cis-eQTLs were selected as instrumental variables. MR analyses used IVW and Wald ratio methods, with Benjamini-Hochberg correction for multiple testing. Validated associations underwent Bayesian colocalization. Target genes were analyzed by GO and KEGG enrichment. We predicted repurposable drugs using DSigDB, and assessed target safety via PheWAS. RESULTS: In the discovery cohort, MR found 64 cell-gene pairs with causal links to OC (FDR < 0.05); 45 replicated with consistent effect directions in validation. Colocalization prioritized 29 immune cell-specific targets. Enrichment showed these genes relate to T-cell activation and immune response. Candidates included tofacitinib, 6-mercaptopurine, and ciclopirox. PheWAS detected no severe systemic pleiotropic adverse effects of these protein-coding targets. CONCLUSIONS: Integrating immune cell-specific genetic regulation and OC risk data, we identified 29 high-confidence causal targets and repurposable drug candidates. This study provides novel genetic foundations for precision immune intervention in OC.",
+   "tags": [
+    "Mendelian randomization",
+    "colocalization analysis",
+    "drug targets",
+    "expression quantitative trait loci",
+    "immune cells",
+    "oral cancer"
+   ]
+  },
+  {
+   "id": "10.1002/hed.70569",
+   "pmid": "43106091",
+   "doi": "10.1002/hed.70569",
+   "title": "The Worst Pattern of Invasion as an Indication for Adjuvant Treatment in Patients With Oral Squamous Cell Carcinoma",
+   "title_zh": "口腔鳞癌最恶劣浸润模式指导辅助治疗的回顾性队列",
+   "journal": "Head & neck",
+   "date": "2026-11-28",
+   "authors": [
+    "Köhler HF",
+    "Pellizzon ACA",
+    "Vartanian JG",
+    "Pinto CAL",
+    "Kowalski LP"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43106091/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 333,
+   "sample_note": "n=333 patients",
+   "tier": "B",
+   "domain": "口腔鳞癌的免疫微环境与微…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "口鳞癌治疗",
+   "one_line": "WPOI 4/5型OSCC用IPW校正后PORT/POCRT均显著降低局部复发（HR 0.37/0.42）",
+   "so_what": "IPW处理外科观察数据的流程可迁移到q5耐药性队列研究",
+   "caution": "回顾性单中心、选择偏倚不可完全消除，pT1-2 N0-1亚组样本极少",
+   "score": {
+    "final": 42.3,
+    "match": 30.0,
+    "novelty": 45.0,
+    "rigor": 40.0,
+    "impact": 55.0,
+    "transfer": 40.0
+   },
+   "heuristic": 54.5,
+   "breakdown": {
+    "topic": 15.8,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 6.7,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Worst pattern of invasion (WPOI) is a significant prognostic factor, but it has not affected treatment decisions. METHODS: We analyzed a retrospective cohort of treatment-naïve oral squamous cell carcinoma patients who underwent surgery and had WPOI types 4/5 and received or not adjuvant treatment. RESULTS: We analyzed 925 consecutive patients. PORT (post-operative radiotherapy) was administered in 333 patients and POCRT (post-operative chemoradiation), in 200 patients. At last notice, 202 patients presented local recurrence (LR) and 222 patients were dead of disease progression (DSS). Both modalities were protective for LR and DSS. A second cohort are patients treated according to current standards. LR free survival and DSS were significantly improved by PORT/POCRT. In patients classified as pT1-2 pN0-1, PORT/POCRT were protective when compared to no treatment. Using inverse probability weighting, adjuvant treatment was protective compared to no adjuvant treatment for LR (PORT: HR: 0.368, 95% CI: 0.242-0.559, p < 0.001; POCRT: HR 0.420, 95%, 95% CI: 0.276-0.640, 0 < 0.001) and DSS (PORT: HR: 0.298, 95% CI: 0.204-0.434, p < 0.001; POCRT: HR 0.204, 95% CI: 0.138-0.302, 0 < 0.001). CONCLUSION: WPOI types 4/5 may be an indication for adjuvant treatment. In pT1-2 pN0-1 patients, it conferred a significant advantage, even in patients with no standard indication for adjuvant treatment.",
+   "tags": [
+    "mouth neoplasms",
+    "neoplasm recurrence",
+    "pathology",
+    "radiotherapy",
+    "surgery"
+   ]
+  },
+  {
+   "id": "10.1016/j.bone.2026.118181",
+   "pmid": "43103480",
+   "doi": "10.1016/j.bone.2026.118181",
+   "title": "A knock-in strategy identifies Prx1-expressing cells as progenitors of periodontal ligament cells, osteocytes, and cementoblasts",
+   "title_zh": null,
+   "journal": "Bone",
+   "date": "2026-11-27",
+   "authors": [
+    "Issa DR",
+    "Geng X",
+    "Intini G"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43103480/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [
+    "crispr"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周与宿主免疫",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 39.7
+   },
+   "heuristic": 46.7,
+   "breakdown": {
+    "topic": 19.5,
+    "journal": 10.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 2.2
+   },
+   "abstract": "Expression of Paired-related homeobox 1 (Prrx1 or Prx1) has been widely used to identify postnatal skeletal stem/progenitor cells. While the transgenic Prx1-CreER strategy has been quite successfully useful for identifying postnatal Prx1-expressing cells (pnPrx1+ cells) in craniofacial and dental tissues during development, limitations have emerged using this strategy to identify and trace pnPrx1+ cells of the periodontium. Given the recent evidence demonstrating greater labeling efficiency of mesenchymal and dermal progenitors with a Prx1-CreER knock-in strategy, we hypothesized that such strategy would more precisely define the distribution and contribution of periodontal pnPrx1+ cells. Therefore, we compared the lineage-tracing efficiency of a traditional transgenic Prx1-CreER construct (transgenic mice) with the Prx1-CreER knock-in construct (knock-in mice) during periodontal homeostasis and regeneration in a mouse model. In homeostasis, tdTomato-expressing progeny of pnPrx1+ cells (tdTomato+ cells) were not significantly detectable in transgenic mice; however, they were readily detected in knock-in mice. Similarly, following periodontal injury, tdTomato+ cells were significantly more abundant during periodontal regeneration in knock-in mice. We then utilized the superior cell-labeling efficiency of knock-in mice to perform a thorough lineage tracing analysis, finding that pnPrx1+ cells are critically involved in the maintenance and regeneration of periodontal ligament, alveolar bone, and cementum, with their progeny identified as resident cells within these tissues.",
+   "tags": [
+    "Cementum",
+    "Periodontal ligament",
+    "Periodontal regeneration",
+    "Stem cells"
+   ]
+  },
+  {
+   "id": "10.1007/s00784-026-07307-7",
+   "pmid": "43086516",
+   "doi": "10.1007/s00784-026-07307-7",
+   "title": "Comparison of Skeletal and Dental Asymmetry following Miniscrew-Assisted Rapid Palatal Expansion (MARPE) and Surgically Assisted Rapid Maxillary Expansion (SARME): a Retrospective Cohort Study",
+   "title_zh": null,
+   "journal": "Clinical oral investigations",
+   "date": "2026-11-26",
+   "authors": [
+    "Tieleman L",
+    "Chen H",
+    "Kapetanović A",
+    "Bruggink R",
+    "Baan F",
+    "Möhlhenrich SC",
+    "Noverraz R",
+    "Schols J",
+    "Xi T"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086516/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 84,
+   "sample_note": "n=84 patients",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Comparative Study"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 29.8
+   },
+   "heuristic": 35.1,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 5.1,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To quantitatively compare the prevalence of asymmetric skeletal and dental expansion following Surgically Assisted Rapid Maxillary Expansion (SARME) and Miniscrew-Assisted Rapid Palatal Expansion (MARPE). MATERIALS AND METHODS: A retrospective cohort study was conducted including 84 patients from the age of 16 and onwards treated with SARME (n = 40) or MARPE (n = 44). Pre-treatment (T0) and post-treatment (T1) Cone-Beam Computed Tomography (CBCT) scans were superimposed and analyzed using 3DMedX® software. Anatomical landmarks were identified for skeletal and dental measurements, and the magnitude of transverse asymmetric expansion and midline shift was compared between groups. RESULTS: The mean age was 27.08 ± 8.11 years in the MARPE group and 24.22 ± 7.83 years in the SARME group (P = 0.071), and females represented 70.5% and 77.5% in the MARPE and SARME groups, respectively (P = 0.463). MARPE resulted in significantly less anterior skeletal (0.88 ± 0.92 mm vs. 1.36 ± 1.11 mm; P = 0.015) and anterior dental asymmetric expansion (1.16 ± 0.94 mm vs. 1.98 ± 1.85 mm; P = 0.045) compared with SARME. The prevalence of anterior skeletal asymmetric expansion > 2 mm was higher in SARME (27.5% vs. 9.1%; P = 0.044). CONCLUSIONS: MARPE resulted in less anterior transverse skeletal and dental asymmetric expansion than SARME. Additionally, the prevalence of anterior skeletal asymmetric expansion > 2 mm was more frequent in the SARME group. CLINICAL RELEVANCE: This study suggests that MARPE provides a predictable approach for achieving symmetric dental and skeletal expansion in post-adolescent patients.",
+   "tags": [
+    "Asymmetry",
+    "MARPE",
+    "Maxillary expansion",
+    "SARME",
+    "SARPE"
+   ]
+  },
+  {
+   "id": "10.1002/jper.70232",
+   "pmid": "43106122",
+   "doi": "10.1002/jper.70232",
+   "title": "Histologic, micro-computed tomography, and immunofluorescence analysis of alveolar ridge preservation using a bioactive amnion-chorion membrane: Secondary outcomes of a randomized controlled clinical study",
+   "title_zh": null,
+   "journal": "Journal of periodontology",
+   "date": "2026-11-28",
+   "authors": [
+    "ElRefaei SA",
+    "Orlowska M",
+    "Deller FADC",
+    "Parma-Benfenati L",
+    "Nava P",
+    "Araujo M",
+    "Saleh MHA",
+    "Wang HL",
+    "Decker AM"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43106122/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": 30,
+   "sample_note": "n=30 patients",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "种植与骨再生",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 44.9
+   },
+   "heuristic": 52.8,
+   "breakdown": {
+    "topic": 11.7,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 4.0,
+    "fresh": 7.0,
+    "method": 2.2
+   },
+   "abstract": "BACKGROUND: Bioactive amnion-chorion membranes (B-ACM) possess angiogenic and regenerative properties. This study evaluated the effect of B-ACM on bone microarchitecture, histologic composition, and osteogenic marker expression 4 months after alveolar ridge preservation (ARP). METHODS: This study reports secondary outcomes of a randomized controlled clinical trial involving 30 patients requiring single-rooted tooth extraction. Participants were randomly allocated to ARP using a collagenated bovine xenograft alone (control; n = 15) or combined with a B-ACM (test; n = 15). At 4 months, bone core biopsies were obtained during implant placement and analyzed by histology (hematoxylin-eosin and Masson's trichrome staining), micro-computed tomography (µCT) for bone microarchitecture and mineral density, and immunofluorescence for vascular endothelial growth factor (VEGF), runt-related transcription factor 2 (RUNX2), periostin (POSTN), and sclerostin (SOST). Intergroup comparisons were performed using Student's t-test or Mann-Whitney test (α = 0.05). RESULTS: Histologic analysis showed similar newly formed bone between control and test groups (40 ± 20% vs. 39 ± 15%; p = 0.59), with no significant differences in connective tissue or residual graft (p > 0.05). Micro-CT demonstrated comparable bone volume fraction, trabecular parameters, and mineral density values between groups (p > 0.05). For immunofluorescence, a subset analysis revealed similar RUNX2 and SOST expression between groups (p > 0.05), while the limited sample size precluded statistical analysis of VEGF and POSTN. CONCLUSIONS: Adjunctive use of a B-ACM in ARP did not significantly alter bone microarchitecture or histologic composition at 4 months. Preliminary immunofluorescence findings suggested comparable RUNX2 and SOST expression; however, sample limitations warrant caution in interpreting these exploratory outcomes PLAIN LANGUAGE SUMMARY: This study looked at whether adding a bioactive amnion-chorion membrane (hypothetically to support healing and new blood vessel growth) improves the bone that forms after an extraction socket is grafted for ridge preservation. Patients received a collagenated bovine bone graft, with or without the amnion-chorion membrane. When the site was reopened later for implant placement, we assessed the quality of the new bone using several methods (microscopic bone structure,",
+   "tags": [
+    "bone regeneration",
+    "dental implants",
+    "tooth extraction",
+    "wound healing"
+   ]
+  },
+  {
+   "id": "10.1111/odi.70566",
+   "pmid": "43104781",
+   "doi": "10.1111/odi.70566",
+   "title": "Radicular and Periodontal Defects in a Murine Model of X-Linked Hypophosphatemia",
+   "title_zh": null,
+   "journal": "Oral diseases",
+   "date": "2026-11-28",
+   "authors": [
+    "Nishizawa C",
+    "Miura J",
+    "Iwayama T",
+    "Yamazaki M",
+    "Michigami T",
+    "Miyagawa K"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43104781/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周与宿主免疫",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 39.4
+   },
+   "heuristic": 46.3,
+   "breakdown": {
+    "topic": 14.3,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: X-linked hypophosphatemia is associated with dental complications, including spontaneous endodontic infections (abscesses) in non-carious teeth and severe periodontal loss. Previous studies have mainly focused on dentin hypomineralization; however, the structural basis of periodontal tissue failure remains unclear. We aimed to investigate histoanatomical abnormalities in the dentin and periodontium of Hyp mice to clarify the consequences of Phex deficiency in adult molars. METHODS: We performed histological and scanning electron microscopy analysis of molars in untreated adult Hyp mice and wild-type littermates, focusing on the structural integrity of the root and periodontal ligament. Additionally, odontoblast process morphology and periodontal attachment abnormalities were evaluated. RESULTS: Hyp molars exhibited root abnormalities, including altered accessory canal structures and disorganized odontoblast processes, particularly in the root furcation and apical regions. Periodontal attachment showed characteristic asymmetry: detachment from the cementum surface was frequently observed, whereas attachment to the alveolar bone surface was relatively preserved. These changes were accompanied by thinning and discontinuity of Sharpey fibers and increased vascularity in the periodontal ligament. CONCLUSIONS: These findings provide a histoanatomical framework for understanding refractory dental complications in X-linked hypophosphatemia and support longitudinal studies to determine whether these abnormalities arise during root formation and are modifiable by treatment.",
+   "tags": [
+    "X‐linked hypophosphatemia",
+    "odontoblast process",
+    "periodontal membrane",
+    "root formation"
+   ]
+  },
+  {
+   "id": "10.1016/j.bone.2026.118180",
+   "pmid": "43098387",
+   "doi": "10.1016/j.bone.2026.118180",
+   "title": "Epithelial Gsα deficiency disrupts ameloblast differentiation and enamel formation",
+   "title_zh": null,
+   "journal": "Bone",
+   "date": "2026-11-26",
+   "authors": [
+    "Jiang J",
+    "Wu R",
+    "Zhang Y",
+    "Zuo Y",
+    "Yang W",
+    "Yuan G",
+    "He Q"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098387/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙体牙髓与龋病",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 30.2
+   },
+   "heuristic": 35.5,
+   "breakdown": {
+    "topic": 11.5,
+    "journal": 10.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: To investigate the role of epithelial Gsα in ameloblast differentiation and enamel formation and characterize associated changes in systemic mineral metabolism. METHODS: We used shRNA-mediated Gsα knockdown in mouse ameloblast-like cells (mALCs) and K14-Cre-mediated epithelial Gsα mutant mice. Tooth germs from homozygous conditional knockout (cKO) mice were analyzed at postnatal day 0.5 (P0.5) to assess early developmental. In addition, 3- and 8-week heterozygous (Het) mice were used to evaluate postnatal enamel phenotypes and plasma mineral metabolism. Analyses included qPCR, western blotting, immunohistochemistry, micro-CT, SEM-EDS, histology, and plasma biochemical assays. RESULTS: Gsα expression increased during mALC differentiation. Gsα knockdown reduced differentiation-associated enamel matrix gene expression, ALP activity, and mineral deposition. Neonatal cKO mice exhibited shortened and disorganized ameloblasts, reduced Amelx, Mmp20, and Klk4 expression, and decreased phosphorylation of PKA substrates and CREB. At 3 weeks, Het mice showed altered incisor appearance, while differences in the four measured circulating mineral metabolic markers were not statistically significant. At 8 weeks, Het mice exhibited abnormalities in incisor enamel dimensions, surface morphology, and ultrastructure, together with reduced ameloblast height and AMBN immunoreactivity at selected developmental stages and altered enamel elemental composition. These findings were accompanied by hypocalcemia, increased intact PTH, and reduced 1,25-dihydroxyvitamin D₃. Alveolar bone microarchitecture was also altered, whereas significant differences in molar enamel dimensions were not detected. CONCLUSION: These findings support a role for Gsα in ameloblast differentiation and enamel formation. Adult enamel abnormalities coexist with systemic mineral metabolic disturbances, but the underlying signaling mechanism and the relative contributions of epithelial and systemic changes remain unresolved.",
+   "tags": [
+    "Ameloblast differentiation",
+    "Amelogenesis",
+    "Enamel biomineralization",
+    "GNAS haploinsufficiency",
+    "Gsα",
+    "Mineral metabolism"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107209",
+   "pmid": "43098474",
+   "doi": "10.1016/j.jdent.2026.107209",
+   "title": "Bioaerosols in clinical dental settings: an exploratory characterization and evaluation of control strategies",
+   "title_zh": null,
+   "journal": "Journal of dentistry",
+   "date": "2026-11-26",
+   "authors": [
+    "Gómez-Sánchez N",
+    "Ferrer C",
+    "Castejón G",
+    "Valencoso M",
+    "Yubero E",
+    "Colom MF"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098474/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 39,
+   "sample_note": "n=39",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 29.2
+   },
+   "heuristic": 34.3,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 4.3,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "INTRODUCTION: Dental procedures generate bioaerosols that may represent an occupational hazard for healthcare professionals, yet few studies have characterized them under real clinical conditions using integrated multimodal approaches. OBJECTIVES: To conduct an exploratory characterization of dental bioaerosols microbiologically, evaluate the effectiveness of HEPA filtration and UV-C irradiation, and optimize bioaerosol sampling protocols in dental settings. METHODS: This is a prospective, exploratory, single center study. Personal (n = 39) and environmental (n = 32) bioaerosol samples were collected across three dental operatories under four conditions (negative control, positive control, HEPA filtration, UV-C irradiation) and analyzed by culture-based methods, multiplex RT-qPCR (SARS-CoV-2, Influenza A/B, RSV), FESEM, and gravimetric PM₁₀ measurement. RESULTS: Bacterial growth was detected in 89.7% of personal samples, predominantly Micrococcus spp. (38.4%), Aeromicrobium spp. (20.5%), Kocuria and Staphylococcus spp. (15.4% each); Aspergillus spp. were recovered from 33.3%. Influenza A/B RNA was detected in personal samples and SARS-CoV-2 in both personal and environmental samples. Continuous HEPA filtration did not result in consistent reductions in PM₁₀ or microbial load under the tested conditions. Intermittent UV-C irradiation applied between patients showed reductions in airborne microbial counts. FESEM revealed heterogeneous bioaerosols containing bacterial aggregates, fungal spores, and dental debris. CONCLUSIONS: Routine dental procedures generate biologically complex bioaerosols, reinforcing their role in occupational exposure. Environmental control strategies showed variable results under the conditions evaluated. HEPA filtration did not produce consistent reductions in PM₁₀ or microbial load, while UV-C irradiation was associated with reductions in culture-based microbial counts when applied between patients. CLINICAL SIGNIFICANCE: These findings highlight the need for evidence-based environmental control protocols in dental settings, and the need for further studies to evaluate mitigation strategies under standardized clinical conditions.",
+   "tags": [
+    "FESEM",
+    "HEPA filtration",
+    "PM(10)",
+    "UV-C irradiation",
+    "bioaerosols",
+    "dental procedures"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1111/jcpe.70234",
+   "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard-Length Implants: A Nationwide Retrospective Propensity-Matched Cohort Study",
+   "journal": "Journal of clinical periodontology",
+   "date_shown": "2026-11-28",
+   "score": 43.2,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
+   "days_waiting": 1
+  },
+  {
+   "id": "10.1111/iej.70317",
+   "title": "Epigenome Editing in Endodontics: Current Evidence and Translational Prospects",
+   "journal": "International endodontic journal",
+   "date_shown": "2026-11-28",
+   "score": 38.3,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
+   "days_waiting": 1
+  },
+  {
+   "id": "10.1007/s00784-026-07306-8",
+   "title": "Can preventive dental interventions trigger MRONJ? A retrospective cohort study on prevention protocols and healing time before antiresorptive therapy",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 37.8,
+   "one_line": "",
+   "cluster": "儿童口腔与预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086463/",
+   "days_waiting": 1
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107204",
+   "title": "Full-arch immediate function rehabilitations using Extramaxillary Zygomatic Implants in the severely atrophic maxillae: Retrospective study with 9.5 to 20 years of follow-up",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-11-28",
+   "score": 36.6,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085649/",
+   "days_waiting": 1
+  },
+  {
+   "id": "10.1007/s00784-026-07309-5",
+   "title": "Effects of waiting-room-initiated music on self-reported dental anxiety, physiological responses, and cortisol-oxytocin relationship during restorative dental treatment",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 34.2,
+   "one_line": "",
+   "cluster": "其他",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097174/",
+   "days_waiting": 1
+  },
+  {
+   "id": "10.1111/eos.70173",
+   "title": "Exploring the proteomic landscape of enamel beyond molar incisor hypomineralization opacities: An LC-MS study",
+   "journal": "European journal of oral sciences",
+   "date_shown": "2026-11-28",
+   "score": 32.4,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43096132/",
+   "days_waiting": 1
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}

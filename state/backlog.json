@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T11:32:58+08:00",
+ "updated_at": "2026-11-29T10:35:59+08:00",
  "items": [
   {
    "id": "10.1111/jcpe.70234",
@@ -10,7 +10,7 @@
    "one_line": "",
    "cluster": "种植与骨再生",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
-   "days_waiting": 0
+   "days_waiting": 1
   },
   {
    "id": "10.1111/iej.70317",
@@ -21,7 +21,7 @@
    "one_line": "",
    "cluster": "牙体牙髓与龋病",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
-   "days_waiting": 0
+   "days_waiting": 1
   },
   {
    "id": "10.1007/s00784-026-07306-8",
@@ -32,7 +32,7 @@
    "one_line": "",
    "cluster": "儿童口腔与预防",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43086463/",
-   "days_waiting": 0
+   "days_waiting": 1
   },
   {
    "id": "10.1016/j.jdent.2026.107204",
@@ -43,7 +43,7 @@
    "one_line": "",
    "cluster": "种植与骨再生",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43085649/",
-   "days_waiting": 0
+   "days_waiting": 1
   },
   {
    "id": "10.1007/s00784-026-07309-5",
@@ -54,7 +54,7 @@
    "one_line": "",
    "cluster": "其他",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43097174/",
-   "days_waiting": 0
+   "days_waiting": 1
   },
   {
    "id": "10.1111/eos.70173",
@@ -65,7 +65,7 @@
    "one_line": "",
    "cluster": "牙体牙髓与龋病",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43096132/",
-   "days_waiting": 0
+   "days_waiting": 1
   },
   {
    "id": "10.1016/j.oraloncology.2026.108241",
@@ -76,7 +76,7 @@
    "one_line": "系统评价10项TORS治疗HPV阴性OPSCC研究，5年OSR 65.9-92.4%，造瘘依赖率偏高",
    "cluster": "口咽癌手术",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43097977/",
-   "days_waiting": 0
+   "days_waiting": 1
   },
   {
    "id": "10.1016/j.jdent.2026.107202",
@@ -87,6 +87,50 @@
    "one_line": "30 min较60 min使用22%CP降低牙本质敏感绝对风险(37.5% vs 55%)",
    "cluster": "脱敏美白",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43085642/",
+   "days_waiting": 1
+  },
+  {
+   "id": "10.1002/jper.70232",
+   "title": "Histologic, micro-computed tomography, and immunofluorescence analysis of alveolar ridge preservation using a bioactive amnion-chorion membrane: Secondary outcomes of a randomized controlled clinical study",
+   "journal": "Journal of periodontology",
+   "date_shown": "2026-11-29",
+   "score": 44.9,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43106122/",
+   "days_waiting": 0
+  },
+  {
+   "id": "10.1111/odi.70589",
+   "title": "Blood Single-Cell eQTL Atlas Reveals Immune Cell-Specific Targets for Oral Cancer",
+   "journal": "Oral diseases",
+   "date_shown": "2026-11-29",
+   "score": 43.7,
+   "one_line": "",
+   "cluster": "方法与交叉",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43104789/",
+   "days_waiting": 0
+  },
+  {
+   "id": "10.1002/hed.70569",
+   "title": "The Worst Pattern of Invasion as an Indication for Adjuvant Treatment in Patients With Oral Squamous Cell Carcinoma",
+   "journal": "Head & neck",
+   "date_shown": "2026-11-29",
+   "score": 42.3,
+   "one_line": "WPOI 4/5型OSCC用IPW校正后PORT/POCRT均显著降低局部复发（HR 0.37/0.42）",
+   "cluster": "口鳞癌治疗",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43106091/",
+   "days_waiting": 0
+  },
+  {
+   "id": "10.1016/j.bone.2026.118181",
+   "title": "A knock-in strategy identifies Prx1-expressing cells as progenitors of periodontal ligament cells, osteocytes, and cementoblasts",
+   "journal": "Bone",
+   "date_shown": "2026-11-29",
+   "score": 39.7,
+   "one_line": "",
+   "cluster": "牙周与宿主免疫",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43103480/",
    "days_waiting": 0
   }
  ]

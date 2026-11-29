@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-11-28T11:32:58+08:00",
- "latest": "2026-11-28",
+ "updated_at": "2026-11-29T10:35:59+08:00",
+ "latest": "2026-11-29",
  "days": [
+  {
+   "date": "2026-11-29",
+   "must_title": "Comparative Peri-Implant Tissue Responses of Zirconia and Titanium Implant Systems Under Functional Loading: An In Vivo Split-Mouth Study",
+   "must_title_zh": "氧化锆与钛种植系统在功能负载下种植体周组织反应的比较：一项体内分口研究",
+   "cluster": "种植体周材料",
+   "count": 10,
+   "ai": true
+  },
   {
    "date": "2026-11-28",
    "must_title": "MtDNA Efflux Contributes to Inflammation Responses in Periodontitis via cGAS-STING-NF-κB Signal",
