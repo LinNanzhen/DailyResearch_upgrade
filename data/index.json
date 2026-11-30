@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-11-29T10:35:59+08:00",
- "latest": "2026-11-29",
+ "updated_at": "2026-11-30T11:03:57+08:00",
+ "latest": "2026-11-30",
  "days": [
+  {
+   "date": "2026-11-30",
+   "must_title": "Diagnostic accuracy of probing depth in the identification of a periodontitis case",
+   "must_title_zh": "探诊深度识别牙周炎病例的诊断准确性",
+   "cluster": "牙周与宿主免疫",
+   "count": 10,
+   "ai": true
+  },
   {
    "date": "2026-11-29",
    "must_title": "Comparative Peri-Implant Tissue Responses of Zirconia and Titanium Implant Systems Under Functional Loading: An In Vivo Split-Mouth Study",

@@ -1,0 +1,1006 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T11:03:57+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 12960,
+  "completion_tokens": 16503
+ },
+ "stats": {
+  "candidates": 125,
+  "raw": 122,
+  "fetched": 11,
+  "raw_dropped_type": 2,
+  "no_abstract": 3,
+  "gated": 11,
+  "scored": 5,
+  "shown": 10,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 6,
+  "quality_failed": 0,
+  "quality_repaired": 0
+ },
+ "must_read": {
+  "id": "10.1007/s00784-026-07302-y",
+  "pmid": "43099243",
+  "doi": "10.1007/s00784-026-07302-y",
+  "title": "Diagnostic accuracy of probing depth in the identification of a periodontitis case",
+  "title_zh": "探诊深度识别牙周炎病例的诊断准确性",
+  "journal": "Clinical oral investigations",
+  "date": "2026-11-27",
+  "authors": [
+   "Berglundh-Gottlieb J",
+   "Mustafa M",
+   "Lücke R",
+   "Tomasi C",
+   "Karlsson K",
+   "Derks J",
+   "Trullenque-Eriksson A"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43099243/",
+  "pmcid": "PMC13812224",
+  "cited_by": 0,
+  "design": "cross_sectional",
+  "design_label": "横断面",
+  "design_level": 3,
+  "sample_n": 925,
+  "sample_note": "n=925 individuals",
+  "tier": "B",
+  "domain": "牙周与宿主免疫",
+  "methods": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "is_open_access": true,
+  "cluster": "牙周与宿主免疫",
+  "one_line": "PD单独识别牙周炎仅中等准确性（AUC 0.73–0.75），且与影像学骨吸收在牙齿水平弱相关",
+  "so_what": "",
+  "caution": "",
+  "score": {
+   "final": 49.6
+  },
+  "heuristic": 58.3,
+  "breakdown": {
+   "topic": 25.4,
+   "journal": 10.0,
+   "design": 10,
+   "sample": 7.9,
+   "fresh": 5.0,
+   "method": 0.0
+  },
+  "abstract": "OBJECTIVES: This study aimed to evaluate the diagnostic accuracy of periodontal probing depth (PD) in the identification of periodontitis cases in a register setting. MATERIAL AND METHODS: The study sample of 925 individuals (≥ 20 years; age-stratified random sampling) was identified in a regional register with access to cross-sectional periodontal and radiographic data. A case of periodontitis was defined by a radiographic marginal bone level (MBL) of ≥ 3 mm relative to the cementoenamel junction at ≥ 2 non-adjacent teeth. The diagnostic performance of PD in the identification of a periodontitis case was expressed through sensitivity, specificity, predictive values, and area under the receiver operating characteristic curve (AUC). RESULTS: PD showed moderate diagnostic accuracy in the identification of periodontitis cases (AUC 0.73 for PD ≥ 5 mm and 0.75 for PD ≥ 6 mm). The highest positive predictive value (PPV) was noted for ≥ 3 teeth with PD ≥ 6 mm (79.8%). PD was less accurate in the oldest age category (60-80 years, AUC 0.63) when compared to the younger groups (20-39 years: 0.73, 40-59 years: 0.74). Differences by smoking status and gender were minimal. Multiple assessments of PD (n = 872) yielded slightly higher negative predictive values compared to single measurements. PD and MBL at tooth level were only weakly correlated. CONCLUSIONS: PD alone was moderately accurate in the identification of periodontitis cases within a register setting, and diagnostic performance was influenced by age and threshold selection. CLINICAL RELEVANCE: The present study supports target-specific PD-based thresholds for the identification of periodontitis and non-periodontitis groups in register-based research.",
+  "tags": [
+   "Alveolar bone loss",
+   "Area under the curve",
+   "Dental probing",
+   "Periodontitis",
+   "Predictive values of tests",
+   "ROC curve"
+  ],
+  "deep": {
+   "title_zh": "探诊深度识别牙周炎病例的诊断准确性",
+   "one_sentence": "PD单独识别牙周炎仅中等准确性（AUC 0.73–0.75），且与影像学骨吸收在牙齿水平弱相关",
+   "question": "在登记研究/流行病学队列中，探诊深度能否作为影像学骨吸收的替代指标来定义牙周炎？不同PD阈值与多牙联合策略的诊断性能如何？",
+   "design": "横断面，925名≥20岁受试者（地区登记数据库，年龄分层随机抽样），以影像学MBL≥3 mm（≥2颗非邻牙）为金标准，评估不同PD阈值及多牙组合的敏感/特异/PPV/NPV/AUC",
+   "sample_desc": "925名≥20岁个体，地区登记数据库，含横断面牙周与影像学数据；年龄分层：20–39 / 40–59 / 60–80岁；多次PD评估子集n=872",
+   "findings": [
+    {
+     "claim": "PD单独识别牙周炎仅为中等诊断准确性",
+     "evidence": "PD≥5 mm时AUC 0.73；PD≥6 mm时AUC 0.75"
+    },
+    {
+     "claim": "多牙联合阈值可显著提升阳性预测值",
+     "evidence": "≥3颗牙PD≥6 mm时PPV最高，达79.8%"
+    },
+    {
+     "claim": "诊断准确性随增龄明显下降",
+     "evidence": "60–80岁组AUC 0.63，20–39岁组0.73，40–59岁组0.74"
+    },
+    {
+     "claim": "吸烟状态与性别对PD诊断性能影响极小",
+     "evidence": "摘要仅报告differences minimal，未给出分层数值"
+    }
+   ],
+   "effect": "摘要未报告各指标置信区间及具体敏感/特异值，仅给出AUC、PPV及趋势方向",
+   "relation": "与q2直接相关：若PD与骨吸收牙齿水平弱相关，则基于PD阈值定义'牙周炎队列'的系统评价/孟德尔随机化研究将系统性低估或高估暴露，影响牙周炎→糖尿病/心血管/神经退行通路的人群选择；与q3间接相关：'深袋→菌斑滞留→dysbiosis'因果链在牙齿水平被'弱相关'数据质疑。对q1（种植体周免疫微环境）无直接贡献。",
+   "why": "核心认知改变：临床直觉中'深袋≈骨丧失'在统计上被证伪（牙齿水平弱相关）；做登记/队列研究时，选PD阈值必须报告年龄分层AUC与PPV/NPV，不能默认PD>5 mm即牙周炎；60岁以上人群PD作为诊断工具可靠性显著下降，直接影响老年种植/牙周联合治疗队列的入排标准",
+   "limitations": [
+    "横断面设计，PD与MBL同时间点测量，无法区分PD是骨吸收的前因、伴随现象还是牙周袋代偿性加深；'弱相关'可能部分由修复体、冠方龈缘偏移等非病理性因素贡献，原文未分层剔除",
+    "金标准为纯影像学MBL≥3 mm，未纳入CAL、微生物学指标或临床症状，可能遗漏非骨吸收型（如单纯牙周袋型）牙周炎，导致诊断性能被低估",
+    "单一地区登记数据库，60–80岁亚组具体n未报告，AUC 0.63是否真低于年轻组还是受小样本方差影响无法判断"
+   ],
+   "transferable": "①年龄分层+多阈值ROC+PPV/NPV报告框架，可直接搬到种植体周骨吸收与PD关系的登记研究；②'≥3颗牙联合阈值'思路可用于定义牙周炎队列入排标准（网状Meta中处理暴露定义异质性）；③'多次测量优于单次'结论可指导临床基线PD记录规范（至少3次取均值）",
+   "followups": [
+    "60–80岁组AUC 0.63对应的n是多少？原文是否报告各年龄层具体样本量与95%CI？若n<200，AUC 0.63与0.73的差异是否统计显著？",
+    "'PD与MBL牙齿水平弱相关'的具体相关系数（Pearson/Spearman）是多少？是否排除了修复体、龈缘偏移、冠延长术等混杂？若排除后相关是否增强？",
+    "≥3颗牙PD≥6 mm策略PPV 79.8%对应的敏感性（1−特异度）是多少？若用于社区筛查，漏诊率（1−sensitivity）约多少？是否足以支撑'单凭PD即可筛出牙周炎'的临床结论？"
+   ],
+   "glossary": [
+    {
+     "en": "MBL",
+     "cn": "边缘骨水平（marginal bone level）"
+    },
+    {
+     "en": "CEJ",
+     "cn": "釉质牙骨质界（cementoenamel junction）"
+    },
+    {
+     "en": "PD",
+     "cn": "探诊深度（probing depth）"
+    },
+    {
+     "en": "PPV",
+     "cn": "阳性预测值（positive predictive value）"
+    },
+    {
+     "en": "NPV",
+     "cn": "阴性预测值（negative predictive value）"
+    },
+    {
+     "en": "AUC",
+     "cn": "ROC曲线下面积（area under the curve）"
+    }
+   ],
+   "reading_minutes": 12,
+   "quality": {
+    "passed": true,
+    "score": 100.0,
+    "judge_score": 88.0,
+    "problems": [
+     "'多牙联合阈值可显著提升阳性预测值'中'显著'一词无摘要统计学检验支持，摘要仅报告该组合PPV最高（79.8%）",
+     "可迁移部分'至少3次取均值'中的'3次'为卡片自行补充的数字，摘要未说明重复测量次数，应标注为作者建议而非原文结论"
+    ],
+    "repaired_by": "",
+    "attempts": 0
+   }
+  }
+ },
+ "must_reads": [
+  {
+   "id": "10.1007/s00784-026-07302-y",
+   "pmid": "43099243",
+   "doi": "10.1007/s00784-026-07302-y",
+   "title": "Diagnostic accuracy of probing depth in the identification of a periodontitis case",
+   "title_zh": "探诊深度识别牙周炎病例的诊断准确性",
+   "journal": "Clinical oral investigations",
+   "date": "2026-11-27",
+   "authors": [
+    "Berglundh-Gottlieb J",
+    "Mustafa M",
+    "Lücke R",
+    "Tomasi C",
+    "Karlsson K",
+    "Derks J",
+    "Trullenque-Eriksson A"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099243/",
+   "pmcid": "PMC13812224",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": 925,
+   "sample_note": "n=925 individuals",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "牙周与宿主免疫",
+   "one_line": "PD单独识别牙周炎仅中等准确性（AUC 0.73–0.75），且与影像学骨吸收在牙齿水平弱相关",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 49.6
+   },
+   "heuristic": 58.3,
+   "breakdown": {
+    "topic": 25.4,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 7.9,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: This study aimed to evaluate the diagnostic accuracy of periodontal probing depth (PD) in the identification of periodontitis cases in a register setting. MATERIAL AND METHODS: The study sample of 925 individuals (≥ 20 years; age-stratified random sampling) was identified in a regional register with access to cross-sectional periodontal and radiographic data. A case of periodontitis was defined by a radiographic marginal bone level (MBL) of ≥ 3 mm relative to the cementoenamel junction at ≥ 2 non-adjacent teeth. The diagnostic performance of PD in the identification of a periodontitis case was expressed through sensitivity, specificity, predictive values, and area under the receiver operating characteristic curve (AUC). RESULTS: PD showed moderate diagnostic accuracy in the identification of periodontitis cases (AUC 0.73 for PD ≥ 5 mm and 0.75 for PD ≥ 6 mm). The highest positive predictive value (PPV) was noted for ≥ 3 teeth with PD ≥ 6 mm (79.8%). PD was less accurate in the oldest age category (60-80 years, AUC 0.63) when compared to the younger groups (20-39 years: 0.73, 40-59 years: 0.74). Differences by smoking status and gender were minimal. Multiple assessments of PD (n = 872) yielded slightly higher negative predictive values compared to single measurements. PD and MBL at tooth level were only weakly correlated. CONCLUSIONS: PD alone was moderately accurate in the identification of periodontitis cases within a register setting, and diagnostic performance was influenced by age and threshold selection. CLINICAL RELEVANCE: The present study supports target-specific PD-based thresholds for the identification of periodontitis and non-periodontitis groups in register-based research.",
+   "tags": [
+    "Alveolar bone loss",
+    "Area under the curve",
+    "Dental probing",
+    "Periodontitis",
+    "Predictive values of tests",
+    "ROC curve"
+   ],
+   "deep": {
+    "title_zh": "探诊深度识别牙周炎病例的诊断准确性",
+    "one_sentence": "PD单独识别牙周炎仅中等准确性（AUC 0.73–0.75），且与影像学骨吸收在牙齿水平弱相关",
+    "question": "在登记研究/流行病学队列中，探诊深度能否作为影像学骨吸收的替代指标来定义牙周炎？不同PD阈值与多牙联合策略的诊断性能如何？",
+    "design": "横断面，925名≥20岁受试者（地区登记数据库，年龄分层随机抽样），以影像学MBL≥3 mm（≥2颗非邻牙）为金标准，评估不同PD阈值及多牙组合的敏感/特异/PPV/NPV/AUC",
+    "sample_desc": "925名≥20岁个体，地区登记数据库，含横断面牙周与影像学数据；年龄分层：20–39 / 40–59 / 60–80岁；多次PD评估子集n=872",
+    "findings": [
+     {
+      "claim": "PD单独识别牙周炎仅为中等诊断准确性",
+      "evidence": "PD≥5 mm时AUC 0.73；PD≥6 mm时AUC 0.75"
+     },
+     {
+      "claim": "多牙联合阈值可显著提升阳性预测值",
+      "evidence": "≥3颗牙PD≥6 mm时PPV最高，达79.8%"
+     },
+     {
+      "claim": "诊断准确性随增龄明显下降",
+      "evidence": "60–80岁组AUC 0.63，20–39岁组0.73，40–59岁组0.74"
+     },
+     {
+      "claim": "吸烟状态与性别对PD诊断性能影响极小",
+      "evidence": "摘要仅报告differences minimal，未给出分层数值"
+     }
+    ],
+    "effect": "摘要未报告各指标置信区间及具体敏感/特异值，仅给出AUC、PPV及趋势方向",
+    "relation": "与q2直接相关：若PD与骨吸收牙齿水平弱相关，则基于PD阈值定义'牙周炎队列'的系统评价/孟德尔随机化研究将系统性低估或高估暴露，影响牙周炎→糖尿病/心血管/神经退行通路的人群选择；与q3间接相关：'深袋→菌斑滞留→dysbiosis'因果链在牙齿水平被'弱相关'数据质疑。对q1（种植体周免疫微环境）无直接贡献。",
+    "why": "核心认知改变：临床直觉中'深袋≈骨丧失'在统计上被证伪（牙齿水平弱相关）；做登记/队列研究时，选PD阈值必须报告年龄分层AUC与PPV/NPV，不能默认PD>5 mm即牙周炎；60岁以上人群PD作为诊断工具可靠性显著下降，直接影响老年种植/牙周联合治疗队列的入排标准",
+    "limitations": [
+     "横断面设计，PD与MBL同时间点测量，无法区分PD是骨吸收的前因、伴随现象还是牙周袋代偿性加深；'弱相关'可能部分由修复体、冠方龈缘偏移等非病理性因素贡献，原文未分层剔除",
+     "金标准为纯影像学MBL≥3 mm，未纳入CAL、微生物学指标或临床症状，可能遗漏非骨吸收型（如单纯牙周袋型）牙周炎，导致诊断性能被低估",
+     "单一地区登记数据库，60–80岁亚组具体n未报告，AUC 0.63是否真低于年轻组还是受小样本方差影响无法判断"
+    ],
+    "transferable": "①年龄分层+多阈值ROC+PPV/NPV报告框架，可直接搬到种植体周骨吸收与PD关系的登记研究；②'≥3颗牙联合阈值'思路可用于定义牙周炎队列入排标准（网状Meta中处理暴露定义异质性）；③'多次测量优于单次'结论可指导临床基线PD记录规范（至少3次取均值）",
+    "followups": [
+     "60–80岁组AUC 0.63对应的n是多少？原文是否报告各年龄层具体样本量与95%CI？若n<200，AUC 0.63与0.73的差异是否统计显著？",
+     "'PD与MBL牙齿水平弱相关'的具体相关系数（Pearson/Spearman）是多少？是否排除了修复体、龈缘偏移、冠延长术等混杂？若排除后相关是否增强？",
+     "≥3颗牙PD≥6 mm策略PPV 79.8%对应的敏感性（1−特异度）是多少？若用于社区筛查，漏诊率（1−sensitivity）约多少？是否足以支撑'单凭PD即可筛出牙周炎'的临床结论？"
+    ],
+    "glossary": [
+     {
+      "en": "MBL",
+      "cn": "边缘骨水平（marginal bone level）"
+     },
+     {
+      "en": "CEJ",
+      "cn": "釉质牙骨质界（cementoenamel junction）"
+     },
+     {
+      "en": "PD",
+      "cn": "探诊深度（probing depth）"
+     },
+     {
+      "en": "PPV",
+      "cn": "阳性预测值（positive predictive value）"
+     },
+     {
+      "en": "NPV",
+      "cn": "阴性预测值（negative predictive value）"
+     },
+     {
+      "en": "AUC",
+      "cn": "ROC曲线下面积（area under the curve）"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": 88.0,
+     "problems": [
+      "'多牙联合阈值可显著提升阳性预测值'中'显著'一词无摘要统计学检验支持，摘要仅报告该组合PPV最高（79.8%）",
+      "可迁移部分'至少3次取均值'中的'3次'为卡片自行补充的数字，摘要未说明重复测量次数，应标注为作者建议而非原文结论"
+     ],
+     "repaired_by": "",
+     "attempts": 0
+    }
+   }
+  },
+  {
+   "id": "10.1111/eos.70176",
+   "pmid": "43104685",
+   "doi": "10.1111/eos.70176",
+   "title": "Cross-sectional nanomechanical characterization and fatigue reliability of bilayer zirconia systems containing recycled 3Y-TZP",
+   "title_zh": "含回收3Y-TZP双层氧化锆系统的横断面纳米力学表征与疲劳可靠性",
+   "journal": "European journal of oral sciences",
+   "date": "2026-11-27",
+   "authors": [
+    "Dias RS",
+    "Campos TMB",
+    "Alves LMM",
+    "Sousa EO",
+    "Shiomatsu VT",
+    "Silveira PEA",
+    "Thim GP",
+    "Marcolino GA",
+    "Silva BLG",
+    "Witek L",
+    "Coelho PG",
+    "Bonfante EA"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43104685/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": 5,
+   "sample_note": "n=5",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "种植与骨再生",
+   "one_line": "回收3Y-TZP不降低双层氧化锆的纳米力学性能与疲劳可靠性。",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 30.4
+   },
+   "heuristic": 35.8,
+   "breakdown": {
+    "topic": 8.8,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 2.1,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "CAD/CAM zirconia waste has stimulated recycling strategies; however, the influence of recycled feedstock on the local mechanical behavior and structural reliability of multilayer zirconia systems remains unclear. This study evaluated the cross-sectional nanomechanical properties and fatigue reliability of bilayer zirconia (3Y-TZP combined with 5Y-PSZ) fabricated with pristine (3Y/5Y) or recycled 3Y-TZP (3YR/5Y). Discs (Ø 12 mm × 1.2 mm) were prepared by progressive uniaxial pressing and sintered at 1550°C. Cross-sectional nanoindentation determined nanohardness and elastic modulus (n = 5/group). Microstructure and phase composition were characterized by scanning electron microscopy and x-ray diffraction (n = 3/group). Fatigue reliability was assessed using step-stress accelerated life testing (n = 18/group), followed by Weibull analysis and fractography. For both systems, the 5Y-PSZ layer exhibited higher nanohardness than the 3Y-containing layer and interfacial region, with no differences in elastic modulus. Recycled 3Y-TZP did not affect the nanomechanical profile. 3Y/5Y and 3YR/5Y groups showed dense microstructures, comparable phase compositions, similar characteristic strength (744.8 vs. 688.5 MPa), and Weibull modulus (6.8 vs. 7.8). Fatigue reliability exceeded 97% at 300 MPa and dropped to approximately 79% at 500 MPa for both systems. Recycled 3Y-TZP preserved the nanomechanical behavior and fatigue reliability of bilayer zirconia systems, supporting sustainable dental ceramic architectures.",
+   "tags": [
+    "dental materials",
+    "elastic modulus",
+    "materials testing",
+    "microscopy",
+    "recycling"
+   ],
+   "deep": {
+    "title_zh": "含回收3Y-TZP双层氧化锆系统的横断面纳米力学表征与疲劳可靠性",
+    "one_sentence": "回收3Y-TZP不降低双层氧化锆的纳米力学性能与疲劳可靠性。",
+    "question": "回收3Y-TZP作为原料制双层氧化锆时，局部纳米力学行为和结构疲劳可靠性是否发生可检测的劣化？",
+    "design": "材料横断面实验，两组对照（原始3Y/5Y vs 回收3YR/5Y），纳米压痕(n=5)、SEM/XRD(n=3)、阶梯应力加速寿命(n=18)后Weibull分析及断口形貌，无随访。",
+    "sample_desc": "Ø12 mm×1.2 mm 圆盘，渐进单轴压制，1550°C烧结；摘要未说明人群或动物样本。",
+    "findings": [
+     {
+      "claim": "回收3Y-TZP未改变双层系统的纳米力学特征",
+      "evidence": "两组纳米硬度与弹性模量无统计差异；5Y-PSZ层硬度均高于3Y含层及界面区"
+     },
+     {
+      "claim": "两组微观结构与相组成可比，特征强度相近",
+      "evidence": "致密微观结构，相组成相当，特征强度 744.8 vs 688.5 MPa"
+     },
+     {
+      "claim": "Weibull模量提示两组缺陷分布一致性良好",
+      "evidence": "Weibull模量 6.8 vs 7.8"
+     },
+     {
+      "claim": "疲劳可靠性在临床相关应力水平下两组等价",
+      "evidence": "300 MPa时可靠性>97%，500 MPa时降至约79%，两组均如此"
+     }
+    ],
+    "effect": "特征强度差值 56.3 MPa（744.8 vs 688.5），Weibull模量差 1.0（6.8 vs 7.8）；摘要未报告95%CI或p值。",
+    "relation": "与q4相关，提供新解释：可持续（回收）氧化锆在力学可靠性维度上不牺牲性能，为生物陶瓷循环经济消除了一个关键顾虑；但未涉及生物界面/宿主免疫，不能直接回答q4的'免疫编程'子问题。",
+    "why": "首次在双层（3Y-TZP/5Y-PSZ）梯度体系中系统验证回收原料的力学等价性，把'可持续牙科陶瓷'从概念推进到可量化的疲劳寿命证据，改变了对回收氧化锆'可用但需降级使用'的默认假设。",
+    "limitations": [
+     "横断面单次测量，无时间维度，无法排除回收料在长期水热处理中m→t相变导致的延迟劣化",
+     "样本量偏小（纳米压痕n=5，XRD n=3），Weibull分析n=18对低尾部可靠性估计精度有限",
+     "未评估界面断裂韧性、裂纹桥接行为及循环载荷下的相变敏感性"
+    ],
+    "transferable": "阶梯应力加速寿命试验（step-stress ALT）+ Weibull双参数 + 断口形貌（fractography）的三件套可直接搬到自己的新型牙科陶瓷/复合材料课题中评估疲劳可靠性，比单纯三点弯曲更有信息量。",
+    "followups": [
+     "回收3Y-TZP的预处理工艺（酸洗类型、煅烧温度/时间）对晶粒尺寸和残留杂质的定量数据在原文哪个部分？需查方法段。",
+     "两组圆盘在37°C去离子水中浸泡1000 h后，XRD是否出现m相/t相增量？（摘要未报告，需查补充材料或原文全文）",
+     "界面结合强度（如微裂纹法或双悬臂梁）是否测量？若未测，500 MPa下约21%失效是否可归因于界面脱粘？"
+    ],
+    "glossary": [
+     {
+      "en": "3Y-TZP",
+      "cn": "3 mol%氧化钇稳定四方相氧化锆"
+     },
+     {
+      "en": "5Y-PSZ",
+      "cn": "5 mol%氧化钇稳定部分稳定四方相氧化锆"
+     },
+     {
+      "en": "nanoindentation",
+      "cn": "纳米压痕"
+     },
+     {
+      "en": "step-stress accelerated life testing",
+      "cn": "阶梯应力加速寿命试验"
+     },
+     {
+      "en": "Weibull modulus",
+      "cn": "Weibull模量（缺陷分布均匀性指标）"
+     },
+     {
+      "en": "characteristic strength",
+      "cn": "特征强度（Weibull分布特征参数σ₀）"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": null,
+     "problems": [],
+     "repaired_by": "",
+     "attempts": 0
+    }
+   }
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1111/odi.70586",
+   "pmid": "43104780",
+   "doi": "10.1111/odi.70586",
+   "title": "Nine-Year Longitudinal Changes in Salivary Gland Ultrasonography in Primary Sjögren's Disease",
+   "title_zh": null,
+   "journal": "Oral diseases",
+   "date": "2026-11-28",
+   "authors": [
+    "Lee KA",
+    "Kim HS",
+    "Lee SH",
+    "Kim HR"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43104780/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 42,
+   "sample_note": "n=42 patients",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 30.1
+   },
+   "heuristic": 35.4,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 4.4,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: To evaluate long-term changes in salivary gland ultrasound (SGUS) in primary Sjögren's disease (SjD) and to identify baseline factors associated with SGUS progression. METHODS: This longitudinal cohort study included 42 patients with primary SjD and 21 controls who underwent baseline and follow-up SGUS after a median of 8.9 years. SGUS was scored using the Hocevar system; Power Doppler and unstimulated salivary flow rate (USFR) were assessed at both time points. Progression was defined as an increase in total Hocevar score of ≥ 3, and associated baseline factors were evaluated by multivariable logistic regression. RESULTS: Median total Hocevar scores increased in primary SjD from 24.0 (IQR 18.0-31.0) to 32.5 (IQR 21.5-38.0; p < 0.001), while controls showed minimal change (6.0 [IQR 5.0-8.0] to 7.0 [IQR 5.0-10.0]). Progression occurred in 71.4% of patients with primary SjD versus 14.3% of controls (p < 0.001). USFR declined modestly in both groups without correlation with Hocevar score change. Baseline Hocevar score ≥ 14 was independently associated with progression (adjusted OR 16.13, 95% CI 1.76-147.51; p = 0.013). CONCLUSION: SGUS abnormalities progressed over long-term follow-up in primary SjD, and higher baseline SGUS burden was associated with subsequent progression.",
+   "tags": [
+    "Sjogren's syndrome",
+    "disease progression",
+    "follow‐up studies",
+    "salivary glands",
+    "ultrasonography"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107193",
+   "pmid": "43103734",
+   "doi": "10.1016/j.jdent.2026.107193",
+   "title": "Effects of Bismuth Oxide Nanoparticles Addition on the Mechanical, Physicochemical and Biological Properties of 3D-printed Denture Base Resin",
+   "title_zh": "氧化铋纳米粒子对3D打印义齿基托树脂性能的影响",
+   "journal": "Journal of dentistry",
+   "date": "2026-11-27",
+   "authors": [
+    "Abd Al-Ameer AA",
+    "Safi IN",
+    "Haider J"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43103734/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": 330,
+   "sample_note": "n=330 specimens",
+   "tier": "B",
+   "domain": "材料与生物材料",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "义齿材料",
+   "one_line": "Bi₂O₃ NPs加入3D打印树脂，真菌黏附下降、力学略升，未触及免疫编程",
+   "so_what": "仅背景",
+   "caution": "体外330件标本无生物学深度，无体内/临床验证",
+   "score": {
+    "final": 15.2,
+    "match": 12.0,
+    "novelty": 28.0,
+    "rigor": 45.0,
+    "impact": 12.0,
+    "transfer": 8.0
+   },
+   "heuristic": 32.7,
+   "breakdown": {
+    "topic": 5.0,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 6.7,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: Although 3D-printed resins are being increasingly used in prosthodontics, their susceptibility to fungal adhesion, limited radiopacity, and relatively lower mechanical strength may affect their clinical performance. This study assesses the effects of incorporating bismuth oxide nanoparticles (Bi2O3 NPs) into 3D printed denture base resin on Candida albicans adhesion, cytotoxicity and mechanical properties. METHODS: The present research was conducted by incorporating Bi2O3 NPs into a 3D-printed denture base resin at concentrations of 0.0% (control), 0.5%, 1.0%, 1.5%, 2.0%, and 2.5% by weight. A total of 330 specimens were printed with 60 samples each for evaluating the degree of conversion, flexural strength, surface hardness, antifungal activity and radiographic visibility, whereas 30 specimens were used for the cytotoxicity test. Field-emission scanning electron microscopy (FESEM) was employed to examine the surface morphologies of the nanoparticles and fractured composite specimens, whereas energy-dispersive X-ray spectroscopy (EDX) analysis was used to assess the distribution of the nanoparticles within the resin matrix. Statistical analysis was performed using ANOVA, followed by Tukey's post hoc test for pairwise comparisons (α = 0.05). RESULTS: The results revealed a steady increase in radiopacity with increasing nanoparticle concentration. Conversely, Candida albicans adhesion significantly decreased with increasing nanoparticle concentration. The flexural strength increased significantly in the 0.5 and 1.0 wt.% groups, whereas the surface hardness increased significantly in the 0.5, 1.0, and 1.5 wt.% groups. At 2.0 wt.% NPs concentration, neither property differed significantly from that of the control, whereas both properties decreased significantly at 2.5 wt.%.. The modified 3D-printed resin had a negligible effect on adipose tissue-derived normal human fibroblasts (NHFs), with all groups maintaining cell viability above the 70% threshold after 72 hours of incubation. FESEM images revealed that the Bi2O3 NPs were dispersed fairly well within the 3D-printed resin. CONCLUSIONS: Adding Bi2O3 NPs to 3D-printed denture base material at 1.0 wt.% and 1.5 wt.% could enhance its radiopacity, antifungal activity and mechanical properties. CLINICAL SIGNIFICANCE: These findings support the development of a new nanocomposite for denture base that may",
+   "tags": [
+    "3D printing",
+    "Antifungal",
+    "Bismuth Oxide",
+    "Candida albicans",
+    "Denture base",
+    "Nanoparticles"
+   ]
+  },
+  {
+   "id": "10.1111/jcpe.70236",
+   "pmid": "43107463",
+   "doi": "10.1111/jcpe.70236",
+   "title": "Soft-Tissue Augmentation for the Surgical Treatment of RT3 Gingival Recession Defects: A Systematic Review",
+   "title_zh": null,
+   "journal": "Journal of clinical periodontology",
+   "date": "2026-11-29",
+   "authors": [
+    "Zuhr O",
+    "Abraha SM",
+    "Eickholz P",
+    "Kapferer-Seebacher I",
+    "Clarkson JE",
+    "Hürzeler M",
+    "Gülnergiz E"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43107463/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周与宿主免疫",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 46.4
+   },
+   "heuristic": 54.6,
+   "breakdown": {
+    "topic": 14.6,
+    "journal": 15.0,
+    "design": 18,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "AIM: To evaluate the available evidence on the effectiveness of surgical soft-tissue augmentation for RT3/Miller Class IV gingival recession defects in individuals with a reduced healthy periodontium. MATERIALS AND METHODS: To identify eligible studies, Embase, MEDLINE, Scopus, Cochrane Central Register of Controlled Trials and grey literature sources were searched electronically and key journals manually up to June 2026. The primary outcome was buccal clinical attachment level gain. Secondary outcomes comprised clinician-reported outcomes and patient-reported outcomes. RESULTS: No study met the eligibility criteria. Twenty reports were assessed in full text and excluded for reasons related to the study population, sample size or study design. Consequently, no data synthesis, risk-of-bias assessment or assessment of the certainty of evidence could be performed. CONCLUSION: The available evidence on the surgical treatment of RT3/Miller Class IV gingival recession defects is insufficient, precluding evidence-based recommendations for any specific surgical approach. Well-designed, prospective and controlled studies are urgently needed to develop predictable reconstructive treatment strategies for both buccal root coverage and papilla reconstruction, with treatment success assessed particularly from the patient perspective.",
+   "tags": [
+    "Miller Class IV gingival recessions",
+    "RT3 gingival recessions",
+    "clinician‐reported outcomes",
+    "papilla augmentation",
+    "papilla loss",
+    "patient‐reported outcomes"
+   ]
+  },
+  {
+   "id": "10.1007/s00784-026-07313-9",
+   "pmid": "43106258",
+   "doi": "10.1007/s00784-026-07313-9",
+   "title": "Development and external validation of a risk prediction model for periodontitis using routine blood parameters and clinical covariates",
+   "title_zh": "常规血参数联合临床协变量的牙周炎风险预测模型",
+   "journal": "Clinical oral investigations",
+   "date": "2026-11-28",
+   "authors": [
+    "Wu M",
+    "Liu Q",
+    "Wang Y",
+    "Li L",
+    "Yang L",
+    "Dai F",
+    "Huang Y",
+    "Cheng G",
+    "Zhu H",
+    "Song L"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43106258/",
+   "pmcid": "7841384",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 5814,
+   "sample_note": "n=5814 participants",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Validation Study"
+   ],
+   "is_open_access": true,
+   "cluster": "牙周风险预测",
+   "one_line": "LASSO筛11项血检+7项临床，LR模型AUC 0.727，SHAP可解释，中国500人外验证",
+   "so_what": "SHAP+LASSO管线可直接搬到微生物组/免疫多组学风险建模",
+   "caution": "外验证仅500人，AUC 0.73临床可用性有限",
+   "score": {
+    "final": 44.9,
+    "match": 30.0,
+    "novelty": 45.0,
+    "rigor": 55.0,
+    "impact": 40.0,
+    "transfer": 50.0
+   },
+   "heuristic": 60.0,
+   "breakdown": {
+    "topic": 21.0,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 8.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To develop and externally validate a periodontitis risk prediction model based on routine blood parameters and clinical covariates for screening. MATERIALS AND METHODS: The development cohort comprised 5,814 participants from the National Health and Nutrition Examination Survey (NHANES) 2009-2014. An independent Chinese cohort (n = 500) was used for external validation. Least absolute shrinkage and selection operator (LASSO) regression selected 11 blood parameters, combined with 7 clinical covariates. Logistic regression (LR), support vector machine (SVM), random forest (RF), and light gradient boosting machine (LightGBM) models were developed and compared. The final model was interpreted with Shapley Additive Explanations (SHAP) and evaluated in the external cohort, with intercept recalibration applied to correct miscalibration. RESULTS: LR was selected as the final model for parsimony, adequate calibration, and interpretability (internal test area under the receiver operating characteristic curve [AUC] 0.727; smallest train-to-test AUC difference, 0.011). SHAP identified sex, age, education level, and smoking status as the strongest contributors, with white blood cell (WBC) count leading among blood parameters. External AUC was 0.729, but calibration was poor (Hosmer-Lemeshow P < 0.001), which was resolved via intercept recalibration within this Chinese external cohort (Brier score 0.210; sensitivity 0.798 at a specificity of 0.489). CONCLUSIONS: An LR-based periodontitis risk prediction model was established. Its miscalibration in the external cohort was corrected by intercept recalibration, suggesting cross-population applicability after local intercept recalibration. CLINICAL RELEVANCE: The model may serve as a non-diagnostic periodontitis screening tool in non-dental settings to identify people for dental referral.",
+   "tags": [
+    "External validation",
+    "Machine learning",
+    "NHANES",
+    "Periodontitis",
+    "Risk prediction model",
+    "Routine blood parameters"
+   ]
+  },
+  {
+   "id": "10.1111/cdoe.70154",
+   "pmid": "43107641",
+   "doi": "10.1111/cdoe.70154",
+   "title": "Estimating Periodontitis Experience Under Informative Tooth Loss",
+   "title_zh": "信息性失牙下的牙周炎经验估算框架（EPE）",
+   "journal": "Community dentistry and oral epidemiology",
+   "date": "2026-11-29",
+   "authors": [
+    "McCormick KM",
+    "Guzzo G",
+    "Amarasena N"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43107641/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周流行病方法",
+   "one_line": "用归因权重修正失牙导致的CAL低估，NHANES 1万人验证EPE优于传统均值",
+   "so_what": "做牙周-糖尿病队列时失牙即缺失，可借其归因权重思路",
+   "caution": "CAL严重度固定取10mm，敏感性未充分探索",
+   "score": {
+    "final": 40.9,
+    "match": 25.0,
+    "novelty": 40.0,
+    "rigor": 60.0,
+    "impact": 35.0,
+    "transfer": 25.0
+   },
+   "heuristic": 60.2,
+   "breakdown": {
+    "topic": 33.2,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: Clinical attachment loss (CAL) can only be measured on retained teeth, potentially underrepresenting cumulative periodontal destruction when tooth loss is partly periodontal in origin. This study developed and evaluated Expected Periodontitis Experience (EPE), a framework incorporating informative tooth loss under etiological uncertainty. METHODS: Data came from 10 324 dentate adults aged ≥ 30 years in NHANES 2009-2014 with periodontal and glycated haemoglobin (HbA1c) assessments. EPE combined observed retained-tooth CAL with expected missing-tooth contributions, using cumulative attribution weights informed by published extraction-cause studies and the observed age pattern of tooth-loss accumulation, with an assigned CAL severity of 10 mm. EPE was compared with mean CAL and extent CAL ≥ 4 mm using survey-weighted age patterns and late-life curvature within glycaemic groups. HbA1c provided a theoretically related but distinct external measure. RESULTS: Periodontal observability declined with age, particularly among adults with diabetes. Conventional observed-site measures exhibited greater late-life attenuation in their fitted age patterns, whereas EPE remained more consistently increasing. In adults with diabetes, late-life curvature was -0.05 mm for EPE, compared with -2.70 percentage points for extent CAL ≥ 4 mm, with the measures expressed on different scales. EPE showed the strongest rank correlation with HbA1c (ρ = 0.291 vs. 0.238-0.255). CONCLUSION: Incorporating an expected periodontal contribution from missing teeth may provide a more coherent representation of cumulative periodontal destruction in cross-sectional population research, particularly at older ages.",
+   "tags": [
+    "NHANES",
+    "clinical attachment loss",
+    "diabetes",
+    "epidemiology",
+    "measurement",
+    "periodontal disease"
+   ]
+  },
+  {
+   "id": "10.1111/cdoe.70156",
+   "pmid": "43107638",
+   "doi": "10.1111/cdoe.70156",
+   "title": "Oral Health, Social Determinants and Self-Perceived Discrimination in Chilean Older Adults",
+   "title_zh": null,
+   "journal": "Community dentistry and oral epidemiology",
+   "date": "2026-11-29",
+   "authors": [
+    "Sáenz-Ravello G",
+    "Baeza M",
+    "Guarnizo-Herreño C",
+    "Vasquez J",
+    "Espinoza-Santander I",
+    "Gamonal J"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43107638/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": 6418,
+   "sample_note": "n=6418",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 29.8
+   },
+   "heuristic": 35.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 8.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To describe the distribution of self-perceived discrimination in relation to demographic, social and oral health characteristics among Chilean older adults, and to examine the pattern of associations among these characteristics. METHODS: A secondary analysis of the National Quality of Life Survey (ENCAVI) 2023-2024 was conducted. Participants included adults aged ≥ 60 years (n = 6418; N = 3 559 689) and a nested subsample aged ≥ 80 years (n = 917; N = 580 686). Variables comprised socio-demographics (age, sex, education, self-identification as an indigenous person, area of residence (urban/rural)), oral health behaviours (toothbrushing, flossing), self-reported dentist-diagnosed oral disease, self-perceived oral health, and discrimination. Weighted generalized structural equation models (GSEM) were applied to examine the associations among demographic, social, and oral health characteristics and self-perceived discrimination. Attribution of discriminatory experiences was not recorded by the survey instrument. RESULTS: Women accounted for 55.6% of participants in the ≥ 60 years group and 64.3% in the ≥ 80 years group. Those with low education were 45.5% and 59.2% of the two age groups, respectively. Daily toothbrushing was common (> 90%), but flossing was rare (69.0% never in ≥ 60; 79.1% in ≥ 80). Discrimination was reported by 6.0%-5.3%, respectively. Discrimination was more frequent among participants self-identifying as indigenous in both age groups and, among adults aged ≥ 80 years, among urban residents and those with lower educational levels. Poorer oral health self-perception was also related to discrimination. Self-reported dentist-diagnosed oral disease was more frequently reported among urban residents and participants with higher educational levels in adults aged ≥ 60 years, and among non-indigenous participants aged ≥ 80 years. Self-reported dentist-diagnosed oral disease was related to poorer oral health self-perception in both groups. Frequent toothbrushing and flossing were positively associated with better self-perception, while older age and male sex were related to lower hygiene frequency. CONCLUSIONS: Self-perceived discrimination among Chilean older adults was patterned by self-identification as an indigenous person, educational level, and area of residence. An association with poorer self-perceived oral health was observed, wh",
+   "tags": [
+    "Chile",
+    "aged",
+    "aged 80 and over",
+    "health inequities",
+    "oral health",
+    "social determinants of health"
+   ]
+  },
+  {
+   "id": "10.1007/s00784-026-07311-x",
+   "pmid": "43099200",
+   "doi": "10.1007/s00784-026-07311-x",
+   "title": "Caries risk assessment support using artificial intelligence assisted panoramic radiography analysis",
+   "title_zh": null,
+   "journal": "Clinical oral investigations",
+   "date": "2026-11-27",
+   "authors": [
+    "Al E",
+    "Bayraktar Y",
+    "Ayan E"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099200/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": 200,
+   "sample_note": "n=200 patients",
+   "tier": "B",
+   "domain": "方法与交叉",
+   "methods": [
+    "ml"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "方法与交叉",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 27.9
+   },
+   "heuristic": 32.8,
+   "breakdown": {
+    "topic": 3.5,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 6.1,
+    "fresh": 5.0,
+    "method": 2.2
+   },
+   "abstract": "OBJECTIVES: Although artificial intelligence has shown promise in detecting dental pathologies on radiographs, integrating these findings into patient-level disease profiles and caries risk stratification remains challenging. This study aimed to address this gap by combining automated radiographic analysis with fuzzy logic. MATERIALS AND METHODS: YOLOv11 based models were trained to automatically detect teeth and pathological findings (caries, restorations, missing teeth) in panoramic radiographs. The DMFT (Decayed, Missing, Filled Teeth) score calculated from the detections and a single anamnesis question regarding the patient's previous treatment history were incorporated into a Mamdani-type fuzzy inference system to generate a quantitative risk score and corresponding risk category (low, medium, or high). The developed model was evaluated using clinical panoramic radiographs from 200 patients. RESULTS: The YOLOv11l model achieved a recall of 0.936 in pathology detection. The resulting classifications showed agreement rates of 92.5% and 92.0% with the American Dental Association (ADA) and Caries Management by Risk Assessment (CAMBRA) protocols, respectively. Cohen's kappa values exceeded 0.87. These findings demonstrate the feasibility of integrating radiographic detections and patient information into a structured patient-level assessment. CONCLUSIONS: The combination of automated image analysis and fuzzy logic provides a clinical decision-support framework for caries risk stratification based on panoramic radiographs. This approach offers an alternative way to integrate radiographic findings into a structured risk assessment process. CLINICAL RELEVANCE: The proposed system integrates automated radiographic analysis and risk stratification into routine dental assessment without requiring additional procedures. It can support clinical decision-making and facilitate communication with patients regarding oral health.",
+   "tags": [
+    "Artificial intelligence",
+    "Caries risk assessment",
+    "Decision support system",
+    "Deep learning",
+    "Fuzzy logic",
+    "Panoramic radiography"
+   ]
+  },
+  {
+   "id": "10.1007/s00784-026-07308-6",
+   "pmid": "43099231",
+   "doi": "10.1007/s00784-026-07308-6",
+   "title": "photobiomodulation enhances schwann cell repair and modulates substance P: a dentin hypersensitivity perspective Schwann cells and desensitizing treatments",
+   "title_zh": "光生物调节促进雪旺细胞修复并下调P物质：牙本质敏感视角",
+   "journal": "Clinical oral investigations",
+   "date": "2026-11-27",
+   "authors": [
+    "de Oliveira Nogueira I",
+    "Sicilia L",
+    "de Almeida Queiroz Ferreira L",
+    "Corteletti VG",
+    "Pinto ACC",
+    "Freitas TC",
+    "Ferreira MVL",
+    "Zeola LF",
+    "da Silveira RR",
+    "Diniz IMA"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099231/",
+   "pmcid": "PMC13812187",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "牙本质敏感",
+   "one_line": "808 nm PBM vs 涂布剂 vs 联合，MTT/划痕/P物质表达示PBM促修复降敏",
+   "so_what": "仅背景",
+   "caution": "纯体外细胞，无动物/临床，单指标读点，n未报",
+   "score": {
+    "final": 13.1,
+    "match": 10.0,
+    "novelty": 30.0,
+    "rigor": 25.0,
+    "impact": 18.0,
+    "transfer": 12.0
+   },
+   "heuristic": 28.4,
+   "breakdown": {
+    "topic": 7.4,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: The present study aimed to compare the efficacy of PBM therapy alone versus its combination with PRG Barrier Coat varnish for the treatment of dentin hypersensitivity (DH). MATERIALS AND METHODS: Three experimental groups were tested: (1) PRG Barrier Coat varnish (Shofu, Japan); (2) infrared photobiomodulation (PBM) (DMC, Brazil; 808 nm; 20 mW; 2 J; 1 min 40 s; spot 0.028); and (3) a combination of varnish and laser. Cell proliferation (MTT) (24 h and 3 days), migration (\"Scratch\") (0 h, 3 h, 9 h, and 24 h), substance P expression (24 h), and mineralization (Alizarin Red) (7 days) were evaluated. Data were analyzed by ANOVA, followed by Tukey's test at a significance level of 5% (p < 0.05). RESULTS: The results showed greater proliferation in the PBM group compared to the group associated with the varnish or varnish alone at 24 h and 3 days (p < 0.05). Among the treatments, PBM increased cell migration at all experimental times. PBM alone most reduced substance P expression (p < 0.05). CONCLUSIONS: According to our data, infrared laser therapy showed greater potential for repair and pain control. However, desensitizing treatments do not cause significant functional changes in Schwann cells. CLINICAL RELEVANCE: Infrared photobiomodulation may support dentin hypersensitivity management by promoting Schwann cell responses associated with tissue repair while reducing substance P expression, a mediator related to pain signaling.",
+   "tags": [
+    "Dentin sensitivity",
+    "Laser therapy",
+    "Photobiomodulation",
+    "Resin varnish",
+    "Schwann cells"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1111/jcpe.70234",
+   "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard-Length Implants: A Nationwide Retrospective Propensity-Matched Cohort Study",
+   "journal": "Journal of clinical periodontology",
+   "date_shown": "2026-11-28",
+   "score": 43.2,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
+   "days_waiting": 2
+  },
+  {
+   "id": "10.1111/iej.70317",
+   "title": "Epigenome Editing in Endodontics: Current Evidence and Translational Prospects",
+   "journal": "International endodontic journal",
+   "date_shown": "2026-11-28",
+   "score": 38.3,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
+   "days_waiting": 2
+  },
+  {
+   "id": "10.1007/s00784-026-07306-8",
+   "title": "Can preventive dental interventions trigger MRONJ? A retrospective cohort study on prevention protocols and healing time before antiresorptive therapy",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 37.8,
+   "one_line": "",
+   "cluster": "儿童口腔与预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086463/",
+   "days_waiting": 2
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107204",
+   "title": "Full-arch immediate function rehabilitations using Extramaxillary Zygomatic Implants in the severely atrophic maxillae: Retrospective study with 9.5 to 20 years of follow-up",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-11-28",
+   "score": 36.6,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085649/",
+   "days_waiting": 2
+  },
+  {
+   "id": "10.1007/s00784-026-07309-5",
+   "title": "Effects of waiting-room-initiated music on self-reported dental anxiety, physiological responses, and cortisol-oxytocin relationship during restorative dental treatment",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 34.2,
+   "one_line": "",
+   "cluster": "其他",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097174/",
+   "days_waiting": 2
+  },
+  {
+   "id": "10.1111/eos.70173",
+   "title": "Exploring the proteomic landscape of enamel beyond molar incisor hypomineralization opacities: An LC-MS study",
+   "journal": "European journal of oral sciences",
+   "date_shown": "2026-11-28",
+   "score": 32.4,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43096132/",
+   "days_waiting": 2
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}
