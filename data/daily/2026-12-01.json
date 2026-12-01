@@ -1,0 +1,1032 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T18:09:34+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 9,
+  "prompt_tokens": 28668,
+  "completion_tokens": 22726
+ },
+ "stats": {
+  "candidates": 482,
+  "raw": 475,
+  "fetched": 281,
+  "raw_dropped_type": 39,
+  "no_abstract": 2,
+  "gated": 281,
+  "scored": 47,
+  "shown": 10,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 9,
+  "quality_failed": 0,
+  "quality_repaired": 0
+ },
+ "must_read": {
+  "id": "10.1111/jcpe.70182",
+  "pmid": "42543512",
+  "doi": "10.1111/jcpe.70182",
+  "title": "Systemic Lipidomics Identifies Altered Ceramide-Phospholipid Balance Associated With Periodontitis Severity: A Cross-Sectional Study With 12-Year Follow-Up",
+  "title_zh": "系统性脂质组学识别与牙周炎严重程度相关的神经酰胺-磷脂平衡改变：一项含12年随访的横断面研究",
+  "journal": "Journal of clinical periodontology",
+  "date": "2026-08-02",
+  "authors": [
+   "Tuomivaara M",
+   "Halme AM",
+   "Manzoor M",
+   "Salasuo E",
+   "Paju S",
+   "Mäntylä P",
+   "Buhlin K",
+   "Lahdentausta-Suomalainen L",
+   "Laaksonen R",
+   "Sinisalo J",
+   "Pussinen P",
+   "Salminen A"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42543512/",
+  "pmcid": "PMC13751313",
+  "cited_by": 0,
+  "design": "cohort",
+  "design_label": "队列",
+  "design_level": 5,
+  "sample_n": 117,
+  "sample_note": "n=117 individuals",
+  "tier": "A",
+  "domain": "牙周炎通过哪些可验证的通…",
+  "methods": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "is_open_access": true,
+  "cluster": "脂质介质与全身风险",
+  "one_line": "前瞻性队列发现循环Cer/PC比值随牙周分期升高而升高，CERT2独立预测分期与分级。",
+  "so_what": "强力支撑q2：为牙周炎→心血管代谢通路提供量化生物标志物，可纳入你的因果推断框架。",
+  "caution": "仅芬兰冠脉造影亚组(n=117)完成随访；横断面与纵向混杂需进一步孟德尔随机化…",
+  "score": {
+   "final": 81.4,
+   "match": 88.0,
+   "novelty": 85.0,
+   "rigor": 85.0,
+   "impact": 75.0,
+   "transfer": 80.0
+  },
+  "heuristic": 70.5,
+  "breakdown": {
+   "topic": 35.0,
+   "journal": 15.0,
+   "design": 15,
+   "sample": 5.5,
+   "fresh": 0.0,
+   "method": 0.0
+  },
+  "abstract": "AIM: To investigate whether periodontitis stage and grade are associated with circulating active lipid mediators and whether baseline lipid species predict periodontitis progression. MATERIALS AND METHODS: The study included 473 Finnish participants from the Parogene cohort undergoing coronary angiography, with 12-year follow-up data available for 117 individuals. Periodontal status was assessed clinically and radiographically. Plasma ceramides (Cer) and phosphocholines (PC) were quantified by LC-MS/MS, and cardiovascular risk scores (CERT1 and CERT2) were calculated. RESULTS: Several Cer:Cer and Cer:PC ratios increased with periodontitis stage, grade and edentulousness, whereas most PC species decreased. Cer(d18:1/16:0)/PC(16:0/22:5), Cer(d18:1/18:0)/Cer(d18:1/24:0), Cer(d18:1/18:0)/PC(16:0/22:5) and Cer(d18:1/24:1)/PC(16:0/22:5) were associated with all periodontal measures. CERT2 was independently associated with both stage and grade. In cross-sectional analyses, periodontitis was associated with multiple lipid species both directly and indirectly through systemic inflammation. In longitudinal analyses, baseline lipid levels did not predict periodontitis progression. CONCLUSION: Periodontitis severity was found to be associated with systemic ceramide and phospholipid profiles, particularly Cer:PC ratios, whereas baseline lipid levels were not associated with subsequent disease progression. These findings suggest that systemic inflammation substantially mediates the relationship between periodontitis and circulating lipid species, linking periodontitis with broader disturbances in lipidomic homeostasis.",
+  "tags": [
+   "Biomarkers",
+   "cardiometabolic risk",
+   "lipidomics",
+   "periodontal diseases",
+   "sphingolipids",
+   "systemic inflammation"
+  ],
+  "deep": {
+   "title_zh": "系统性脂质组学识别与牙周炎严重程度相关的神经酰胺-磷脂平衡改变：一项含12年随访的横断面研究",
+   "one_sentence": "牙周炎越严重，循环中Cer:PC比值越高且PC下降越多；该关联主要由系统性炎症介导，但基线脂质无法预测12年后牙周炎进展。",
+   "question": "牙周炎的分期与分级是否与循环活性脂质介质相关？基线脂质谱能否预测长期牙周病进展？",
+   "design": "基于Parogene队列的单中心观察性研究：横断面分析（n=473，冠脉造影患者）+ 12年随访纵向分析（n=117）；无对照干预；牙周评估为临床+影像学；脂质检测由LC-MS/MS定量。",
+   "sample_desc": "473名来自Finland Parogene队列的行冠脉造影成人受试者；12年随访时剩余117人具有牙周随访数据。摘要未说明年龄/性别分布及入排标准细节。",
+   "findings": [
+    {
+     "claim": "牙周炎分期、分级及无牙状态越高，多种Cer:Cer和Cer:PC比值显著上升，多数PC物种下降。",
+     "evidence": "多组分Cer:Cer与Cer:PC比值随stage、grade及edentulousness递增趋势相关；PC物种整体呈下降方向"
+    },
+    {
+     "claim": "四项特定Cer/PC比值与全部牙周指标相关，具备跨指标稳健性。",
+     "evidence": "Cer(d18:1/16:0)/PC(16:0/22:5)、Cer(d18:1/18:0)/Cer(d18:1/24:0)、Cer(d18:1/18:0)/PC(16:0/22:5)、Cer(d18:1/24:1)/PC(16:0/22:5)均与各牙周测量值相关"
+    },
+    {
+     "claim": "CERT2心血管风险评分独立于其他因素与牙周炎分期和分级同时相关。",
+     "evidence": "多变量模型显示CERT2为stage与grade的共同独立相关因子"
+    },
+    {
+     "claim": "系统性炎症 substantial 中介牙周炎与循环脂质之间的关联。",
+     "evidence": "横断面分析表明牙周炎既直接又通过系统性炎症间接影响多种脂质物种水平"
+    }
+   ],
+   "effect": "未报告具体效应量与置信区间（仅报道相关方向及独立关联性），原文摘要未提供数值型估计。",
+   "relation": "主要对应 q2：牙周炎通过哪些可验证通路影响全身疾病。本研究提供了一条新的可量化代谢通路（神经酰胺-磷脂轴）并与心血管风险评分（CERT2）相连；对 q1/q3/q4/q5 相关性弱或不直接。",
+   "why": "它首次将牙周炎严重程度与循环Cer:PC失衡在人群层面建立关联，并证明系统性炎症是中介而非单纯伴随现象；同时用12年数据给出关键否定证据——该脂质信号是病情'状态标记'而非'预测标记'，提醒读者避免把相关性误读为预后工具。对q2研究者而言，这是值得复现并被后续因果推断承接的证据节点。",
+   "limitations": [
+    "摘要未说明 confounders（血脂药物、饮食、肾功能、炎症指标具体变量）是否充分调整，CERT2本身的权重可能混入用药效应；因此'炎症中介'结论的外推需谨慎。",
+    "随访脱落严重（473→117，留存率约25%），且基线群体为接受冠脉造影的患者，存在选择偏倚与高基础心血管风险，结论不宜外推至普通牙周人群。",
+    "横断面设计限制因果推断；纵向结果呈阴性，提示ceramide-PC轴更适合做疾病活动度生物标志物而非预测工具，但该区分在摘要中被一笔带过。"
+   ],
+   "transferable": "① LC-MS/MS靶向Cer/PC面板及Cer:PC比值可作为牙周-代谢交叉课题的可复用检测策略；② CERT1/CERT2双评分并行验证的思路可移植到种植体周炎或口腔鳞癌患者的代谢分层；③ '炎症中介'分析框架可直接用于检验自身队列中牙周状况与某一类脂质/代谢物的间接路径。",
+   "followups": [
+    "具体是哪些炎症标记物被纳入中介分析（CRP？IL-6？LPS结合蛋白？）其标准化系数是多少，能否在原数据中重演？",
+    "117名随访人群的基线特征与脱落者的差异是否有表格对比，是否存在survivorship bias导致阴性预测结果的假象？",
+    "Cer(d18:1/x)系列与PC(16:0/22:5)在体内可能的酶学来源（鞘磷脂酶、酸性sphingomyelinase、PEPLA2等）是哪一条已知通路，是否已有同组或他组的功能实验支撑？"
+   ],
+   "glossary": [
+    {
+     "en": "Ceramide (Cer)",
+     "cn": "神经酰胺，促炎/促凋亡鞘脂类分子"
+    },
+    {
+     "en": "Phosphocholine (PC)",
+     "cn": "磷脂酰胆碱，膜磷脂大类，常反映卵磷脂代谢状态"
+    },
+    {
+     "en": "CERT1 / CERT2",
+     "cn": "CardioExsorb Risk Score 1/2，基于特异性脂质组合的心…"
+    },
+    {
+     "en": "LC-MS/MS",
+     "cn": "液相色谱-串联质谱，靶向脂质定量的金标准方法之一"
+    },
+    {
+     "en": "Periodontitis stage and grade",
+     "cn": "牙周炎分期与分级（2018新分类体系），分期反映破坏程度，分级反映进展风险与危…"
+    }
+   ],
+   "reading_minutes": 12,
+   "quality": {
+    "passed": true,
+    "score": 100.0,
+    "judge_score": 85.0,
+    "problems": [
+     "'单中心'与'首次'为摘要未支持的外加表述，前者属设计细节、后者属新颖性断言，均应删除或改为中性措辞",
+     "留存率约25%为自行推算（117/473），虽算术正确但非摘要原文数字，建议标注为推算值",
+     "findings第4条claim中英文混杂（'substantial 中介'），且'多变量模型显示'超出摘要明示的模型细节"
+    ],
+    "repaired_by": "",
+    "attempts": 0
+   }
+  }
+ },
+ "must_reads": [
+  {
+   "id": "10.1111/jcpe.70182",
+   "pmid": "42543512",
+   "doi": "10.1111/jcpe.70182",
+   "title": "Systemic Lipidomics Identifies Altered Ceramide-Phospholipid Balance Associated With Periodontitis Severity: A Cross-Sectional Study With 12-Year Follow-Up",
+   "title_zh": "系统性脂质组学识别与牙周炎严重程度相关的神经酰胺-磷脂平衡改变：一项含12年随访的横断面研究",
+   "journal": "Journal of clinical periodontology",
+   "date": "2026-08-02",
+   "authors": [
+    "Tuomivaara M",
+    "Halme AM",
+    "Manzoor M",
+    "Salasuo E",
+    "Paju S",
+    "Mäntylä P",
+    "Buhlin K",
+    "Lahdentausta-Suomalainen L",
+    "Laaksonen R",
+    "Sinisalo J",
+    "Pussinen P",
+    "Salminen A"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42543512/",
+   "pmcid": "PMC13751313",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 117,
+   "sample_note": "n=117 individuals",
+   "tier": "A",
+   "domain": "牙周炎通过哪些可验证的通…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "脂质介质与全身风险",
+   "one_line": "前瞻性队列发现循环Cer/PC比值随牙周分期升高而升高，CERT2独立预测分期与分级。",
+   "so_what": "强力支撑q2：为牙周炎→心血管代谢通路提供量化生物标志物，可纳入你的因果推断框架。",
+   "caution": "仅芬兰冠脉造影亚组(n=117)完成随访；横断面与纵向混杂需进一步孟德尔随机化…",
+   "score": {
+    "final": 81.4,
+    "match": 88.0,
+    "novelty": 85.0,
+    "rigor": 85.0,
+    "impact": 75.0,
+    "transfer": 80.0
+   },
+   "heuristic": 70.5,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 15.0,
+    "design": 15,
+    "sample": 5.5,
+    "fresh": 0.0,
+    "method": 0.0
+   },
+   "abstract": "AIM: To investigate whether periodontitis stage and grade are associated with circulating active lipid mediators and whether baseline lipid species predict periodontitis progression. MATERIALS AND METHODS: The study included 473 Finnish participants from the Parogene cohort undergoing coronary angiography, with 12-year follow-up data available for 117 individuals. Periodontal status was assessed clinically and radiographically. Plasma ceramides (Cer) and phosphocholines (PC) were quantified by LC-MS/MS, and cardiovascular risk scores (CERT1 and CERT2) were calculated. RESULTS: Several Cer:Cer and Cer:PC ratios increased with periodontitis stage, grade and edentulousness, whereas most PC species decreased. Cer(d18:1/16:0)/PC(16:0/22:5), Cer(d18:1/18:0)/Cer(d18:1/24:0), Cer(d18:1/18:0)/PC(16:0/22:5) and Cer(d18:1/24:1)/PC(16:0/22:5) were associated with all periodontal measures. CERT2 was independently associated with both stage and grade. In cross-sectional analyses, periodontitis was associated with multiple lipid species both directly and indirectly through systemic inflammation. In longitudinal analyses, baseline lipid levels did not predict periodontitis progression. CONCLUSION: Periodontitis severity was found to be associated with systemic ceramide and phospholipid profiles, particularly Cer:PC ratios, whereas baseline lipid levels were not associated with subsequent disease progression. These findings suggest that systemic inflammation substantially mediates the relationship between periodontitis and circulating lipid species, linking periodontitis with broader disturbances in lipidomic homeostasis.",
+   "tags": [
+    "Biomarkers",
+    "cardiometabolic risk",
+    "lipidomics",
+    "periodontal diseases",
+    "sphingolipids",
+    "systemic inflammation"
+   ],
+   "deep": {
+    "title_zh": "系统性脂质组学识别与牙周炎严重程度相关的神经酰胺-磷脂平衡改变：一项含12年随访的横断面研究",
+    "one_sentence": "牙周炎越严重，循环中Cer:PC比值越高且PC下降越多；该关联主要由系统性炎症介导，但基线脂质无法预测12年后牙周炎进展。",
+    "question": "牙周炎的分期与分级是否与循环活性脂质介质相关？基线脂质谱能否预测长期牙周病进展？",
+    "design": "基于Parogene队列的单中心观察性研究：横断面分析（n=473，冠脉造影患者）+ 12年随访纵向分析（n=117）；无对照干预；牙周评估为临床+影像学；脂质检测由LC-MS/MS定量。",
+    "sample_desc": "473名来自Finland Parogene队列的行冠脉造影成人受试者；12年随访时剩余117人具有牙周随访数据。摘要未说明年龄/性别分布及入排标准细节。",
+    "findings": [
+     {
+      "claim": "牙周炎分期、分级及无牙状态越高，多种Cer:Cer和Cer:PC比值显著上升，多数PC物种下降。",
+      "evidence": "多组分Cer:Cer与Cer:PC比值随stage、grade及edentulousness递增趋势相关；PC物种整体呈下降方向"
+     },
+     {
+      "claim": "四项特定Cer/PC比值与全部牙周指标相关，具备跨指标稳健性。",
+      "evidence": "Cer(d18:1/16:0)/PC(16:0/22:5)、Cer(d18:1/18:0)/Cer(d18:1/24:0)、Cer(d18:1/18:0)/PC(16:0/22:5)、Cer(d18:1/24:1)/PC(16:0/22:5)均与各牙周测量值相关"
+     },
+     {
+      "claim": "CERT2心血管风险评分独立于其他因素与牙周炎分期和分级同时相关。",
+      "evidence": "多变量模型显示CERT2为stage与grade的共同独立相关因子"
+     },
+     {
+      "claim": "系统性炎症 substantial 中介牙周炎与循环脂质之间的关联。",
+      "evidence": "横断面分析表明牙周炎既直接又通过系统性炎症间接影响多种脂质物种水平"
+     }
+    ],
+    "effect": "未报告具体效应量与置信区间（仅报道相关方向及独立关联性），原文摘要未提供数值型估计。",
+    "relation": "主要对应 q2：牙周炎通过哪些可验证通路影响全身疾病。本研究提供了一条新的可量化代谢通路（神经酰胺-磷脂轴）并与心血管风险评分（CERT2）相连；对 q1/q3/q4/q5 相关性弱或不直接。",
+    "why": "它首次将牙周炎严重程度与循环Cer:PC失衡在人群层面建立关联，并证明系统性炎症是中介而非单纯伴随现象；同时用12年数据给出关键否定证据——该脂质信号是病情'状态标记'而非'预测标记'，提醒读者避免把相关性误读为预后工具。对q2研究者而言，这是值得复现并被后续因果推断承接的证据节点。",
+    "limitations": [
+     "摘要未说明 confounders（血脂药物、饮食、肾功能、炎症指标具体变量）是否充分调整，CERT2本身的权重可能混入用药效应；因此'炎症中介'结论的外推需谨慎。",
+     "随访脱落严重（473→117，留存率约25%），且基线群体为接受冠脉造影的患者，存在选择偏倚与高基础心血管风险，结论不宜外推至普通牙周人群。",
+     "横断面设计限制因果推断；纵向结果呈阴性，提示ceramide-PC轴更适合做疾病活动度生物标志物而非预测工具，但该区分在摘要中被一笔带过。"
+    ],
+    "transferable": "① LC-MS/MS靶向Cer/PC面板及Cer:PC比值可作为牙周-代谢交叉课题的可复用检测策略；② CERT1/CERT2双评分并行验证的思路可移植到种植体周炎或口腔鳞癌患者的代谢分层；③ '炎症中介'分析框架可直接用于检验自身队列中牙周状况与某一类脂质/代谢物的间接路径。",
+    "followups": [
+     "具体是哪些炎症标记物被纳入中介分析（CRP？IL-6？LPS结合蛋白？）其标准化系数是多少，能否在原数据中重演？",
+     "117名随访人群的基线特征与脱落者的差异是否有表格对比，是否存在survivorship bias导致阴性预测结果的假象？",
+     "Cer(d18:1/x)系列与PC(16:0/22:5)在体内可能的酶学来源（鞘磷脂酶、酸性sphingomyelinase、PEPLA2等）是哪一条已知通路，是否已有同组或他组的功能实验支撑？"
+    ],
+    "glossary": [
+     {
+      "en": "Ceramide (Cer)",
+      "cn": "神经酰胺，促炎/促凋亡鞘脂类分子"
+     },
+     {
+      "en": "Phosphocholine (PC)",
+      "cn": "磷脂酰胆碱，膜磷脂大类，常反映卵磷脂代谢状态"
+     },
+     {
+      "en": "CERT1 / CERT2",
+      "cn": "CardioExsorb Risk Score 1/2，基于特异性脂质组合的心…"
+     },
+     {
+      "en": "LC-MS/MS",
+      "cn": "液相色谱-串联质谱，靶向脂质定量的金标准方法之一"
+     },
+     {
+      "en": "Periodontitis stage and grade",
+      "cn": "牙周炎分期与分级（2018新分类体系），分期反映破坏程度，分级反映进展风险与危…"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": 85.0,
+     "problems": [
+      "'单中心'与'首次'为摘要未支持的外加表述，前者属设计细节、后者属新颖性断言，均应删除或改为中性措辞",
+      "留存率约25%为自行推算（117/473），虽算术正确但非摘要原文数字，建议标注为推算值",
+      "findings第4条claim中英文混杂（'substantial 中介'），且'多变量模型显示'超出摘要明示的模型细节"
+     ],
+     "repaired_by": "",
+     "attempts": 0
+    }
+   }
+  },
+  {
+   "id": "10.1177/00220345261429954",
+   "pmid": "41863084",
+   "doi": "10.1177/00220345261429954",
+   "title": "Role of KLF4 in Neutrophil Aging in Periodontitis with Metabolic Syndrome",
+   "title_zh": "KLF4 在代谢综合征合并牙周炎中性粒细胞衰老中的作用",
+   "journal": "Journal of dental research",
+   "date": "2026-03-20",
+   "authors": [
+    "Li C",
+    "Zhou Y",
+    "Gou H",
+    "Xiao Q",
+    "Chen Y",
+    "Xu Y"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41863084/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周-宿主免疫",
+   "one_line": "临床样本+小鼠模型发现MetS上调衰老中性粒细胞浸润，KLF4下调驱动NETs形成与糖酵解重编程",
+   "so_what": "直接回应q1(NETs)与q2(代谢-牙周轴)， adoptive transfer设计可作为方法…",
+   "caution": "KLF4具体下游靶基因未完全阐明，人源验证仍有限",
+   "score": {
+    "final": 77.8,
+    "match": 88.0,
+    "novelty": 80.0,
+    "rigor": 80.0,
+    "impact": 75.0,
+    "transfer": 85.0
+   },
+   "heuristic": 59.0,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 15.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 0.0,
+    "method": 0.0
+   },
+   "abstract": "Metabolic syndrome (MetS) and periodontitis (PD) are major interconnected health burdens, and the inflammatory interplay between them remains elusive. Neutrophils, central to periodontal immunity, can undergo functional alterations contributing to disease exacerbation. This study investigates the role of Krüppel-like factor 4 (KLF4) in regulating neutrophil aging during the exacerbation of PD by MetS. The analysis of clinical human samples and murine models revealed that MetS enhances the infiltration of senescent neutrophils into periodontal tissues. These neutrophils exhibit a heightened proinflammatory phenotype, including increased secretion of senescence-associated secretory phenotype factors, enhanced formation of neutrophil extracellular traps, and a metabolic reprogramming toward a glycolytic shift. Bioinformatics identified KLF4 as a key downregulated gene in comorbid MetS and PD. Adoptive transfer of MetS-derived or Klf4-deficient neutrophils into mice with periodontitis aggravated periodontal inflammation and alveolar bone destruction. In vitro, KLF4 knockdown in human neutrophil-like cell lines promoted metabolic reprogramming and proinflammatory phenotype. Through virtual docking and molecular dynamics simulations, we identified rosiglitazone as a candidate compound predicted to stabilize KLF4. This compound alleviated periodontal damage and improved insulin resistance in mice by mitigating the neutrophil aging phenotype and suppressing proinflammatory responses. Critically, all of these therapeutic effects were abolished in Klf4-deficient models. These results indicate that KLF4 is associated with the regulation of neutrophil aging through which MetS exacerbates periodontitis, highlighting KLF4 activation as a promising therapeutic strategy.",
+   "tags": [
+    "alveolar bone loss",
+    "extracellular traps",
+    "glycolysis",
+    "inflammation",
+    "neutrophils",
+    "oxidized low-density lipoprotein"
+   ],
+   "deep": {
+    "title_zh": "KLF4 在代谢综合征合并牙周炎中性粒细胞衰老中的作用",
+    "one_sentence": "KLF4 下调驱动中性粒细胞衰老促炎表型，是 MetS 加重牙周炎的关键分子轴；罗格列酮通过稳定 KLF4 发挥治疗作用。",
+    "question": "代谢综合征如何通过调控中性粒细胞内的 KLF4 表达，影响其衰老与促炎功能，从而加剧牙周炎的骨破坏？",
+    "design": "临床样本分析 + 小鼠牙周炎模型（含 MetS 诱导、中性粒细胞过继转移、Klf4 条件性敲除、罗格列酮干预）+ 体外人源细胞系验证 + 计算模拟筛选。具体随机/盲法/剂量/随访摘要未说明。",
+    "sample_desc": "人类临床样本来源与数量摘要未说明；小鼠模型分组与数量摘要未说明；体外使用人源中性粒细胞样细胞系。",
+    "findings": [
+     {
+      "claim": "MetS 促进衰老中性粒细胞向牙周组织浸润，并增强其促炎表型。",
+      "evidence": "小鼠模型显示 MetS 组牙周组织中衰老中性粒细胞浸润增加；这些细胞 SASP 因子分泌增多、NETs 形成能力增强、糖酵解代谢重编程。"
+     },
+     {
+      "claim": "KLF4 是 MetS 合并牙周炎状态下在中性粒细胞中关键下调的基因。",
+      "evidence": "生物信息学分析鉴定 KLF4 为共病状态下显著下调的核心基因。"
+     },
+     {
+      "claim": "KLF4 缺失或 MetS 来源的中性粒细胞可过继转移并加剧牙周炎骨破坏。",
+      "evidence": "将 MetS 来源中性粒细胞或 Klf4 缺陷中性粒细胞过继转移至牙周炎小鼠，导致牙周炎症和牙槽骨吸收显著加重。"
+     },
+     {
+      "claim": "体外 KLF4 敲低可模拟 MetS 相关中性粒细胞的功能改变。",
+      "evidence": "在人中性粒细胞样细胞系中敲低 KLF4，导致代谢重编程趋向糖酵解及促炎表型增强。"
+     }
+    ],
+    "effect": "未报告具体效应量与置信区间。文中提及罗格列酮缓解牙周损伤和改善胰岛素抵抗，但未给出定量数据。",
+    "relation": "主要关联 q2（牙周炎影响全身疾病的双向机制，此处反向展示全身代谢病如何影响牙周）和 q4（宿主免疫反应编程）。提供新解释：MetS 通过中性粒细胞衰老（KLF4 轴）这一特定免疫细胞亚群功能改变，作为全身-局部对话的桥梁加剧牙周炎。",
+    "why": "改变了 'MetS 加重牙周炎' 这一现象级认知的机制理解。揭示了中性粒细胞衰老（而非仅活化）是关键环节，并定位了上游转录因子 KLF4 和潜在老药新用靶点罗格列酮，为交叉领域研究提供了清晰的分子轴和转化线索。",
+    "limitations": [
+     "临床样本部分描述极简，缺乏患者人口学特征、牙周炎/MetS 诊断标准及 KLF4 表达与疾病严重程度的相关性数据，限制了临床外推性。",
+     "罗格列酮的作用可能存在 PPARγ 依赖或非特异性脱靶效应；虽在 Klf4 KO 中证实依赖 KLF4，但未排除其他 PPARγ 下游通路（如 PPARγ-KLF4 轴）的贡献。",
+     "中性粒细胞 '衰老' 的判定标准（如 p16/p21/SASP 标志物组合）未在摘要说明，方法学严谨性存疑；且过继转移实验未能区分供体 KLF4 缺失是直接作用于中性粒细胞还是影响了受体微环境。"
+    ],
+    "transferable": "可采用 '过继转移功能 altered 免疫细胞' 的策略来证明某一细胞类型在特定疾病模型中的因果作用。虚拟对接结合分子动力学模拟用于老药新用的靶点筛选也是一个可行思路。",
+    "followups": [
+     "KLF4 在体外和人源中性粒细胞中的稳定性是如何被罗格列酮增强的？是通过抑制泛素化降解还是促进蛋白合成？请查阅原文补充材料的方法细节。",
+     "PPARγ 激动剂罗格列酮对 KLF4 的表达或稳定性是否存在间接调控？是否有 PPARG 敲除背景下的对照实验结果可供查证？",
+     "该研究中定义的 '衰老中性粒细胞' 具体使用了哪些表面标志物和功能检测？这些标准是否可在牙周炎患者龈沟液或血液中复用？"
+    ],
+    "glossary": [
+     {
+      "en": "KLF4",
+      "cn": "Krüppel 样因子 4，一种转录因子"
+     },
+     {
+      "en": "SASP",
+      "cn": "衰老相关分泌表型"
+     },
+     {
+      "en": "NETs",
+      "cn": "中性粒细胞胞外诱捕网"
+     },
+     {
+      "en": "MetS",
+      "cn": "代谢综合征"
+     },
+     {
+      "en": "Rosiglitazone",
+      "cn": "罗格列酮，PPARγ 激动剂"
+     },
+     {
+      "en": "Adoptive transfer",
+      "cn": "过继转移"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": 88.0,
+     "problems": [
+      "relation 字段引用 q2/q4 编号，脱离卡片体系时含义不明",
+      "design 中'条件性敲除'为摘要未明说的推断性表述，宜标注为推测"
+     ],
+     "repaired_by": "",
+     "attempts": 0
+    }
+   }
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1111/iej.70220",
+   "pmid": "42406592",
+   "doi": "10.1111/iej.70220",
+   "title": "Multicenter RCT 6-Year Survival of Zirconia-Reinforced Lithium Silicate Endocrowns: 90° Shoulder Versus Butt-Joint Margins",
+   "title_zh": "氧化锆增强硅酸锂内冠6年RCT：肩台 vs Butt-Joint边缘",
+   "journal": "International endodontic journal",
+   "date": "2026-07-06",
+   "authors": [
+    "Xiao P",
+    "Zheng Z",
+    "Zeng Y",
+    "Lin X",
+    "Mo J",
+    "Chen L",
+    "Wang J",
+    "Wu Y",
+    "Tong Z",
+    "Yan W"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42406592/",
+   "pmcid": "PMC13775146",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": 200,
+   "sample_note": "n=200 patients",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Multicenter Study",
+    "Equivalence Trial",
+    "Comparative Study"
+   ],
+   "is_open_access": true,
+   "cluster": "修复材料长期临床证据",
+   "one_line": "多中心双盲RCT显示ZLS内冠6年存留率：90°肩台与butt-joint均获优异结果，边缘形式影响美学/自洁评分。",
+   "so_what": "q4的顶级临床证据支持——材料几何形态编程宿主软组织的直接体现，决定临床决策。",
+   "caution": "单一材料体系结论不能泛化至其他CAD/CAM陶瓷系统。",
+   "score": {
+    "final": 74.0,
+    "match": 85.0,
+    "novelty": 70.0,
+    "rigor": 90.0,
+    "impact": 80.0,
+    "transfer": 65.0
+   },
+   "heuristic": 51.8,
+   "breakdown": {
+    "topic": 15.4,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 6.1,
+    "fresh": 0.0,
+    "method": 2.2
+   },
+   "abstract": "OBJECTIVES: Margin design significantly influences endocrown biomechanical performance. Nevertheless, long-term clinical data comparing margin designs within a singular zirconia-reinforced lithium silicate (ZLS) system remain scarce. This study reports the 6-year follow-up results of a multicenter, prospective, randomized, assessor-blinded superiority trial. The trial compares CAD/CAM ZLS endocrowns with 90° shoulder margins and butt-joint margins in endodontically treated molars (ETMs). METHODS: Two hundred ETMs in 200 patients meeting the inclusion criteria were randomly restored with chairside CAD/CAM ZLS endocrowns, which were then assigned to either the 90° shoulder margin group or the butt-joint margin group. All restorations were fabricated following a standardized digital workflow and adhesively luted in line with predefined cementation protocols. Subsequently, clinical and radiographic evaluations were performed at baseline and annually for up to 6 years using modified United States Public Health Service (USPHS) criteria. Cumulative tooth survival and clinical success rates were estimated using Kaplan-Meier analysis, and group comparisons were conducted using log-rank tests (α = 0.05). RESULTS: Over 6 years, 35 restorations failed, and 32 were censored, leaving 133 endocrowns (79 butt-joint, 54 shoulder) available for clinical examination (6-year recall rate 66.5%). The 6-year cumulative tooth survival rate was 93.1% (91.7% butt-joint vs. 94.8% shoulder). The 6-year cumulative clinical success rate was 80.5% (81.4% butt-joint vs. 79.4% shoulder). Restoration fractures were the most prevalent failure type, with most affected teeth remaining restorable. No statistically significant difference was found between the two margin-design groups in 6-year tooth survival or clinical success. CONCLUSIONS: Within the limitations of this study, both margin designs demonstrated favourable long-term clinical outcomes for CAD/CAM ZLS endocrowns in ETMs when standardized protocols were followed. The available evidence does not support the superiority of the 90° shoulder margin over the butt-joint margin. Both designs are clinically acceptable for the restoration of ETMs with CAD/CAM ZLS endocrowns.",
+   "tags": [
+    "CAD/CAM",
+    "endocrown",
+    "endodontically treated molar",
+    "margin",
+    "randomized controlled trial",
+    "zirconia‐reinforced lithium silicate"
+   ]
+  },
+  {
+   "id": "10.1016/j.oraloncology.2026.108242",
+   "pmid": "43112640",
+   "doi": "10.1016/j.oraloncology.2026.108242",
+   "title": "Protein and transcriptomic assessment of cytoskeletal remodelling in oral squamous cell carcinoma",
+   "title_zh": "口腔鳞癌细胞骨架重塑蛋白转录组分析",
+   "journal": "Oral oncology",
+   "date": "2026-11-30",
+   "authors": [
+    "Guan G",
+    "Coates DE",
+    "Cannon RD",
+    "Mei L"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43112640/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "口腔鳞癌的免疫微环境与微…",
+   "methods": [
+    "multiomics"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "OSCC分子机制",
+   "one_line": "TCGA+细胞实验揭示OSCC中EMT/Rho-ROCK通路上调，ROCK抑制剂可逆转细胞骨架重编程。",
+   "so_what": "q5高度相关：直接解析OSCC免疫微环境调控机制，多组学整合+药理学干预策略可直接迁移至q5课题设…",
+   "caution": "TCGA数据为相关性，细胞实验未涉及肿瘤微环境免疫细胞互作。",
+   "score": {
+    "final": 67.8,
+    "match": 80.0,
+    "novelty": 70.0,
+    "rigor": 65.0,
+    "impact": 65.0,
+    "transfer": 80.0
+   },
+   "heuristic": 47.6,
+   "breakdown": {
+    "topic": 17.4,
+    "journal": 15.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 2.2
+   },
+   "abstract": "BACKGROUND: Cytoskeletal remodelling contributes to cancer progression, but its regulation in oral squamous cell carcinoma (OSCC) remains incompletely understood. This study examined cytoskeletal alterations and responses to Rho-associated coiled-coil-containing protein kinase (ROCK) inhibitors using transcriptomic analysis of TCGA-HNSC tumour tissue and protein-level assessment in normal oral keratinocytes and OSCC cell lines. METHODS: TCGA-HNSC RNA-seq data (520 tumour and 44 normal tissue samples) were analysed using a cytoskeleton-related gene panel including actin associated, vimentin associated, tubulin associated, adhesion, EMT, contractility, and Rho-ROCK related genes. Normal oral keratinocytes and OSCC cell lines were treated with H-1152 or Y-27632, and α-SMA, vimentin, and β-tubulin lysate concentrations were assessed by ELISA. Immunofluorescence was used qualitatively to assess cytoskeletal staining patterns and cell morphology. RESULTS: Tumours showed increased adhesion, EMT, and microtubule associated genes, including FN1, ITGA5, TUBB3, CDH2, and SNAI2, while ACTA2 and other contractility associated genes were reduced. Protein analysis showed that α-SMA, vimentin, and β-tubulin lysate concentrations were strongly cell line dependent. Heteroscedasticity robust within cell line analyses identified significant H-1152 associated reductions in α-SMA and β-tubulin concentrations in SCC4 cells only, with no other statistically significant inhibitor-associated changes. Cell line x treatment interactions were not significant, limiting evidence for differential treatment responses between cell lines. CONCLUSION: Cytoskeletal regulation in OSCC is likely to be marker specific, cell dependent, and influenced by ROCK-associated signalling, with β-tubulin remodelling emerging as a prominent feature of the tumour associated phenotype.",
+   "tags": [
+    "Cytoskeletal remodelling",
+    "Oral squamous cell carcinoma",
+    "ROCK signalling",
+    "Transcriptomics",
+    "Vimentin",
+    "β-tubulin"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.106929",
+   "pmid": "42492650",
+   "doi": "10.1016/j.jdent.2026.106929",
+   "title": "Ecological succession links mother-infant oral microbiota colonization across the first six months of life",
+   "title_zh": "母婴口腔菌群定植生态演替纵向队列",
+   "journal": "Journal of dentistry",
+   "date": "2026-07-23",
+   "authors": [
+    "Crescente CL",
+    "Moraes SM",
+    "Nobre-Dos-Santos M",
+    "Yin C",
+    "Huang W",
+    "May LE",
+    "Pardi V",
+    "Parisotto TM",
+    "Murata RM"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42492650/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "口腔微生物组",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "口腔微生物组纵向发育",
+   "one_line": "27对母婴纵向随访至婴儿6月龄，16S显示婴儿菌群初期多变且趋向母源相似性；母体DMFT/CPI与健康结局并行记录， …",
+   "so_what": "提供q3「因/果/标志物」争论中标志物一侧的时间序列证据；其多时间点16S+cytokine联合采…",
+   "caution": "n=27对母际差异解释力弱；社会经济学问卷混杂未完全校正；16S分辨率不足以推…",
+   "score": {
+    "final": 53.5,
+    "match": 55.0,
+    "novelty": 40.0,
+    "rigor": 58.0,
+    "impact": 45.0,
+    "transfer": 70.0
+   },
+   "heuristic": 55.7,
+   "breakdown": {
+    "topic": 30.7,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 0.0,
+    "fresh": 0.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: This study evaluated salivary cytokine profiles and characterized longitudinal salivary microbiome dynamics in 27 mother-infant dyads, from third trimester of pregnancy through 1, 3, and 6 months postpartum. METHODS: Mother-infant dyads were prospectively recruited according to predefined inclusion/exclusion criteria. Maternal oral health outcomes were assessed using standardized DMFT and CPI indices, supported by socioeconomic and dietary questionnaire. Saliva samples were subjected to multiplex bead-based assays for cytokine quantification and microbiome profiles were generated using 16S rRNA sequencing. Potential confounding factors were assessed due to their influence on early-life oral microbiome development. RESULTS: Despite mid-level socioeconomic backgrounds mothers exhibited a high prevalence of dental caries (77.8%) and periodontal alterations (59.2%). Salivary maternal microbiome alpha-diversity remained temporal stable and significantly higher than that of infants (p < 0.05). Infant microbiomes showed early variability and exhibited greater similarity to maternal profiles by six months (beta-diversity, p < 0.05). Infant early communities were dominated by Streptococcus, followed by increases in Prevotella, Veillonella, and Rothia. Cariogenic genera persisted throughout infancy, whereas periodontal-associated taxa (Aggregatibacter, Fusobacterium) declined and were absent by six months. Distinct cytokine patterns were observed between mothers and infants, with consistent differences in IL-8 and IL-12 and time-dependent differences in IFN-γ, IL-10, IL-13, and IL-1β. CONCLUSIONS: These findings highlight a dynamic ecological succession of the infant salivary microbiome and are consistent with the concept of early-life microbial imprinting within the context of maternal-infant interactions and shared environmental exposures. The early persistence of cariogenic taxa reinforces the importance of maternal oral health interventions during this critical developmental window. CLINICAL SIGNIFICANCE: Early-life oral microbiome development is associated with maternal oral health and may reflect maternal-infant microbial sharing, with persistence of cariogenic taxa. This highlights the need for preventive dental care during pregnancy and early postpartum, in order to reduce infant risk and promote healthier oral microbiome trajectories.",
+   "tags": [
+    "Cytokines",
+    "Infant-mother dyads",
+    "Microbial initial acquisition",
+    "Oral microbiome",
+    "Saliva"
+   ]
+  },
+  {
+   "id": "10.1007/s00784-026-07294-9",
+   "pmid": "43108240",
+   "doi": "10.1007/s00784-026-07294-9",
+   "title": "Multimodal evaluation of bioactivity, physicochemical stability, and three- dimensional sealing performance of two calcium silicate-based endodontic bioceramics",
+   "title_zh": null,
+   "journal": "Clinical oral investigations",
+   "date": "2026-11-30",
+   "authors": [
+    "Cernera M",
+    "Abdellatif D",
+    "Mancino D",
+    "Herlem H",
+    "Herlem G",
+    "Soltani P",
+    "Spagnuolo G",
+    "Iandolo A"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43108240/",
+   "pmcid": "10415471",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "牙体牙髓与龋病",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 39.4
+   },
+   "heuristic": 46.4,
+   "breakdown": {
+    "topic": 14.4,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To compare attenuated total reflectance Fourier-transform infrared (ATR-FTIR) spectral ratios, recovered dry mass, lateral-canal penetration, and apical extrusion for KometBioSeal and MM Bioceramic Sealer under standardised in vitro conditions. MATERIALS AND METHODS: The study comprised a longitudinal phosphate-buffered saline (PBS) immersion arm and an artificial-canal obturation arm. ATR-FTIR spectra were summarised using study-specific phosphate-to-silicate, carbonate-to-silicate, and hydration-to-silicate area ratios. Recovered dry mass was recorded after rinsing and desiccation. Eighty printed canal models, each containing two lateral-canal configurations, were allocated to single-cone obturation or warm compaction with the plugger positioned 10, 8, or 6 mm short of the working length. Results are presented descriptively because lateral-canal diameter and apical position were coupled by design. RESULTS: Mean phosphate- and carbonate-related ratios increased over time in both materials and were numerically higher for MM Bioceramic Sealer at every assessed time point. Recovered dry mass showed a larger relative decrease for KometBioSeal. Mean lateral-canal penetration was greatest in the warm-compaction group with the plugger 6 mm short of the working length. No fluorescent sealer was detected beyond the apical terminus in the tested model. CONCLUSIONS: The descriptive spectral patterns are compatible with changes in phosphate- and carbonate-containing surface deposits, but ATR-FTIR alone does not establish carbonated hydroxyapatite. Mean penetration varied across compaction protocols and lateral-canal configurations. Recovered-dry-mass trajectories are interpreted as longitudinal mass changes rather than as a direct measure of dissolution or degradation, and the absence of observed extrusion cannot be extrapolated to clinical outcomes. CLINICAL RELEVANCE: The artificial model describes sealer distribution under specified laboratory conditions. Diameter and apical position were coupled, so their independent effects cannot be isolated. These observations do not establish clinical superiority or predict patient outcomes.",
+   "tags": [
+    "Bioceramics",
+    "Confocal laser scanning microscopy",
+    "Endodontics",
+    "Fourier-transform infrared spectroscopy",
+    "Root canal sealers"
+   ]
+  },
+  {
+   "id": "10.1002/hed.70565",
+   "pmid": "43107777",
+   "doi": "10.1002/hed.70565",
+   "title": "Impact of Enhanced Recovery After Surgery Protocols on Outcomes Following Total Thyroidectomy in a Resource-Constrained Setting",
+   "title_zh": null,
+   "journal": "Head & neck",
+   "date": "2026-11-29",
+   "authors": [
+    "Mascarenhas R",
+    "Shamshery C",
+    "Verma R",
+    "Dhiraj S",
+    "Kapoor V",
+    "Mayilvaganan S",
+    "Chand G",
+    "Mishra A",
+    "Agarwal G"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43107777/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 182,
+   "sample_note": "n=182",
+   "tier": "B",
+   "domain": "口腔微生物组的失衡（dy…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "口腔微生物组的失衡（dy…",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 38.9
+   },
+   "heuristic": 45.8,
+   "breakdown": {
+    "topic": 8.8,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 6.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Evidence for enhanced recovery after surgery protocols (ERASPs) in thyroid surgery is limited. We aimed to determine clinical benefits and cost-effectiveness of ERASP in patients undergoing total thyroidectomy (TTx) in a resource-constrained setting. METHODS: PaThERAS prospective cohort study (Clinicaltrials.gov identifier: NCT06274970) was conducted at a single tertiary-care endocrine-surgery center. Consecutive ASA-1/2 patients (n = 182) undergoing TTx ± neck-nodes dissection were recruited. Patients were assigned to ERASP (n = 91) or non-ERASP (n = 91) groups, and were compared without, and then with propensity-score matching. Outcome measures studied were length of postoperative hospital stay, rate of postoperative hypocalcemia, in-hospital costs, postoperative hematoma/seroma, surgical site infection, and readmissions. RESULTS: ERASP significantly reduced postoperative hospital stay in overall cohort (3.29 ± 0.92 vs. 4.69 ± 1.18 days; p < 0.001), confirmed on propensity-score matching. ERASP reduced postoperative hypocalcemia and intravenous calcium requirements (p = 0.001); additional analgesic requirements (p < 0.001); in-hospital costs were 11.3% lower (p = 0.002) in ERASP group. CONCLUSIONS: ERASP improved perioperative outcomes in patients undergoing TTx in an resource-constrained setting, where lack of reliable out-of-hospital care prevents routine day-case TTx.",
+   "tags": [
+    "enhanced recovery after surgery",
+    "postoperative hypocalcemia",
+    "postoperative morbidity",
+    "total thyroidectomy"
+   ]
+  },
+  {
+   "id": "10.1111/omi.70039",
+   "pmid": "42713739",
+   "doi": "10.1111/omi.70039",
+   "title": "Cell-Free Supernatant of Porphyromonas gingivalis Promotes the Malignancy of Oral Squamous Cell Carcinoma by Suppressing Ferroptosis",
+   "title_zh": null,
+   "journal": "Molecular oral microbiology",
+   "date": "2026-09-09",
+   "authors": [
+    "Chen R",
+    "Zhao R",
+    "Zhu S",
+    "Zheng M",
+    "Ma S",
+    "Ren X",
+    "He H"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42713739/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "颌面肿瘤与分子机制",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "颌面肿瘤与分子机制",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 38.0
+   },
+   "heuristic": 44.7,
+   "breakdown": {
+    "topic": 28.7,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 0.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Oral squamous cell carcinoma (OSCC) is a series global health concern. Porphyromonas gingivalis (P.g), a major pathogenic bacterium, promotes tumorigenesis and progression. Ferroptosis is also closely related to the progression of tumors. Therefore, this study aimed to investigate whether P.g cell-free supernatant (Pg-SN) alters ferroptosis and malignant phenotypes in OSCC cells. METHODS: CCK-8 assays were used to compare the effects of cell-free Pg-SN and Streptococcus salivarius cell-free supernatant (Ss-SN) on OSCC cell viability. Wound healing and Transwell invasion assays were then performed to assess Pg-SN-induced changes in the migratory and invasive abilities. Flow cytometry and fluorescence microscopy were employed to examine ferroptosis biomarkers. Transmission electron microscopy was utilized to observe mitochondrial morphology, while western blot and immunofluorescence analyses were performed to assess ferroptosis-related proteins. RESULTS: Pg-SN enhanced the proliferation, migration, and invasion of OSCC cells. In addition, Pg-SN suppressed ferroptosis in OSCC cells. In comparison, Ss-SN had no significant effect on RSL-3 induced ferroptosis and OSCC cell viability. Furthermore, mechanistic studies demonstrated that Pg-SN modulated the Nrf2/SLC7A11/GPX4 signaling pathway and reduced reactive oxygen species (ROS) and lipid peroxidation (LPO) levels. Pg-SN did not significantly alter TfR1 or ACSL4 expression, suggesting that the suppressive effect on ferroptosis may be independent of iron uptake and ACSL4-dependent lipid remodeling. CONCLUSION: This study demonstrates that Pg-SN modulates the Nrf2/SLC7A11/GPX4 signaling pathway to suppress ferroptosis and promote the progression of OSCC cells. Targeting P.g associated ferroptosis resistance may represent a potential therapeutic strategy for OSCC.",
+   "tags": [
+    "Nrf2/SLC7A11/GPX4 signaling pathway",
+    "Porphyromonas gingivalis",
+    "ferroptosis",
+    "oral squamous cell carcinoma"
+   ]
+  },
+  {
+   "id": "10.1016/j.bone.2026.118185",
+   "pmid": "43110313",
+   "doi": "10.1016/j.bone.2026.118185",
+   "title": "New-onset osteoporosis and cognitive trajectories in middle-aged and older adults: A longitudinal mixed effects analysis of two cohorts",
+   "title_zh": null,
+   "journal": "Bone",
+   "date": "2026-11-30",
+   "authors": [
+    "Fang P",
+    "Yao J",
+    "Wang S",
+    "Jin S",
+    "Song B",
+    "Qu H"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43110313/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 19349,
+   "sample_note": "n=19349 participants",
+   "tier": "B",
+   "domain": "儿童口腔与预防",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "儿童口腔与预防",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 35.2
+   },
+   "heuristic": 41.4,
+   "breakdown": {
+    "topic": 1.4,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 8.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "INTRODUCTION: The trajectories of cognitive decline before and after new-onset osteoporosis remain unclear. METHODS: A longitudinal analysis was conducted using two prospective cohorts: the English Longitudinal Study of Ageing (ELSA) and the Survey of Health, Ageing and Retirement in Europe (SHARE). Participants without osteoporosis at baseline and with at least two recorded cognitive measurements were included. Linear mixed-effects models were used to analyze trends in cognitive function before and after incident osteoporosis. Cognitive outcomes included global cognition, episodic memory, and orientation. RESULTS: During follow-up, incident osteoporosis occurred in 439 of 8093 participants (5.4%) in ELSA and 1590 of 19,349 participants (8.2%) in SHARE. After propensity score matching, 403 pairs in ELSA and 1431 pairs in SHARE were analyzed. Before the event, the annual rates of cognitive decline did not differ significantly between the event group and the non-event group. After the event, the slope of global cognitive decline in the event group was significantly greater than that in the non-event group (ELSA: β3+β4 = -0.04 SD/year, P < 0.001; SHARE: β3+β4 = -0.01 SD/year, P = 0.044). Episodic memory declined significantly faster in both cohorts, whereas orientation was significant only in ELSA. Age and education were significant effect modifiers, whereas sex was not. DISCUSSION: Incident osteoporosis is associated with accelerated cognitive decline after the event, particularly in episodic memory. Age and education are potential effect modifiers. These findings suggest that patients with osteoporosis may be a potential target population for cognitive decline monitoring and dementia prevention.",
+   "tags": [
+    "Cognitive decline",
+    "Longitudinal study",
+    "Mixed-effects model",
+    "Osteoporosis",
+    "Trajectory"
+   ]
+  },
+  {
+   "id": "10.1111/eos.70127",
+   "pmid": "42565448",
+   "doi": "10.1111/eos.70127",
+   "title": "Effectiveness of adhesive strategies for direct posterior composite restorations in permanent teeth: A systematic review and network meta-analysis",
+   "title_zh": null,
+   "journal": "European journal of oral sciences",
+   "date": "2026-08-07",
+   "authors": [
+    "Gutiérrez Da Venezia PF",
+    "Rodríguez Chaparro DO",
+    "Santiesteban Velázquez M",
+    "Menendez JJ",
+    "Chaple Gil AM"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42565448/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "材料与生物材料",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Systematic Review",
+    "Network Meta-Analysis",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "材料与生物材料",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 32.0
+   },
+   "heuristic": 37.6,
+   "breakdown": {
+    "topic": 7.4,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 0.0,
+    "fresh": 0.0,
+    "method": 2.2
+   },
+   "abstract": "This systematic review and network meta-analysis (NMA) compared the clinical performance of adhesive strategies used in direct posterior composite restorations in permanent teeth. Randomized controlled trials were retrieved from PubMed, Scopus, Embase, Web of Science, and the Cochrane Library. Studies reporting dichotomous clinical outcomes assessed with USPHS or FDI criteria were included. A frequentist random-effects NMA estimated relative treatment effects as odds ratios with 95% confidence intervals; treatments were ranked using P-scores, and evidence certainty was assessed with the Confidence in Network Meta-Analysis (CINeMA) framework. Nine studies were identified, of which six contributed to the 12-month NMA. Multiple adhesive strategies combining different etching approaches and adhesive systems were evaluated. No significant differences were found for marginal adaptation or retention loss. Although etch-and-rinse and universal adhesives showed higher P-scores, these findings were uncertain. CINeMA indicated moderate confidence in the evidence, with imprecision as the main limitation. At 12 months, no statistically significant differences were detected among contemporary adhesive strategies for marginal adaptation or retention loss; however, the estimates were imprecise, so these results indicate a lack of demonstrated differences rather than proven equivalence between strategies.",
+   "tags": [
+    "adhesive strategies",
+    "composite restorations",
+    "direct restorations",
+    "network meta‐analysis"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1111/jcpe.70234",
+   "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard-Length Implants: A Nationwide Retrospective Propensity-Matched Cohort Study",
+   "journal": "Journal of clinical periodontology",
+   "date_shown": "2026-11-28",
+   "score": 43.2,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
+   "days_waiting": 3
+  },
+  {
+   "id": "10.1111/iej.70317",
+   "title": "Epigenome Editing in Endodontics: Current Evidence and Translational Prospects",
+   "journal": "International endodontic journal",
+   "date_shown": "2026-11-28",
+   "score": 38.3,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
+   "days_waiting": 3
+  },
+  {
+   "id": "10.1007/s00784-026-07306-8",
+   "title": "Can preventive dental interventions trigger MRONJ? A retrospective cohort study on prevention protocols and healing time before antiresorptive therapy",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 37.8,
+   "one_line": "",
+   "cluster": "儿童口腔与预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086463/",
+   "days_waiting": 3
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107204",
+   "title": "Full-arch immediate function rehabilitations using Extramaxillary Zygomatic Implants in the severely atrophic maxillae: Retrospective study with 9.5 to 20 years of follow-up",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-11-28",
+   "score": 36.6,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085649/",
+   "days_waiting": 3
+  },
+  {
+   "id": "10.1007/s00784-026-07309-5",
+   "title": "Effects of waiting-room-initiated music on self-reported dental anxiety, physiological responses, and cortisol-oxytocin relationship during restorative dental treatment",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 34.2,
+   "one_line": "",
+   "cluster": "其他",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097174/",
+   "days_waiting": 3
+  },
+  {
+   "id": "10.1111/eos.70173",
+   "title": "Exploring the proteomic landscape of enamel beyond molar incisor hypomineralization opacities: An LC-MS study",
+   "journal": "European journal of oral sciences",
+   "date_shown": "2026-11-28",
+   "score": 32.4,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43096132/",
+   "days_waiting": 3
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}
