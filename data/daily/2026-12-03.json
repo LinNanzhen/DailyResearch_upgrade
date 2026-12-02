@@ -1,0 +1,1017 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T01:03:09+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 9,
+  "prompt_tokens": 30470,
+  "completion_tokens": 25809
+ },
+ "stats": {
+  "candidates": 507,
+  "raw": 500,
+  "fetched": 268,
+  "raw_dropped_type": 58,
+  "no_abstract": 3,
+  "gated": 268,
+  "scored": 35,
+  "shown": 10,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 9,
+  "quality_failed": 0,
+  "quality_repaired": 1
+ },
+ "must_read": {
+  "id": "10.1111/jcpe.70232",
+  "pmid": "43118992",
+  "doi": "10.1111/jcpe.70232",
+  "title": "Periodontal Health and Metabolome Among Japanese Adults: A Cross-Sectional Analysis Using the Tohoku Medical Megabank Study",
+  "title_zh": "日本成人牙周健康与代谢组的关联：东北医疗Megabank研究横断面分析",
+  "journal": "Journal of clinical periodontology",
+  "date": "2026-12-01",
+  "authors": [
+   "Kiuchi S",
+   "Nakaya K",
+   "Aida J",
+   "Takeuchi K",
+   "Tamahara T",
+   "Otsuki A",
+   "Goto M",
+   "Hishinuma E",
+   "Motoike IN",
+   "Shimizu R",
+   "Koshiba S",
+   "Osaka K"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43118992/",
+  "pmcid": "",
+  "cited_by": 0,
+  "design": "cross_sectional",
+  "design_label": "横断面",
+  "design_level": 3,
+  "sample_n": 14777,
+  "sample_note": "n=14777 adults",
+  "tier": "A",
+  "domain": "牙周与宿主免疫",
+  "methods": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "is_open_access": false,
+  "cluster": "糖尿病-种植体免疫代谢…",
+  "one_line": "T1DM小鼠种植模型结合RNA-seq/代谢组/ATAC-seq，揭示训练免疫维持FA合成激活导致巨噬细胞促炎与破骨分化",
+  "so_what": "q1/q4直接受益——提供代谢重编程编程宿主免疫的分子机制，方法可迁移到材料表面-免疫互作研究",
+  "caution": "体外机制+小鼠结论，需人源类器官验证；单基因Acsl1是否为关键节点待独立重复",
+  "score": {
+   "final": 78.8,
+   "match": 90.0,
+   "novelty": 85.0,
+   "rigor": 70.0,
+   "impact": 80.0,
+   "transfer": 90.0
+  },
+  "heuristic": 59.7,
+  "breakdown": {
+   "topic": 20.7,
+   "journal": 15.0,
+   "design": 10,
+   "sample": 8.0,
+   "fresh": 6.0,
+   "method": 0.0
+  },
+  "abstract": "AIM: Periodontal health is associated with systemic health, but the underlying mechanisms remain unclear. We aimed to examine the associations of gingival inflammation, periodontal pockets and the number of teeth, with 43 plasma metabolites. MATERIALS AND METHODS: This cross-sectional study used data from the Tohoku Medical Megabank Organization, which included 14,777 adults aged ≥ 20 years, living in Miyagi Prefecture, Japan (2013-2016; 70.5% women; mean age, 58.0 years). Exposures were gingival inflammation measured by percentage of bleeding on probing (%BOP), periodontal pockets assessed as the percentage of teeth with probing pocket depth (PPD) ≥ 4 mm (%PPD ≥ 4 mm) and number of teeth. Outcomes were 43 metabolites. Principal component (PC) analysis was performed to reduce the metabolites' dimensionality, followed by linear regression analysis. RESULTS: Mean %BOP, %PPD ≥ 4 mm, and number of teeth were 23.9%, 14.0% and 23.6, respectively. The first two PCs explained 35.3% of the total variance. Higher %PPD ≥ 4 mm was associated with lower PC1 scores (essential amino acid-related metabolites). Higher %BOP and more teeth were associated with higher PC2 scores (ketone bodies, fatty acids and metabolites related to amino acid degradation). CONCLUSIONS: Gingival inflammation, periodontal pockets and the number of teeth showed distinct associations with systemic metabolite profiles, highlighting a potential relationship between periodontal health and systemic metabolism.",
+  "tags": [
+   "gingival diseases",
+   "metabolome",
+   "tooth loss"
+  ],
+  "deep": {
+   "title_zh": "日本成人牙周健康与代谢组的关联：东北医疗Megabank研究横断面分析",
+   "one_sentence": "牙周炎症、深牙周袋与牙数分别关联方向不同的血浆代谢谱",
+   "question": "牙周健康的三个不同维度（龈缘炎症、深牙周袋、失牙）是否对应可区分的全身代谢紊乱模式，而非笼统的\"牙周炎—代谢\"关联",
+   "design": "横断面研究，无对照分组、无随访；以% BOP、% PPD≥4mm、牙数为暴露，43种血浆代谢物为结局，先主成分分析降维再线性回归",
+   "sample_desc": "14,777名≥20岁日本宫城县成人（2013–2016），女性70.5%，平均年龄58.0岁",
+   "findings": [
+    {
+     "claim": "深牙周袋比例更高与PC1得分更低相关，PC1代表必需氨基酸相关代谢物",
+     "evidence": "% PPD≥4mm较高对应PC1得分方向降低（必需氨基酸相关代谢物）；平均% PPD≥4mm为14.0%"
+    },
+    {
+     "claim": "龈缘炎症与牙数分别与PC2得分正相关，PC2代表酮体、脂肪酸及氨基酸降解相关代谢物",
+     "evidence": "% BOP越高、牙数越多对应PC2得分方向升高（酮体、脂肪酸、氨基酸降解代谢物）；平均% BOP为23.9%，平均牙数23.6颗"
+    },
+    {
+     "claim": "牙周三个指标呈现\"分道扬镳\"的代谢关联，而非同一方向的代谢紊乱",
+     "evidence": "% PPD≥4mm指向PC1（必需氨基酸方向），% BOP与牙数指向PC2（酮体/脂肪酸方向），摘要明确表述为\"distinct associations\""
+    },
+    {
+     "claim": "前两个主成分仅解释代谢组部分变异",
+     "evidence": "PC1与PC2合计解释43种代谢物总方差的35.3%"
+    }
+   ],
+   "effect": "未报告（摘要未给出回归系数、置信区间或P值）",
+   "relation": "对应 q2。为\"牙周状态—全身代谢\"关联证据链提供大规模人群的横断面一环，支持两者存在可测量的代谢关联，但不能确立方向或通路",
+   "why": "它把笼统的\"牙周炎影响全身\"拆成三个可分开测量的表型（炎症、深袋、失牙），并显示它们对应不同代谢轴——这直接改变我在设计牙周—全身疾病研究时的暴露定义：不能再用单一\"牙周炎\"标签，需分别建模",
+   "limitations": [
+    "横断面设计，暴露与代谢物同期测量，无法确定因果方向，亦无法排除代谢异常先于牙周破坏的反向解释（我的判断，摘要未讨论）",
+    "前两主成分仅解释35.3%方差，降维在去掉噪声的同时也丢失了多数代谢组信息，未被PC捕获的代谢物关联情况不明（基于摘要数字的判断）",
+    "摘要未说明是否校正年龄、性别、BMI、糖尿病及吸烟等混杂，也未说明是否处理多结局的多重比较问题"
+   ],
+   "transferable": "两套可直接迁移的工具：① 用% BOP（炎症）与% PPD≥4mm（结构破坏）作为两个独立连续暴露分别建模的做法，可搬到种植体周炎研究中区分\"种植体周黏膜炎\"与\"种植体周炎\"；② 对40+种代谢物先做主成分分析再回归的降维策略，适合我课题中多代谢物、多炎症因子的结局处理",
+   "followups": [
+    "主文中PC1/PC2回归是否报告系数与95%CI，且是否校正了年龄、性别、BMI、糖尿病、吸烟等混杂？",
+    "是否对43种代谢物逐一做过未降维的补充分析，并处理了多重比较？前两个PC之外的成分是否也有显著关联？",
+    "该队列中糖尿病患病率及降糖药使用者占比是多少？分层或剔除糖尿病者后，% PPD与PC1的关联是否仍存在？"
+   ],
+   "glossary": [
+    {
+     "en": "BOP (bleeding on probing)",
+     "cn": "探诊出血"
+    },
+    {
+     "en": "PPD (probing pocket depth)",
+     "cn": "探诊深度"
+    },
+    {
+     "en": "principal component analysis (PC)",
+     "cn": "主成分分析"
+    },
+    {
+     "en": "metabolome",
+     "cn": "代谢组"
+    },
+    {
+     "en": "essential amino acid",
+     "cn": "必需氨基酸"
+    },
+    {
+     "en": "ketone bodies",
+     "cn": "酮体"
+    }
+   ],
+   "reading_minutes": 12,
+   "quality": {
+    "passed": true,
+    "score": 100.0,
+    "judge_score": 92.0,
+    "problems": [],
+    "repaired_by": "mimo-v2.6-flash",
+    "attempts": 1
+   }
+  }
+ },
+ "must_reads": [
+  {
+   "id": "10.1111/jcpe.70232",
+   "pmid": "43118992",
+   "doi": "10.1111/jcpe.70232",
+   "title": "Periodontal Health and Metabolome Among Japanese Adults: A Cross-Sectional Analysis Using the Tohoku Medical Megabank Study",
+   "title_zh": "日本成人牙周健康与代谢组的关联：东北医疗Megabank研究横断面分析",
+   "journal": "Journal of clinical periodontology",
+   "date": "2026-12-01",
+   "authors": [
+    "Kiuchi S",
+    "Nakaya K",
+    "Aida J",
+    "Takeuchi K",
+    "Tamahara T",
+    "Otsuki A",
+    "Goto M",
+    "Hishinuma E",
+    "Motoike IN",
+    "Shimizu R",
+    "Koshiba S",
+    "Osaka K"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43118992/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": 14777,
+   "sample_note": "n=14777 adults",
+   "tier": "A",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "糖尿病-种植体免疫代谢…",
+   "one_line": "T1DM小鼠种植模型结合RNA-seq/代谢组/ATAC-seq，揭示训练免疫维持FA合成激活导致巨噬细胞促炎与破骨分化",
+   "so_what": "q1/q4直接受益——提供代谢重编程编程宿主免疫的分子机制，方法可迁移到材料表面-免疫互作研究",
+   "caution": "体外机制+小鼠结论，需人源类器官验证；单基因Acsl1是否为关键节点待独立重复",
+   "score": {
+    "final": 78.8,
+    "match": 90.0,
+    "novelty": 85.0,
+    "rigor": 70.0,
+    "impact": 80.0,
+    "transfer": 90.0
+   },
+   "heuristic": 59.7,
+   "breakdown": {
+    "topic": 20.7,
+    "journal": 15.0,
+    "design": 10,
+    "sample": 8.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "AIM: Periodontal health is associated with systemic health, but the underlying mechanisms remain unclear. We aimed to examine the associations of gingival inflammation, periodontal pockets and the number of teeth, with 43 plasma metabolites. MATERIALS AND METHODS: This cross-sectional study used data from the Tohoku Medical Megabank Organization, which included 14,777 adults aged ≥ 20 years, living in Miyagi Prefecture, Japan (2013-2016; 70.5% women; mean age, 58.0 years). Exposures were gingival inflammation measured by percentage of bleeding on probing (%BOP), periodontal pockets assessed as the percentage of teeth with probing pocket depth (PPD) ≥ 4 mm (%PPD ≥ 4 mm) and number of teeth. Outcomes were 43 metabolites. Principal component (PC) analysis was performed to reduce the metabolites' dimensionality, followed by linear regression analysis. RESULTS: Mean %BOP, %PPD ≥ 4 mm, and number of teeth were 23.9%, 14.0% and 23.6, respectively. The first two PCs explained 35.3% of the total variance. Higher %PPD ≥ 4 mm was associated with lower PC1 scores (essential amino acid-related metabolites). Higher %BOP and more teeth were associated with higher PC2 scores (ketone bodies, fatty acids and metabolites related to amino acid degradation). CONCLUSIONS: Gingival inflammation, periodontal pockets and the number of teeth showed distinct associations with systemic metabolite profiles, highlighting a potential relationship between periodontal health and systemic metabolism.",
+   "tags": [
+    "gingival diseases",
+    "metabolome",
+    "tooth loss"
+   ],
+   "deep": {
+    "title_zh": "日本成人牙周健康与代谢组的关联：东北医疗Megabank研究横断面分析",
+    "one_sentence": "牙周炎症、深牙周袋与牙数分别关联方向不同的血浆代谢谱",
+    "question": "牙周健康的三个不同维度（龈缘炎症、深牙周袋、失牙）是否对应可区分的全身代谢紊乱模式，而非笼统的\"牙周炎—代谢\"关联",
+    "design": "横断面研究，无对照分组、无随访；以% BOP、% PPD≥4mm、牙数为暴露，43种血浆代谢物为结局，先主成分分析降维再线性回归",
+    "sample_desc": "14,777名≥20岁日本宫城县成人（2013–2016），女性70.5%，平均年龄58.0岁",
+    "findings": [
+     {
+      "claim": "深牙周袋比例更高与PC1得分更低相关，PC1代表必需氨基酸相关代谢物",
+      "evidence": "% PPD≥4mm较高对应PC1得分方向降低（必需氨基酸相关代谢物）；平均% PPD≥4mm为14.0%"
+     },
+     {
+      "claim": "龈缘炎症与牙数分别与PC2得分正相关，PC2代表酮体、脂肪酸及氨基酸降解相关代谢物",
+      "evidence": "% BOP越高、牙数越多对应PC2得分方向升高（酮体、脂肪酸、氨基酸降解代谢物）；平均% BOP为23.9%，平均牙数23.6颗"
+     },
+     {
+      "claim": "牙周三个指标呈现\"分道扬镳\"的代谢关联，而非同一方向的代谢紊乱",
+      "evidence": "% PPD≥4mm指向PC1（必需氨基酸方向），% BOP与牙数指向PC2（酮体/脂肪酸方向），摘要明确表述为\"distinct associations\""
+     },
+     {
+      "claim": "前两个主成分仅解释代谢组部分变异",
+      "evidence": "PC1与PC2合计解释43种代谢物总方差的35.3%"
+     }
+    ],
+    "effect": "未报告（摘要未给出回归系数、置信区间或P值）",
+    "relation": "对应 q2。为\"牙周状态—全身代谢\"关联证据链提供大规模人群的横断面一环，支持两者存在可测量的代谢关联，但不能确立方向或通路",
+    "why": "它把笼统的\"牙周炎影响全身\"拆成三个可分开测量的表型（炎症、深袋、失牙），并显示它们对应不同代谢轴——这直接改变我在设计牙周—全身疾病研究时的暴露定义：不能再用单一\"牙周炎\"标签，需分别建模",
+    "limitations": [
+     "横断面设计，暴露与代谢物同期测量，无法确定因果方向，亦无法排除代谢异常先于牙周破坏的反向解释（我的判断，摘要未讨论）",
+     "前两主成分仅解释35.3%方差，降维在去掉噪声的同时也丢失了多数代谢组信息，未被PC捕获的代谢物关联情况不明（基于摘要数字的判断）",
+     "摘要未说明是否校正年龄、性别、BMI、糖尿病及吸烟等混杂，也未说明是否处理多结局的多重比较问题"
+    ],
+    "transferable": "两套可直接迁移的工具：① 用% BOP（炎症）与% PPD≥4mm（结构破坏）作为两个独立连续暴露分别建模的做法，可搬到种植体周炎研究中区分\"种植体周黏膜炎\"与\"种植体周炎\"；② 对40+种代谢物先做主成分分析再回归的降维策略，适合我课题中多代谢物、多炎症因子的结局处理",
+    "followups": [
+     "主文中PC1/PC2回归是否报告系数与95%CI，且是否校正了年龄、性别、BMI、糖尿病、吸烟等混杂？",
+     "是否对43种代谢物逐一做过未降维的补充分析，并处理了多重比较？前两个PC之外的成分是否也有显著关联？",
+     "该队列中糖尿病患病率及降糖药使用者占比是多少？分层或剔除糖尿病者后，% PPD与PC1的关联是否仍存在？"
+    ],
+    "glossary": [
+     {
+      "en": "BOP (bleeding on probing)",
+      "cn": "探诊出血"
+     },
+     {
+      "en": "PPD (probing pocket depth)",
+      "cn": "探诊深度"
+     },
+     {
+      "en": "principal component analysis (PC)",
+      "cn": "主成分分析"
+     },
+     {
+      "en": "metabolome",
+      "cn": "代谢组"
+     },
+     {
+      "en": "essential amino acid",
+      "cn": "必需氨基酸"
+     },
+     {
+      "en": "ketone bodies",
+      "cn": "酮体"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": 92.0,
+     "problems": [],
+     "repaired_by": "mimo-v2.6-flash",
+     "attempts": 1
+    }
+   }
+  },
+  {
+   "id": "10.1111/iej.70237",
+   "pmid": "42506892",
+   "doi": "10.1111/iej.70237",
+   "title": "High-Fat Diet Reprograms the Periapical Immune Landscape in a Mouse Model of Apical Periodontitis: A Spatial Transcriptomics Study",
+   "title_zh": "高脂饮食重编程根尖周炎的免疫景观：一项空间转录组学研究",
+   "journal": "International endodontic journal",
+   "date": "2026-07-27",
+   "authors": [
+    "Ghaffari M",
+    "Ali A",
+    "Hartadi C",
+    "Shrestha A"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42506892/",
+   "pmcid": "PMC13775154",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": 20,
+   "sample_note": "n=20",
+   "tier": "B",
+   "domain": "牙周炎通过哪些可验证的通…",
+   "methods": [
+    "spatial",
+    "multiomics"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "代谢-免疫-根尖周炎",
+   "one_line": "Xenium空间转录组显示HFD增强AP病变区中性粒细胞和巨噬细胞募集，放大组织破坏。",
+   "so_what": "q1+q2双重契合：可直接借用其空间分辨myeloid cell states分析框架，迁移至种植…",
+   "caution": "小鼠模型无法直接外推人体，HFD剂量（60%）远高于常规喂养。",
+   "score": {
+    "final": 78.6,
+    "match": 90.0,
+    "novelty": 78.0,
+    "rigor": 70.0,
+    "impact": 65.0,
+    "transfer": 88.0
+   },
+   "heuristic": 70.9,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 3.5,
+    "fresh": 0.0,
+    "method": 4.4
+   },
+   "abstract": "INTRODUCTION: Apical periodontitis (AP) is an inflammatory disease of the periapical tissues driven by host responses to endodontic infection, and systemic metabolic disturbances, such as high-fat diet (HFD)-induced dysmetabolism, may exacerbate tissue destruction. This study aimed to determine how chronic HFD exposure alters periapical myeloid cell states and lesion characteristics in a mouse model of AP using spatially resolved transcriptomics. METHODS: Male C57BL/6 mice (n = 20; 6-8 weeks, specific pathogen-free) were randomly assigned to normal chow (NC) or 60% HFD for 18 weeks, with AP induced by pulp exposure in first molars after 14 weeks. Body weight and fasting blood glucose were monitored longitudinally; apical lesion volume was quantified by high-resolution micro-CT and histology at 28 days post-induction; and periapical tissues from AP and contralateral control sites underwent 10× Genomics Xenium in situ spatial transcriptomics focused on neutrophils and macrophages. RESULTS: Compared with NC, HFD mice developed greater body weight gain, higher fasting glucose (approximately 9-11 mM vs. 6-8 mM) and significantly larger apical lesion volumes by micro-CT (p ≤ 0.05), confirming an obese, dysmetabolic background with exacerbated AP-associated bone loss. Spatial transcriptomics revealed that in non-lesion tissues, HFD-conditioned neutrophils and macrophages were biased toward lipid-handling, stress-adaptive and inflammasome-associated programs, whereas NC maintained antimicrobial and oxidative effector signatures. Within AP lesions, HFD was associated with foam cell-like macrophage phenotypes and neutrophils with reduced degranulation and bactericidal gene expression, while NC lesions preserved antigen presentation, neutrophil effector pathways and structured tissue-remodelling responses. CONCLUSIONS: Chronic high-fat feeding reprograms periapical innate immunity from antimicrobial defence toward lipid-driven fibro-inflammatory states, thereby amplifying apical bone loss in AP. These findings highlight spatial transcriptomics as a powerful approach to map immunometabolic circuits in endodontic disease and suggest potential targets for managing AP in metabolically compromised patients.",
+   "tags": [
+    "apical periodontitis animal model",
+    "high‐fat diet",
+    "immune reprogramming",
+    "inflammation",
+    "spatial transcriptomics"
+   ],
+   "deep": {
+    "title_zh": "高脂饮食重编程根尖周炎的免疫景观：一项空间转录组学研究",
+    "one_sentence": "慢性高脂饮食将根尖组织的先天免疫从抗菌防御重编程为脂质驱动的纤维炎症状态，显著放大根尖骨破坏。",
+    "question": "系统性代谢紊乱（高脂饮食诱导的肥胖/糖代谢异常）如何通过重塑根尖局部骨髓细胞的转录程序，加剧根管感染相关的根尖骨丢失？",
+    "design": "前瞻性随机对照动物实验，20只雄性C57BL/6小鼠随机分为正常饲料（NC）与60%高脂饮食（HFD）组，HFD喂养18周，第14周行第一磨牙牙髓暴露诱导AP，诱导后28天处死取材，micro-CT+组织学量化病变体积。",
+    "sample_desc": "20只雄性C57BL/6小鼠，6-8周龄，SPF级；随机分配至NC组与HFD组（摘要未说明每组确切n值）。",
+    "findings": [
+     {
+      "claim": "HFD成功建立肥胖合并糖代谢异常的全身背景",
+      "evidence": "体重增长更大；空腹血糖约9-11 mM vs NC组6-8 mM"
+     },
+     {
+      "claim": "HFD显著加重AP相关根尖骨丢失",
+      "evidence": "micro-CT量化病变体积差异显著（p ≤ 0.05）"
+     },
+     {
+      "claim": "非病损组织中，HFD使中性粒细胞和巨噬细胞转录程序偏向脂质处理、应激适应和炎症小体相关通路",
+      "evidence": "Xenium空间转录组揭示；NC组维持抗菌和氧化效应器特征"
+     },
+     {
+      "claim": "AP病损内，HFD促成泡沫细胞样巨噬细胞表型，并抑制中性粒细胞脱颗粒和杀菌基因表达",
+      "evidence": "空间转录组鉴定；NC病损保留抗原呈递、中性粒细胞效应途径及结构化组织重塑反应"
+     }
+    ],
+    "effect": "病变体积增幅：原文仅报告p ≤ 0.05，未报告效应量与置信区间",
+    "relation": "q1（根尖/种植体周免疫微环境决定骨结合成败与炎症转归）——提供支持性新解释：系统性代谢状态可通过'重编程'局部髓系细胞状态，放大感染性骨破坏；与q4部分交叉（代谢因素作为'编程'信号）。",
+    "why": "改变了两个认知：其一，AP不只是局部感染事件，系统性代谢状态可远距离'预编程'根尖髓系细胞的功能倾向；其二，空间转录组首次在根尖周病变内区分了'病损核心区'与'非病损邻近区'的中性粒细胞/巨噬细胞异质性状态，提示治疗窗口不仅在于抗菌，还在于恢复髓系细胞的效应功能。",
+    "limitations": [
+     "仅用雄性小鼠，性别差异未知，直接外推至临床患者需谨慎",
+     "Xenium panel聚焦中性粒细胞与巨噬细胞相关基因，对其他髓外免疫细胞（T细胞、DC、成纤维细胞亚群）覆盖有限，完整免疫景观未呈现",
+     "因果关系停留在关联层面：未做因果验证（如巨噬细胞特异性敲除某脂质代谢通路是否逆转骨丢失）"
+    ],
+    "transferable": "① Xenium空间转录组用于根尖/牙周病损'核心区-边缘区-正常区'的髓系细胞分域图谱绘制；② '空腹血糖+病变体积'联合结局指标，适合代谢-感染交互课题；③ 非病损对照侧（contralateral control）的设计思路可借鉴于减少个体差异。",
+    "followups": [
+     "HFD组根尖病灶内泡沫细胞样巨噬细胞的具体转录标志物是什么？能否定位到SRA/CD163、ABCA1、LPL等脂质摄取/转运基因？",
+     "中性粒细胞脱颗粒与杀菌基因下调的具体通路是LL-37、MPO、 elastase还是NETosis相关基因？是否有文献支持这一方向在人类AP中同样成立？",
+     "是否可用孟德尔随机化或人类队列数据验证'血脂/血糖水平→根尖骨丢失风险'的因果链？"
+    ],
+    "glossary": [
+     {
+      "en": "Apical periodontitis (AP)",
+      "cn": "根尖周炎"
+     },
+     {
+      "en": "Spatial transcriptomics / Xenium in situ",
+      "cn": "空间转录组学 / Xenium原位空间转录组技术"
+     },
+     {
+      "en": "Foam cell-like macrophage",
+      "cn": "泡沫细胞样巨噬细胞"
+     },
+     {
+      "en": "Degranulation",
+      "cn": "脱颗粒"
+     },
+     {
+      "en": "Inflammasome-associated programs",
+      "cn": "炎症小体相关程序"
+     },
+     {
+      "en": "Immunometabolic circuits",
+      "cn": "免疫代谢环路"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": 85.0,
+     "problems": [
+      "why 中'空间转录组首次'的表述超出摘要依据，属未经支持的评价性断言",
+      "effect 字段仅复述 p≤0.05，未尝试从摘要数据（血糖差、病变体积）给出任何量化描述"
+     ],
+     "repaired_by": "",
+     "attempts": 0
+    }
+   }
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1007/s00784-026-07223-w",
+   "pmid": "43117603",
+   "doi": "10.1007/s00784-026-07223-w",
+   "title": "Development and biological appraisal eggshell-derived cerium-substituted nano-hydroxyapatite as a novel anti-inflammatory bioactive pulp capping material",
+   "title_zh": "蛋壳源铈掺杂纳米羟基磷灰石作为抗炎生物活性盖髓材料的开发",
+   "journal": "Clinical oral investigations",
+   "date": "2026-12-01",
+   "authors": [
+    "Hanafy RA",
+    "Salem EM",
+    "Ahmed NM",
+    "Rashed F",
+    "El-Sharkawy RM"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43117603/",
+   "pmcid": "10562112",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": 10,
+   "sample_note": "n=10",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "材料与生物材料",
+   "one_line": "CeO₂-nHA纳米复合盖髓材料在兔切牙中展现强效抗氧化和抗炎作用，促进牙髓愈合",
+   "so_what": "为q4材料表面/降解产物编程宿主免疫提供概念验证：氧化应激调控炎症级联",
+   "caution": "动物实验n=10，观察期仅14天，安全性未评估",
+   "score": {
+    "final": 59.6,
+    "match": 62.0,
+    "novelty": 75.0,
+    "rigor": 58.0,
+    "impact": 55.0,
+    "transfer": 55.0
+   },
+   "heuristic": 50.0,
+   "breakdown": {
+    "topic": 13.3,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 2.8,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: Vital Pulp Therapy (VPT) requires materials that not only promote dentinogenesis but also suppress the inflammatory cascade triggered by pulp exposure. This study aimed to evaluate the efficacy of a novel, dual-action nanocomposite comprising an established bioactive component, eggshell-derived Nano-Hydroxyapatite (nHA), and a potent anti-inflammatory component, Cerium Oxide Nanoparticles (CeO₂ NPs), as a direct pulp capping agent, in comparison with its individual components. METHODS: CeO₂ nanoparticles were synthesized via alkaline precipitation followed by calcination, while nHA was produced from eggshells using a microwave-assisted precipitation method. Forty maxillary rabbit incisors underwent standardized direct pulp exposure and were randomly assigned to four experimental groups (n = 10): Group I, negative control (no capping material); Group II, CeO₂ NPs; Group III, nHA alone; and Group IV, CeO₂-nHA nanocomposite. After 14 days, pulp healing was evaluated histologically, and inflammatory cytokines and oxidative stress markers were biochemically assessed. RESULTS: Histological evaluation demonstrated extensive vascularization and a continuous reparative dentin bridge in the treated groups compared with necrotic and inflamed pulps in the control group. The CeO₂-nHA nanocomposite showed the most pronounced biochemical improvement. Compared with the control group, TNF-α decreased from 35.6 to 20.3 pg/mL and IL-6 from 40.7 to 22.2 pg/mL, while the anti-inflammatory cytokine IL-10 increased from 17.9 to 30.5 pg/mL. Oxidative stress was significantly reduced, as indicated by a decrease in MDA levels from 6.7 to 3.4 nmol/mL, accompanied by increased antioxidant enzyme activities, with SOD rising from 25.0 to 37.1 U/mL and GPx from 18.9 to 28.1 U/mL. The nanocomposite produced the largest effect sizes across all evaluated parameters (η² > 0.65). CONCLUSIONS: The combined CeO₂-nHA nanocomposite exhibited superior anti-inflammatory, antioxidant, and dentinogenic effects compared with either component used alone, indicating a synergistic interaction that enhances pulp healing following direct exposure. CLINICAL SIGNIFICANCE: The CeO₂-nHA nanocomposite represents a promising direct pulp capping material for Vital Pulp Therapy, offering enhanced control of inflammation and oxidative stress while stimulating reparative dentin formation, potentially impr",
+   "tags": [
+    "Biochemical analysis",
+    "Cerium oxide nanoparticles",
+    "Dental pulp capping material",
+    "Nano-hydroxyapatite",
+    "Vital pulp therapy"
+   ]
+  },
+  {
+   "id": "10.1016/j.archoralbio.2026.106738",
+   "pmid": "42673928",
+   "doi": "10.1016/j.archoralbio.2026.106738",
+   "title": "Osteoclasts' extracellular vesicles induce osteogenesis of human periodontal ligament cells via AKT activation",
+   "title_zh": null,
+   "journal": "Archives of oral biology",
+   "date": "2026-08-27",
+   "authors": [
+    "Suamphan S",
+    "Yoddee M",
+    "Sodsook W",
+    "Meekhanthong P",
+    "Laongnualpanich K",
+    "Leethanakul C",
+    "Krisanaprakornkit S",
+    "Makeudom A"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42673928/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "种植与骨再生",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 43.4
+   },
+   "heuristic": 51.0,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 0.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: Our study has shown an enhanced effect on osteogenesis of periodontal ligament (PDL) cells upon treatment with osteoclasts' conditioned medium. However, characterization of osteoclasts' extracellular vesicles (OC-EVs), their osteogenic enhancement, and the underlying mechanism within PDL cells have been unexplored. DESIGNS: Before PDL cell treatment and staining with alkaline phosphatase, Alizarin Red, or von Kossa, OC-EVs were characterized by transmission electron microscopy, nanoparticle tracking analysis with their sizes demonstrated at 100-200 nm, and immunoblotting for expressions of OC-EVs' markers. Expressions of receptor activator of nuclear factor-kappa B (RANK) on OC-EVs' membrane and RANK ligand (RANKL) on PDL cells' membrane were determined by flow cytometry and immunofluorescence, respectively. Involvement of the RANK-RANKL and AKT signaling in OC-EVs-induced osteogenesis of PDL cells was studied by pretreatment with osteoprotegerin, RANKL, or MK-2206, an AKT inhibitor. RESULTS: RANK expression was found at 5.02% of total OC-EVs. Treatment of PDL cells with OC-EVs significantly increased osteogenic differentiation, mineralization, and gene expressions (P < 0.05). Pretreatment of osteoclasts with GW4869, a blocker of EVs' secretion, abolished the expression of RANK on OC-EVs and significantly reduced the enhanced osteogenesis of PDL cells (P < 0.05). Moreover, pretreatment with osteoprotegerin or RANKL before treatment with OC-EVs significantly diminished the enhanced osteogenesis (P < 0.05), without any inhibition on enhanced phosphorylated AKT expression by OC-EVs. Pretreatment with MK-2206 could significantly decrease differentiation and mineralization of OC-EVs-treated PDL cells (P < 0.05). CONCLUSION: OC-EVs can induce osteogenesis of PDL cells via RANK-RANKL signaling and AKT activation as parallel contributions.",
+   "tags": [
+    "AKT protein",
+    "Exosomes",
+    "Osteoclasts",
+    "Osteogenesis",
+    "Periodontal Ligament",
+    "RANK Ligand"
+   ]
+  },
+  {
+   "id": "10.1111/eos.70113",
+   "pmid": "42226601",
+   "doi": "10.1111/eos.70113",
+   "title": "Nanoparticle-integrated biomaterial scaffolds for dental tissue engineering: Advances, clinical translation, and industrial manufacturing perspectives",
+   "title_zh": "纳米颗粒整合生物材料支架用于牙科组织工程",
+   "journal": "European journal of oral sciences",
+   "date": "2026-06-01",
+   "authors": [
+    "Kaliyaperumal V",
+    "Manoharan PS"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42226601/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "生物材料表面/降解产物如…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "生物材料综述",
+   "one_line": "综述纳米颗粒负载支架在骨/牙周/牙髓再生中的功能设计及监管挑战。",
+   "so_what": "q4的材料编程视角可获取综述性概述，但无原始数据，需自行补充实验证据。",
+   "caution": "综述性质，选择性引用风险高，缺少定量Meta分析。",
+   "score": {
+    "final": 42.6,
+    "match": 42.0,
+    "novelty": 30.0,
+    "rigor": 35.0,
+    "impact": 38.0,
+    "transfer": 55.0
+   },
+   "heuristic": 55.0,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 0.0,
+    "method": 0.0
+   },
+   "abstract": "This review critically examines the rising significance of nanoparticle (NP)-loaded biomaterial scaffolds in dental tissue engineering, focusing on their translational potential, limitations, and clinical relevance. These dual-functional scaffolds imitate the extracellular matrix and promote cell adhesion and proliferation, allowing for tissue regeneration with improved antibacterial, osteoinductive, bioactive, and drug delivery capabilities via NP integration. This report covers natural and synthetic polymers, such as collagen, chitosan, alginate, PCL, polylactic acid, and poly(lactic-co-glycolic acid), as well as NPs, such as AgNPs, ZnO, and nano-hydroxyapatite, for bone, periodontal, and pulp-dentin regeneration. A comprehensive and comparative study is offered that links scaffold type, NP function, biocompatibility, and regenerative outcomes, revealing important translational obstacles. The manuscript also covers clinical translation, with an emphasis on commercialization and regulatory issues, such as nanotoxicity, biosafety, scalability, reproducibility, cost-effectiveness, and approval frameworks (Central Drugs Standard Control Organization, Food and Drug Administration, and CE). Despite considerable preclinical potential, the analysis identifies inadequate clinical evidence, standardization concerns, and regulatory constraints as significant challenges to clinical implementation. Overall, this review gives a more detailed and critical translational viewpoint on NP-based scaffolds in dental regeneration.",
+   "tags": [
+    "commercialization",
+    "dentistry",
+    "nanoparticles",
+    "scaffold"
+   ]
+  },
+  {
+   "id": "10.1111/omi.70040",
+   "pmid": "42817661",
+   "doi": "10.1111/omi.70040",
+   "title": "Hu Mei Qing Yan Ke Li Alleviates Periodontitis by Modulating the Oral Microbiome",
+   "title_zh": "胡梅清炎颗粒通过调节口腔微生物群改善牙周炎",
+   "journal": "Molecular oral microbiology",
+   "date": "2026-10-01",
+   "authors": [
+    "Wang X",
+    "Zheng H",
+    "Feng Y",
+    "Zhang F"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42817661/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "口腔微生物组",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周微生物干预",
+   "one_line": "小鼠结扎诱导牙周炎模型，HM灌胃减轻骨丧失，16S显示菌群重塑与抗炎作用",
+   "so_what": "q3的微生物组干预思路可参考，但机制浅（无免疫通路），中药复方重复度高",
+   "caution": "动物剂量换算到人需放大数十倍，机制停留在表型层面",
+   "score": {
+    "final": 40.8,
+    "match": 40.0,
+    "novelty": 25.0,
+    "rigor": 45.0,
+    "impact": 20.0,
+    "transfer": 30.0
+   },
+   "heuristic": 63.0,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 0.0,
+    "fresh": 0.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Periodontitis is a prevalent chronic inflammatory disease driven by dysbiosis of the oral microbiota. Hu Mei Qing Yan Ke Li (HM), a modern herbal formulation derived from Reynoutria japonica Houtt and Prunus mume Siebold & Zucc, exhibits anti-inflammatory, antioxidant, and antibacterial properties, suggesting promising therapeutic potential for periodontitis therapy. This study aimed to investigate the protective effects of HM against experimental periodontitis and further explore its underlying mechanisms. METHODS: Periodontitis was induced by ligature placement in C57BL/6 mice. Mice were randomly assigned to the untreated periodontitis (P) and HM-treated (P + HM) groups. Mice in the P + HM group received HM via daily oral gavage at 6.58 mg/g body weight for 2 weeks. Alveolar bone loss was assessed by micro-CT analysis. Periodontal tissue destruction and osteoclast activity were evaluated by H&E, Masson's, and TRAP staining. Expression of OPG and RANKL was detected by immunofluorescence. Subgingival microbiota composition was analyzed by 16S rRNA sequencing. RESULTS: HM treatment significantly inhibited osteoclastogenesis and alleviated alveolar bone resorption, while preserving periodontal tissue integrity. Quantitatively, HM treatment significantly increased BV/TV from 41.89% to 54.41% (p = 0.0019), Tb.Th from 111.5 to 131.2 µm (p = 0.0028), and Tb.Sp from 119.2 to 153.6 µm (p = 0.0015), while decreasing BS/BV from 0.03166 to 0.02655 1/µm (p = 0.0004). Mechanistically, HM upregulated OPG and downregulated RANKL expression in periodontal tissues. Notably, HM restructured the subgingival microbial community, suppressing the pathobiont Streptococcus acidominimus (16.95%-9.37%, p = 0.0411) and Rodentibacter_A_734545pneumotropicus (70.32%-16.46%, p < 0.0001), while enriching a beneficial consortium including Streptococcus danieliae (0.75%-30.68%, p < 0.0001), unclassified Corynebacterium (0.00%-6.50%, p = 0.0022), and unclassified Ligilactobacillus (1.57%-22.74%, p = 0.0063). CONCLUSION: HM alleviates periodontitis by remodeling the dysbiotic oral microbiome toward homeostasis and favorably modulating the OPG/RANKL axis in a murine ligature-induced periodontitis model.",
+   "tags": [
+    "Streptococcus acidominimus",
+    "Streptococcus danieliae",
+    "alveolar bone loss",
+    "microbiota",
+    "periodontitis"
+   ]
+  },
+  {
+   "id": "10.1016/j.oraloncology.2026.108198",
+   "pmid": "42970849",
+   "doi": "10.1016/j.oraloncology.2026.108198",
+   "title": "Primary carcinoma of the lacrimal drainage system: a systematic review of treatment, outcomes and associated prognostic factors",
+   "title_zh": null,
+   "journal": "Oral oncology",
+   "date": "2026-11-02",
+   "authors": [
+    "Bertolini M",
+    "Conti C",
+    "Caviglia A",
+    "Moro C",
+    "Fucci L",
+    "Rossi M",
+    "Iandelli A",
+    "Peretti G",
+    "Mauritz Canevari FR"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42970849/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": 201,
+   "sample_note": "n=201 patients",
+   "tier": "A",
+   "domain": "口腔鳞癌的免疫微环境与微…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "口腔鳞癌的免疫微环境与微…",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 39.6
+   },
+   "heuristic": 46.6,
+   "breakdown": {
+    "topic": 7.5,
+    "journal": 15.0,
+    "design": 18,
+    "sample": 6.1,
+    "fresh": 0.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Primary carcinoma of the lacrimal drainage system (NLCA) is a rare and aggressive malignancy with poorly defined prognostic factors and no established treatment guidelines. OBJECTIVE: To characterize epidemiological and histopathological features, evaluate survival outcomes, and identify independent prognostic factors through a pooled analysis. METHODS: A systematic review was conducted per PRISMA guidelines. Individual patient-level data were pooled for logistic regression and Kaplan-Meier analyses. A random-effects meta-analysis of proportions was performed on aggregate data from retrospective case series. Methodological quality was assessed using JBI Critical Appraisal Checklists. RESULTS: Eighty-one studies encompassing 201 patients were included. The most frequent histologic subtype was squamous cell carcinoma (38.3 %), followed by adenoid cystic carcinoma (ACC, 15.4 %). Estimated 2-year overall survival, recurrence-free survival (RFS), and metastasis-free survival (MFS) were 96 %, 88 %, and 92 %; 5-year RFS and MFS were 85 % and 91 %. ACC was independently associated with disease-related death (OR 1.79, 95 % CI 1.04-3.09, p = 0.037) and with significantly worse overall survival (log-rank p = 0.013). Positive surgical margins (R1) were associated with higher odds of recurrence (OR 8.68, 95 % CI 1.99-37.81, p = 0.004), metastasis (OR 5.05, 95 % CI 1.02-25.04, p = 0.048), and death (OR 9.62, 95 % CI 1.10-83.89, p = 0.040). Pooled recurrence, metastasis, and mortality rates were 15.0 %, 13.5 %, and 13.3 %, respectively. CONCLUSIONS: In this exploratory analysis, positive surgical margins and ACC histology were associated with worse oncological outcomes. Given the primary independent prognostic determinants in NLCA, R0 resection should be the principal surgical objective, while ACC warrants intensified surveillance. Multicentre prospective studies are needed to define optimal treatment algorithms.",
+   "tags": [
+    "Adenoid cystic carcinoma",
+    "Lacrimal sac carcinoma",
+    "Nasolacrimal duct",
+    "Prognosis",
+    "Surgical margins",
+    "Systematic review"
+   ]
+  },
+  {
+   "id": "10.1111/joor.70392",
+   "pmid": "43120984",
+   "doi": "10.1111/joor.70392",
+   "title": "Management of Gag Reflex in Adult Dental Patients: A Systematic Review of Randomized Controlled Trials",
+   "title_zh": null,
+   "journal": "Journal of oral rehabilitation",
+   "date": "2026-12-01",
+   "authors": [
+    "Moreira TF",
+    "Mohammadi S",
+    "Ekberg E",
+    "Ilgunas A"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120984/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": 2165,
+   "sample_note": "2165 项研究",
+   "tier": "B",
+   "domain": "材料与生物材料",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "材料与生物材料",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 39.0
+   },
+   "heuristic": 45.9,
+   "breakdown": {
+    "topic": 1.7,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 8.0,
+    "fresh": 6.0,
+    "method": 2.2
+   },
+   "abstract": "BACKGROUND: The gag reflex is a common challenge in dentistry, often hindering effective treatment and causing patient discomfort. Although various management strategies for the gag reflex exist, there is no standardized approach for addressing it in dentistry. OBJECTIVE: This review aims to evaluate the available randomized evidence on pharmacological and non-pharmacological interventions for managing gag reflex in adult dental patients. METHODS: The literature search was conducted following PRISMA guidelines, utilizing PubMed, Web of Science and Scopus databases to identify randomized clinical trials (RCTs) published 1950-2025. Three independent reviewers followed the PICO strategy for study selection by reviewing titles, abstracts and full texts. The strength of evidence was assessed using the GRADE system. RESULTS: The search identified 2165 studies, with 695 unique studies remaining after duplicate removal. Following screening, 10 randomized controlled trials, including 791 participants, were reviewed. The interventions assessed were: aromatherapy, acupuncture, laser acupuncture, transcutaneous electrical acupoint stimulation, nitrous oxide inhalation, photobiomodulation, benzydamine hydrochloride rinsing, earplugs and mucoadhesive gels application. According to the findings, both pharmacological and non-pharmacological methods effectively reduce the gag reflex during dental procedures. Among pharmacological methods, nitrous oxide showed significant reduction of the gag reflex, and among non-pharmacological methods, peppermint oil aromatherapy, laser acupuncture and manual acupuncture showed positive effects on reducing the gag reflex. However, based on the included RCTs, the certainty of the evidence for reducing the gag reflex was low. CONCLUSIONS: Current evidence suggests that some pharmacological and non-pharmacological interventions may reduce gag reflex severity in dental settings, but the certainty of evidence remains low. Therefore, future research should focus on conducting high quality RCTs in order to develop a more comprehensive and standardized strategy for managing it in dentistry.",
+   "tags": [
+    "adult",
+    "dental anxiety",
+    "dental impression technique",
+    "dentistry",
+    "gagging"
+   ]
+  },
+  {
+   "id": "10.1002/hed.70366",
+   "pmid": "42366617",
+   "doi": "10.1002/hed.70366",
+   "title": "Local Consolidative Radiotherapy Combined With Immunochemotherapy for De Novo Metastatic Nasopharyngeal Carcinoma: A Meta-Analysis",
+   "title_zh": "局部巩固放疗联合免疫化疗治疗转移性鼻咽癌Meta分析",
+   "journal": "Head & neck",
+   "date": "2026-06-28",
+   "authors": [
+    "Ma L",
+    "Fu F",
+    "Wang W",
+    "Zhou Y",
+    "Zhang J",
+    "Qiu S"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42366617/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": 802,
+   "sample_note": "n=802 patients",
+   "tier": "B",
+   "domain": "颌面肿瘤与分子机制",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ],
+   "is_open_access": false,
+   "cluster": "颌面肿瘤与分子机制",
+   "one_line": "Meta分析显示巩固放疗可改善初治转移性NPC患者的PFS和OS，但毒性增加",
+   "so_what": "仅背景参考，与研究者的种植/牙周/微生物组方向无直接关联",
+   "caution": "各研究治疗方案不一致，可能引入异质性偏倚",
+   "score": {
+    "final": 38.9,
+    "match": 22.0,
+    "novelty": 35.0,
+    "rigor": 65.0,
+    "impact": 58.0,
+    "transfer": 10.0
+   },
+   "heuristic": 50.9,
+   "breakdown": {
+    "topic": 15.2,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 7.7,
+    "fresh": 0.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Immunochemotherapy is the standard care of newly diagnosed metastatic nasopharyngeal carcinoma (NPC). Limited trials with small sample sizes reported the potential benefit of delivering radiotherapy in these patients. The purpose of our systematic review and meta-analysis was to examine the efficacy and toxicity of local consolidative radiotherapy when combined with immunochemotherapy as the first-line treatment in newly diagnosed metastatic NPC, providing a reference for clinicians to make the best choice in clinical practice. METHODS: A comprehensive search was conducted in PubMed, Embase, Cochrane Library, Medline, and CNKI to identify published literature between January 1, 2004 and June 30, 2025 to identify potential eligible studies, including patients with pathologically confirmed de novo metastatic NPC treated with radiotherapy and immunochemotherapy. Toxicity rates, progression-free survival (PFS), and overall survival (OS) for the endpoints of interest were extracted from the articles, and the 95% confidence intervals (CIs) were estimated. The systematic review and meta-analysis were conducted in accordance with the PRISMA 2020 Statement, and the study protocol was prospectively registered in PROSPERO (CRD42024607034). RESULTS: Seven studies with a total of 802 patients were analyzed to evaluate the efficacy and toxicity of first-line local radiotherapy and immunochemotherapy in newly diagnosed metastatic NPC. The results showed that the addition of consolidative radiotherapy to immunochemotherapy significantly improved PFS in de novo metastatic NPC (HR = 0.48 [0.38, 0.60]) using a fixed-effects model (I 2 = 44%, p = 0.15). The random-effects pooled result indicated that consolidative radiotherapy added to immunochemotherapy failed to improve OS (HR = 0.52, 95% CI: 0.18-1.61, I 2 = 59%, p = 0.12). The pooled event rates of toxicities are 62.52% (95% CI: 25.22%-92.73%, I 2 = 97.8%), 63.03% (95% CI: 29.6%-90.6%, I 2 = 97.2%), 57.54% (95% CI: 30.72%-82.15%, I 2 = 95.6%), 21.29% (95% CI: 8.08%-39.37%, I 2 = 91.2%), 7.12% (95% CI: 0.33%-21.55%, I 2 = 87.1%) for mucositis, dermatitis, xerostomia, ear toxicity, and trismus of all grades, respectively. Grade 3-4 mucositis, dermatitis, xerostomia, ear toxicity, and trismus were 9.57% (95% CI: 3.37%-18.49%, I 2 = 79.4%), 3.5% (95% CI: 1.87%-5.63%, I 2 = 19.3%), 0.39% (95% CI: 0.01%-1.29%, I 2 = 3",
+   "tags": [
+    "immunotherapy",
+    "metastasis",
+    "nasopharyngeal carcinoma",
+    "radiotherapy and chemotherapy"
+   ]
+  },
+  {
+   "id": "10.1177/00220345261432531",
+   "pmid": "41947516",
+   "doi": "10.1177/00220345261432531",
+   "title": "Predicting Longitudinal Caries Trajectories from Childhood to Early Adulthood",
+   "title_zh": null,
+   "journal": "Journal of dental research",
+   "date": "2026-04-07",
+   "authors": [
+    "Ogwo C",
+    "Brown G",
+    "Warren J",
+    "Okeagu P",
+    "Caplan D",
+    "Levy S"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41947516/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 560,
+   "sample_note": "n=560 participants",
+   "tier": "A",
+   "domain": "方法与交叉",
+   "methods": [
+    "ml"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "方法与交叉",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 38.1
+   },
+   "heuristic": 44.8,
+   "breakdown": {
+    "topic": 5.2,
+    "journal": 15.0,
+    "design": 15,
+    "sample": 7.3,
+    "fresh": 0.0,
+    "method": 2.2
+   },
+   "abstract": "Prior studies have used traditional trajectory analyses to classify caries progression; however, none have applied machine learning (ML) to predict caries trajectories from childhood to early adulthood. The aims of our study are 1) to use unsupervised ML to perform trajectory analysis by clustering the longitudinal caries data into distinct trajectory groups and 2) to utilize supervised ML to predict trajectory group membership from behavioral/dietary, fluoride, and sociodemographic variables. This study was conducted using longitudinal data from 560 Iowa Fluoride Study participants. Trajectory analysis was first done via K-means for longitudinal data on caries data (D2+MFS counts) obtained at ages 9 y (n = 523), 13 y (n = 549), 17 y (n = 464), and 23 y (n = 342). The optimal number of trajectory groups was based on the Caliński-Harabasz criterion and clinical relevance. Supervised ML was then performed with trajectory group membership as the outcome variable against 11 predictor variables. The performance of 5 models was compared by Brier score and accuracy: 1) ordered multinomial logistic regression, 2) least absolute shrinkage and selection operation, 3) gradient boosting machine, 4) extreme gradient boosting, and 5) neural network. Of the 560 participants included in this study, 3 caries trajectory groups were identified: low (70.5%), medium (21.1%), and high (8.4%), characterized by minimal, moderate, and severe and progressive disease, respectively. Extreme gradient boosting outperformed the other 4 models, with 85.9% accuracy and a Brier score of 0.21. Top predictors included sex, socioeconomic status, home water fluoride concentration, fluoride intake from other sources, sugar-sweetened beverages, and 100% juice. This is the first study to combine ML models to predict caries trajectories from childhood to adulthood with high accuracy. Additional work is needed for validation using diverse clinical data. Predicting caries trajectories via ML could enable early identification of individuals at high risk and inform targeted, age-appropriate preventive interventions.",
+   "tags": [
+    "adolescent",
+    "artificial intelligence",
+    "cohort",
+    "machine learning",
+    "predictive modeling",
+    "tooth decay"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1111/jcpe.70234",
+   "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard-Length Implants: A Nationwide Retrospective Propensity-Matched Cohort Study",
+   "journal": "Journal of clinical periodontology",
+   "date_shown": "2026-11-28",
+   "score": 43.2,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
+   "days_waiting": 5
+  },
+  {
+   "id": "10.1111/iej.70317",
+   "title": "Epigenome Editing in Endodontics: Current Evidence and Translational Prospects",
+   "journal": "International endodontic journal",
+   "date_shown": "2026-11-28",
+   "score": 38.3,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
+   "days_waiting": 5
+  },
+  {
+   "id": "10.1007/s00784-026-07306-8",
+   "title": "Can preventive dental interventions trigger MRONJ? A retrospective cohort study on prevention protocols and healing time before antiresorptive therapy",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 37.8,
+   "one_line": "",
+   "cluster": "儿童口腔与预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086463/",
+   "days_waiting": 5
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107204",
+   "title": "Full-arch immediate function rehabilitations using Extramaxillary Zygomatic Implants in the severely atrophic maxillae: Retrospective study with 9.5 to 20 years of follow-up",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-11-28",
+   "score": 36.6,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085649/",
+   "days_waiting": 5
+  },
+  {
+   "id": "10.1007/s00784-026-07309-5",
+   "title": "Effects of waiting-room-initiated music on self-reported dental anxiety, physiological responses, and cortisol-oxytocin relationship during restorative dental treatment",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 34.2,
+   "one_line": "",
+   "cluster": "其他",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097174/",
+   "days_waiting": 5
+  },
+  {
+   "id": "10.1111/eos.70173",
+   "title": "Exploring the proteomic landscape of enamel beyond molar incisor hypomineralization opacities: An LC-MS study",
+   "journal": "European journal of oral sciences",
+   "date_shown": "2026-11-28",
+   "score": 32.4,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43096132/",
+   "days_waiting": 5
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}

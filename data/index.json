@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-01T18:09:34+08:00",
- "latest": "2026-12-01",
+ "updated_at": "2026-12-03T01:03:09+08:00",
+ "latest": "2026-12-03",
  "days": [
+  {
+   "date": "2026-12-03",
+   "must_title": "Periodontal Health and Metabolome Among Japanese Adults: A Cross-Sectional Analysis Using the Tohoku Medical Megabank Study",
+   "must_title_zh": "日本成人牙周健康与代谢组的关联：东北医疗Megabank研究横断面分析",
+   "cluster": "糖尿病-种植体免疫代谢…",
+   "count": 10,
+   "ai": true
+  },
   {
    "date": "2026-12-01",
    "must_title": "Systemic Lipidomics Identifies Altered Ceramide-Phospholipid Balance Associated With Periodontitis Severity: A Cross-Sectional Study With 12-Year Follow-Up",
