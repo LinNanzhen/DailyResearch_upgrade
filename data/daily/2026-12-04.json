@@ -1,0 +1,1043 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T05:12:17+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 9,
+  "prompt_tokens": 28086,
+  "completion_tokens": 24690
+ },
+ "stats": {
+  "candidates": 507,
+  "raw": 500,
+  "fetched": 246,
+  "raw_dropped_type": 45,
+  "no_abstract": 2,
+  "gated": 246,
+  "scored": 43,
+  "shown": 10,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 9,
+  "quality_failed": 0,
+  "quality_repaired": 1
+ },
+ "must_read": {
+  "id": "10.1111/jcpe.70179",
+  "pmid": "42521494",
+  "doi": "10.1111/jcpe.70179",
+  "title": "Porphyromonas gingivalis Drives Trained Immunity via the Glycolysis-SIRT1 Axis to Aggravate Colitis",
+  "title_zh": "牙龈卟啉单胞菌经糖酵解-SIRT1轴驱动训练免疫并加重结肠炎",
+  "journal": "Journal of clinical periodontology",
+  "date": "2026-07-28",
+  "authors": [
+   "Lu B",
+   "Que H",
+   "Chen T",
+   "Ye P",
+   "Wu M",
+   "Yu L",
+   "Shou F",
+   "Luo C",
+   "Bao J",
+   "Jiang C",
+   "Zheng C",
+   "Wang Y"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42521494/",
+  "pmcid": "",
+  "cited_by": 0,
+  "design": "animal",
+  "design_label": "动物实验",
+  "design_level": 2,
+  "sample_n": null,
+  "sample_note": "",
+  "tier": "A",
+  "domain": "牙周与宿主免疫",
+  "methods": [
+   "multiomics"
+  ],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "is_open_access": false,
+  "cluster": "牙周-肠轴机制",
+  "one_line": "P.gingivalis感染小鼠骨髓致受体巨噬细胞LPS重刺激后炎症放大，H3K27ac持续升高，糖酵解代谢重编程是关…",
+  "so_what": "直接回答q2：提供牙周病原体→训练免疫→全身炎症的因果实验链，glycolysis-SIRT1-H…",
+  "caution": "动物结肠炎模型不能完全外推到人类2型糖尿病/心血管疾病；训练免疫的证据等级仍需…",
+  "score": {
+   "final": 77.1,
+   "match": 92.0,
+   "novelty": 82.0,
+   "rigor": 72.0,
+   "impact": 68.0,
+   "transfer": 88.0
+  },
+  "heuristic": 55.7,
+  "breakdown": {
+   "topic": 29.5,
+   "journal": 15.0,
+   "design": 9,
+   "sample": 0.0,
+   "fresh": 0.0,
+   "method": 2.2
+  },
+  "abstract": "AIM: To investigate whether Porphyromonas gingivalis aggravates colitis through trained immunity, and to elucidate the underlying metabolic and epigenetic mechanisms. MATERIALS AND METHODS: In vivo, bone marrow from P. gingivalis-infected mice was transplanted into recipient mice, followed by induction of colitis. In vitro, macrophages trained with P. gingivalis were subjected to lipopolysaccharide (LPS) re-stimulation to assess inflammatory cytokine production. Histone acetylation and untargeted metabolomic analysis were examined in P. gingivalis-infected macrophages. RESULTS: Recipient mice transplanted with bone marrow from P. gingivalis-infected donors developed more severe colitis. Moreover, macrophages trained with P. gingivalis showed an enhanced inflammatory response upon LPS re-stimulation. Mechanistically, histone H3 lysine 27 acetylation (H3K27ac) was markedly increased following P. gingivalis infection and remained elevated after its removal. Furthermore, P. gingivalis drives a metabolic shift towards glycolysis, which reduces nicotinamide adenine dinucleotide (NAD+) levels and sirtuin 1 (SIRT1) activity, thereby attenuating SIRT1-mediated deacetylation of H3K27ac. Inhibiting glycolysis or activating SIRT1 reversed P. gingivalis-induced trained immunity and alleviated the aggravated colitis phenotype. CONCLUSIONS: P. gingivalis induces trained immunity via the glycolysis-SIRT1 axis and aggravates colitis. These findings provide a novel explanation for the persistent risk of colitis associated with periodontitis.",
+  "tags": [
+   "Porphyromonas gingivalis",
+   "H3K27ac",
+   "SIRT1",
+   "colitis",
+   "glycolysis",
+   "macrophages"
+  ],
+  "deep": {
+   "title_zh": "牙龈卟啉单胞菌经糖酵解-SIRT1轴驱动训练免疫并加重结肠炎",
+   "one_sentence": "该菌经糖酵解-SIRT1-H3K27ac轴建立训练免疫，加重结肠炎且可被逆转",
+   "question": "牙周致病菌能否通过训练免疫在刺激清除后仍持续放大肠道炎症，其代谢-表观遗传机制是否为可逆的因果环节",
+   "design": "采用骨髓移植重建：将牙龈卟啉单胞菌感染供者小鼠骨髓移植入受者后再诱导结肠炎，并以经该菌训练的巨噬细胞接受LPS再刺激的体外体系互证；干预组分别抑制糖酵解或激活SIRT1以检验因果，摘要未说明随机、盲法与随访时长",
+   "sample_desc": "小鼠骨髓移植受者模型与巨噬细胞训练模型；摘要未说明",
+   "findings": [
+    {
+     "claim": "牙龈卟啉单胞菌感染供者的骨髓可使受者结肠炎加重",
+     "evidence": "接受感染供者骨髓移植的受者小鼠出现更严重的结肠炎表型"
+    },
+    {
+     "claim": "该菌可在巨噬细胞中建立可留存的促炎记忆",
+     "evidence": "经该菌训练的巨噬细胞在去除刺激后再接受LPS刺激时，炎症因子反应增强"
+    },
+    {
+     "claim": "训练免疫伴随H3K27ac的持续高乙酰化",
+     "evidence": "感染后组蛋白H3K27乙酰化明显升高，且在去除细菌后仍维持在高位"
+    },
+    {
+     "claim": "机制为糖酵解上调经NAD+下降抑制SIRT1、削弱H3K27ac去乙酰化",
+     "evidence": "非靶向代谢组显示代谢向糖酵解偏移，NAD+水平降低、SIRT1活性下降，与H3K27ac持续升高方向一致"
+    }
+   ],
+   "effect": "未报告",
+   "relation": "q2",
+   "why": "把'牙周炎→全身疾病'从流行病学相关推进到造血细胞层面的可迁移机制：骨髓移植设计说明牙周致病菌的远隔效应可随免疫细胞跨组织留存，并给出糖酵解-SIRT1-H3K27ac这一可干预、可逆的因果轴",
+   "limitations": [
+    "摘要未说明结肠炎诱导模型、样本量、随机与盲法，内部效度无法从摘要层面评估（正文需核对）",
+    "仅用单一菌种代表牙周炎，而临床牙周炎是多菌群生态失衡，外推到牙周炎-肠炎整体关联存疑（我的判断）",
+    "糖酵解-SIRT1-H3K27ac链条主要靠代谢组相关性加药理干预支撑，缺少造血谱系特异的遗传学证据锁定细胞来源与必需性（我的判断）"
+   ],
+   "transferable": "骨髓移植+供者病原预处理的体内设计可搬到'局部感染是否重编程骨髓造血'课题；训练-清除-再刺激的体外范式与H3K27ac、NAD+、糖酵解指标可直接借用，用于评估种植体周菌斑或材料表面刺激是否留下可留存的免疫记忆",
+   "followups": [
+    "结肠炎具体用什么模型诱导，供者骨髓细胞是否在肠道浸润并参与炎症（有无供者细胞追踪证据）？",
+    "糖酵解抑制剂与SIRT1激活剂是哪一种、剂量与给药时机如何，能否区分训练诱导期与再刺激执行期的作用？",
+    "训练免疫的细胞来源是否限定为单核/巨噬细胞谱系，有无造血谱系特异的遗传学或谱系示踪验证？"
+   ],
+   "glossary": [
+    {
+     "en": "Trained immunity",
+     "cn": "训练免疫"
+    },
+    {
+     "en": "Glycolysis",
+     "cn": "糖酵解"
+    },
+    {
+     "en": "SIRT1",
+     "cn": "沉默信息调节因子1"
+    },
+    {
+     "en": "H3K27ac",
+     "cn": "组蛋白H3第27位赖氨酸乙酰化"
+    },
+    {
+     "en": "Nicotinamide adenine dinucleotide (NAD+)",
+     "cn": "烟酰胺腺嘌呤二核苷酸"
+    },
+    {
+     "en": "Epigenetic reprogramming",
+     "cn": "表观遗传重编程"
+    }
+   ],
+   "reading_minutes": 12,
+   "quality": {
+    "passed": true,
+    "score": 92.0,
+    "judge_score": 92.0,
+    "problems": [
+     "relation 过短（2 字）",
+     "效应量只有占位符"
+    ],
+    "repaired_by": "mimo-v2.6-flash",
+    "attempts": 1
+   }
+  }
+ },
+ "must_reads": [
+  {
+   "id": "10.1111/jcpe.70179",
+   "pmid": "42521494",
+   "doi": "10.1111/jcpe.70179",
+   "title": "Porphyromonas gingivalis Drives Trained Immunity via the Glycolysis-SIRT1 Axis to Aggravate Colitis",
+   "title_zh": "牙龈卟啉单胞菌经糖酵解-SIRT1轴驱动训练免疫并加重结肠炎",
+   "journal": "Journal of clinical periodontology",
+   "date": "2026-07-28",
+   "authors": [
+    "Lu B",
+    "Que H",
+    "Chen T",
+    "Ye P",
+    "Wu M",
+    "Yu L",
+    "Shou F",
+    "Luo C",
+    "Bao J",
+    "Jiang C",
+    "Zheng C",
+    "Wang Y"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42521494/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "牙周与宿主免疫",
+   "methods": [
+    "multiomics"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周-肠轴机制",
+   "one_line": "P.gingivalis感染小鼠骨髓致受体巨噬细胞LPS重刺激后炎症放大，H3K27ac持续升高，糖酵解代谢重编程是关…",
+   "so_what": "直接回答q2：提供牙周病原体→训练免疫→全身炎症的因果实验链，glycolysis-SIRT1-H…",
+   "caution": "动物结肠炎模型不能完全外推到人类2型糖尿病/心血管疾病；训练免疫的证据等级仍需…",
+   "score": {
+    "final": 77.1,
+    "match": 92.0,
+    "novelty": 82.0,
+    "rigor": 72.0,
+    "impact": 68.0,
+    "transfer": 88.0
+   },
+   "heuristic": 55.7,
+   "breakdown": {
+    "topic": 29.5,
+    "journal": 15.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 0.0,
+    "method": 2.2
+   },
+   "abstract": "AIM: To investigate whether Porphyromonas gingivalis aggravates colitis through trained immunity, and to elucidate the underlying metabolic and epigenetic mechanisms. MATERIALS AND METHODS: In vivo, bone marrow from P. gingivalis-infected mice was transplanted into recipient mice, followed by induction of colitis. In vitro, macrophages trained with P. gingivalis were subjected to lipopolysaccharide (LPS) re-stimulation to assess inflammatory cytokine production. Histone acetylation and untargeted metabolomic analysis were examined in P. gingivalis-infected macrophages. RESULTS: Recipient mice transplanted with bone marrow from P. gingivalis-infected donors developed more severe colitis. Moreover, macrophages trained with P. gingivalis showed an enhanced inflammatory response upon LPS re-stimulation. Mechanistically, histone H3 lysine 27 acetylation (H3K27ac) was markedly increased following P. gingivalis infection and remained elevated after its removal. Furthermore, P. gingivalis drives a metabolic shift towards glycolysis, which reduces nicotinamide adenine dinucleotide (NAD+) levels and sirtuin 1 (SIRT1) activity, thereby attenuating SIRT1-mediated deacetylation of H3K27ac. Inhibiting glycolysis or activating SIRT1 reversed P. gingivalis-induced trained immunity and alleviated the aggravated colitis phenotype. CONCLUSIONS: P. gingivalis induces trained immunity via the glycolysis-SIRT1 axis and aggravates colitis. These findings provide a novel explanation for the persistent risk of colitis associated with periodontitis.",
+   "tags": [
+    "Porphyromonas gingivalis",
+    "H3K27ac",
+    "SIRT1",
+    "colitis",
+    "glycolysis",
+    "macrophages"
+   ],
+   "deep": {
+    "title_zh": "牙龈卟啉单胞菌经糖酵解-SIRT1轴驱动训练免疫并加重结肠炎",
+    "one_sentence": "该菌经糖酵解-SIRT1-H3K27ac轴建立训练免疫，加重结肠炎且可被逆转",
+    "question": "牙周致病菌能否通过训练免疫在刺激清除后仍持续放大肠道炎症，其代谢-表观遗传机制是否为可逆的因果环节",
+    "design": "采用骨髓移植重建：将牙龈卟啉单胞菌感染供者小鼠骨髓移植入受者后再诱导结肠炎，并以经该菌训练的巨噬细胞接受LPS再刺激的体外体系互证；干预组分别抑制糖酵解或激活SIRT1以检验因果，摘要未说明随机、盲法与随访时长",
+    "sample_desc": "小鼠骨髓移植受者模型与巨噬细胞训练模型；摘要未说明",
+    "findings": [
+     {
+      "claim": "牙龈卟啉单胞菌感染供者的骨髓可使受者结肠炎加重",
+      "evidence": "接受感染供者骨髓移植的受者小鼠出现更严重的结肠炎表型"
+     },
+     {
+      "claim": "该菌可在巨噬细胞中建立可留存的促炎记忆",
+      "evidence": "经该菌训练的巨噬细胞在去除刺激后再接受LPS刺激时，炎症因子反应增强"
+     },
+     {
+      "claim": "训练免疫伴随H3K27ac的持续高乙酰化",
+      "evidence": "感染后组蛋白H3K27乙酰化明显升高，且在去除细菌后仍维持在高位"
+     },
+     {
+      "claim": "机制为糖酵解上调经NAD+下降抑制SIRT1、削弱H3K27ac去乙酰化",
+      "evidence": "非靶向代谢组显示代谢向糖酵解偏移，NAD+水平降低、SIRT1活性下降，与H3K27ac持续升高方向一致"
+     }
+    ],
+    "effect": "未报告",
+    "relation": "q2",
+    "why": "把'牙周炎→全身疾病'从流行病学相关推进到造血细胞层面的可迁移机制：骨髓移植设计说明牙周致病菌的远隔效应可随免疫细胞跨组织留存，并给出糖酵解-SIRT1-H3K27ac这一可干预、可逆的因果轴",
+    "limitations": [
+     "摘要未说明结肠炎诱导模型、样本量、随机与盲法，内部效度无法从摘要层面评估（正文需核对）",
+     "仅用单一菌种代表牙周炎，而临床牙周炎是多菌群生态失衡，外推到牙周炎-肠炎整体关联存疑（我的判断）",
+     "糖酵解-SIRT1-H3K27ac链条主要靠代谢组相关性加药理干预支撑，缺少造血谱系特异的遗传学证据锁定细胞来源与必需性（我的判断）"
+    ],
+    "transferable": "骨髓移植+供者病原预处理的体内设计可搬到'局部感染是否重编程骨髓造血'课题；训练-清除-再刺激的体外范式与H3K27ac、NAD+、糖酵解指标可直接借用，用于评估种植体周菌斑或材料表面刺激是否留下可留存的免疫记忆",
+    "followups": [
+     "结肠炎具体用什么模型诱导，供者骨髓细胞是否在肠道浸润并参与炎症（有无供者细胞追踪证据）？",
+     "糖酵解抑制剂与SIRT1激活剂是哪一种、剂量与给药时机如何，能否区分训练诱导期与再刺激执行期的作用？",
+     "训练免疫的细胞来源是否限定为单核/巨噬细胞谱系，有无造血谱系特异的遗传学或谱系示踪验证？"
+    ],
+    "glossary": [
+     {
+      "en": "Trained immunity",
+      "cn": "训练免疫"
+     },
+     {
+      "en": "Glycolysis",
+      "cn": "糖酵解"
+     },
+     {
+      "en": "SIRT1",
+      "cn": "沉默信息调节因子1"
+     },
+     {
+      "en": "H3K27ac",
+      "cn": "组蛋白H3第27位赖氨酸乙酰化"
+     },
+     {
+      "en": "Nicotinamide adenine dinucleotide (NAD+)",
+      "cn": "烟酰胺腺嘌呤二核苷酸"
+     },
+     {
+      "en": "Epigenetic reprogramming",
+      "cn": "表观遗传重编程"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 92.0,
+     "judge_score": 92.0,
+     "problems": [
+      "relation 过短（2 字）",
+      "效应量只有占位符"
+     ],
+     "repaired_by": "mimo-v2.6-flash",
+     "attempts": 1
+    }
+   }
+  },
+  {
+   "id": "10.1016/j.bone.2026.118084",
+   "pmid": "42700940",
+   "doi": "10.1016/j.bone.2026.118084",
+   "title": "Local and systemic immune responses during rhBMP-2 mediated bone regeneration are dose-dependent in rat model of critical-sized bone defect healing",
+   "title_zh": "BMP-2介导骨再生过程中局部与全身免疫反应呈剂量依赖性的大鼠临界大小骨缺损模型研究",
+   "journal": "Bone",
+   "date": "2026-09-06",
+   "authors": [
+    "Strait LK",
+    "Rose L",
+    "Guyer T",
+    "Jones KA",
+    "DeKeyser GJ",
+    "Link K",
+    "Gill D",
+    "Hajarizadeh A",
+    "Leguineche KE",
+    "Guldberg RE"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42700940/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周炎通过哪些可验证的通…",
+   "methods": [
+    "multiomics"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "种植体周免疫/骨再生",
+   "one_line": "大鼠股骨临界骨缺损模型显示，最低有效剂量BMP‑2引发相似的骨形成但异位骨化更少，且局部/全身免疫谱呈剂量依赖性。",
+   "so_what": "直接回应q1与q4：生物材料（BMP‑2）通过编程免疫微环境影响骨再生；可借鉴其免疫 profil…",
+   "caution": "动物模型免疫应答与人类存在种属差异；尚未进入临床转化。",
+   "score": {
+    "final": 68.4,
+    "match": 85.0,
+    "novelty": 70.0,
+    "rigor": 60.0,
+    "impact": 65.0,
+    "transfer": 80.0
+   },
+   "heuristic": 46.6,
+   "breakdown": {
+    "topic": 25.4,
+    "journal": 10.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 0.0,
+    "method": 2.2
+   },
+   "abstract": "Bone morphogenetic proteins (BMPs) are among the most potent clinical therapeutics for promoting bone regeneration, yet their use is limited by potential adverse events such as heterotopic bone formation, osteolysis, and soft tissue inflammation. Sustained release delivery systems may reduce the minimum effective BMP dose needed to induce functional bone healing but have yet to be fully characterized or translated to clinical use. Here, we utilized a rat model of segmental femur defect healing to investigate the dose-dependent inflammatory effects of BMP delivery in a hydrogel-based system by profiling local and systemic immune responses. Defects were treated with the delivery vehicle only (control), a minimum effective dose of BMP-2, or a high dose of BMP-2. The minimum effective BMP-2 dose induced comparable bone formation within the defects but significantly less ossification outside the defect region relative to the high dose. Immune profiling revealed significant dose-dependent effects of BMP-2 delivery on cellular and proteomic signatures both locally and systemically. Notably, however, no significant differences in immune response markers were detected between the vehicle only control and minimum effective dose groups at any timepoint. This study confirms that BMP-2 delivered at high doses incites strong inflammatory responses locally and systemically, but sustained delivery of a minimum effective dose can regenerate bone without provoking bone formation outside the intended delivery location or inflammatory side effects. The results of this study are limited to only two BMP-2 doses and a sustained-release delivery system, and may not remain true in the FDA-approved collagen sponge.",
+   "tags": [
+    "BMP-2",
+    "Heterotopic ossification",
+    "Immune response",
+    "Proteomics",
+    "Systemic inflammation"
+   ],
+   "deep": {
+    "title_zh": "BMP-2介导骨再生过程中局部与全身免疫反应呈剂量依赖性的大鼠临界大小骨缺损模型研究",
+    "one_sentence": "高剂量rhBMP-2在局部和全身引发强烈炎症反应，最低有效剂量可促成骨且不引起异位骨化或炎症副作用",
+    "question": "BMP-2给药剂量如何通过调控局部与全身免疫微环境来决定临界大小骨缺损的成骨效果与安全边界？",
+    "design": "大鼠股骨临界大小骨缺损动物实验，设对照组（仅水凝胶载体）、最低有效剂量BMP-2组、高剂量BMP-2组三组，进行局部与全身免疫谱分析",
+    "sample_desc": "大鼠股骨临界大小骨缺损模型，摘要未说明具体数量与品系",
+    "findings": [
+     {
+      "claim": "高剂量BMP-2在局部和全身均诱导强烈的炎症免疫应答",
+      "evidence": "细胞谱与蛋白组学谱显示显著的剂量依赖性改变；缺陷区外出现异位骨化"
+     },
+     {
+      "claim": "最低有效剂量BMP-2产生与高剂量相当的同种植植入区域骨形成量",
+      "evidence": "摘要未提供具体数字，但明确表述骨形成水平相当"
+     },
+     {
+      "claim": "最低有效剂量BMP-2显著减少缺陷区外的异位骨化",
+      "evidence": "与高剂量组比较；摘要未给出定量数据"
+     },
+     {
+      "claim": "对照组与最低有效剂量组在任何时间点均未检测到有统计学差异的免疫反应标志物",
+      "evidence": "摘要明确陈述；无具体指标名或P值"
+     }
+    ],
+    "effect": "",
+    "relation": "支持q1：直接揭示材料/因子释放剂量如何编程宿主免疫反应并决定骨再生结局；也部分关联q4中生物材料表面/降解产物对免疫反应的编程作用",
+    "why": "该研究首次在局部+全身两个层面系统绘制了BMP-2剂量依赖的免疫谱，直接回答了临床最关注的安全阈值问题——最低有效剂量既能成骨又不触发炎症级联反应，这一发现对种植体表面设计与生长因子递送策略具有直接转化价值",
+    "limitations": [
+     "仅使用两种BMP-2剂量水平，无法建立完整的剂量-效应关系曲线，也未测试中间剂量组",
+     "采用的水凝胶缓释系统与FDA批准的胶原海绵载体不同，结果外推受限",
+     "仅在大鼠股骨模型中验证，不同解剖位点（如下颌骨）的血供与免疫微环境可能存在差异"
+    ],
+    "transferable": "局部+全身同步采样进行免疫谱分析的策略；最低有效剂量与高剂量的对比设计思路可用于评估其他生物活性因子或材料表面的免疫效应",
+    "followups": [
+     "该研究中使用的免疫谱分析（细胞谱+蛋白组）具体包含哪些标志物？能否获取详细列表用于本课题筛选",
+     "最小有效剂量与高剂量的具体数值是多少μg/mL或μg/defect？这对临床移植有何参考意义",
+     "水凝胶的具体成分与缓释动力学特征是什么？是否可在类器官模型中复现其免疫调节效应？"
+    ],
+    "glossary": [
+     {
+      "en": "rhBMP-2",
+      "cn": "重组人骨形态发生蛋白-2"
+     },
+     {
+      "en": "critical-sized bone defect",
+      "cn": "临界大小骨缺损"
+     },
+     {
+      "en": "heterotopic ossification",
+      "cn": "异位骨化"
+     },
+     {
+      "en": "hydrogel-based sustained-release delive…",
+      "cn": "基于水凝胶的缓释递送系统"
+     },
+     {
+      "en": "immune profiling",
+      "cn": "免疫谱分析"
+     },
+     {
+      "en": "osteolysis",
+      "cn": "骨溶解"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": 85.0,
+     "problems": [
+      "“首次”的表述为卡片自行推断，摘要未支持",
+      "样本量与品系缺失（摘要未提供，卡片已如实标注，但影响具体性）"
+     ],
+     "repaired_by": "",
+     "attempts": 0
+    }
+   }
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1016/j.actbio.2026.11.055",
+   "pmid": "43119190",
+   "doi": "10.1016/j.actbio.2026.11.055",
+   "title": "Recapitulating Functional Tumor Microcirculation in Oral Squamous Cell Carcinoma: A New Frontier for Microphysiological Systems",
+   "title_zh": "OSCC肿瘤微循环类器官芯片模型综述",
+   "journal": "Acta biomaterialia",
+   "date": "2026-12-01",
+   "authors": [
+    "Oktem E",
+    "Okonski AR",
+    "Morrison I",
+    "Jain A"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43119190/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "颌面肿瘤与分子机制",
+   "methods": [
+    "organoid"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "OSCC微生理系统",
+   "one_line": "综述MPS平台在OSCC血管/淋巴管微circulation建模中的进展与局限",
+   "so_what": "若你做q5（OSCC免疫微环境），类器官芯片方法是潜在技术路线；但综述无原始数据，需自行跟进原文",
+   "caution": "综述非原始研究；vascularized MPS仍处技术发展阶段，转化时间不确定",
+   "score": {
+    "final": 52.2,
+    "match": 55.0,
+    "novelty": 65.0,
+    "rigor": 0.0,
+    "impact": 50.0,
+    "transfer": 70.0
+   },
+   "heuristic": 67.2,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 15.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 2.2
+   },
+   "abstract": "Oral squamous cell carcinoma (OSCC) progression is strongly influenced by vascular dysfunction, including abnormal blood perfusion, altered interstitial transport, and lymphatic dissemination within the tumor microenvironment. Conventional preclinical models, ranging from two-dimensional cultures and three-dimensional spheroids to animal xenografts, have provided important insights into OSCC biology but remain limited in reproducing the dynamic vascular processes that regulate invasion, metastasis, and therapeutic response. In this review, we critically evaluate current OSCC models together with relevant head and neck cancer (HNC) models and oral-tissue platforms, with a focus on blood- and lymphatic-vascularized microphysiological systems (MPS). Although vascularized MPS have enabled controlled perfusion, endothelial remodeling, and tumor-vascular interactions, many existing platforms remain predominantly blood-centric and emphasize structural vascularization rather than functional microcirculation. A major gap is the limited incorporation of perfusable lymphatic networks, despite their important role in interstitial drainage, immune trafficking, and regional OSCC dissemination. We further examine the extracellular matrix (ECM) as an active regulator of vascular stability, transport, and tumor-vascular interactions. Finally, we identify future opportunities to integrate perfused blood and lymphatic networks, tunable ECMs, standardized functional metrics, and real-time sensing within OSCC-on-chip platforms. By shifting the emphasis from structural vessel formation toward integrated and measurable tumor microcirculation, next-generation systems may provide more physiologically relevant and predictive models for investigating OSCC progression and therapeutic response. STATEMENT OF SIGNIFICANCE: This review establishes a critical link between biomaterial design and the physiological requirements for modeling oral squamous cell carcinoma (OSCC) metastasis. Conventional preclinical models fail to replicate the dynamic, coupled blood-and-lymphatic microcirculation that drives OSCC progression. We highlight how different extracellular matrix (ECM) biomaterials-such as collagen, fibrin, and gelatin-based hydrogels-actively dictate endothelial stability, matrix remodeling, and shear-regulated transport rather than serving as passive scaffolds. By outlining biomateria",
+   "tags": [
+    "lymphatic",
+    "microcirculation",
+    "microphysiological systems",
+    "oral squamous cell carcinoma (OSCC)",
+    "tumor microenvironment",
+    "vascular"
+   ]
+  },
+  {
+   "id": "10.1111/cid.70192",
+   "pmid": "42958619",
+   "doi": "10.1111/cid.70192",
+   "title": "Treatment of Small Peri-Implant Buccal Dehiscence Defects With SCTG or GBR: 3-Year Results of a Pilot Study",
+   "title_zh": "SCTG vs GBR治疗小范围种植体周颊侧骨缺损3年结果",
+   "journal": "Clinical implant dentistry and related research",
+   "date": "2026-12-01",
+   "authors": [
+    "Zuercher AN",
+    "Rusch F",
+    "Strauss FJ",
+    "Jung RE",
+    "Lim HC",
+    "Thoma D"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42958619/",
+   "pmcid": "PMC13720216",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": 16,
+   "sample_note": "n=16 patients",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "is_open_access": true,
+   "cluster": "种植体周手术",
+   "one_line": "RCT比较SCTG与GBR治疗≤3mm种植体周颊侧骨开裂，3年终末期两种方法软组织轮廓维持相似。",
+   "so_what": "提供小样本RCT参考，但对机制理解无推进。",
+   "caution": "n=16仅为pilot，纯描述性统计，结论不可推广。",
+   "score": {
+    "final": 49.2,
+    "match": 55.0,
+    "novelty": 30.0,
+    "rigor": 45.0,
+    "impact": 40.0,
+    "transfer": 45.0
+   },
+   "heuristic": 62.5,
+   "breakdown": {
+    "topic": 26.2,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 3.3,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: To evaluate and compare subepithelial connective tissue grafts (SCTG) and guided bone regeneration (GBR) for the treatment of small peri-implant buccal bone dehiscences over a 3-year follow-up, in terms of profilometric contour change, peri-implant parameters and patient-reported outcome measures (PROMs). MATERIAL AND METHODS: Patients presenting with small buccal bone dehiscences (≤ 3 mm) after single implant placement were included. Defect sites were randomly treated with either SCTG or GBR, while five patients without dehiscences served as a negative control group. All patients received an implant crown and were followed for 3 years. Profilometric measurements, marginal bone levels, peri-implant parameters, and PROMs were recorded at baseline, 1, and 3 years. Data were analyzed descriptively. RESULTS: A total of 16 patients were available for the 3-year follow-up (SCTG, n = 5; GBR, n = 6; negative control, n = 5). Both augmentation approaches maintained stable buccal soft-tissue contours. At 1 mm below the mucosal margin, the median buccal contour change was 0.19 mm (Q1: -0.28; Q3: 0.29) in the SCTG group and 0.11 mm (Q1: -0.20; Q3: 0.30) in the GBR group. At 3 mm below the mucosal margin, the corresponding median contour changes were 0.05 mm (Q1: -0.36; Q3: 0.31) for SCTG and -0.05 mm (Q1: -0.22; Q3: 0.07) for GBR. Peri-implant clinical parameters (probing depth, bleeding on probing, and plaque) remained stable, indicating maintained peri-implant health in both groups. Marginal bone levels were preserved throughout the observation period and oral health-related quality of life remained high and comparable between the SCTG and GBR groups. CONCLUSION: Within the limitations of this pilot study, both SCTG and GBR were associated with stable buccal contour conditions and favorable peri-implant health over a 3-year follow-up period. These findings were observed under adequate self-performed plaque control and adherence to supportive care. Adequately powered RCTs are needed to confirm these findings.",
+   "tags": [
+    "dental implants",
+    "guided bone regeneration",
+    "peri‐implant health",
+    "small buccal bone dehiscence",
+    "soft tissue augmentation"
+   ]
+  },
+  {
+   "id": "10.1002/hed.70218",
+   "pmid": "42388083",
+   "doi": "10.1002/hed.70218",
+   "title": "Preoperative Predictors of Close or Compromised Surgical Margins in Patients With Oral Squamous Cell Carcinoma",
+   "title_zh": null,
+   "journal": "Head & neck",
+   "date": "2026-07-02",
+   "authors": [
+    "Kohler HF",
+    "Vartanian JG",
+    "Kowalski LP"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42388083/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 1913,
+   "sample_note": "n=1913 patients",
+   "tier": "B",
+   "domain": "口腔鳞癌的免疫微环境与微…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "口腔鳞癌的免疫微环境与微…",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 47.8
+   },
+   "heuristic": 56.2,
+   "breakdown": {
+    "topic": 23.2,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 8.0,
+    "fresh": 0.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Clear surgical margins are crucial for oral cancer (OSCC) patients' prognosis. The rising incidence of close or compromised margins (CCM) is a significant concern. This study aimed to identify preoperative and post-operative predictors of CCM in OSCC. METHODS: We conducted a retrospective analysis of 1913 treatment-naïve OSCC patients treated at a single institution. Clinical, radiological, and pathological data were collected, with CCM defined as ≤ 5 mm. Statistical analyses included logistic regression and recursive partitioning models. RESULTS: We included 1913 patients with 197 (10.5%) exhibiting CCM. Preoperative predictors associated with the risk of CCM included the use of physical examination alone for staging, cT3-4 classification, and single-team approach for resection and reconstruction. These preoperative features, together with bone invasion and worst pattern of invasion, were significant in the post-operative setting. CONCLUSION: Effective preoperative staging and a two-team surgical approach increase the likelihood of obtaining clear surgical margins in patients with OSCC and should be pursued in the preoperative setting. Pathological features like bone invasion and worst pattern of invasion (WPOI) allow for the stratification of patients at higher risk for CCM.",
+   "tags": [
+    "oral cancer",
+    "predictive factors",
+    "prognosis",
+    "surgical margins"
+   ]
+  },
+  {
+   "id": "10.1111/iej.70253",
+   "pmid": "42576601",
+   "doi": "10.1111/iej.70253",
+   "title": "Ethylenediaminetetraacetic Acid and Other Dentine Bioactive Molecule-Releasing Agents for Regenerative Endodontic Procedures: A Systematic Review",
+   "title_zh": "EDTA替代物促牙本质生物活性分子释放：系统评价",
+   "journal": "International endodontic journal",
+   "date": "2026-08-10",
+   "authors": [
+    "Al-Maswary A",
+    "Deng X",
+    "Hussaini HM",
+    "Friedlander LT",
+    "Cooper PR"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42576601/",
+   "pmcid": "PMC13775142",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": 1364,
+   "sample_note": "1364 项研究",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Systematic Review",
+    "Review"
+   ],
+   "is_open_access": true,
+   "cluster": "牙体牙髓生物材料",
+   "one_line": "系统检索1364篇原始研究，比较EDTA与各替代物从牙本质释放生物活性分子的能力。",
+   "so_what": "对q4材料-免疫互作有参考价值，可为Regenerative Endodontics用药决策提供依…",
+   "caution": "多数纳入研究为体外体系，临床等效性未确立。",
+   "score": {
+    "final": 45.8,
+    "match": 50.0,
+    "novelty": 25.0,
+    "rigor": 60.0,
+    "impact": 25.0,
+    "transfer": 55.0
+   },
+   "heuristic": 50.9,
+   "breakdown": {
+    "topic": 14.9,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 8.0,
+    "fresh": 0.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: The bioactive molecules released from dentine are key to stem-cell recruitment, proliferation and differentiation in regenerative endodontics. However, there is limited and conflicting information regarding current and potential agents for releasing dentine bioactive molecules for regenerative endodontic procedures. OBJECTIVES: To answer a focused and PICOS-designed question: are there any available experimental agents [Intervention (I)] comparable to EDTA [Comparison/Control (C)] in releasing bioactive molecules [Outcome (O)] from dentine [Population (P)] for regenerative endodontic procedures? METHOD: A systematic search was conducted (PubMed, Web of Science, Scopus, Medline [Ovid], Embase [Ovid], ProQuest Central, Google Scholar and citation searching: backwards and forwards), from inception until August 2025. The selection process followed the PICOS model to define inclusion and exclusion criteria. Original studies investigating experimental agents for the release of bioactive molecules from the dentine, compared with EDTA, were included. The risk of bias was strictly assessed using the QUIN tool for in vitro dental studies. Qualitative analysis was performed, while meta-analysis was not possible. RESULTS: Out of the 1364 studies screened, 32 were included. These studies from 2000 to 2025 investigated 23 experimental agents in comparison with EDTA. All were in vitro; of the studies, two had a low risk of bias, 25 had a moderate risk (11 with the minimum score) and five had a high risk of bias. A lack of methodological rigour was identified in approximately 80% of the included studies, including omissions of pH measurements for experimental groups, deficiencies in data assessment or normalisation to account for potential inter-sample variability and deficiencies in validation against detection limits. The qualitative analysis indicated that 9% etidronic acid (known as HEBP), 1% phytic acid, chitosan and 10% citric acid released TGF-β1 and/or VEGF levels as effectively as both 10% and 17% EDTA. CONCLUSION: Qualitative analysis suggested that 9% etidronic acid (HEBP), 1% phytic acid, chitosan and 10% citric acid might serve as alternatives to 17% EDTA use for releasing bioactive molecules from dentine. However, the methodological issues and lack of robust evidence limit the strength and comparability of the findings, highlighting the need for fu",
+   "tags": [
+    "EDTA",
+    "acids",
+    "agents",
+    "bioactive molecule",
+    "dentine",
+    "regenerative endodontic procedures"
+   ]
+  },
+  {
+   "id": "10.1016/j.archoralbio.2026.106769",
+   "pmid": "42767106",
+   "doi": "10.1016/j.archoralbio.2026.106769",
+   "title": "Ammonia-oxidizing archaea in host-associated environments and the oral microbiome: Ecological evidence and molecular detection",
+   "title_zh": null,
+   "journal": "Archives of oral biology",
+   "date": "2026-09-14",
+   "authors": [
+    "Oliveira JAVC",
+    "Moreira MIS",
+    "Coelho CPES",
+    "Belmok A",
+    "Cena JA",
+    "Dame-Teixeira N"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42767106/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "口腔微生物组的失衡（dy…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "口腔微生物组的失衡（dy…",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 38.6
+   },
+   "heuristic": 45.4,
+   "breakdown": {
+    "topic": 25.4,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 0.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: Ammonia-oxidizing archaea (AOA) are key contributors to environmental nitrogen cycling. Reliable detection methods are needed to investigate these low-abundance microorganisms. This review aims to: (1)synthesize and contextualize the evidence on AOA, with an emphasis on the oral microbiome; and (2)evaluate primer sets targeting the amoA gene (encoding ammonia monooxygenase) to support the selection of molecular markers for future investigations of AOA in oral samples. DESIGN: A narrative review with an exploratory in silico primer analysis was performed. Evidence of AOA detection across environmental and host-associated microbiomes was synthesized, including AOA findings in oral microbiome studies. Published amoA-targeting primer pairs developed for environmental communities were evaluated against reference genomes representing AOA lineages reported in human-associated samples. Reference amoA coding sequences were retrieved from genomes and aligned with each primer pair to compare primer-template compatibility, annealing characteristics, and sequence mismatches across AOA representatives. RESULTS: AOA was predominantly detected in the oral microbiome based on molecular detection and does not yet distinguish active oral residents from transient organisms or environmental exposure. AOA-related sequences, including signatures assigned to Nitrososphaerota, have been found in oral and caries-associated samples. Although their residency is plausible, stability and metabolic activity still have to be studied. For that, an exploratory analysis showed good performance of four primers, but also the need of more reference sequences to have definitive information. CONCLUSIONS: Current evidence remains insufficient to define the ecological or functional role of AOA in the oral microbiome. Broader in silico assessment and experimental validation in oral samples are required before specific primer sets can be recommended.",
+   "tags": [
+    "Ammonia-oxidizing archaea",
+    "Archaea domain",
+    "Archaeome",
+    "Human microbiome",
+    "Molecular markers",
+    "Oral microbiome"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.106832",
+   "pmid": "42285210",
+   "doi": "10.1016/j.jdent.2026.106832",
+   "title": "Digitally guided transcrestal sinus floor elevation using collagenated synthetic hydroxyapatite or collagenated xenograft: Histologic and volumetric comparison",
+   "title_zh": null,
+   "journal": "Journal of dentistry",
+   "date": "2026-06-12",
+   "authors": [
+    "Canullo L",
+    "Savadori P",
+    "Mura R",
+    "Triestino A",
+    "Bixio F",
+    "Sora VM",
+    "Consolo U",
+    "Stacchi C"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42285210/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": 26,
+   "sample_note": "n=26 patients",
+   "tier": "B",
+   "domain": "生物材料表面/降解产物如…",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Comparative Study",
+    "Controlled Clinical Trial"
+   ],
+   "is_open_access": false,
+   "cluster": "生物材料表面/降解产物如…",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 37.1
+   },
+   "heuristic": 43.6,
+   "breakdown": {
+    "topic": 9.6,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 3.8,
+    "fresh": 0.0,
+    "method": 2.2
+   },
+   "abstract": "OBJECTIVES: This study evaluated clinical, radiographic, and histological outcomes after digitally guided transcrestal maxillary sinus floor elevation using two bone substitutes: a composite of cross-linked collagen with synthetic hydroxyapatite (test) and a collagen-enriched bovine-derived bone substitute (control). METHODS: In a prospective controlled trial, 26 patients with <5 mm residual bone height underwent digitally guided transcrestal sinus augmentation using test or control biomaterial, followed by staged implant placement after six months (T1). Bone cores were harvested during implant site preparation for histological analysis using a dedicated surgical guide. Radiographic volumetric and linear changes were evaluated on pre- and post-operative CBCT scans. Data were analyzed using Mann-Whitney U-test, Kruskal-Wallis, and Fisher's exact tests. RESULTS: At T1 both groups achieved significant graft volume gain with no intergroup difference. The test group showed a higher percentage of newly-formed bone (31.6 ± 21.6% vs. 18.2 ± 16.0%; p = 0.004) and lower residual graft (2.2 ± 6.3% vs. 6.2 ± 6.8%; p = 0.003). Inflammatory infiltration was lower in the test group (p < 0.001). Significant differences in residual graft distribution among biopsy regions were found only in the test group (p = 0.03). CONCLUSIONS: The cross-linked collagen/synthetic hydroxyapatite scaffold promoted greater bone regeneration with lower graft remnants than the collagen-enriched xenograft. The digital workflow was used to standardize surgical planning, guide crestal access, biopsy harvesting, and implant placement, supporting procedural consistency in the histological assessment. CLINICAL SIGNIFICANCE: Both biomaterials supported bone regeneration after staged transcrestal sinus floor elevation. The synthetic hydroxyapatite scaffold showed more newly-formed bone and a lower percentage of area occupied by residual graft material at 6 months, but the clinical significance of these preliminary findings requires confirmation in larger randomized studies with long-term follow-up.",
+   "tags": [
+    "Digital workflow",
+    "Guided surgery",
+    "Histomorphometry",
+    "Maxillary sinus",
+    "Transcrestal sinus floor elevation"
+   ]
+  },
+  {
+   "id": "10.1111/joor.70304",
+   "pmid": "42711116",
+   "doi": "10.1111/joor.70304",
+   "title": "Orofacial Myofunctional Therapy for Feeding and Swallowing in Children From Four to 12 Years: What Does the Evidence Show? A Systematic Review",
+   "title_zh": null,
+   "journal": "Journal of oral rehabilitation",
+   "date": "2026-09-08",
+   "authors": [
+    "Carey D",
+    "Merkel-Walsh R",
+    "Burrage P",
+    "Hadlow M",
+    "Alrehaily GHA",
+    "Tseng RJ",
+    "Smart S"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42711116/",
+   "pmcid": "PMC13755656",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": 17,
+   "sample_note": "17 项研究",
+   "tier": "B",
+   "domain": "儿童口腔与预防",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Systematic Review"
+   ],
+   "is_open_access": true,
+   "cluster": "儿童口腔与预防",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 31.9
+   },
+   "heuristic": 37.5,
+   "breakdown": {
+    "topic": 6.1,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 3.3,
+    "fresh": 0.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Orofacial Myofunctional Therapy (OMT), a subtype of oral motor therapy, applies neuromuscular re-education techniques to address orofacial myofunctional disorders impacting breathing, sleeping, speaking, eating and swallowing due to atypical orofacial muscle function and structural anomalies. OMT is delivered by licensed professionals within their scope of practice. While some forms of oral motor therapy are passive and can be applied at any age, OMT is volitional and appropriate generally for children four and above. OBJECTIVES: The aim of this systematic review is to evaluate the effectiveness of OMT for improving feeding and swallowing outcomes in children aged 4-12 years and to evaluate the methodological quality of the available evidence. METHOD: This systematic review was conducted by searching four electronic databases for studies which analysed the use of OMT to treat paediatric feeding and swallowing disorders. Studies included children with a mean age of 4-12 years, reporting treatment outcomes after receiving OMT for feeding and swallowing difficulties. Seventeen papers were included for final analysis. RESULTS: All 17 papers reported positive feeding and/or swallowing outcomes secondary to implementation of OMT; however, the quality of the selected studies was variable. CONCLUSIONS: The review highlighted positive clinical outcomes of OMT on feeding and swallowing and provided a compelling foundation for its continued clinical application. Future research employing rigorous, standardized study designs will be essential to definitively establish the treatment effectiveness and to formally position OMT as an evidence-based intervention for paediatric feeding and swallowing disorders.",
+   "tags": [
+    "OMT",
+    "feeding",
+    "oral motor exercises",
+    "orofacial myofunctional therapy",
+    "swallowing"
+   ]
+  },
+  {
+   "id": "10.1016/j.oraloncology.2026.108196",
+   "pmid": "42966347",
+   "doi": "10.1016/j.oraloncology.2026.108196",
+   "title": "Association of HPV/p16 status with post-test disease risk after [18F]FDG PET/CT in oropharyngeal squamous cell carcinoma: A systematic review and meta-analysis",
+   "title_zh": null,
+   "journal": "Oral oncology",
+   "date": "2026-10-31",
+   "authors": [
+    "Chiaravalloti A",
+    "Formica V",
+    "Biagio DD",
+    "Basilicata M",
+    "Zanon C",
+    "Urbano N",
+    "Calabria F",
+    "Alongi P",
+    "Schillaci O"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42966347/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 28.1
+   },
+   "heuristic": 33.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 15.0,
+    "design": 18,
+    "sample": 0.0,
+    "fresh": 0.0,
+    "method": 0.0
+   },
+   "abstract": "Post-treatment [18F]fluorodeoxyglucose positron emission tomography/computed tomography ([18F]FDG PET/CT) guides response assessment after definitive (chemo)radiotherapy for oropharyngeal squamous cell carcinoma (OPSCC), but its clinical meaning may differ by human papillomavirus (HPV)/p16 status. PubMed/MEDLINE, Scopus, and Web of Science were searched through 14 July 2026 for studies reporting post-treatment PET/CT outcomes with HPV/p16 information. Early residual disease, later failure or recurrence, equivocal findings, second-look PET/CT, and later surveillance were analysed separately. Internal HPV/p16-stratified comparisons were pooled as random-effects risk ratios with Hartung-Knapp-Sidik-Jonkman confidence intervals. Thirty-three reports, representing approximately 24 cohort families, were included; three predominantly OPSCC cohorts contributed to the primary comparison. After a positive or less-than-complete first PET/CT, subsequent disease risk was not demonstrably different between HPV/p16-positive and HPV/p16-negative disease (risk ratio 0.53, 95 % confidence interval 0.08-3.38; I2 = 75.8 %). After a negative or complete-response scan, risk was lower in HPV/p16-positive disease (risk ratio 0.23, 95 % confidence interval 0.07-0.74; I2 = 0 %). Early studies consistently reported high negative predictive values but heterogeneous positive predictive values. Event rates after equivocal findings ranged from 11.8 % to 72.7 %. In selected cohorts, 30.7-70.7 % of incomplete responses converted to complete metabolic response on second-look PET/CT. HPV/p16 status appeared to modify post-test risk more consistently than intrinsic PET discrimination. Negative scans were associated with lower subsequent disease risk in HPV/p16-positive OPSCC. Given the few direct comparisons and heterogeneous methods, positive or equivocal findings require cautious, context-specific interpretation; fixed HPV/p16-specific management algorithms are not supported.",
+   "tags": [
+    "Fluorodeoxyglucose",
+    "Human papillomavirus",
+    "Meta-analysis",
+    "Oropharynx",
+    "P16",
+    "PET/CT"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1111/jcpe.70234",
+   "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard-Length Implants: A Nationwide Retrospective Propensity-Matched Cohort Study",
+   "journal": "Journal of clinical periodontology",
+   "date_shown": "2026-11-28",
+   "score": 43.2,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
+   "days_waiting": 6
+  },
+  {
+   "id": "10.1111/iej.70317",
+   "title": "Epigenome Editing in Endodontics: Current Evidence and Translational Prospects",
+   "journal": "International endodontic journal",
+   "date_shown": "2026-11-28",
+   "score": 38.3,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
+   "days_waiting": 6
+  },
+  {
+   "id": "10.1007/s00784-026-07306-8",
+   "title": "Can preventive dental interventions trigger MRONJ? A retrospective cohort study on prevention protocols and healing time before antiresorptive therapy",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 37.8,
+   "one_line": "",
+   "cluster": "儿童口腔与预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086463/",
+   "days_waiting": 6
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107204",
+   "title": "Full-arch immediate function rehabilitations using Extramaxillary Zygomatic Implants in the severely atrophic maxillae: Retrospective study with 9.5 to 20 years of follow-up",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-11-28",
+   "score": 36.6,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085649/",
+   "days_waiting": 6
+  },
+  {
+   "id": "10.1007/s00784-026-07309-5",
+   "title": "Effects of waiting-room-initiated music on self-reported dental anxiety, physiological responses, and cortisol-oxytocin relationship during restorative dental treatment",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 34.2,
+   "one_line": "",
+   "cluster": "其他",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097174/",
+   "days_waiting": 6
+  },
+  {
+   "id": "10.1111/eos.70173",
+   "title": "Exploring the proteomic landscape of enamel beyond molar incisor hypomineralization opacities: An LC-MS study",
+   "journal": "European journal of oral sciences",
+   "date_shown": "2026-11-28",
+   "score": 32.4,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43096132/",
+   "days_waiting": 6
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}

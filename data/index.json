@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-03T01:03:09+08:00",
- "latest": "2026-12-03",
+ "updated_at": "2026-12-04T05:12:17+08:00",
+ "latest": "2026-12-04",
  "days": [
+  {
+   "date": "2026-12-04",
+   "must_title": "Porphyromonas gingivalis Drives Trained Immunity via the Glycolysis-SIRT1 Axis to Aggravate Colitis",
+   "must_title_zh": "牙龈卟啉单胞菌经糖酵解-SIRT1轴驱动训练免疫并加重结肠炎",
+   "cluster": "牙周-肠轴机制",
+   "count": 10,
+   "ai": true
+  },
   {
    "date": "2026-12-03",
    "must_title": "Periodontal Health and Metabolome Among Japanese Adults: A Cross-Sectional Analysis Using the Tohoku Medical Megabank Study",
