@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-04T18:52:09+08:00",
- "latest": "2026-12-04",
+ "updated_at": "2026-12-05T11:03:25+08:00",
+ "latest": "2026-12-05",
  "days": [
+  {
+   "date": "2026-12-05",
+   "must_title": "Smart Injectable Hydrogels: Advanced Stimuli-Responsive Platforms for Periodontal Microenvironment Modulation and Regeneration",
+   "must_title_zh": "智能注射型水凝胶：用于牙周微环境调控与再生的刺激响应平台",
+   "cluster": "材料免疫编程",
+   "count": 10,
+   "ai": true
+  },
   {
    "date": "2026-12-04",
    "must_title": "Alveolar Bone Regeneration Using 3D-Printed, Patient-Specific, Resorbable PCL Scaffold: Prospective Cohort Study",

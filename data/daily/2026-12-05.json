@@ -1,0 +1,1024 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T11:03:25+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 8,
+  "prompt_tokens": 22396,
+  "completion_tokens": 26462
+ },
+ "stats": {
+  "candidates": 180,
+  "raw": 180,
+  "fetched": 23,
+  "raw_dropped_type": 22,
+  "no_abstract": 4,
+  "gated": 23,
+  "scored": 12,
+  "shown": 10,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 8,
+  "quality_failed": 0,
+  "quality_repaired": 2
+ },
+ "must_read": {
+  "id": "10.1016/j.jdent.2026.107219",
+  "pmid": "43126266",
+  "doi": "10.1016/j.jdent.2026.107219",
+  "title": "Smart Injectable Hydrogels: Advanced Stimuli-Responsive Platforms for Periodontal Microenvironment Modulation and Regeneration",
+  "title_zh": "智能注射型水凝胶：用于牙周微环境调控与再生的刺激响应平台",
+  "journal": "Journal of dentistry",
+  "date": "2026-12-02",
+  "authors": [
+   "Wang L",
+   "Liu Y",
+   "Sun S",
+   "Liu Y",
+   "Yu R",
+   "Huang D",
+   "Yuan S",
+   "Niu M",
+   "Feng Z",
+   "Cheng L"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43126266/",
+  "pmcid": "",
+  "cited_by": 0,
+  "design": "review",
+  "design_label": "综述",
+  "design_level": 3,
+  "sample_n": null,
+  "sample_note": "",
+  "tier": "B",
+  "domain": "牙周与宿主免疫",
+  "methods": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "is_open_access": false,
+  "cluster": "材料免疫编程",
+  "one_line": "综述刺激响应水凝胶在牙周抗菌、免疫调节与再生中的结构-功能-转化关系",
+  "so_what": "为q4提供材料设计→免疫编程→再生结局的映射框架",
+  "caution": "纯叙述性综述，无原创实验数据，转化瓶颈未量化",
+  "score": {
+   "final": 59.9,
+   "match": 70.0,
+   "novelty": 50.0,
+   "rigor": 55.0,
+   "impact": 50.0,
+   "transfer": 65.0
+  },
+  "heuristic": 58.2,
+  "breakdown": {
+   "topic": 33.2,
+   "journal": 10.0,
+   "design": 10,
+   "sample": 0.0,
+   "fresh": 5.0,
+   "method": 0.0
+  },
+  "abstract": "INTRODUCTION/OBJECTIVES: Periodontitis is characterized by microbial dysbiosis, dysregulated host inflammation, and destruction of tooth-supporting tissues. Injectable hydrogels offer minimally invasive local delivery and regenerative support, while stimuli-responsive systems may adapt treatment to pathological or external cues. This review examines their design, structure-property-function relationships, and translational challenges. DATA: Bibliometric analysis characterized publication trends, geographic and institutional contributions, collaboration networks, keyword co-occurrence, and clustering. A complementary narrative synthesis evaluated hydrogel matrices and crosslinking, physicochemical properties, responsive drug delivery, antibiofilm activity, immunomodulation, and periodontal regeneration. SOURCES: The Web of Science Core Collection (WoSCC) was searched on August 16, 2026, using TS = (injectable hydrogel OR injectable AND hydrogel) AND TS = (periodontitis OR periodontal diseases). PubMed and WoSCC were searched separately for the narrative synthesis, last updated on August 16, 2026. STUDY SELECTION: The bibliometric search identified 133 English-language records published during 2010-2025; all were retained after duplicate and retraction screening. The narrative synthesis included studies investigating injectable or in situ-forming hydrogels relevant to periodontal disease or regeneration and reporting material, drug-delivery, antimicrobial, immunomodulatory, or regenerative outcomes. Duplicate, retracted, irrelevant, or insufficiently reported studies were excluded. CONCLUSIONS: Smart injectable hydrogels may integrate dynamic crosslinking, stimuli-responsive release, antimicrobial activity, immunomodulation, and regenerative support. However, evidence remains predominantly preclinical. Heterogeneous periodontal stimuli, uncertain in vivo retention, long-term biosafety, reproducibility, and comparative effectiveness remain key obstacles to translation. CLINICAL SIGNIFICANCE: These systems may complement established periodontal therapy through localized delivery and adaptation to irregular defects, potentially supporting infection control, inflammatory regulation, and tissue repair. Rigorous clinical studies are required to establish their long-term safety and incremental therapeutic benefit.",
+  "tags": [
+   "Antibacterial",
+   "Injectable hydrogel",
+   "Periodontal tissue regeneration",
+   "Periodontitis",
+   "Smart responsive"
+  ],
+  "deep": {
+   "title_zh": "智能注射型水凝胶：用于牙周微环境调控与再生的刺激响应平台",
+   "one_sentence": "综述提出智能注射水凝胶可整合控释、抗菌、免疫调节与再生，但证据几乎全为临床前，转化障碍明确。",
+   "question": "刺激响应型注射水凝胶能否通过材料设计（动态交联、按病理/外部刺激释药）来调控牙周微生物失调与宿主炎症、进而改善骨与软组织再生，其结构-性质-功能关系与转化瓶颈是什么？",
+   "design": "综述研究：Web of Science 核心合集文献计量分析（2010–2025 年 133 篇英文记录，检索日 2026-08-16）＋ PubMed 与 WoSCC 分别检索的叙述性综述，评价水凝胶基质与交联、理化性质、刺激响应释药、抗菌生物膜、免疫调节与牙周再生；无对照、无分组、无随访设计。",
+   "sample_desc": "文献计量部分为 133 篇英文文献（2010–2025）；叙述性综述纳入研究的细胞、动物或临床样本量摘要未说明。",
+   "findings": [
+    {
+     "claim": "该领域研究产出、地域与机构分布、合作网络与关键词共现聚类已被系统刻画",
+     "evidence": "文献计量对 133 篇记录做发表趋势、地理/机构贡献、合作网络、关键词共现与聚类分析（具体数值摘要未报告）"
+    },
+    {
+     "claim": "刺激响应型注射水凝胶在概念上可同时整合动态交联、按需释药、抗菌、免疫调节与再生支持五种功能",
+     "evidence": "叙述性综合给出的设计-性质-功能对应关系：材料基质/交联方式与理化性质决定释药行为，病理或外部刺激触发局部递送，方向为功能叠加而非单一功能替代"
+    },
+    {
+     "claim": "证据基础以临床前为主，尚不足以支持临床决策",
+     "evidence": "作者结论明确指出证据 predominantly preclinical；比较有效性、长期生物安全性、体内滞留时间与可重复性均未确立"
+    },
+    {
+     "claim": "牙周刺激的异质性是释药系统设计的核心难点",
+     "evidence": "作者将 heterogeneous periodontal stimuli 列为转化关键障碍之一，与体内滞留不确定、长期生物安全性、可重复性、比较效果并列"
+    }
+   ],
+   "effect": "未报告（综述未给出效应量或置信区间）",
+   "relation": "对应 q4（材料如何编程宿主免疫以改变再生结局），提供系统性设计框架与证据边界；对 q3（菌群失调是因是果）仅间接相关，指出抗菌与免疫调节被并列为设计目标但未区分因果方向。属支持性框架，非新机制证据。",
+   "why": "它把 q4 里'材料—免疫—再生'这条链从零散的体外/动物结果整理成可核查的设计维度（交联方式→理化性质→刺激响应释药→抗菌/免疫/再生），并明确告诉你现有证据止步于临床前——这直接决定你在写课题背景时该把这类材料放在'机制候选'还是'临床可用工具'的位置，也避免把文献计量的产出增长误读为疗效证据积累。",
+   "limitations": [
+    "纳入文献无质量分级与偏倚评估（摘要未提及 risk of bias 或证据等级工具），叙述性综合易受发表偏倚影响，抗菌/免疫/再生结局间缺乏统一比较基准",
+    "文献计量仅限英文、仅 WoSCC 一个库、仅 133 篇，可能漏掉中文文献与工程类会议文献，聚类结果对检索式敏感",
+    "作者自认核心缺口：体内滞留不确定、长期生物安全性与可重复性未验证，且无头对头比较有效性数据"
+   ],
+   "transferable": "把'刺激类型—释药触发—功能输出（抗菌/免疫调节/再生）'做成证据矩阵表，用于你 q4 课题的材料筛选与实验终点设定；同时借用其'结构-性质-功能'框架来设计材料变量（交联密度、降解速率）与巨噬细胞极化/骨再生读数的对应关系，避免只报材料表征不报免疫结局。",
+   "followups": [
+    "检索该综述纳入的动物研究中，是否有报道水凝胶组较空白对照显著改变巨噬细胞 M1/M2 比例或 IL-1β/TNF-α 水平的具体数值与统计方法",
+    "作者提到的 'in vivo retention 不确定'，现有荧光/影像标记示踪研究给出的水凝胶牙周袋内滞留半衰期分别是多少",
+    "是否已有水凝胶材料的牙周临床试验（ClinicalTrials.gov 用 'injectable hydrogel periodontitis' 检索），其结局指标是临床附着水平还是影像骨充填"
+   ],
+   "glossary": [
+    {
+     "en": "injectable hydrogel",
+     "cn": "注射型水凝胶"
+    },
+    {
+     "en": "stimuli-responsive",
+     "cn": "刺激响应型"
+    },
+    {
+     "en": "dynamic crosslinking",
+     "cn": "动态交联"
+    },
+    {
+     "en": "in situ-forming",
+     "cn": "原位成胶"
+    },
+    {
+     "en": "antibiofilm",
+     "cn": "抗生物膜"
+    },
+    {
+     "en": "immunomodulation",
+     "cn": "免疫调节"
+    }
+   ],
+   "reading_minutes": 12,
+   "quality": {
+    "passed": true,
+    "score": 100.0,
+    "judge_score": 90.0,
+    "problems": [],
+    "repaired_by": "mimo-v2.6-flash",
+    "attempts": 1
+   }
+  }
+ },
+ "must_reads": [
+  {
+   "id": "10.1016/j.jdent.2026.107219",
+   "pmid": "43126266",
+   "doi": "10.1016/j.jdent.2026.107219",
+   "title": "Smart Injectable Hydrogels: Advanced Stimuli-Responsive Platforms for Periodontal Microenvironment Modulation and Regeneration",
+   "title_zh": "智能注射型水凝胶：用于牙周微环境调控与再生的刺激响应平台",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-02",
+   "authors": [
+    "Wang L",
+    "Liu Y",
+    "Sun S",
+    "Liu Y",
+    "Yu R",
+    "Huang D",
+    "Yuan S",
+    "Niu M",
+    "Feng Z",
+    "Cheng L"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43126266/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "材料免疫编程",
+   "one_line": "综述刺激响应水凝胶在牙周抗菌、免疫调节与再生中的结构-功能-转化关系",
+   "so_what": "为q4提供材料设计→免疫编程→再生结局的映射框架",
+   "caution": "纯叙述性综述，无原创实验数据，转化瓶颈未量化",
+   "score": {
+    "final": 59.9,
+    "match": 70.0,
+    "novelty": 50.0,
+    "rigor": 55.0,
+    "impact": 50.0,
+    "transfer": 65.0
+   },
+   "heuristic": 58.2,
+   "breakdown": {
+    "topic": 33.2,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "INTRODUCTION/OBJECTIVES: Periodontitis is characterized by microbial dysbiosis, dysregulated host inflammation, and destruction of tooth-supporting tissues. Injectable hydrogels offer minimally invasive local delivery and regenerative support, while stimuli-responsive systems may adapt treatment to pathological or external cues. This review examines their design, structure-property-function relationships, and translational challenges. DATA: Bibliometric analysis characterized publication trends, geographic and institutional contributions, collaboration networks, keyword co-occurrence, and clustering. A complementary narrative synthesis evaluated hydrogel matrices and crosslinking, physicochemical properties, responsive drug delivery, antibiofilm activity, immunomodulation, and periodontal regeneration. SOURCES: The Web of Science Core Collection (WoSCC) was searched on August 16, 2026, using TS = (injectable hydrogel OR injectable AND hydrogel) AND TS = (periodontitis OR periodontal diseases). PubMed and WoSCC were searched separately for the narrative synthesis, last updated on August 16, 2026. STUDY SELECTION: The bibliometric search identified 133 English-language records published during 2010-2025; all were retained after duplicate and retraction screening. The narrative synthesis included studies investigating injectable or in situ-forming hydrogels relevant to periodontal disease or regeneration and reporting material, drug-delivery, antimicrobial, immunomodulatory, or regenerative outcomes. Duplicate, retracted, irrelevant, or insufficiently reported studies were excluded. CONCLUSIONS: Smart injectable hydrogels may integrate dynamic crosslinking, stimuli-responsive release, antimicrobial activity, immunomodulation, and regenerative support. However, evidence remains predominantly preclinical. Heterogeneous periodontal stimuli, uncertain in vivo retention, long-term biosafety, reproducibility, and comparative effectiveness remain key obstacles to translation. CLINICAL SIGNIFICANCE: These systems may complement established periodontal therapy through localized delivery and adaptation to irregular defects, potentially supporting infection control, inflammatory regulation, and tissue repair. Rigorous clinical studies are required to establish their long-term safety and incremental therapeutic benefit.",
+   "tags": [
+    "Antibacterial",
+    "Injectable hydrogel",
+    "Periodontal tissue regeneration",
+    "Periodontitis",
+    "Smart responsive"
+   ],
+   "deep": {
+    "title_zh": "智能注射型水凝胶：用于牙周微环境调控与再生的刺激响应平台",
+    "one_sentence": "综述提出智能注射水凝胶可整合控释、抗菌、免疫调节与再生，但证据几乎全为临床前，转化障碍明确。",
+    "question": "刺激响应型注射水凝胶能否通过材料设计（动态交联、按病理/外部刺激释药）来调控牙周微生物失调与宿主炎症、进而改善骨与软组织再生，其结构-性质-功能关系与转化瓶颈是什么？",
+    "design": "综述研究：Web of Science 核心合集文献计量分析（2010–2025 年 133 篇英文记录，检索日 2026-08-16）＋ PubMed 与 WoSCC 分别检索的叙述性综述，评价水凝胶基质与交联、理化性质、刺激响应释药、抗菌生物膜、免疫调节与牙周再生；无对照、无分组、无随访设计。",
+    "sample_desc": "文献计量部分为 133 篇英文文献（2010–2025）；叙述性综述纳入研究的细胞、动物或临床样本量摘要未说明。",
+    "findings": [
+     {
+      "claim": "该领域研究产出、地域与机构分布、合作网络与关键词共现聚类已被系统刻画",
+      "evidence": "文献计量对 133 篇记录做发表趋势、地理/机构贡献、合作网络、关键词共现与聚类分析（具体数值摘要未报告）"
+     },
+     {
+      "claim": "刺激响应型注射水凝胶在概念上可同时整合动态交联、按需释药、抗菌、免疫调节与再生支持五种功能",
+      "evidence": "叙述性综合给出的设计-性质-功能对应关系：材料基质/交联方式与理化性质决定释药行为，病理或外部刺激触发局部递送，方向为功能叠加而非单一功能替代"
+     },
+     {
+      "claim": "证据基础以临床前为主，尚不足以支持临床决策",
+      "evidence": "作者结论明确指出证据 predominantly preclinical；比较有效性、长期生物安全性、体内滞留时间与可重复性均未确立"
+     },
+     {
+      "claim": "牙周刺激的异质性是释药系统设计的核心难点",
+      "evidence": "作者将 heterogeneous periodontal stimuli 列为转化关键障碍之一，与体内滞留不确定、长期生物安全性、可重复性、比较效果并列"
+     }
+    ],
+    "effect": "未报告（综述未给出效应量或置信区间）",
+    "relation": "对应 q4（材料如何编程宿主免疫以改变再生结局），提供系统性设计框架与证据边界；对 q3（菌群失调是因是果）仅间接相关，指出抗菌与免疫调节被并列为设计目标但未区分因果方向。属支持性框架，非新机制证据。",
+    "why": "它把 q4 里'材料—免疫—再生'这条链从零散的体外/动物结果整理成可核查的设计维度（交联方式→理化性质→刺激响应释药→抗菌/免疫/再生），并明确告诉你现有证据止步于临床前——这直接决定你在写课题背景时该把这类材料放在'机制候选'还是'临床可用工具'的位置，也避免把文献计量的产出增长误读为疗效证据积累。",
+    "limitations": [
+     "纳入文献无质量分级与偏倚评估（摘要未提及 risk of bias 或证据等级工具），叙述性综合易受发表偏倚影响，抗菌/免疫/再生结局间缺乏统一比较基准",
+     "文献计量仅限英文、仅 WoSCC 一个库、仅 133 篇，可能漏掉中文文献与工程类会议文献，聚类结果对检索式敏感",
+     "作者自认核心缺口：体内滞留不确定、长期生物安全性与可重复性未验证，且无头对头比较有效性数据"
+    ],
+    "transferable": "把'刺激类型—释药触发—功能输出（抗菌/免疫调节/再生）'做成证据矩阵表，用于你 q4 课题的材料筛选与实验终点设定；同时借用其'结构-性质-功能'框架来设计材料变量（交联密度、降解速率）与巨噬细胞极化/骨再生读数的对应关系，避免只报材料表征不报免疫结局。",
+    "followups": [
+     "检索该综述纳入的动物研究中，是否有报道水凝胶组较空白对照显著改变巨噬细胞 M1/M2 比例或 IL-1β/TNF-α 水平的具体数值与统计方法",
+     "作者提到的 'in vivo retention 不确定'，现有荧光/影像标记示踪研究给出的水凝胶牙周袋内滞留半衰期分别是多少",
+     "是否已有水凝胶材料的牙周临床试验（ClinicalTrials.gov 用 'injectable hydrogel periodontitis' 检索），其结局指标是临床附着水平还是影像骨充填"
+    ],
+    "glossary": [
+     {
+      "en": "injectable hydrogel",
+      "cn": "注射型水凝胶"
+     },
+     {
+      "en": "stimuli-responsive",
+      "cn": "刺激响应型"
+     },
+     {
+      "en": "dynamic crosslinking",
+      "cn": "动态交联"
+     },
+     {
+      "en": "in situ-forming",
+      "cn": "原位成胶"
+     },
+     {
+      "en": "antibiofilm",
+      "cn": "抗生物膜"
+     },
+     {
+      "en": "immunomodulation",
+      "cn": "免疫调节"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": 90.0,
+     "problems": [],
+     "repaired_by": "mimo-v2.6-flash",
+     "attempts": 1
+    }
+   }
+  },
+  {
+   "id": "10.1002/hed.70548",
+   "pmid": "43134162",
+   "doi": "10.1002/hed.70548",
+   "title": "Post-Treatment Systemic Inflammatory Biomarkers Predict Survival Differently in HPV-Positive and HPV-Negative Head and Neck Cancer",
+   "title_zh": "治疗后系统性炎症标志物在HPV阳性与阴性头颈癌中预测生存的价值不同",
+   "journal": "Head & neck",
+   "date": "2026-12-04",
+   "authors": [
+    "Noormohammadpour P",
+    "Hueniken K",
+    "Pienkowski M",
+    "Huang SH",
+    "Yuan B",
+    "Grant B",
+    "Yao C",
+    "Hope A",
+    "Tsai J",
+    "McPartlin A",
+    "Goldstein D",
+    "Hosni A"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43134162/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 278,
+   "sample_note": "n=278",
+   "tier": "B",
+   "domain": "颌面肿瘤与分子机制",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "头颈癌预后",
+   "one_line": "627例HNSCC：治疗后90天LMR仅HPV+保护、NMR仅HPV-有害，预后分层因病毒而异",
+   "so_what": "病毒/微生物分层思路可迁移至口腔癌微生物组预后分层",
+   "caution": "前瞻性队列但单中心，标志物未独立外部验证",
+   "score": {
+    "final": 53.5,
+    "match": 40.0,
+    "novelty": 55.0,
+    "rigor": 70.0,
+    "impact": 50.0,
+    "transfer": 40.0
+   },
+   "heuristic": 67.1,
+   "breakdown": {
+    "topic": 28.6,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 6.5,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "INTRODUCTION: Baseline systemic inflammatory response (SIR) markers are prognostic in head and neck squamous cell carcinoma (HNSCC) but add little to clinical models. Whether post-treatment SIR markers carry prognostic information beyond baseline, and whether this differs by HPV status, remains unknown. METHODS: In a prospective cohort of 627 HNSCC patients (2006-2019), post-treatment SIR markers were defined at 90 days (±60 days) post-treatment. Multivariable Cox models adjusted for age, gender, race, treatment, and smoking estimated hazard ratios per 1-SD increase, separately by HPV status. RESULTS: Elevated post-treatment NLR and WBC were associated with worse survival in HPV-positive (n = 278) and HPV-negative (n = 349) patients. LMR was protective only in HPV-positive disease (aHR 0.75, 95% CI 0.57-0.98); NMR was adverse only in HPV-negative disease (aHR 1.28, 95% CI 1.13-1.46). CONCLUSION: Post-treatment SIR markers carry HPV-specific prognostic information. These routinely available markers warrant evaluation as adjuncts to risk-adapted surveillance.",
+   "tags": [
+    "head and neck squamous cell carcinoma",
+    "human papillomavirus",
+    "lymphocyte‐to‐monocyte ratio",
+    "neutrophil‐to‐lymphocyte ratio",
+    "post‐treatment surveillance",
+    "systemic inflammatory response"
+   ],
+   "deep": {
+    "title_zh": "治疗后系统性炎症标志物在HPV阳性与阴性头颈癌中预测生存的价值不同",
+    "one_sentence": "治疗后NLR、WBC升高均预示生存恶化，但LMR仅HPV阳性、NMR仅HPV阴性中显著。",
+    "question": "治疗后（而非基线）的系统性炎症反应标志物是否在常规临床模型之外提供额外的预后信息，且这种信息是否因HPV状态而异？",
+    "design": "前瞻性队列，627例HNSCC患者，治疗后90天（±60天）检测系统性炎症标志物，按HPV状态分层，多变量Cox模型估计每升高1-SD的风险比，调整年龄、性别、种族、治疗方式与吸烟。",
+    "sample_desc": "627例头颈鳞癌患者的前瞻性队列（2006-2019年），HPV阳性278例、HPV阴性349例；检测样本为患者外周血常规相关指标",
+    "findings": [
+     {
+      "claim": "治疗后NLR与WBC升高在HPV阳性和阴性患者中均与更差生存相关",
+      "evidence": "两个HPV亚组中升高的NLR和WBC均对应生存恶化，方向一致"
+     },
+     {
+      "claim": "LMR的保护作用仅见于HPV阳性患者",
+      "evidence": "HPV阳性组中LMR每升高1-SD，aHR 0.75（95%CI 0.57-0.98），即生存风险降低"
+     },
+     {
+      "claim": "NMR的不良作用仅见于HPV阴性患者",
+      "evidence": "HPV阴性组中NMR每升高1-SD，aHR 1.28（95%CI 1.13-1.46），即生存风险升高"
+     },
+     {
+      "claim": "治疗后SIR标志物携带HPV状态特异的预后信息",
+      "evidence": "同一组标志物在两个HPV亚组中效应方向或显著性不同（LMR仅阳性显著、NMR仅阴性显著），提示其预后含义随HPV状态改变"
+     }
+    ],
+    "effect": "HPV阳性组LMR：aHR 0.75（95%CI 0.57-0.98）；HPV阴性组NMR：aHR 1.28（95%CI 1.13-1.46）；NLR与WBC的效应量未报告具体数值",
+    "relation": "q5（口腔鳞癌免疫微环境与微生物组）——提供新解释：将宿主系统性炎症（中性粒/淋巴/单核细胞比值）与HPV状态耦合，提示外周免疫炎症背景可作为HNSCC预后的分层维度，但不直接涉及微生物组或肿瘤局部免疫。",
+    "why": "它把'治疗后'时间点与'HPV分层'两个维度结合，说明同一炎症比值在不同HPV背景下预后含义相反，提示临床不能笼统使用NLR/LMR/NMR，而应按HPV状态解释；这改变了对SIR标志物'普适预后价值'的理解，也给出了一个低成本、常规可得的风险分层思路。",
+    "limitations": [
+     "摘要未报告NLR与WBC的具体效应量与置信区间，其临床可用性判断受限",
+     "标志物取样窗口为90天±60天，较宽，可能受感染、复发或辅助治疗影响，摘要未说明如何处理这些混杂",
+     "调整变量中未见分期、肿瘤部位、合并症等经典预后因素，是否充分控制疾病负荷摘要未说明"
+    ],
+    "transferable": "按分子分层（如HPV状态）分别建模、并以每1-SD升高估计aHR的分析框架，可迁移到q1/q4中'种植体周炎免疫标志物按种植体表面或宿主表型分层'的队列设计；治疗后单一时点的外周血NLR/LMR/NMR也易于在课题中复现。",
+    "followups": [
+     "NLR与WBC在两个HPV亚组中的aHR与95%CI分别是多少，是否达到统计学显著？",
+     "模型是否调整了TNM分期、肿瘤原发部位与合并症，这些是否为残留混杂？",
+     "治疗后90天±60天窗口内是否纳入了仍在治疗、已复发或合并急性感染的患者？"
+    ],
+    "glossary": [
+     {
+      "en": "SIR (systemic inflammatory response)",
+      "cn": "系统性炎症反应"
+     },
+     {
+      "en": "NLR (neutrophil-to-lymphocyte ratio)",
+      "cn": "中性粒细胞/淋巴细胞比值"
+     },
+     {
+      "en": "LMR (lymphocyte-to-monocyte ratio)",
+      "cn": "淋巴细胞/单核细胞比值"
+     },
+     {
+      "en": "NMR (neutrophil-to-monocyte ratio)",
+      "cn": "中性粒细胞/单核细胞比值"
+     },
+     {
+      "en": "HNSCC (head and neck squamous cell carc…",
+      "cn": "头颈部鳞状细胞癌"
+     },
+     {
+      "en": "HPV (human papillomavirus)",
+      "cn": "人乳头瘤病毒"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": 92.0,
+     "problems": [],
+     "repaired_by": "mimo-v2.6-flash",
+     "attempts": 1
+    }
+   }
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1007/s00784-026-07325-5",
+   "pmid": "43132975",
+   "doi": "10.1007/s00784-026-07325-5",
+   "title": "Influence of post-processing protocols on the properties of 3D-printed definitive resin composites for indirect restorations: a systematic review of in vitro studies",
+   "title_zh": null,
+   "journal": "Clinical oral investigations",
+   "date": "2026-12-04",
+   "authors": [
+    "de Melo LA",
+    "Dos Santos Filho FP",
+    "Carvalho MG",
+    "Cabral AEA",
+    "de Oliveira DC",
+    "da Silva EVF"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43132975/",
+   "pmcid": "12138257",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "材料与生物材料",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": true,
+   "cluster": "材料与生物材料",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 40.3
+   },
+   "heuristic": 47.4,
+   "breakdown": {
+    "topic": 12.4,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: To evaluate the influence of post-processing protocols on the mechanical, optical, surface, physicochemical, and biological properties of 3D-printed permanent resin composites for indirect restorations. MATERIALS AND METHODS: This systematic review followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines. PubMed/MEDLINE, Scopus, Web of Science, Cochrane Library, and Embase were searched on October 10, 2026. Risk of bias was assessed using the Quality Assessment Tool for In Vitro Studies (QUIN). RESULTS: Twenty-four in vitro studies were included. No eligible in vivo or clinical studies were identified. For VarseoSmile Crown Plus, 96% ethanol yielded the highest flexural strength, whereas InovaPrint Wash yielded the highest elastic modulus and lowest solubility. For Permanent Crown, two 5-minute washes with 99% isopropyl alcohol yielded the highest flexural strength among tested protocols and reduced residual monomer release. Extended post-curing and different curing units improved selected mechanical properties and degree of conversion in some materials. Nitrogen- and glycerin-assisted protocols affected mechanical and optical properties, with variable color outcomes. Finishing and polishing generally reduced roughness and increased gloss, whereas glazing effects varied by material and aging. Specific glazing reduced protein adsorption under acidic artificial saliva conditions. Microbial adhesion was not consistently reduced. QUIN indicated low risk of bias in 7 studies and moderate risk in 17. CONCLUSIONS: Post-processing effects vary by material and protocol. Washing, post-curing, oxygen inhibition-reducing strategies, and multistep polishing showed potential laboratory benefits for selected properties. Exclusively in vitro, heterogeneous evidence does not establish clinical superiority or support universal post-processing recommendations.",
+   "tags": [
+    "3D printing",
+    "Finishing",
+    "Indirect restoration",
+    "Post-polymerization",
+    "Post-processing",
+    "Resin composite"
+   ]
+  },
+  {
+   "id": "10.1111/eos.70172",
+   "pmid": "43130367",
+   "doi": "10.1111/eos.70172",
+   "title": "Minimally invasive caries management strategies for permanent posterior teeth: A systematic review and network meta-analysis",
+   "title_zh": "后牙微创龋修复策略网络Meta分析",
+   "journal": "European journal of oral sciences",
+   "date": "2026-12-03",
+   "authors": [
+    "Chaple Gil AM",
+    "Pereda Vázquez L",
+    "Santiesteban Velázquez M",
+    "Menendez JJ",
+    "Gutiérrez Da Venezia PF"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43130367/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "龋病修复",
+   "one_line": "11项RCT NMA：HVGIC微创修复显著优于汞合金，失败OR降至0.66",
+   "so_what": "NMA方法框架可借鉴，内容偏离q1–q5",
+   "caution": "无闭合环，7/11入定量，异质性高",
+   "score": {
+    "final": 33.3,
+    "match": 15.0,
+    "novelty": 45.0,
+    "rigor": 60.0,
+    "impact": 40.0,
+    "transfer": 20.0
+   },
+   "heuristic": 35.7,
+   "breakdown": {
+    "topic": 1.7,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "To compare carious tissue removal and immediate restoration strategies for cavitated dentinal lesions in vital permanent posterior teeth, using restoration failure as the primary outcome. PubMed, Embase, Scopus, Web of Science and the Cochrane Library were searched through May 2026. Screening was performed independently in duplicate. Treatment nodes combined removal approach and restorative material. Risk of bias was assessed using RoB 2. Random-effects network meta-analysis was performed within the connected evidence component, with the remaining comparison analysed pairwise. Prespecified sensitivity analyses examined rare events, effect measure, heterogeneity estimation and clustering. Eleven trials were included; seven contributed to quantitative synthesis. The network contained six connected nodes from five trials, without closed loops, plus one disconnected comparison. Compared with atraumatic restorative treatment using high-viscosity glass ionomer cement, conventional removal with amalgam showed higher failure odds (OR 1.51, 95% CI 1.11-2.04), whereas metal-reinforced glass ionomer showed lower odds (OR 0.24, 95% CI 0.07-0.76). Therapeutic sealing results were highly follow-up dependent. Selective removal and stepwise excavation did not differ (OR 1.11, 95% CI 0.53-2.29). Evidence was too fragmented to establish superiority, non-inferiority, equivalence or a treatment hierarchy.",
+   "tags": [
+    "atraumatic restorative treatment",
+    "caries management",
+    "carious tissue removal",
+    "minimally invasive dentistry",
+    "network meta‐analysis",
+    "permanent posterior teeth"
+   ]
+  },
+  {
+   "id": "10.1111/iej.70305",
+   "pmid": "43130571",
+   "doi": "10.1111/iej.70305",
+   "title": "Influence of Cyclophosphamide-Induced Immunosuppression on the Biocompatibility and Bioactivity of Bioceramic Repair Materials",
+   "title_zh": null,
+   "journal": "International endodontic journal",
+   "date": "2026-12-03",
+   "authors": [
+    "Maia CA",
+    "Arruda TCFT",
+    "Vasconcellos BLC",
+    "Goto J",
+    "Braga AD",
+    "Macari S",
+    "Cintra LTA",
+    "Amaral FA",
+    "Ervolino E",
+    "Tavares WLF",
+    "Cosme-Silva L",
+    "da Silva TA"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43130571/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周炎通过哪些可验证的通…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周炎通过哪些可验证的通…",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 32.4
+   },
+   "heuristic": 38.1,
+   "breakdown": {
+    "topic": 4.1,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "AIM: To evaluate In vivo the effect of cyclophosphamide (CTX)-induced immunosuppression on the inflammatory response and bioactivity of bioceramic repair materials. METHODOLOGY: Seventy mice were randomly assigned to immunosuppressed (IM) or non-immunosuppressed (NI) groups. Immunosuppression was induced by CTX administration (200 mg/kg), followed by maintenance doses; NI animals received saline solution. Three animals of each condition were utilized for confirmation of immunosuppression in the IM group by flow cytometry. Polyethylene tubes filled with white-MTA, Bio-C Repair, PBS Cimmo HP or empty (control) were implanted in the dorsal subcutaneous tissue of the other 64 animals. After 7-30 days, animals were euthanized. Blood, spleen and thymus were collected for flow cytometry analysis. The tubes with subjacent tissue were processed for histological analysis using haematoxylin-eosin and von Kossa (VK) staining, polarized light (PL) and immunohistochemistry analysis [interleukin (IL)-1β]. The statistical analysis was performed (p < 0.05). RESULTS: CTX promoted significant reduction in the total number of cells, in the absolute number of CD45+ cells (p 0.05). At 30 days, inflammation was predominantly mild across all groups, regardless of systemic condition (p > 0.05). All materials had positivity for VK or PL at both periods. Overall, IM animals from the material groups had lower IL-1β immunolabelling at 7 days, with significant differences in the white-MTA and PBS Cimmo HP compared with the NI animals; at 30 days, significant immunolabelling was observed for IM animals of Control and PBS Cimmo HP groups compared to NI animals (p > 0.05). CONCLUSION: Cyclophosphamide-induced immunosuppression attenuated the early inflammatory response to bioceramic materials, followed by a subsequent increase over time; mineralization-associated VK/PL-positive structures were observed in all material groups, regardless of the systemic condition.",
+   "tags": [
+    "animal model",
+    "bioceramics",
+    "cyclophosphamide",
+    "immunosuppression therapy"
+   ]
+  },
+  {
+   "id": "10.1016/j.joen.2026.11.014",
+   "pmid": "43126272",
+   "doi": "10.1016/j.joen.2026.11.014",
+   "title": "Cortical Bone Regeneration and Periradicular Healing Following Endodontic Microsurgery Grafted with Leukocyte and Platelet-Rich Fibrin (L-PRF): One Year Evaluation with Cone Beam Computed Tomography",
+   "title_zh": "L-PRF辅助根尖手术皮质骨再生CBCT一年评估",
+   "journal": "Journal of endodontics",
+   "date": "2026-12-02",
+   "authors": [
+    "Grinsell AJ",
+    "Kratchman SI",
+    "Kumar A",
+    "Kohli M",
+    "Karabucak B"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43126272/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": 35,
+   "sample_note": "n=35 patients",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "根外骨愈合",
+   "one_line": "35例L-PRF根尖手术vs历史对照：皮质骨完全再生55.3% vs 46.2%，无统计学差异",
+   "so_what": "仅背景",
+   "caution": "回顾性+历史对照，n小，结论阴性且设计缺陷多",
+   "score": {
+    "final": 19.0,
+    "match": 20.0,
+    "novelty": 30.0,
+    "rigor": 25.0,
+    "impact": 15.0,
+    "transfer": 15.0
+   },
+   "heuristic": 55.5,
+   "breakdown": {
+    "topic": 16.2,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 4.2,
+    "fresh": 5.0,
+    "method": 2.2
+   },
+   "abstract": "INTRODUCTION: This observational retrospective study evaluated cortical plate and periradicular healing following endodontic microsurgery grafted with leukocyte and platelet-rich fibrin (L-PRF) using 2D periapical radiographs and 3D cone-beam computed tomography (CBCT). METHODS: Seventy patients (77 osteotomies) were treated with L-PRF, of which 35 patients (41 osteotomies) met the inclusion criteria for analysis and comparison with a historical no-graft control group. Healing outcomes were assessed at one year using Molven's 2D, PENN 3D criteria and Von Arx's C-score. The osteotomy site was the unit of analysis, with significance at p < .05. RESULTS: Complete cortical plate regeneration occurred in 55.3% of L-PRF and 46.2% of historical no-graft sites OR 1.44, (95% CI: 0.53-3.98). PENN 3D complete healing was 55.3% vs 38.5% (OR 1.98, 0.72-5.59). Molven 2D complete healing was lower with L-PRF (63.2% vs 88.5%; OR 0.22, 0.05-0.79), which was significant. There was no statistical significance between L-PRF and historical groups. CONCLUSION: The study did not find a statistically significant difference in the primary outcome of complete cortical regeneration, with no clear benefit favoring L-PRF. Further randomized controlled trials with larger sample sizes and longer follow-up periods are warranted to clarify its clinical benefits, especially in complex lesions.",
+   "tags": []
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107222",
+   "pmid": "43132210",
+   "doi": "10.1016/j.jdent.2026.107222",
+   "title": "Effectiveness and safety of \"customized\" and \"conventional\" titanium meshes for vertical ridge augmentation: a systematic review with meta-analysis and meta-regression",
+   "title_zh": "定制与常规钛网垂直骨增量系统评价",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-03",
+   "authors": [
+    "Cucchi A",
+    "Tedeschi L",
+    "Seiler M",
+    "Fiorino A",
+    "Lizio G",
+    "Hartmann A"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43132210/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": 10,
+   "sample_note": "n=10 patients",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "骨增量材料",
+   "one_line": "1449例网状Meta：定制钛网垂直骨增量优于常规网（+1.9mm），但RCT直接比较不显著",
+   "so_what": "种植前骨增量选网有循证依据，机制层面未涉及",
+   "caution": "RCT仅间接比较，合并异质性大",
+   "score": {
+    "final": 61.2,
+    "match": 65.0,
+    "novelty": 45.0,
+    "rigor": 70.0,
+    "impact": 55.0,
+    "transfer": 50.0
+   },
+   "heuristic": 68.1,
+   "breakdown": {
+    "topic": 29.2,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 2.8,
+    "fresh": 6.0,
+    "method": 2.2
+   },
+   "abstract": "OBJECTIVES: To compare customized and conventional titanium meshes for vertical alveolar ridge augmentation. MATERIALS AND METHODS: PubMed, Embase, CENTRAL, Web of Science and LILACS were searched for publications available up to 31 December 2025 for randomized controlled trials (RCTs) and observational studies of adult ridge augmentation; case series required ≥10 patients. Risk of bias and methodological quality were assessed using RoB 2, ROBINS-I, MINORS and JBI. Linked reports were consolidated by cohort before random-effects pooling. RESULTS: Seventy reports represented 54 cohorts and 1,449 recorded mesh-treated patients. Primary RCT-only indirect comparisons were inconclusive for vertical bone gain (VBG; mean difference [MD] 1.35 mm, 95% CI -0.40-3.10) and healing complications (odds ratio [OR] 1.03, 95% CI 0.45-2.11). In RCTs plus prospective studies, pooled VBG from 18 cohorts was 5.76 versus 3.85 mm with customized versus conventional meshes (indirect MD 1.90 mm, 95% CI 0.58-3.22; p=0.008). Pooled healing-complication proportions from 24 cohorts were 13.1% versus 17.3% (OR 0.82, 95% CI 0.36-1.78). The VBG contrast became non-significant after jointly excluding site-based records (MD 1.42 mm, 95% CI -0.38-3.23). Across all designs, the MD was 0.85 mm (95% CI -0.30-2.01). Pooled VBG was 4.04, 4.77 and 5.15 mm for conventional non-prebent, conventional prebent and customized meshes (global p=0.248). Exposure (17.1% versus 22.7%), infection (2.9% versus 4.4%) and complete graft failure (1.4% versus 2.9%) numerically favoured customization; comparisons were inconclusive. Pooled implant survival approached 99.5% in both groups. Heterogeneity (I² often >90%), confounding and predominantly indirect comparisons limited inference. CONCLUSIONS: Customized titanium meshes exhibit potentially promising regenerative patterns; however, definitive comparative superiority remains unproven due to high data heterogeneity. REGISTRATION: PROSPERO CRD42022322452.",
+   "tags": [
+    "CAD/CAM",
+    "Digital dentistry",
+    "Guided bone regeneration",
+    "Systematic review",
+    "Titanium mesh",
+    "Vertical ridge augmentation"
+   ]
+  },
+  {
+   "id": "10.1007/s00784-026-07319-3",
+   "pmid": "43133027",
+   "doi": "10.1007/s00784-026-07319-3",
+   "title": "Periodontal therapy as a strategy for reducing salivary levels of biogenic amines as nitrosamine precursors in severe periodontitis",
+   "title_zh": "重度牙周炎唾液生物胺与亚硝胺前体变化",
+   "journal": "Clinical oral investigations",
+   "date": "2026-12-04",
+   "authors": [
+    "Arabaci T",
+    "Naderlou F",
+    "Has LC",
+    "Sagsoz Ö"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133027/",
+   "pmcid": "6921107",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "牙周-全身代谢",
+   "one_line": "Stage III-IV牙周炎唾液生物胺/亚硝胺前体升高，非手术牙周治疗后显著下降",
+   "so_what": "牙周炎→全身亚硝胺负荷是q2可验证的致癌通路",
+   "caution": "单次唾液采样，未排除吸烟/饮食混杂，因果链未闭合",
+   "score": {
+    "final": 55.2,
+    "match": 55.0,
+    "novelty": 60.0,
+    "rigor": 45.0,
+    "impact": 55.0,
+    "transfer": 50.0
+   },
+   "heuristic": 60.3,
+   "breakdown": {
+    "topic": 28.3,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: This cohort study aimed to investigate salivary levels of biogenic amines including spermine, spermidine, putrescine, cadaverine, tyramine, histamine, tryptamine, and 2-phenethylamine, and nitrosamines such as N-Nitrosomorpholine (N-MOR), N-Nitrosodiethylamine (N-DEA), N-Nitrosopyrrolidine (N-PYR), N-Nitrosopiperidine (N-PIP), N-Nitrosodibutylamine (N-DBA), and N-Nitrosodipropylamine (N-DPA) in stage III-IV periodontitis. It evaluated the impact of non-surgical periodontal therapy (NSPT) on these metabolic byproducts and their relationship with clinical periodontal parameters. MATERIALS AND METHODS: The study included Stage III-IV periodontitis patients and healthy controls. Baseline clinical parameters including Plaque Index (PI), Calculus Index (CI), Gingival Index (GI), Clinical Attachment Level (CAL), and Probing Pocket Depth (PPD) were recorded, alongside unstimulated saliva samples. In periodontitis patients, evaluations were repeated three weeks following NSPT completion. Data were evaluated across three groups: Healthy, Periodontitis Pre-treatment, and Periodontitis Post-treatment. Analyses were performed via LC-MS/MS. RESULTS: Periodontitis patients exhibited significantly higher salivary levels of spermine, spermidine, putrescine, cadaverine, and tyramine compared to healthy controls (Table 3). Following NSPT, significant improvements occurred in all clinical parameters, accompanied by statistically significant reductions in all measurable biogenic amines. Tryptamine, 2-phenethylamine, and N-nitroso compounds remained below the limit of quantification (LOQ); thus, no statistical comparisons were performed for them. Significant positive correlations emerged between clinical parameters and specific biogenic amines (spermine, spermidine, putrescine, cadaverine) (Table 4). Histamine and tyramine associations were not statistically significant. CONCLUSIONS: Advanced periodontitis and poor oral hygiene were associated with elevated measurable biogenic amines, which NSPT effectively reduced. CLINICAL RELEVANCE: NSPT significantly reduces the salivary biogenic amine burden, reflecting effective metabolic normalization of the oral microenvironment in severe periodontitis.",
+   "tags": [
+    "Biogenic amines",
+    "Nitrosamine precursors",
+    "Non-surgical periodontal therapy",
+    "Periodontitis"
+   ]
+  },
+  {
+   "id": "10.1016/j.joen.2026.11.013",
+   "pmid": "43126271",
+   "doi": "10.1016/j.joen.2026.11.013",
+   "title": "CCL2 Modulates Inflammatory and Osteoclastogenic Gene Networks in a Multicellular Model of Apical Periodontitis",
+   "title_zh": "CCL2调控根尖周多细胞模型骨吸收基因网络",
+   "journal": "Journal of endodontics",
+   "date": "2026-12-02",
+   "authors": [
+    "Ferraz DC",
+    "Gomes Moura CC",
+    "Garlet GP",
+    "Letra A",
+    "Silva RM"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43126271/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "in_vitro",
+   "design_label": "体外/细胞",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "根尖周免疫",
+   "one_line": "LPS诱导PDLC-SCAP-THP-1共培养：CCL2上调促炎与破骨基因共表达网络",
+   "so_what": "CCL2-巨噬细胞轴可作为种植体周/根尖周骨吸收干预靶点",
+   "caution": "体外共培养，THP-1非原代，LPS 10μg远超生理浓度",
+   "score": {
+    "final": 51.1,
+    "match": 60.0,
+    "novelty": 55.0,
+    "rigor": 30.0,
+    "impact": 40.0,
+    "transfer": 55.0
+   },
+   "heuristic": 52.3,
+   "breakdown": {
+    "topic": 30.3,
+    "journal": 10.0,
+    "design": 7,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "INTRODUCTION: Apical periodontitis (AP) is a host-mediated inflammatory disease characterized by periapical tissue destruction and bone resorption. Although C-C motif chemokine ligand 2 (CCL2) regulates immune cell recruitment and macrophage activity, its role in multicellular signaling during AP remains poorly understood. METHODS: We used a transwell co-culture model of periodontal ligament cells (PDLCs), stem cells from the apical papilla (SCAPs), and THP-1-derived macrophages to investigate the effects of CCL2 under lipopolysaccharide (LPS)-induced inflammatory conditions. Cells were stimulated with LPS (10 μg/mL) for 24 hours, followed by CCL2 treatment (15 ng/mL). Cellular responses were evaluated at 24, 48, and 72 hours, through cell proliferation and migration assays, macrophage activation, and expression of inflammatory and osteoclastogenic genes and proteins. Quantitative data were analyzed using Student's t-test or ANOVA with Tukey's or Dunnett's post-hoc tests. Spearman correlation assessed treatment-specific gene co-expression. Significance was set at α ≤ 0.05. RESULTS: CCL2 did not alter PDLC or SCAP proliferation but significantly enhanced PDLC migration under inflammatory conditions (P≤.05). Macrophage activation was increased in all treatment groups, with the highest CD86 expression observed upon LPS+CCL2 stimulation (P≤.05). Gene expression responses were cell type-specific and amplified in co-culture, particularly at 48-72 hours. Correlation analysis showed distinct patterns of gene co-expression across treatment conditions. Western blot showed reduced IFN-γ and increased ALP and OPG proteins with LPS+CCL2 in macrophages. CONCLUSION: CCL2 was associated with context-dependent patterns of inflammatory gene and protein expression in an in vitro multicellular model simulating AP.",
+   "tags": [
+    "apical periodontitis",
+    "chemokine CCL2",
+    "endodontic disease",
+    "mesenchymal stem cells"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107221",
+   "pmid": "43126267",
+   "doi": "10.1016/j.jdent.2026.107221",
+   "title": "Hyperglycemia Is Associated with Adiponectin-Positive Perivascular Changes in Periodontal Ligament and Dental Pulp Tissues",
+   "title_zh": null,
+   "journal": "Journal of dentistry",
+   "date": "2026-12-02",
+   "authors": [
+    "Gomez-Kasimoto S",
+    "Ohkura N",
+    "Ida T",
+    "Takahara S",
+    "Baldeon-Gutierrez R",
+    "Thongtade P",
+    "Yoshiba N",
+    "Noiri Y"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43126267/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周与宿主免疫",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 39.1
+   },
+   "heuristic": 46.0,
+   "breakdown": {
+    "topic": 22.0,
+    "journal": 10.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: Chronic hyperglycemia impairs periodontal ligament and dental pulp stromal cell function, reducing tissue repair capacity. This study investigated whether hyperglycemia is associated with adiponectin-positive perivascular changes and with changes in osteogenic and adipogenesis-associated marker expression and remodeling-associated marker expression. METHODS: Double immunofluorescence staining for adiponectin, transforming growth factor-β1 (TGF-β1), and α-smooth muscle actin (α-SMA) was performed in periodontal ligament and dental pulp tissues from streptozotocin-induced type 1 diabetic rats and controls. Rat periodontal ligament stromal cells and human dental pulp stromal cells were cultured under normoglycemic or high-glucose conditions. Osteogenic, adipogenic, remodeling-related, and nutrient-sensing-related transcripts were quantified by real-time polymerase chain reaction. Osteogenic differentiation was further evaluated by alkaline phosphatase (ALP) and Alizarin Red S staining. RESULTS: In diabetic tissues, adiponectin-positive signals increased predominantly in perivascular regions and colocalized with α-SMA and TGF-β1. High-glucose conditions suppressed osteogenic marker expression, ALP activity, and mineralized matrix formation in both cell types while upregulating genes associated with adipogenesis and remodeling. Changes in nutrient-sensing-related transcripts accompanied these alterations in differentiation-associated marker expression. CONCLUSIONS: Hyperglycemia is associated with adiponectin-positive perivascular changes in periodontal ligament and dental pulp tissues, accompanied by increased adipogenic and fibrosis-associated marker expression and suppressed osteogenic differentiation. These changes may contribute to impaired periodontal and pulpal tissue repair. CLINICAL SIGNIFICANCE: Hyperglycemia-associated changes in the perivascular niche and stromal cell differentiation may compromise periodontal and pulpal repair. This suggests that metabolic control may be relevant to dental treatments relying on endogenous tissue repair.",
+   "tags": [
+    "Adipogenesis",
+    "Adiponectin",
+    "Dental Pulp",
+    "Hyperglycemia",
+    "Periodontal Ligament",
+    "Type 1 Diabetes Mellitus"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1111/jcpe.70234",
+   "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard-Length Implants: A Nationwide Retrospective Propensity-Matched Cohort Study",
+   "journal": "Journal of clinical periodontology",
+   "date_shown": "2026-11-28",
+   "score": 43.2,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
+   "days_waiting": 7
+  },
+  {
+   "id": "10.1111/iej.70317",
+   "title": "Epigenome Editing in Endodontics: Current Evidence and Translational Prospects",
+   "journal": "International endodontic journal",
+   "date_shown": "2026-11-28",
+   "score": 38.3,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
+   "days_waiting": 7
+  },
+  {
+   "id": "10.1007/s00784-026-07306-8",
+   "title": "Can preventive dental interventions trigger MRONJ? A retrospective cohort study on prevention protocols and healing time before antiresorptive therapy",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 37.8,
+   "one_line": "",
+   "cluster": "儿童口腔与预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086463/",
+   "days_waiting": 7
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107204",
+   "title": "Full-arch immediate function rehabilitations using Extramaxillary Zygomatic Implants in the severely atrophic maxillae: Retrospective study with 9.5 to 20 years of follow-up",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-11-28",
+   "score": 36.6,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085649/",
+   "days_waiting": 7
+  },
+  {
+   "id": "10.1007/s00784-026-07309-5",
+   "title": "Effects of waiting-room-initiated music on self-reported dental anxiety, physiological responses, and cortisol-oxytocin relationship during restorative dental treatment",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 34.2,
+   "one_line": "",
+   "cluster": "其他",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097174/",
+   "days_waiting": 7
+  },
+  {
+   "id": "10.1111/eos.70173",
+   "title": "Exploring the proteomic landscape of enamel beyond molar incisor hypomineralization opacities: An LC-MS study",
+   "journal": "European journal of oral sciences",
+   "date_shown": "2026-11-28",
+   "score": 32.4,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43096132/",
+   "days_waiting": 7
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}
