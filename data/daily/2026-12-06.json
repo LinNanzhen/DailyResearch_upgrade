@@ -1,0 +1,1003 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T10:38:50+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 9,
+  "prompt_tokens": 25038,
+  "completion_tokens": 23615
+ },
+ "stats": {
+  "candidates": 167,
+  "raw": 167,
+  "fetched": 18,
+  "raw_dropped_type": 20,
+  "no_abstract": 6,
+  "gated": 18,
+  "scored": 13,
+  "shown": 10,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 9,
+  "quality_failed": 0,
+  "quality_repaired": 1
+ },
+ "must_read": {
+  "id": "10.1016/j.jdent.2026.107225",
+  "pmid": "43139262",
+  "doi": "10.1016/j.jdent.2026.107225",
+  "title": "Effect of a Miniaturized Electromagnetic Device on Peri-Implant Soft Tissue Contour: A Secondary Analysis of a Randomized Clinical Trial",
+  "title_zh": "微型电磁装置对种植体周软组织轮廓的影响：一项随机临床试验的二次分析",
+  "journal": "Journal of dentistry",
+  "date": "2026-12-04",
+  "authors": [
+   "Greco CM",
+   "Hassan MA",
+   "Mayer Y",
+   "Barak S",
+   "Monje A",
+   "Faot F",
+   "Shibli JA"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43139262/",
+  "pmcid": "",
+  "cited_by": 0,
+  "design": "rct",
+  "design_label": "随机对照",
+  "design_level": 6,
+  "sample_n": 20,
+  "sample_note": "n=20 participants",
+  "tier": "B",
+  "domain": "种植体周的免疫微环境（巨…",
+  "methods": [
+   "rct"
+  ],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "is_open_access": false,
+  "cluster": "种植体周软组织",
+  "one_line": "20例split-mouth RCT中PEMF种植体60天口内扫描轮廓追踪",
+  "so_what": "实验性黏膜炎模型+数字扫描设计可借鉴",
+  "caution": "n=20次级分析，读数为几何量非免疫指标",
+  "score": {
+   "final": 42.1,
+   "match": 35.0,
+   "novelty": 45.0,
+   "rigor": 50.0,
+   "impact": 30.0,
+   "transfer": 25.0
+  },
+  "heuristic": 56.1,
+  "breakdown": {
+   "topic": 16.4,
+   "journal": 10.0,
+   "design": 18,
+   "sample": 3.5,
+   "fresh": 6.0,
+   "method": 2.2
+  },
+  "abstract": "OBJECTIVES: To evaluate whether a miniaturized electromagnetic device (MED) healing abutment delivering a pulsed electromagnetic field (PEMF) changes the buccal peri-implant soft tissue contour. METHODS: In this secondary analysis of a randomized split-mouth clinical trial, 20 participants received an active MED healing abutment (pulse) on one implant and an identical, non-activated abutment (control) on the other implant. A 21-day experimental mucositis protocol started at abutment placement. The change in the buccal soft tissue contour from baseline was measured at 0, 1, and 2 mm apical to the mucosal margin by superimposition of intraoral scans over 60 days. RESULTS: At the mucosal margin, the median deviation was +0.84 to +0.92 mm and +0.06 to +0.20 mm (all p < 0.001); at 1 mm, it was +0.52 to +0.65 mm and +0.06 to +0.12 mm (all p < 0.01), at pulse and control sites, respectively. At 2 mm, the difference was significant at day 3 only. The pulse change showed no significant variation over time, whereas the control change increased gradually during biofilm accumulation. CONCLUSIONS: Compared with non-activated abutments, active MED healing abutments consistently increased the buccal peri-implant soft tissue contour from day 3 up to 60 days following installation, beyond the active period of the device. Focused PEMF warrants investigation as a non-invasive approach for modifying the peri-implant soft tissue phenotype. CLINICAL SIGNIFICANCE: The 0.5 to 0.9 mm contour gain occurred near the mucosal margin, the region targeted when modifying the peri-implant phenotype.",
+  "tags": [
+   "dental implant",
+   "intraoral scanning",
+   "mucositis",
+   "peri-implant mucosa",
+   "pulsed electromagnetic field"
+  ],
+  "deep": {
+   "title_zh": "微型电磁装置对种植体周软组织轮廓的影响：一项随机临床试验的二次分析",
+   "one_sentence": "聚焦PEMF愈合基台使唇侧软组织轮廓较未激活对照多外移0.5–0.9 mm（p<0.001），效应持续至60天。",
+   "question": "聚焦脉冲电磁场能否在无侵入操作下特异性重塑种植体唇侧软组织表型（contour），且该效应是否超越电磁激活窗口仍持续存在？",
+   "design": "随机分侧（split-mouth）设计二次分析：20名受试者一侧植入激活MED愈合基台（pulse）、另一侧植入同型号未激活基台（control），基台放置后启动21天实验性黏膜炎方案，以口内扫描叠加法于第0/1/2 mm处测量唇侧软组织轮廓变化，随访60天。",
+   "sample_desc": "20名人类种植患者（具体人群来源摘要未说明）",
+   "findings": [
+    {
+     "claim": "激活MED使黏膜缘（0 mm）软组织轮廓显著外移",
+     "evidence": "脉冲组中位偏差+0.84～+0.92 mm，对照组+0.06～+0.20 mm，各时点均p<0.001"
+    },
+    {
+     "claim": "1 mm处轮廓增益显著但幅度较小",
+     "evidence": "脉冲组+0.52～+0.65 mm，对照组+0.06～+0.12 mm，各时点均p<0.01"
+    },
+    {
+     "claim": "效应高度集中于黏膜缘，2 mm深处仅第3天有差异",
+     "evidence": "2 mm处仅day 3差异显著，后续时点不再显著"
+    },
+    {
+     "claim": "脉冲组轮廓变化在60天内呈平台期，无时间趋势",
+     "evidence": "摘要原文：The pulse change showed no significant variation over time"
+    }
+   ],
+   "effect": "摘要仅报告中位偏差范围（黏膜缘+0.84～+0.92 mm vs +0.06～+0.20 mm；1 mm +0.52～+0.65 mm vs +0.06～+0.12 mm），未报告95%置信区间或Cohen's d。",
+   "relation": "与q4（生物材料表面/降解产物如何编程宿主免疫反应）最为相关：PEMF作为非化学、非降解产物的物理刺激，提供了一条绕过材料-细胞界面的'编程宿主反应'新通路。同时与q1（种植体周免疫微环境）交叉：21天实验性黏膜炎方案本身即炎症驱动模型，对照组轮廓随生物膜堆积增加的现象提示巨噬细胞/IL-1β轴可能参与软组织改建，但摘要未提供组织学或细胞因子数据。",
+   "why": "它把'软组织轮廓'从纯美学/外科指标提升为'种植体周软组织表型'的可量化终点，且用split-mouth自身对照排除了个体差异；证明了无手术、无植入物降解产物介入的情况下，聚焦物理场即可改变软组织轮廓，为q4中'非材料降解通路编程宿主反应'提供了全新干预维度。",
+   "limitations": [
+    "仅20例且split-mouth设计，存在侧间干扰（一侧PEMF效应可能通过全身免疫或神经反射影响对侧软组织），样本量不足以排除个体效应异质性",
+    "二次分析，原始RCT主要终点未知，统计检验是否做多重校正（Bonferroni等）摘要未说明，0/1/2 mm三个水平×多个时点的交互检验存在family-wise误差膨胀风险",
+    "仅测量唇侧单一维度轮廓，未涉及舌侧、近远中对称性；且未做组织学、弹性成像或免疫组化验证，无法区分'轮廓外移'是真正的新生软组织还是炎症性水肿"
+   ],
+   "transferable": "口内扫描叠加法（intraoral scan superimposition）作为软组织轮廓随时间动态量化的无创方法，可直接搬到种植骨再生或牙周软组织再生的临床前/早期临床研究中；21天实验性黏膜炎方案作为标准化、可重复的炎症刺激模型，也可用于评估不同生物材料或物理刺激对种植体周软组织表型的影响。",
+   "followups": [
+    "MED的具体电磁参数（频率、磁场强度mT、脉冲周期、每日激活时长与总激活天数）是多少？是否存在剂量-响应曲线？原始RCT方案或设备说明书中能否查到？",
+    "对照组'轮廓随生物膜堆积逐渐增加'究竟是牙龈炎症性水肿还是真正的软组织新生？原文是否包含弹性成像（如Shear Wave Elastography）或组织活检数据来区分？",
+    "21天实验性黏膜炎方案期间是否同步检测了种植体周菌群（红色复合菌、Peptostreptococcus）或宿主炎症因子（IL-1β、TNF-α、S100A8/A9）水平？PEMF组与对照组在这些指标上是否有差异？"
+   ],
+   "glossary": [
+    {
+     "en": "MED (Miniaturized Electromagnetic Devic…",
+     "cn": "微型电磁装置"
+    },
+    {
+     "en": "PEMF (Pulsed Electromagnetic Field)",
+     "cn": "脉冲电磁场"
+    },
+    {
+     "en": "healing abutment",
+     "cn": "愈合基台"
+    },
+    {
+     "en": "split-mouth design",
+     "cn": "分侧对照设计"
+    },
+    {
+     "en": "experimental mucositis",
+     "cn": "实验性黏膜炎"
+    },
+    {
+     "en": "intraoral scan superimposition",
+     "cn": "口内扫描叠加法"
+    }
+   ],
+   "reading_minutes": 12,
+   "quality": {
+    "passed": true,
+    "score": 100.0,
+    "judge_score": 92.0,
+    "problems": [],
+    "repaired_by": "",
+    "attempts": 0
+   }
+  }
+ },
+ "must_reads": [
+  {
+   "id": "10.1016/j.jdent.2026.107225",
+   "pmid": "43139262",
+   "doi": "10.1016/j.jdent.2026.107225",
+   "title": "Effect of a Miniaturized Electromagnetic Device on Peri-Implant Soft Tissue Contour: A Secondary Analysis of a Randomized Clinical Trial",
+   "title_zh": "微型电磁装置对种植体周软组织轮廓的影响：一项随机临床试验的二次分析",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-04",
+   "authors": [
+    "Greco CM",
+    "Hassan MA",
+    "Mayer Y",
+    "Barak S",
+    "Monje A",
+    "Faot F",
+    "Shibli JA"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43139262/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": 20,
+   "sample_note": "n=20 participants",
+   "tier": "B",
+   "domain": "种植体周的免疫微环境（巨…",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "种植体周软组织",
+   "one_line": "20例split-mouth RCT中PEMF种植体60天口内扫描轮廓追踪",
+   "so_what": "实验性黏膜炎模型+数字扫描设计可借鉴",
+   "caution": "n=20次级分析，读数为几何量非免疫指标",
+   "score": {
+    "final": 42.1,
+    "match": 35.0,
+    "novelty": 45.0,
+    "rigor": 50.0,
+    "impact": 30.0,
+    "transfer": 25.0
+   },
+   "heuristic": 56.1,
+   "breakdown": {
+    "topic": 16.4,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 3.5,
+    "fresh": 6.0,
+    "method": 2.2
+   },
+   "abstract": "OBJECTIVES: To evaluate whether a miniaturized electromagnetic device (MED) healing abutment delivering a pulsed electromagnetic field (PEMF) changes the buccal peri-implant soft tissue contour. METHODS: In this secondary analysis of a randomized split-mouth clinical trial, 20 participants received an active MED healing abutment (pulse) on one implant and an identical, non-activated abutment (control) on the other implant. A 21-day experimental mucositis protocol started at abutment placement. The change in the buccal soft tissue contour from baseline was measured at 0, 1, and 2 mm apical to the mucosal margin by superimposition of intraoral scans over 60 days. RESULTS: At the mucosal margin, the median deviation was +0.84 to +0.92 mm and +0.06 to +0.20 mm (all p < 0.001); at 1 mm, it was +0.52 to +0.65 mm and +0.06 to +0.12 mm (all p < 0.01), at pulse and control sites, respectively. At 2 mm, the difference was significant at day 3 only. The pulse change showed no significant variation over time, whereas the control change increased gradually during biofilm accumulation. CONCLUSIONS: Compared with non-activated abutments, active MED healing abutments consistently increased the buccal peri-implant soft tissue contour from day 3 up to 60 days following installation, beyond the active period of the device. Focused PEMF warrants investigation as a non-invasive approach for modifying the peri-implant soft tissue phenotype. CLINICAL SIGNIFICANCE: The 0.5 to 0.9 mm contour gain occurred near the mucosal margin, the region targeted when modifying the peri-implant phenotype.",
+   "tags": [
+    "dental implant",
+    "intraoral scanning",
+    "mucositis",
+    "peri-implant mucosa",
+    "pulsed electromagnetic field"
+   ],
+   "deep": {
+    "title_zh": "微型电磁装置对种植体周软组织轮廓的影响：一项随机临床试验的二次分析",
+    "one_sentence": "聚焦PEMF愈合基台使唇侧软组织轮廓较未激活对照多外移0.5–0.9 mm（p<0.001），效应持续至60天。",
+    "question": "聚焦脉冲电磁场能否在无侵入操作下特异性重塑种植体唇侧软组织表型（contour），且该效应是否超越电磁激活窗口仍持续存在？",
+    "design": "随机分侧（split-mouth）设计二次分析：20名受试者一侧植入激活MED愈合基台（pulse）、另一侧植入同型号未激活基台（control），基台放置后启动21天实验性黏膜炎方案，以口内扫描叠加法于第0/1/2 mm处测量唇侧软组织轮廓变化，随访60天。",
+    "sample_desc": "20名人类种植患者（具体人群来源摘要未说明）",
+    "findings": [
+     {
+      "claim": "激活MED使黏膜缘（0 mm）软组织轮廓显著外移",
+      "evidence": "脉冲组中位偏差+0.84～+0.92 mm，对照组+0.06～+0.20 mm，各时点均p<0.001"
+     },
+     {
+      "claim": "1 mm处轮廓增益显著但幅度较小",
+      "evidence": "脉冲组+0.52～+0.65 mm，对照组+0.06～+0.12 mm，各时点均p<0.01"
+     },
+     {
+      "claim": "效应高度集中于黏膜缘，2 mm深处仅第3天有差异",
+      "evidence": "2 mm处仅day 3差异显著，后续时点不再显著"
+     },
+     {
+      "claim": "脉冲组轮廓变化在60天内呈平台期，无时间趋势",
+      "evidence": "摘要原文：The pulse change showed no significant variation over time"
+     }
+    ],
+    "effect": "摘要仅报告中位偏差范围（黏膜缘+0.84～+0.92 mm vs +0.06～+0.20 mm；1 mm +0.52～+0.65 mm vs +0.06～+0.12 mm），未报告95%置信区间或Cohen's d。",
+    "relation": "与q4（生物材料表面/降解产物如何编程宿主免疫反应）最为相关：PEMF作为非化学、非降解产物的物理刺激，提供了一条绕过材料-细胞界面的'编程宿主反应'新通路。同时与q1（种植体周免疫微环境）交叉：21天实验性黏膜炎方案本身即炎症驱动模型，对照组轮廓随生物膜堆积增加的现象提示巨噬细胞/IL-1β轴可能参与软组织改建，但摘要未提供组织学或细胞因子数据。",
+    "why": "它把'软组织轮廓'从纯美学/外科指标提升为'种植体周软组织表型'的可量化终点，且用split-mouth自身对照排除了个体差异；证明了无手术、无植入物降解产物介入的情况下，聚焦物理场即可改变软组织轮廓，为q4中'非材料降解通路编程宿主反应'提供了全新干预维度。",
+    "limitations": [
+     "仅20例且split-mouth设计，存在侧间干扰（一侧PEMF效应可能通过全身免疫或神经反射影响对侧软组织），样本量不足以排除个体效应异质性",
+     "二次分析，原始RCT主要终点未知，统计检验是否做多重校正（Bonferroni等）摘要未说明，0/1/2 mm三个水平×多个时点的交互检验存在family-wise误差膨胀风险",
+     "仅测量唇侧单一维度轮廓，未涉及舌侧、近远中对称性；且未做组织学、弹性成像或免疫组化验证，无法区分'轮廓外移'是真正的新生软组织还是炎症性水肿"
+    ],
+    "transferable": "口内扫描叠加法（intraoral scan superimposition）作为软组织轮廓随时间动态量化的无创方法，可直接搬到种植骨再生或牙周软组织再生的临床前/早期临床研究中；21天实验性黏膜炎方案作为标准化、可重复的炎症刺激模型，也可用于评估不同生物材料或物理刺激对种植体周软组织表型的影响。",
+    "followups": [
+     "MED的具体电磁参数（频率、磁场强度mT、脉冲周期、每日激活时长与总激活天数）是多少？是否存在剂量-响应曲线？原始RCT方案或设备说明书中能否查到？",
+     "对照组'轮廓随生物膜堆积逐渐增加'究竟是牙龈炎症性水肿还是真正的软组织新生？原文是否包含弹性成像（如Shear Wave Elastography）或组织活检数据来区分？",
+     "21天实验性黏膜炎方案期间是否同步检测了种植体周菌群（红色复合菌、Peptostreptococcus）或宿主炎症因子（IL-1β、TNF-α、S100A8/A9）水平？PEMF组与对照组在这些指标上是否有差异？"
+    ],
+    "glossary": [
+     {
+      "en": "MED (Miniaturized Electromagnetic Devic…",
+      "cn": "微型电磁装置"
+     },
+     {
+      "en": "PEMF (Pulsed Electromagnetic Field)",
+      "cn": "脉冲电磁场"
+     },
+     {
+      "en": "healing abutment",
+      "cn": "愈合基台"
+     },
+     {
+      "en": "split-mouth design",
+      "cn": "分侧对照设计"
+     },
+     {
+      "en": "experimental mucositis",
+      "cn": "实验性黏膜炎"
+     },
+     {
+      "en": "intraoral scan superimposition",
+      "cn": "口内扫描叠加法"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": 92.0,
+     "problems": [],
+     "repaired_by": "",
+     "attempts": 0
+    }
+   }
+  },
+  {
+   "id": "10.1002/hed.70574",
+   "pmid": "43140284",
+   "doi": "10.1002/hed.70574",
+   "title": "Development and Internal Validation of a Fully Preoperative Clinical Model for Predicting Primary Parotid Malignancy Using Milan Cytology and MRI: A Retrospective Cohort Study",
+   "title_zh": "使用Milan细胞学与MRI预测原发性腮腺恶性的全术前临床模型开发与内部验证：一项回顾性队列研究",
+   "journal": "Head & neck",
+   "date": "2026-12-04",
+   "authors": [
+    "Kırbaç V",
+    "Telli B",
+    "Başal Y",
+    "Doğan M",
+    "Eryılmaz A"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43140284/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 303,
+   "sample_note": "n=303 patients",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "Milan细胞学加MRI预测腮腺恶性AUC由0.816升至0.902，尚不能直接应用。",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 32.0
+   },
+   "heuristic": 37.6,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 6.6,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: We evaluated whether routine MRI adds predictive information beyond Milan cytology for primary parotid malignancy. METHODS: In this retrospective surgical cohort (303 patients; 43 malignancies), 155 patients with classifiable Milan II-VI cytology and MRI, including 24 malignancies, entered model development. Logistic models combined Milan risk category, MRI, and age; 1000 bootstrap resamples assessed internal validity. RESULTS: High-risk Milan cytology and MRI positivity were independently associated with malignancy. Optimism-corrected AUC was 0.816 for Milan alone, 0.902 for Milan plus MRI, and 0.892 for the prespecified full model. The full-model corrected Brier score was 0.083 and calibration slope was 0.928. CONCLUSIONS: MRI may add discrimination beyond Milan cytology in selected surgical patients. Limited malignant events, incomplete predictor availability, and lack of external validation preclude direct clinical implementation.",
+   "tags": [],
+   "deep": {
+    "title_zh": "使用Milan细胞学与MRI预测原发性腮腺恶性的全术前临床模型开发与内部验证：一项回顾性队列研究",
+    "one_sentence": "Milan细胞学加MRI预测腮腺恶性AUC由0.816升至0.902，尚不能直接应用。",
+    "question": "在术前仅有的Milan细胞学与常规MRI信息下，能否区分原发性腮腺肿块的良恶性，MRI是否在细胞学之外提供增量判别信息？",
+    "design": "回顾性手术队列，303例中155例（Milan II–VI细胞学可分类且有MRI）进入建模，logistic模型合并Milan风险分级、MRI与年龄，1000次bootstrap重抽样评估内部效度；摘要未说明随机、盲法、对照分组与随访。",
+    "sample_desc": "303例手术患者（43例恶性），建模样本155例（含24例恶性）；摘要未说明中心数与来源机构。",
+    "findings": [
+     {
+      "claim": "高风险Milan细胞学与MRI阳性均与恶性独立相关",
+      "evidence": "logistic模型中两者各自独立关联恶性结局，摘要未报告具体OR"
+     },
+     {
+      "claim": "MRI在Milan细胞学之上提升判别力",
+      "evidence": "optimism-corrected AUC：Milan单独0.816，Milan+MRI 0.902，含年龄的全模型0.892"
+     },
+     {
+      "claim": "全模型整体拟合与校准表现",
+      "evidence": "校正Brier评分0.083，校准斜率0.928"
+     }
+    ],
+    "effect": "optimism-corrected AUC：0.816（Milan）/0.902（Milan+MRI）/0.892（全模型）；Brier 0.083；校准斜率0.928；置信区间未报告",
+    "relation": "与q1–q5均无直接对应；属q5所在'颌面肿瘤'大方向的邻近临床问题，但未涉及免疫或微生物机制，主要提供方法学参考",
+    "why": "它改变了两点认知：一是MRI对术前腮腺恶性判断确有独立增量（AUC +约0.09），二是加入年龄的全模型反而不优于Milan+MRI，提示该变量无增量价值；同时示范了bootstrap内部校正、Brier与校准斜率的规范报告，而非只报AUC",
+    "limitations": [
+     "作者承认：恶性事件数有限、预测因子数据不全、缺乏外部验证，不能直接临床实施",
+     "我判断：建模样本仅155例、恶性事件24例，模型系数稳定性存疑，摘要未报告任何置信区间",
+     "我判断：仅'细胞学可分类且有MRI'者入建模，存在选择性纳入偏倚；摘要未说明中心数，外部可推广性未知"
+    ],
+    "transferable": "bootstrap optimism校正 + AUC/Brier/校准斜率三件套的报告范式，可直接搬到种植体周炎风险预测或影像组学模型的内部验证环节",
+    "followups": [
+     "Milan细胞学II–VI各级的具体风险定义与判读一致性（如kappa）如何，是否为本研究的分层依据？",
+     "MRI阳性的影像学判定标准（序列、ADC阈值、强化方式）是什么，是否与病理良恶性一一对应？",
+     "该模型是否已有后续外部或前瞻性验证研究，AUC与校准斜率在外部人群中如何变化？"
+    ],
+    "glossary": [
+     {
+      "en": "Milan cytology",
+      "cn": "Milan细胞学分级"
+     },
+     {
+      "en": "AUC",
+      "cn": "受试者工作特征曲线下面积"
+     },
+     {
+      "en": "Brier score",
+      "cn": "Brier评分（综合判别与校准的预测误差）"
+     },
+     {
+      "en": "calibration slope",
+      "cn": "校准斜率"
+     },
+     {
+      "en": "optimism correction",
+      "cn": "乐观度校正"
+     },
+     {
+      "en": "bootstrap",
+      "cn": "自助法重抽样"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": 92.0,
+     "problems": [],
+     "repaired_by": "mimo-v2.6-flash",
+     "attempts": 1
+    }
+   }
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1111/iej.70320",
+   "pmid": "43130570",
+   "doi": "10.1111/iej.70320",
+   "title": "Development of a 3D-Printed Model and a Case-Based Training Protocol for Dental Traumatology: Technical Description and Exploratory User Evaluation",
+   "title_zh": null,
+   "journal": "International endodontic journal",
+   "date": "2026-12-03",
+   "authors": [
+    "Weisbrod B",
+    "Diegritz C",
+    "Stawarczyk B",
+    "Schwendicke F",
+    "Reymus M"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43130570/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙体牙髓与龋病",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 31.4
+   },
+   "heuristic": 37.0,
+   "breakdown": {
+    "topic": 7.0,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "AIM: To describe the design and fabrication of a 3D-printed maxillary model together with the case-based training protocol, to evaluate its perceived realism and to explore the self-perceived competence of dental students and dentists immediately and 2 months after training. The null hypothesis was that the training would produce no change in self-perceived competence over time. METHODS: In this prospective observational study with repeated cross-sectional surveys, 42 undergraduate students and 30 dentists participated in a single, case-based half-day hands-on course using the model. Self-perceived competence was assessed across nine domains in students and eight in dentists (four-point Likert scale) before, immediately after and 2 months after the course; model realism was rated after the course. Time points were treated as independent samples and compared using Mann-Whitney U tests, and effect sizes (r) were calculated (p < 0.05). All 51 within-cohort comparisons were additionally adjusted for multiplicity (Holm and Benjamini-Hochberg) as a post hoc sensitivity analysis. RESULTS: Immediately after the course, self-perceived competence was significantly higher than before in all domains in both cohorts (students, all p ≤ 0.003, r = 0.33-0.65; dentists, all p ≤ 0.034, r = 0.28-0.50); after Holm adjustment, eight of nine student domains and four of eight dentist domains remained significant. At 2 months, ratings in students still differed from baseline in eight of nine domains (p ≤ 0.006, four after adjustment), whereas in dentists only prognosis did. Between the post-course and the follow-up assessment no consistent difference was detected. Both groups rated the model as realistic. CONCLUSIONS: Self-perceived competence in managing traumatic dental injuries was significantly higher immediately after a case-based hands-on course using a freely available 3D-printed model than before it, in both dental students and dentists. Differences from baseline remained detectable in students 2 months later, whereas most of these differences were no longer observed in dentists. Because responses could not be linked across time points and follow-up sample sizes were smaller, these findings reflect educational effectiveness at the group level rather than individual changes and should not be interpreted as evidence of changes in clinical competence.",
+   "tags": [
+    "clinical competence",
+    "dental education",
+    "dental trauma",
+    "endodontics",
+    "simulation training",
+    "three‐dimensional printing"
+   ]
+  },
+  {
+   "id": "10.1111/jcpe.70235",
+   "pmid": "43136152",
+   "doi": "10.1111/jcpe.70235",
+   "title": "Influence of HIV-1 Infection and Periodontitis on the Gingival Inflammatory Response: Morphological and Immunophenotypical Characterisation Before and After Non-Surgical Periodontal Therapy",
+   "title_zh": "HIV合并牙周炎龈沟免疫浸润NSPT前后变化",
+   "journal": "Journal of clinical periodontology",
+   "date": "2026-12-04",
+   "authors": [
+    "Ferreira PF",
+    "Nobre ÁVV",
+    "Pólvora TLS",
+    "Peña DER",
+    "Fonseca BALD",
+    "Lourenço AG",
+    "Motta ACF"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43136152/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周免疫浸润",
+   "one_line": "18例HIV±牙周炎NSPT前后CD3-CD138 IHC定量",
+   "so_what": "仅背景",
+   "caution": "每组n=9，仅IHC无分子验证",
+   "score": {
+    "final": 18.7,
+    "match": 20.0,
+    "novelty": 20.0,
+    "rigor": 25.0,
+    "impact": 15.0,
+    "transfer": 10.0
+   },
+   "heuristic": 62.0,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 15.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "AIM: To characterise the gingival inflammatory infiltrate in cART-treated HIV+ and HIV- patients with periodontitis, before and after non-surgical periodontal therapy (NSPT). MATERIALS AND METHODS: Gingival biopsies from nine participants per group were evaluated at baseline (Time I) and 90 days post NSPT (Time II). Morphology and immunohistochemical expression of CD3, CD4, CD8, CD20, CD68 and CD138 were assessed. DAB-stained areas were quantified using colour deconvolution in ImageJ. Within- and between-group comparisons, repeated-measures ANOVA and Spearman's correlations were performed (p < 0.05). RESULTS: NSPT reduced GI and PD in both groups and CAL in the HIV- group (all p ≤ 0.021). Peripheral CD4+ T-cell counts increased in HIV+ participants (p = 0.004). Chronic lymphoplasmacytic inflammation persisted, and no immunohistochemical marker changed significantly over time within either group (all p ≥ 0.066). HIV+ group showed higher CD4 (p = 0.036) and lower CD20 (p = 0.040) expression at Time I, and higher CD8 expression at Time II (p = 0.014). Correlations suggested broader post-NSPT immune-marker covariation and coordinated changes, particularly in the HIV- group. CONCLUSION: NSPT improved periodontal outcomes without broadly altering gingival immune-marker expression. Time-specific differences in CD4, CD20 and CD8 expression may reflect distinct local immune patterns between groups. TRIAL REGISTRATION: This study was registered at ClinicalTrials.gov (Identifier: NCT03262402) on 24 August 2017. https://clinicaltrials.gov/study/NCT03262402?term=NCT03262402&rank=1.",
+   "tags": [
+    "HIV infection",
+    "chronic disease",
+    "immunohistochemistry",
+    "periodontal debridement",
+    "periodontitis"
+   ]
+  },
+  {
+   "id": "10.1007/s00784-026-07320-w",
+   "pmid": "43127115",
+   "doi": "10.1007/s00784-026-07320-w",
+   "title": "Implant infraposition in the dynamic dentition: etiology, risk stratification, and multidisciplinary management",
+   "title_zh": "动态牙列中种植体下沉的病因与管理综述",
+   "journal": "Clinical oral investigations",
+   "date": "2026-12-03",
+   "authors": [
+    "Yan J",
+    "Shi J",
+    "Zhao R",
+    "Chen S",
+    "Tang W",
+    "Wu J"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43127115/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "儿童口腔与预防",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "种植体下沉",
+   "one_line": "叙述性综述梳理种植体相对下沉证据，坦承管理方案多依赖个案",
+   "so_what": "仅背景；属发育/生物力学问题，不触及q1免疫微环境或q4材料编程",
+   "caution": "叙述性而非系统综述；检索策略偏窄",
+   "score": {
+    "final": 13.8,
+    "match": 14.0,
+    "novelty": 30.0,
+    "rigor": 35.0,
+    "impact": 22.0,
+    "transfer": 15.0
+   },
+   "heuristic": 18.4,
+   "breakdown": {
+    "topic": 1.4,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To review the biological basis, associated factors, and management of implant infraposition, while distinguishing direct clinical evidence from case-based and mechanistic evidence. MATERIALS AND METHODS: This narrative review was informed by targeted revision-stage PubMed searches for publications available up to 13 October 2026. Relevant titles, abstracts, and accessible full texts were examined. Evidence was interpreted by study design, direct relevance to infraposition, and the outcomes assessed. RESULTS: Longitudinal clinical studies document relative positional changes between osseointegrated implants and natural teeth in both growing and adult patients. Evidence syntheses indicate that estimates of frequency and associated factors remain heterogeneous and vulnerable to bias. Management options are supported mainly by case reports or small case series. Studies of loading, implant design, tissue augmentation, digital occlusal analysis, and orthodontic retention frequently address other outcomes and therefore provide indirect evidence for infraposition. CONCLUSIONS: Implant infraposition requires long-term assessment of the changing dentition. Risk-based planning and maintainable restorations may facilitate management, but clinical evidence establishing prevention or arrest of progressive infraposition remains insufficient. CLINICAL RELEVANCE: Clinicians should distinguish documented longitudinal changes from unproven preventive effects. Treatment decisions should reflect the severity of the discrepancy, tissue conditions, patient priorities, and the limitations of the available evidence.",
+   "tags": [
+    "Implant infraposition",
+    "Infraocclusion",
+    "Multidisciplinary management",
+    "Pathogenesis",
+    "Risk stratification"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107226",
+   "pmid": "43132212",
+   "doi": "10.1016/j.jdent.2026.107226",
+   "title": "3D-printed customized bone graft versus autogenous bone graft for horizontal augmentation: a randomized clinical trial",
+   "title_zh": null,
+   "journal": "Journal of dentistry",
+   "date": "2026-12-03",
+   "authors": [
+    "de Almeida Malzoni CM",
+    "Gonçalves V",
+    "Frigério PB",
+    "Okamoto R",
+    "Ivanovski S",
+    "Shibli JA",
+    "Marcantonio E"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43132212/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": 20,
+   "sample_note": "n=20 patients",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 32.9
+   },
+   "heuristic": 38.7,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 3.5,
+    "fresh": 5.0,
+    "method": 2.2
+   },
+   "abstract": "OBJECTIVE: To compare the volumetric stability of a synthetic β-TCP 3D-printed patient-specific bone graft (SPBG) with autogenous bone graft (ABG) in maxillary anterior horizontal defects. MATERIALS: In this split-mouth randomized clinical trial, 20 patients received both treatments. CBCT scans were obtained at baseline, 1 week, and 8 months postoperatively. After 8 months, biopsies were collected, implants were placed, and implant stability was assessed by resonance frequency analysis. Histology and immunohistochemistry were used to evaluate bone-healing markers, including OCN, ALP, VEGF, and BMP-2. RESULTS: After 8 months, SPBG showed significantly less volumetric resorption than ABG, with mean loss of 4.12% ± 2.71% versus 12.93% ± 2.2%, respectively. SPBG also reduced surgical time substantially, with no significant difference in implant stability between groups. Histologically, SPBG showed no inflammatory infiltrate, favorable new bone formation, and advanced mineralization. Immunohistochemistry suggested more mature tissue in the ABG group and higher VEGF expression, while BMP-2 levels were minimal in both groups. Among the 19 patients who underwent bone grafting surgery, four patients experienced graft failures (3 ABG and 3 SPBG) and were subsequently excluded from the analysis. CONCLUSION: Overall, SPBG demonstrated clinical and biological outcomes comparable to ABG after 8 months of healing. CLINICAL SIGNIFICANCE: Patient-specific 3D-printed β-TCP grafts may represent a promising approach for horizontal alveolar ridge augmentation, offering precise anatomical adaptation, avoidance of donor-site morbidity, reduced operative time, and favorable volumetric stability. However, the occurrence of graft failures and the limited clinical evidence currently available should be taken into account. Further randomized studies with larger samples, broader clinical indications, and longer follow-up are required before this approach can be considered a predictable alternative to autogenous bone grafting.",
+   "tags": [
+    "3D-printed bone graft",
+    "Atrophic maxilla",
+    "Patient-specific bone graft",
+    "Synthetic bone substitute",
+    "β-tricalcium phosphate"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107224",
+   "pmid": "43139261",
+   "doi": "10.1016/j.jdent.2026.107224",
+   "title": "Facial Landmark Detection and Anthropometric Analysis in 3D Facial Scans Using a Coarse-to-Fine Dynamic Graph Convolutional Transformer",
+   "title_zh": null,
+   "journal": "Journal of dentistry",
+   "date": "2026-12-04",
+   "authors": [
+    "Kang S",
+    "Yang S",
+    "Kim S",
+    "Jeong S",
+    "Han JY",
+    "Kim S",
+    "Kim JE",
+    "Huh KH",
+    "Lee SS",
+    "Heo MS",
+    "Yi WJ"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43139261/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 40,
+   "sample_note": "n=40 scans",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 30.0
+   },
+   "heuristic": 35.3,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 4.3,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: This study aimed to develop and evaluate a coarse-to-fine dynamic graph convolutional transformer (FLFormer) for automated facial landmark detection and anthropometric analysis in multi-device 3D facial scans. METHODS: A retrospective dataset of 321 3D facial scans acquired using Morpheus3D and RAYFace devices was divided at the patient level into training, validation, and test sets of 225, 56, and 40 scans, respectively. FLFormer integrates dynamic graph convolution for local geometric feature extraction, transformer-based global context modeling, and coarse-to-fine heatmap regression to localize 25 facial soft-tissue landmarks. Twenty anthropometric variables from 13 measurement categories were calculated using the predicted and manually annotated landmarks. RESULTS: FLFormer achieved the lowest mean radial error (MRE) of 1.96±1.43 mm and the highest successful detection rate at all thresholds, including 62.9% at 2 mm. FLFormer contained 0.45 million trainable parameters, the fewest among the evaluated models, and produced the lowest MRE for 22 of the 25 facial landmarks. Similar performance was observed for Morpheus3D and RAYFace scans, with MREs of 1.99 and 1.92 mm, respectively. Eleven of the 20 anthropometric variables showed excellent agreement with measurements derived from manual landmarks. CONCLUSIONS: FLFormer achieved accurate facial landmark localization with 0.45 million trainable parameters and similar performance across the two device-specific test subsets and excellent agreement for 11 of the 20 anthropometric variables. CLINICAL SIGNIFICANCE: The proposed method shows preliminary feasibility for automated facial landmark detection and anthropometric measurement in 3D facial scans. Prospective validation is needed to establish the clinical utility of the method for craniofacial asymmetry assessment and treatment monitoring.",
+   "tags": [
+    "3D facial scan",
+    "Dynamic graph convolution",
+    "Facial anthropometry",
+    "Facial landmark detection",
+    "Heatmap regression",
+    "Point cloud transformer"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107229",
+   "pmid": "43139259",
+   "doi": "10.1016/j.jdent.2026.107229",
+   "title": "IMPLANT AND PROSTHETIC OUTCOMES OF FULL-ARCH IMPLANT-SUPPORTED MONOLITHIC ZIRCONIA FIXED DENTAL PROSTHESES FABRICATED USING A DIGITAL WORKFLOW: A 4-YEAR PROSPECTIVE COHORT STUDY",
+   "title_zh": "全口数字化全锆冠种植修复4年预后",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-04",
+   "authors": [
+    "Kuleš D",
+    "Akulauskas M",
+    "Auškalnis L",
+    "Gendvilienė I",
+    "Rutkūnas V"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43139259/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 80,
+   "sample_note": "n=80 implants",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "全口种植修复",
+   "one_line": "18例80颗种植体全锆冠48月MBL及成功率追踪",
+   "so_what": "仅背景",
+   "caution": "仅18例，MBL变化未达显著(p=0.05)",
+   "score": {
+    "final": 24.1,
+    "match": 25.0,
+    "novelty": 35.0,
+    "rigor": 55.0,
+    "impact": 40.0,
+    "transfer": 15.0
+   },
+   "heuristic": 51.0,
+   "breakdown": {
+    "topic": 14.9,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 5.1,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To evaluate the 4-year clinical outcomes of full-arch implant-supported monolithic zirconia fixed dental prostheses (FDPs) fabricated using a complete digital workflow and identify factors associated with peri-implant marginal bone level (MBL) changes. MATERIALS AND METHODS: This prospective cohort study included 18 edentulous patients receiving 20 full-arch FDPs supported by 80 implants. Clinical and radiographic evaluations were performed at 6, 12, 24, 36, and 48 months. Linear mixed-effects models were used to assess longitudinal MBL changes and associated factors. RESULTS: At 48 months, prosthesis success and survival rates were both 100%, with no implant loss or mechanical complications. Implant success decreased from 100% during the first year to 87.5% at 48 months, while implant survival remained 100%. Mean MBL changed from 0.09 ± 0.82 mm at the provisional prosthesis stage to -0.08 ± 0.78 mm at 48 months, with a borderline statistically significant difference (p = 0.05). Bone quality, guided bone regeneration, antagonist type, implant dimensions, and implant location were significantly associated with MBL changes (p < 0.05). CONCLUSIONS: Full-arch monolithic zirconia FDPs fabricated using a complete digital workflow demonstrated favourable 4-year prosthetic outcomes and relatively stable peri-implant MBLs. CLINICAL SIGNIFICANCE: These findings support the clinical use of digitally fabricated monolithic zirconia FDPs for full-arch rehabilitation. However, careful consideration of bone quality, implant characteristics, anatomical location, and regular supportive peri-implant maintenance is essential to optimize long-term biological and prosthetic outcomes.",
+   "tags": [
+    "digital workflow",
+    "full-arch",
+    "guided implant surgery",
+    "marginal bone level",
+    "monolithic zirconia"
+   ]
+  },
+  {
+   "id": "10.1111/eos.70169",
+   "pmid": "43130363",
+   "doi": "10.1111/eos.70169",
+   "title": "Dual-wavelength LED phototherapy against Candida: Mechanistic evaluation, clinical relevance validation, and oral mucositis management implications",
+   "title_zh": null,
+   "journal": "European journal of oral sciences",
+   "date": "2026-12-03",
+   "authors": [
+    "Joseph B",
+    "Thomas J",
+    "Mouli S",
+    "Kv B",
+    "Sorsa T",
+    "Mauramo M",
+    "Anil S",
+    "Waltimo T"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43130363/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": 5,
+   "sample_note": "n=5",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 19.6
+   },
+   "heuristic": 23.1,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 2.1,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "To compare dual-wavelength LED phototherapy (460 + 845 nm) with blue light alone (460 nm) against Candida species, Candida albicans ATCC 10231 was irradiated for 0-60 min (n = 5). Outcomes were log10 CFU reduction and MTT-derived viability 24 h after irradiation, analyzed by general linear model (Bonferroni-adjusted). Reactive oxygen species (ROS), efflux pump activity, regrowth, and repeated exposure were also assessed, with testing in Candida glabrata, Candida tropicalis, and patient saliva. Both treatments reduced viability with increasing exposure (p < 0.001). Dual-wavelength irradiation achieved complete inactivation at 15 min versus 30 min for blue light, corresponding to total radiant exposures of 315 and 270 J/cm2. At matched total radiant exposure, CFU reductions were similar. Both treatments increased ROS. After sub-lethal exposure, fungal burden during regrowth remained lower with dual-wavelength treatment, and suppression increased over three daily dual-wavelength exposures but declined with blue light. Similar patterns were seen in C. glabrata, C. tropicalis, and saliva. Adding 845 nm light halved the time required for complete inactivation, although at a higher total radiant exposure. Without an 845 nm-only or fluence-matched control, this effect cannot be attributed to the 845 nm wavelength. Dual-wavelength phototherapy warrants further evaluation as an adjunct for Candida-associated oral complications.",
+   "tags": [
+    "Bonferroni‐adjusted comparisons",
+    "Candida albicans",
+    "Candida glabrata",
+    "Candida tropicalis",
+    "LED phototherapy",
+    "blue light"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107227",
+   "pmid": "43132213",
+   "doi": "10.1016/j.jdent.2026.107227",
+   "title": "Zirconia bonding with a universal resin composite cement after airborne-particle abrasion: the role of elapsed time",
+   "title_zh": "锆砂磨后等待时间对树脂水门汀粘接强度影响",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-03",
+   "authors": [
+    "D'Alessandro C",
+    "Maravic T",
+    "Razzauti F",
+    "Mancuso E",
+    "Blatz MB",
+    "Mazzoni A",
+    "Breschi L",
+    "Mazzitelli C"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43132213/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "in_vitro",
+   "design_label": "体外/细胞",
+   "design_level": 1,
+   "sample_n": 52,
+   "sample_note": "n=52",
+   "tier": "B",
+   "domain": "材料与生物材料",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "氧化锆粘接",
+   "one_line": "锆砂磨后15min至2周水门汀SBS及SFE体外测定",
+   "so_what": "仅背景",
+   "caution": "纯体外力学，无生物学读数",
+   "score": {
+    "final": 14.7,
+    "match": 10.0,
+    "novelty": 20.0,
+    "rigor": 35.0,
+    "impact": 10.0,
+    "transfer": 10.0
+   },
+   "heuristic": 44.5,
+   "breakdown": {
+    "topic": 17.9,
+    "journal": 10.0,
+    "design": 7,
+    "sample": 4.6,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To evaluate the effect of the elapsed time between airborne-particle abrasion (APA) of zirconia restorations and cementation with a universal resin cement on the baseline (T0) and aged (T1) shear bond strength (SBS), failure mode, and surface free energy (SFE). METHODS: Sintered multi-layered zirconia specimens (N=52; KATANATM Zirconia STML, Kuraray Noritake) were allocated into 4 groups according to elapsed time between APA (50 µm Al₂O₃, 2 bar, 10 mm, 10 s) and cementation: 15 min, 1 h, 1 week, 2 weeks. Composite resin cylinders (⌀=2.38 mm, h=2 mm) were cemented using a universal resin cement (Panavia SA Universal, Kuraray Noritake) in self-adhesive mode. SBS was tested after 24 h (T0) and after thermocycling (10,000 cycles; T1). Failure modes were characterized by digital microscopy (Keyence VHX-7000, Keyence Corp.). SFE was assessed by sessile-drop goniometry using the Owens-Wendt-Rabel-Kaelble (OWRK) method both at 1 s and 15 s of stabilization. Data were statistically analyzed (α=0.05). RESULTS: No significant differences were found in SBS values between different elapsed times at T0 or T1 (p>0.05), while aging significantly reduced SBS across all groups (p<0.001). Mixed failures predominated at T0, with an increase in adhesive failures at T1. Increasing the elapsed time between APA and cementation significantly reduced SFE (p<0.05). CONCLUSIONS: Delaying cementation of multi-layer zirconia for up to 2 weeks after APA had no statistically significant effect on bond strength values, although a general shift in failure mode distribution was observed. Aging significantly reduced bonding performance of a universal resin cement used in self-adhesive mode. Notably, the elapsed time significantly influenced SFE of the APA-treated zirconia. CLINICAL SIGNIFICANCE: Under the investigated in vitro conditions, an elapsed time of up to 2 weeks between APA and cementation was not associated with statistically significant differences in bond strength values of a universal resin cement to zirconia restorations after short-term artificial aging.",
+   "tags": [
+    "airborne-particle abrasion",
+    "bond strength",
+    "elapsed time",
+    "surface free energy",
+    "universal resin cement",
+    "zirconia"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1111/jcpe.70234",
+   "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard-Length Implants: A Nationwide Retrospective Propensity-Matched Cohort Study",
+   "journal": "Journal of clinical periodontology",
+   "date_shown": "2026-11-28",
+   "score": 43.2,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
+   "days_waiting": 8
+  },
+  {
+   "id": "10.1111/iej.70317",
+   "title": "Epigenome Editing in Endodontics: Current Evidence and Translational Prospects",
+   "journal": "International endodontic journal",
+   "date_shown": "2026-11-28",
+   "score": 38.3,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
+   "days_waiting": 8
+  },
+  {
+   "id": "10.1007/s00784-026-07306-8",
+   "title": "Can preventive dental interventions trigger MRONJ? A retrospective cohort study on prevention protocols and healing time before antiresorptive therapy",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 37.8,
+   "one_line": "",
+   "cluster": "儿童口腔与预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086463/",
+   "days_waiting": 8
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107204",
+   "title": "Full-arch immediate function rehabilitations using Extramaxillary Zygomatic Implants in the severely atrophic maxillae: Retrospective study with 9.5 to 20 years of follow-up",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-11-28",
+   "score": 36.6,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085649/",
+   "days_waiting": 8
+  },
+  {
+   "id": "10.1007/s00784-026-07309-5",
+   "title": "Effects of waiting-room-initiated music on self-reported dental anxiety, physiological responses, and cortisol-oxytocin relationship during restorative dental treatment",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 34.2,
+   "one_line": "",
+   "cluster": "其他",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097174/",
+   "days_waiting": 8
+  },
+  {
+   "id": "10.1111/eos.70173",
+   "title": "Exploring the proteomic landscape of enamel beyond molar incisor hypomineralization opacities: An LC-MS study",
+   "journal": "European journal of oral sciences",
+   "date_shown": "2026-11-28",
+   "score": 32.4,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43096132/",
+   "days_waiting": 8
+  }
+ ],
+ "weekly": {},
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}

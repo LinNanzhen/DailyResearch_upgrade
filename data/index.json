@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-05T11:03:25+08:00",
- "latest": "2026-12-05",
+ "updated_at": "2026-12-06T10:38:50+08:00",
+ "latest": "2026-12-06",
  "days": [
+  {
+   "date": "2026-12-06",
+   "must_title": "Effect of a Miniaturized Electromagnetic Device on Peri-Implant Soft Tissue Contour: A Secondary Analysis of a Randomized Clinical Trial",
+   "must_title_zh": "微型电磁装置对种植体周软组织轮廓的影响：一项随机临床试验的二次分析",
+   "cluster": "种植体周软组织",
+   "count": 10,
+   "ai": true
+  },
   {
    "date": "2026-12-05",
    "must_title": "Smart Injectable Hydrogels: Advanced Stimuli-Responsive Platforms for Periodontal Microenvironment Modulation and Regeneration",
