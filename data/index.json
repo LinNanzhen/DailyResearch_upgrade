@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-06T10:38:50+08:00",
- "latest": "2026-12-06",
+ "updated_at": "2026-12-07T10:49:21+08:00",
+ "latest": "2026-12-07",
  "days": [
+  {
+   "date": "2026-12-07",
+   "must_title": "The effect of interposed soft tissue grafts at second stage surgery on gingival and prosthetic appearance: a randomized, controlled, split-mouth, prospective clinical trial",
+   "must_title_zh": "二期手术时植入软组织移植体对牙龈及修复体美学效果的影响：一项随机对照半口前瞻性临床试验",
+   "cluster": "种植美学",
+   "count": 10,
+   "ai": true
+  },
   {
    "date": "2026-12-06",
    "must_title": "Effect of a Miniaturized Electromagnetic Device on Peri-Implant Soft Tissue Contour: A Secondary Analysis of a Randomized Clinical Trial",

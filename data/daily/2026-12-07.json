@@ -1,0 +1,1004 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T10:49:21+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 5,
+  "prompt_tokens": 10638,
+  "completion_tokens": 13344
+ },
+ "stats": {
+  "candidates": 136,
+  "raw": 136,
+  "fetched": 10,
+  "raw_dropped_type": 10,
+  "no_abstract": 3,
+  "gated": 10,
+  "scored": 9,
+  "shown": 10,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 5,
+  "quality_failed": 0,
+  "quality_repaired": 1
+ },
+ "must_read": {
+  "id": "10.1186/s40729-026-00710-5",
+  "pmid": "43143542",
+  "doi": "10.1186/s40729-026-00710-5",
+  "title": "The effect of interposed soft tissue grafts at second stage surgery on gingival and prosthetic appearance: a randomized, controlled, split-mouth, prospective clinical trial",
+  "title_zh": "二期手术时植入软组织移植体对牙龈及修复体美学效果的影响：一项随机对照半口前瞻性临床试验",
+  "journal": "International journal of implant dentistry",
+  "date": "2026-12-06",
+  "authors": [
+   "Hanser T",
+   "Carius M",
+   "Weigl P",
+   "Khoury F"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43143542/",
+  "pmcid": "9379045",
+  "cited_by": 0,
+  "design": "rct",
+  "design_label": "随机对照",
+  "design_level": 6,
+  "sample_n": 122,
+  "sample_note": "n=122 implants",
+  "tier": "B",
+  "domain": "牙周与宿主免疫",
+  "methods": [
+   "rct"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "is_open_access": true,
+  "cluster": "种植美学",
+  "one_line": "122颗上颌种植体split-mouth RCT，移植侧角化龈宽度与量觉稳定性显著优于对照，粉色陶瓷占比从15%降至2…",
+  "so_what": "split-mouth RCT+量化美学终点可迁移至q1/q4的表面-免疫对照实验设计",
+  "caution": "仅美学终点，未采集免疫/骨结合组织学数据",
+  "score": {
+   "final": 40.5,
+   "match": 25.0,
+   "novelty": 40.0,
+   "rigor": 68.0,
+   "impact": 35.0,
+   "transfer": 30.0
+  },
+  "heuristic": 51.5,
+  "breakdown": {
+   "topic": 8.8,
+   "journal": 10.0,
+   "design": 18,
+   "sample": 5.6,
+   "fresh": 7.0,
+   "method": 2.2
+  },
+  "abstract": "PURPOSE: The aim of this clinical study was to evaluate the effect of interposed soft tissue grafts at second stage surgery on gingival and prosthetic appearance. MATERIALS AND METHODS: Patients with bilaterally symmetrical maxillary implants received second stage surgery with an apically repositioned flap three months after implant insertion. On the randomly assigned test side, epithelial-connective tissue grafts were interposed between adjacent implants. The contralateral control sides were left open. All implants were restored with screw-retained fixed bridges. RESULTS: With a 36-month follow-up, 122 implants were inserted and 36 grafted and 36 non-grafted inter-implant spaces were examined. Healing was uneventful. One donor-site bleeding occurred. Throughout the study the test group showed significantly greater horizontal and vertical keratinized gingiva and significantly better dimensional stability than the control group (p < 0.001). To achieve optimal pink-white aesthetics, pink ceramic averaged 15.12% of restoration height in the control group versus only 2.84% in the test group. CONCLUSIONS: Interposed epithelial-connective tissue grafts combined with an apically repositioned flap significantly increase both horizontal and vertical keratinized gingiva and its long-term stability compared with the apically repositioned flap alone. They significantly reduce the need for pink ceramic and thus the metal-ceramic volume of the fixed bridge.",
+  "tags": [
+   "Apically repositioned flap",
+   "Epithelial-connective tissue graft",
+   "Inter-implant soft tissue graft",
+   "Interposed soft tissue graft",
+   "Second stage surgery"
+  ],
+  "deep": {
+   "title_zh": "二期手术时植入软组织移植体对牙龈及修复体美学效果的影响：一项随机对照半口前瞻性临床试验",
+   "one_sentence": "二期翻瓣联合软组织移植使角化龈显著增宽且36个月稳定性更优，粉瓷代偿降至3%（p<0.001）",
+   "question": "在种植二期翻瓣术中，种植体间隙间植入上皮-结缔组织移植体能否在维持翻瓣效果的同时增加角化龈的长期稳定性，从而减少修复体以粉瓷代偿软组织的临床需求？",
+   "design": "半口随机对照：双侧对称上颌种植体，二期手术（向根方推移瓣）时一侧植入软组织移植体（测试侧），对侧仅翻瓣（对照侧），36个月随访",
+   "sample_desc": "122颗上颌种植体，36个移植间隙与36个非移植间隙；患者年龄、缺失模式、供区来源（腭/颊）等摘要未说明",
+   "findings": [
+    {
+     "claim": "软组织移植组角化龈水平与垂直宽度显著大于对照组，且36个月内维度更稳定",
+     "evidence": "p<0.001；愈合无并发症，仅1例供区出血"
+    },
+    {
+     "claim": "移植组修复体粉瓷占比大幅降低",
+     "evidence": "对照组粉瓷占修复体高度15.12%，测试组仅2.84%"
+    }
+   ],
+   "effect": "p<0.001（角化龈宽度及稳定性）；粉瓷比例差值≈12.3个百分点（15.12%−2.84%）；具体mm数值、95%CI摘要未报告",
+   "relation": "直接支持q1：角化龈宽度是种植体周软组织屏障的核心参数，本试验证明该屏障可被主动'加宽'且长期维持，为'软组织免疫微环境决定种植体周炎转归'提供了干预端证据；间接关联q4：移植体作为生物材料/组织界面，'编程'了宿主体内成纤维细胞与角化上皮的再生轨迹",
+   "why": "把软组织移植从经验性操作升级为有量化终点（粉瓷占比、角化龈稳定性）的半口RCT，临床决策上回答了'二期手术是否值得加一步移植'；但机制深度有限，未触及免疫微环境层面",
+   "limitations": [
+    "仅上颌对称种植、仅种植体间隙，无法外推至单颗、下颌或即刻种植场景",
+    "摘要未说明术后评估是否盲法，粉瓷比例由修复师目测/测量，存在主观偏倚",
+    "36个月随访偏短，移植体与角化龈在5–10年的萎缩/再改建轨迹未知"
+   ],
+   "transferable": "半口随机设计控制个体间变异 + 将'粉瓷占比'作为软组织美学代偿的间接量化指标（可迁移到任何软组织增量试验的主/次要终点设计）",
+   "followups": [
+    "原文角化龈水平/垂直宽度的具体mm均值±SD及95%CI是多少？两组基线是否匹配？",
+    "粉瓷占比15.12% vs 2.84%是否伴随客观美学评分（如CEA、SMA、患者VAS）？若仅有粉瓷比例而无人体感知指标，临床意义需打折",
+    "36个月时两组种植体周探诊深度、出血指数、骨边缘水平是否有差异？软组织改善是否真正保护了骨结合，还是仅改善了外观？"
+   ],
+   "glossary": [
+    {
+     "en": "split-mouth design",
+     "cn": "半口设计（同侧上下颌或左右对称区随机分配干预与对照）"
+    },
+    {
+     "en": "apically repositioned flap",
+     "cn": "向根方推移瓣"
+    },
+    {
+     "en": "keratinized gingiva",
+     "cn": "角化龈"
+    },
+    {
+     "en": "pink ceramic",
+     "cn": "粉瓷（金属-陶瓷固定桥中模拟牙龈颜色的粉色瓷层）"
+    },
+    {
+     "en": "epithelial-connective tissue graft",
+     "cn": "上皮-结缔组织移植片"
+    },
+    {
+     "en": "screw-retained fixed bridge",
+     "cn": "螺丝固位固定桥"
+    }
+   ],
+   "reading_minutes": 12,
+   "quality": {
+    "passed": true,
+    "score": 100.0,
+    "judge_score": 88.0,
+    "problems": [
+     "relation 字段引入了摘要外的 q1/q4 研究问题框架和'软组织免疫微环境'等机制表述，超出摘要事实来源，忠实性边缘",
+     "limitations 中'粉瓷比例由修复师目测/测量，存在主观偏倚'为摘要未提及的推测，应标注为审稿人推断而非论文事实"
+    ],
+    "repaired_by": "",
+    "attempts": 0
+   }
+  }
+ },
+ "must_reads": [
+  {
+   "id": "10.1186/s40729-026-00710-5",
+   "pmid": "43143542",
+   "doi": "10.1186/s40729-026-00710-5",
+   "title": "The effect of interposed soft tissue grafts at second stage surgery on gingival and prosthetic appearance: a randomized, controlled, split-mouth, prospective clinical trial",
+   "title_zh": "二期手术时植入软组织移植体对牙龈及修复体美学效果的影响：一项随机对照半口前瞻性临床试验",
+   "journal": "International journal of implant dentistry",
+   "date": "2026-12-06",
+   "authors": [
+    "Hanser T",
+    "Carius M",
+    "Weigl P",
+    "Khoury F"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143542/",
+   "pmcid": "9379045",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": 122,
+   "sample_note": "n=122 implants",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "is_open_access": true,
+   "cluster": "种植美学",
+   "one_line": "122颗上颌种植体split-mouth RCT，移植侧角化龈宽度与量觉稳定性显著优于对照，粉色陶瓷占比从15%降至2…",
+   "so_what": "split-mouth RCT+量化美学终点可迁移至q1/q4的表面-免疫对照实验设计",
+   "caution": "仅美学终点，未采集免疫/骨结合组织学数据",
+   "score": {
+    "final": 40.5,
+    "match": 25.0,
+    "novelty": 40.0,
+    "rigor": 68.0,
+    "impact": 35.0,
+    "transfer": 30.0
+   },
+   "heuristic": 51.5,
+   "breakdown": {
+    "topic": 8.8,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 5.6,
+    "fresh": 7.0,
+    "method": 2.2
+   },
+   "abstract": "PURPOSE: The aim of this clinical study was to evaluate the effect of interposed soft tissue grafts at second stage surgery on gingival and prosthetic appearance. MATERIALS AND METHODS: Patients with bilaterally symmetrical maxillary implants received second stage surgery with an apically repositioned flap three months after implant insertion. On the randomly assigned test side, epithelial-connective tissue grafts were interposed between adjacent implants. The contralateral control sides were left open. All implants were restored with screw-retained fixed bridges. RESULTS: With a 36-month follow-up, 122 implants were inserted and 36 grafted and 36 non-grafted inter-implant spaces were examined. Healing was uneventful. One donor-site bleeding occurred. Throughout the study the test group showed significantly greater horizontal and vertical keratinized gingiva and significantly better dimensional stability than the control group (p < 0.001). To achieve optimal pink-white aesthetics, pink ceramic averaged 15.12% of restoration height in the control group versus only 2.84% in the test group. CONCLUSIONS: Interposed epithelial-connective tissue grafts combined with an apically repositioned flap significantly increase both horizontal and vertical keratinized gingiva and its long-term stability compared with the apically repositioned flap alone. They significantly reduce the need for pink ceramic and thus the metal-ceramic volume of the fixed bridge.",
+   "tags": [
+    "Apically repositioned flap",
+    "Epithelial-connective tissue graft",
+    "Inter-implant soft tissue graft",
+    "Interposed soft tissue graft",
+    "Second stage surgery"
+   ],
+   "deep": {
+    "title_zh": "二期手术时植入软组织移植体对牙龈及修复体美学效果的影响：一项随机对照半口前瞻性临床试验",
+    "one_sentence": "二期翻瓣联合软组织移植使角化龈显著增宽且36个月稳定性更优，粉瓷代偿降至3%（p<0.001）",
+    "question": "在种植二期翻瓣术中，种植体间隙间植入上皮-结缔组织移植体能否在维持翻瓣效果的同时增加角化龈的长期稳定性，从而减少修复体以粉瓷代偿软组织的临床需求？",
+    "design": "半口随机对照：双侧对称上颌种植体，二期手术（向根方推移瓣）时一侧植入软组织移植体（测试侧），对侧仅翻瓣（对照侧），36个月随访",
+    "sample_desc": "122颗上颌种植体，36个移植间隙与36个非移植间隙；患者年龄、缺失模式、供区来源（腭/颊）等摘要未说明",
+    "findings": [
+     {
+      "claim": "软组织移植组角化龈水平与垂直宽度显著大于对照组，且36个月内维度更稳定",
+      "evidence": "p<0.001；愈合无并发症，仅1例供区出血"
+     },
+     {
+      "claim": "移植组修复体粉瓷占比大幅降低",
+      "evidence": "对照组粉瓷占修复体高度15.12%，测试组仅2.84%"
+     }
+    ],
+    "effect": "p<0.001（角化龈宽度及稳定性）；粉瓷比例差值≈12.3个百分点（15.12%−2.84%）；具体mm数值、95%CI摘要未报告",
+    "relation": "直接支持q1：角化龈宽度是种植体周软组织屏障的核心参数，本试验证明该屏障可被主动'加宽'且长期维持，为'软组织免疫微环境决定种植体周炎转归'提供了干预端证据；间接关联q4：移植体作为生物材料/组织界面，'编程'了宿主体内成纤维细胞与角化上皮的再生轨迹",
+    "why": "把软组织移植从经验性操作升级为有量化终点（粉瓷占比、角化龈稳定性）的半口RCT，临床决策上回答了'二期手术是否值得加一步移植'；但机制深度有限，未触及免疫微环境层面",
+    "limitations": [
+     "仅上颌对称种植、仅种植体间隙，无法外推至单颗、下颌或即刻种植场景",
+     "摘要未说明术后评估是否盲法，粉瓷比例由修复师目测/测量，存在主观偏倚",
+     "36个月随访偏短，移植体与角化龈在5–10年的萎缩/再改建轨迹未知"
+    ],
+    "transferable": "半口随机设计控制个体间变异 + 将'粉瓷占比'作为软组织美学代偿的间接量化指标（可迁移到任何软组织增量试验的主/次要终点设计）",
+    "followups": [
+     "原文角化龈水平/垂直宽度的具体mm均值±SD及95%CI是多少？两组基线是否匹配？",
+     "粉瓷占比15.12% vs 2.84%是否伴随客观美学评分（如CEA、SMA、患者VAS）？若仅有粉瓷比例而无人体感知指标，临床意义需打折",
+     "36个月时两组种植体周探诊深度、出血指数、骨边缘水平是否有差异？软组织改善是否真正保护了骨结合，还是仅改善了外观？"
+    ],
+    "glossary": [
+     {
+      "en": "split-mouth design",
+      "cn": "半口设计（同侧上下颌或左右对称区随机分配干预与对照）"
+     },
+     {
+      "en": "apically repositioned flap",
+      "cn": "向根方推移瓣"
+     },
+     {
+      "en": "keratinized gingiva",
+      "cn": "角化龈"
+     },
+     {
+      "en": "pink ceramic",
+      "cn": "粉瓷（金属-陶瓷固定桥中模拟牙龈颜色的粉色瓷层）"
+     },
+     {
+      "en": "epithelial-connective tissue graft",
+      "cn": "上皮-结缔组织移植片"
+     },
+     {
+      "en": "screw-retained fixed bridge",
+      "cn": "螺丝固位固定桥"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": 88.0,
+     "problems": [
+      "relation 字段引入了摘要外的 q1/q4 研究问题框架和'软组织免疫微环境'等机制表述，超出摘要事实来源，忠实性边缘",
+      "limitations 中'粉瓷比例由修复师目测/测量，存在主观偏倚'为摘要未提及的推测，应标注为审稿人推断而非论文事实"
+     ],
+     "repaired_by": "",
+     "attempts": 0
+    }
+   }
+  },
+  {
+   "id": "10.1016/j.oraloncology.2026.108268",
+   "pmid": "43142878",
+   "doi": "10.1016/j.oraloncology.2026.108268",
+   "title": "Predictors of malignant transformation and topographic congruence between oral lichen planus and oral squamous cell carcinoma: A 22-Year nested case-control study",
+   "title_zh": "口腔扁平苔藓恶性转化的预测因素与鳞癌空间一致性：22年巢式病例对照研究",
+   "journal": "Oral oncology",
+   "date": "2026-12-05",
+   "authors": [
+    "Kaya S",
+    "Krauß SK",
+    "Wiesmann-Imilowski N",
+    "Müller-Heupt LK",
+    "Wittmann M",
+    "Schmidtmann I",
+    "Al-Nawas B",
+    "Kämmerer PW",
+    "Sagheb K",
+    "Walter C"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43142878/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 617,
+   "sample_note": "n=617 patients",
+   "tier": "A",
+   "domain": "口腔鳞癌的免疫微环境与微…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "口腔癌变",
+   "one_line": "617例OLP队列中51对巢式对照，糜烂型OR=15.0、溃疡型OR=3.5，网状型OR=0.17；癌变位点与原OLP…",
+   "so_what": "q5背景：提示OLP亚型分层随访策略，但未触及免疫微环境/微生物组机制",
+   "caution": "单中心回顾、嵌套对照仅51对、糜烂型CI极宽(1.98-114)",
+   "score": {
+    "final": 35.5,
+    "match": 22.0,
+    "novelty": 35.0,
+    "rigor": 38.0,
+    "impact": 35.0,
+    "transfer": 15.0
+   },
+   "heuristic": 60.8,
+   "breakdown": {
+    "topic": 17.4,
+    "journal": 15.0,
+    "design": 15,
+    "sample": 7.4,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: Oral lichen planus (OLP) is an oral potentially malignant disorder, but subtype- and site-specific transformation risks and its topographic relationship with oral squamous cell carcinoma (OSCC) remain poorly defined. We evaluated patterns of malignant transformation in a tertiary centre OLP cohort over 22 years. MATERIALS AND METHODS: We retrospectively studied 617 patients with OLP diagnosed between 2004 and 2025. A nested case-control analysis (51 matched pairs) identified predictors of malignant transformation. Topographic congruence was assessed for all first carcinomas and quantified with Cohen's kappa. RESULTS: Of 617 patients, 137 (22.2%) had coexisting OLP and OSCC, of whom 53 (8.6%) developed metachronous OSCC. These proportions derive from a tertiary referral cohort and are not population-based estimates. Erosive OLP (OR 15.0; 95% CI 1.98-114) and ulcerative OLP (OR 3.50; 95% CI 1.41-8.67) were significant predictors, whereas the reticular subtype carried a lower risk (OR 0.17; 95% CI 0.06-0.48). The univariable estimate for erosive OLP was imprecise, as only one of 51 cases lacked erosive disease, and the multivariable estimate was more conservative (OR 1.49; 95% CI 1.07-4.58). Tongue and floor of mouth involvement were also associated with transformation, although multivariable selection was unstable. In 97% of first carcinomas, at least one OSCC site was also affected by OLP, with chance-corrected agreement of 0.16 to 0.32. CONCLUSIONS: Erosive and ulcerative OLP and involvement of the tongue or floor of mouth were associated with malignant transformation, although the estimates were imprecise. Topographic congruence exceeded chance expectation, but only slightly.",
+   "tags": [
+    "Field cancerisation",
+    "Malignant transformation",
+    "Oral lichen planus",
+    "Oral potentially malignant disorder",
+    "Oral squamous cell carcinoma",
+    "Risk factors"
+   ],
+   "deep": {
+    "title_zh": "口腔扁平苔藓恶性转化的预测因素与鳞癌空间一致性：22年巢式病例对照研究",
+    "one_sentence": "糜烂型、溃疡型及舌/口底受累显著增加OLP恶变风险，首癌部位与OLP病灶一致性略高于随机。",
+    "question": "OLP患者中哪些临床亚型与部位能真正预测鳞癌转化？转化出的癌灶是否就长在原OLP病灶上（即能否靠监测OLP部位来捕获癌变）？",
+    "design": "回顾性队列（2004–2025年，22年随访）基础上的巢式病例对照分析，51对匹配对照，对所有首癌做部位一致性评估并用Cohen's kappa量化；摘要未说明随机、盲法与分组细节。",
+    "sample_desc": "2004–2025年单中心三级转诊机构诊断的617例OLP患者；巢式病例对照部分为51对匹配样本。作者强调该比例来自三级转诊队列、非人群估计。",
+    "findings": [
+     {
+      "claim": "糜烂型OLP是恶变的最强预测因素",
+      "evidence": "单变量OR 15.0（95% CI 1.98–114），但51例病例中仅1例无糜烂型，估计极不精确；多变量校正后降至OR 1.49（95% CI 1.07–4.58）"
+     },
+     {
+      "claim": "溃疡型OLP恶变风险升高",
+      "evidence": "OR 3.50（95% CI 1.41–8.67）"
+     },
+     {
+      "claim": "网纹型OLP呈保护性",
+      "evidence": "OR 0.17（95% CI 0.06–0.48）"
+     },
+     {
+      "claim": "舌与口底受累与转化相关，但多变量选择不稳定",
+      "evidence": "原文明确指出舌、口底受累与恶变相关，同时承认多变量模型变量筛选不稳定"
+     }
+    ],
+    "effect": "糜烂型OR 15.0（95% CI 1.98–114），多变量校正OR 1.49（95% CI 1.07–4.58）；溃疡型OR 3.50（1.41–8.67）；网纹型OR 0.17（0.06–0.48）；部位一致性kappa 0.16–0.32。",
+    "relation": "关联 q5（口腔鳞癌），但仅提供临床危险分层与空间定位的流行病学证据，不涉及免疫微环境或微生物组机制；对q5的转化干预点只贡献‘哪些OLP患者/部位应优先监测’这一入口问题。",
+    "why": "它改变两件事：一是把OLP恶变监测资源从‘所有OLP’收窄到糜烂/溃疡型+舌口底；二是97%空间重合+kappa偏低说明按OLP原部位定点活检命中率高、但不能替代全口排查——这直接影响随访活检的取样策略，而非空泛的‘具有重要意义’。",
+    "limitations": [
+     "三级转诊队列存在明显选择偏倚，22.2%/8.6%的比例不可外推至人群（作者明确承认）",
+     "糜烂型单变量CI宽达1.98–114（51例中仅1例无糜烂），多变量估计不稳、变量筛选不稳定，效应量不可直接用于临床决策（作者承认）",
+     "回顾性单中心设计，OLP亚型与部位依赖临床记录，kappa偏低可能部分来自部位分类与记录误差（我的判断）"
+    ],
+    "transferable": "巢式病例对照+部位级空间一致性（Cohen's kappa）这套组合可搬到我的课题：例如做‘牙周炎/种植体周炎基线位点与2年后进展位点’的site-level配对与kappa量化，判断随访应定点监测还是全口扫描；匹配设计与事件数/变量数比的报告规范也值得照搬。",
+    "followups": [
+     "多变量模型纳入了哪些协变量？糜烂型OR从15.0降到1.49是校正混杂还是模型过拟合/稀疏数据，是否用了Firth或其他惩罚回归？",
+     "51对的匹配因素具体是什么（年龄、随访时长、OLP部位）？对照是否取自同一队列中未转化的OLP患者？",
+     "97%一致性的分母是多少例首癌，解剖部位如何划分，kappa 0.16–0.32是按患者层面还是按部位层面计算、不同kappa值分别对应哪组比较？"
+    ],
+    "glossary": [
+     {
+      "en": "oral lichen planus (OLP)",
+      "cn": "口腔扁平苔藓"
+     },
+     {
+      "en": "oral potentially malignant disorder (OP…",
+      "cn": "口腔潜在恶性疾患"
+     },
+     {
+      "en": "metachronous OSCC",
+      "cn": "异时性口腔鳞状细胞癌"
+     },
+     {
+      "en": "topographic congruence",
+      "cn": "部位（地形）一致性"
+     },
+     {
+      "en": "Cohen's kappa",
+      "cn": "科恩Kappa系数（机会校正一致性）"
+     },
+     {
+      "en": "nested case-control",
+      "cn": "巢式病例对照研究"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": 92.0,
+     "problems": [],
+     "repaired_by": "mimo-v2.6-flash",
+     "attempts": 1
+    }
+   }
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1111/joor.70398",
+   "pmid": "43140038",
+   "doi": "10.1111/joor.70398",
+   "title": "Self-Reported Oral Frailty and Clinical Oral Function Among Older Adults Attending a Primary Health Care Centre in Suburban Thailand: A Cross-Sectional Study",
+   "title_zh": null,
+   "journal": "Journal of oral rehabilitation",
+   "date": "2026-12-04",
+   "authors": [
+    "Ountrongchit H",
+    "Romalee W",
+    "Chaianant N",
+    "Rattanauradinthra A",
+    "Kettratad-Pruksapong M",
+    "Kulvanich S"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43140038/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 21.2
+   },
+   "heuristic": 25.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Oral frailty is an age-related decline in oral function. Because screening tools rely on self-report, their usefulness depends on how closely each item reflects the problem it captures. OBJECTIVES: To describe the frequency of oral frailty among older adults attending a Thai primary health care centre, and how each self-reported OF-5 complaint relates to clinical measures of oral function. METHODS: This cross-sectional study recruited a convenience sample of 410 community-dwelling adults aged ≥ 60 years attending a primary health care centre in suburban Pathumthani, Thailand. Oral frailty was assessed with the Thai OF-5 Checklist, defined as two or more positive items. Clinical measures were functional teeth, Eichner Index, denture use, Food Acceptance Questionnaire (FAQ), maximum tongue pressure and oral diadochokinesis. RESULTS: Oral frailty was identified in 70.0% of participants, with difficulty chewing hard foods the most common complaint (66.8%). Functional tooth count and comorbidity count were independently associated with oral frailty, whereas the age association was attenuated once dentition was included. After adjustment and correction for multiple testing, the tooth-loss, chewing and pronunciation items were associated with dentition and food acceptance measures; associations involving choking and dry mouth did not persist. Among those without occlusal support, denture users had higher FAQ scores, although three-quarters still met the criteria. CONCLUSION: Oral frailty was common in this group, with chewing difficulty predominant and tooth loss the dominant correlate. Complaints corresponded to clinical findings mainly in the dentition and food acceptance domains. The screening performance of the OF-5 was not tested.",
+   "tags": [
+    "aged",
+    "mastication",
+    "oral frailty",
+    "self report",
+    "tooth loss"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107228",
+   "pmid": "43139258",
+   "doi": "10.1016/j.jdent.2026.107228",
+   "title": "Non-radiographic chairside imaging for detecting and monitoring defects in direct restorations",
+   "title_zh": "非辐照椅旁成像检测直接修复体缺损的叙述性综述",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-04",
+   "authors": [
+    "Fraga MAA",
+    "Magalhaes GAP",
+    "Tay F"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43139258/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "材料与生物材料",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "修复影像",
+   "one_line": "OCT擅长界面间隙/裂纹/孔隙，荧光法对齐继发龋光学变化，NIR透照偏宏观裂纹；尚无统一临床决策路径。",
+   "so_what": "OCT/光谱成像可借鉴至q4材料-界面降解监测，但内容偏修复科",
+   "caution": "叙述性综述、无分级、未做定量诊断性能汇总",
+   "score": {
+    "final": 12.1,
+    "match": 10.0,
+    "novelty": 20.0,
+    "rigor": 25.0,
+    "impact": 20.0,
+    "transfer": 15.0
+   },
+   "heuristic": 26.7,
+   "breakdown": {
+    "topic": 1.7,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: This narrative review examines the role of non-radiographic chairside imaging for detecting and monitoring defects in direct restorations, with emphasis on clinical decision-making. METHODS: The review synthesises evidence on optical coherence tomography, fluorescence-based imaging, and near-infrared transillumination in relation to marginal integrity, interfacial defects, secondary caries, wear, and aesthetic deterioration. The clinical relevance of these methods is interpreted within the revised Fédération Dentaire Internationale criteria and minimally invasive restorative pathways. RESULTS: Optical coherence tomography provides cross-sectional, depth-resolved imaging and is particularly suited for marginal gaps, internal adaptation defects, porosities, cracks, and other subsurface structural changes at the tooth-restoration interface. Fluorescence-based methods, including laser fluorescence, quantitative light-induced fluorescence, and fluorescence camera systems, are more closely aligned with detection and monitoring of caries-related optical changes; nevertheless, plaque, staining, surface roughness, and restorative materials may reduce specificity. Near-infrared transillumination provides non-ionising visualisation of proximal and subsurface demineralisation and may assist in detecting secondary caries adjacent to tooth-coloured restorations. Depth assessment is limited. Wear and aesthetic changes are better documented with serial surface imaging and standardised photography; evidence supporting the three principal modalities for these outcomes is limited. CONCLUSIONS: No single modality covers the full spectrum of defects in direct restorations. These technologies should be interpreted as adjunctive tools that clarify diagnostic uncertainty, support monitoring, and shape decisions on refurbishment, resealing, repair, or replacement. Better detection is clinically useful only when it promotes conservative and patient-centred restorative care. CLINICAL SIGNIFICANCE: Non-radiographic chairside imaging can help clinicians distinguish superficial restoration changes from defects that may require intervention. Used with clinical findings and patient risk assessment, these technologies may improve monitoring and conservative treatment selection. This adjunctive use may also reduce unnecessary replacement and avoid removal of sound tooth structure",
+   "tags": [
+    "direct restorations",
+    "fluorescence imaging",
+    "near-infrared transillumination",
+    "optical coherence tomography",
+    "secondary caries"
+   ]
+  },
+  {
+   "id": "10.1007/s00784-026-07266-z",
+   "pmid": "43133011",
+   "doi": "10.1007/s00784-026-07266-z",
+   "title": "Oral cancer screening in the general United States population",
+   "title_zh": "美国成人口腔癌筛查覆盖率与人口学差异",
+   "journal": "Clinical oral investigations",
+   "date": "2026-12-04",
+   "authors": [
+    "Frails E",
+    "Zasloff R",
+    "Adjei Boakye E",
+    "Rohde RL",
+    "Byrd MC",
+    "Nwizu NN",
+    "Weatherspoon DJ",
+    "Varvares MA",
+    "Osazuwa-Peters N"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133011/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "口腔癌筛查",
+   "one_line": "NHANES 2011-14 横断面分析，现吸烟者筛查率显著低于非吸烟者",
+   "so_what": "仅背景",
+   "caution": "自报筛查史，回忆偏倚无法排除",
+   "score": {
+    "final": 12.7,
+    "match": 5.0,
+    "novelty": 15.0,
+    "rigor": 55.0,
+    "impact": 18.0,
+    "transfer": 10.0
+   },
+   "heuristic": 25.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: Examine whether there is a disparity in receiving oral cancer screening, and determine demographic and cancer risk factors associated with receipt of screening among U.S adults aged ≥ 30 years using the National Health and Nutrition Examination Survey (NHANES) from 2011 to 2014. METHODS: This cross-sectional study uses data from NHANES (2011-2014) for 9,034 adult participants meeting the inclusion criteria. Weighted multivariable logistic regression estimated associations between demographics and cancer risk factors and receipt of oral cancer screenings. Demographics and cancer risk factors included sociodemographic information, smoking status, and alcohol use. The primary outcome of interest was any history of oral cancer screening, defined as a participant self-reporting \"yes\" to both having ever had a dentist or physician both (a) protrude the tongue and (b) palpate the neck during examination. RESULTS: Nearly 20% reported ever having been screened for oral cancer. After adjusting for covariates, current smokers were significantly less likely to have ever received oral cancer screening compared to never smokers (aOR: 0.76, 95% CI: 0.57-0.99). Other associated factors included younger age (aOR: 0.51, 95% CI: 0.41-0.65), male sex (aOR: 0.76, 95% CI: 0.64-0.90), and non-Hispanic Black race/ethnicity (aOR: 0.42, 95% CI: 0.34-0.51). CONCLUSIONS: Only one out of five U.S. adults reported ever receiving an oral cancer screening. High-risk individuals were less likely to have received oral cancer screening during health encounters. CLINICAL RELEVANCE: There is a need for future research to determine the risks and benefits of asymptomatic oral cancer screening in high-risk populations.",
+   "tags": [
+    "NHANES",
+    "Oral cancer",
+    "Oral cancer screening",
+    "Smoking"
+   ]
+  },
+  {
+   "id": "10.1111/joor.70399",
+   "pmid": "43140205",
+   "doi": "10.1111/joor.70399",
+   "title": "Rehabilitation Methods for Articulation Disorders After Surgery for Oral Cancer: A Scoping Review",
+   "title_zh": "口腔癌术后构音障碍康复方法范围综述",
+   "journal": "Journal of oral rehabilitation",
+   "date": "2026-12-04",
+   "authors": [
+    "Hashida N",
+    "Oura K",
+    "Hosokawa K",
+    "Takenaka Y",
+    "Inohara H"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43140205/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": 331,
+   "sample_note": "n=331 records",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "口腔癌康复",
+   "one_line": "系统检索仅纳入8篇（4观察、2病例、无RCT），构音干预多在急性/亚急性期启动，无标准化方案。",
+   "so_what": "仅背景；与q5免疫/微生物组机制无交集",
+   "caution": "证据基础极薄（8篇），无法支撑任何推荐",
+   "score": {
+    "final": 11.8,
+    "match": 10.0,
+    "novelty": 15.0,
+    "rigor": 25.0,
+    "impact": 15.0,
+    "transfer": 5.0
+   },
+   "heuristic": 33.9,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 6.7,
+    "fresh": 5.0,
+    "method": 2.2
+   },
+   "abstract": "BACKGROUND: Surgery is the most effective and commonly used treatment for oral cancer; however, due to anatomical alterations, it often leads to disorders of speech intelligibility. No consensus or standardized therapeutic protocol currently exists for speech rehabilitation after oral cancer surgery, and few intervention studies are available. OBJECTIVES: This scoping review aimed to clarify the rehabilitation methods reported after oral cancer surgery. METHODS: The MEDLINE, Scopus, Web of Science and Ichushi-Web databases were systematically searched up to February 17, 2026, focusing on studies involving articulation disorder and methods for its rehabilitation after oral cancer surgery. RESULTS: A total of 331 records were initially identified, of which eight were included in this review. Four were observational studies, one was a crossover study, one was a prospective study and two were case studies. No randomized controlled trials were identified. The timing of the initiation of the articulation intervention was typically acute or subacute in the postoperative period. The reported rehabilitation strategies comprised tongue and oral exercises, speech sound feedback, speech compensation, articulation place training, compensatory articulation training and modification of suprasegmental features. CONCLUSION: This scoping review identified only eight eligible studies on articulation rehabilitation following oral cancer surgery, highlighting the limited and heterogeneous nature of the available evidence. Future studies should report methods more clearly, develop well-defined and tailored multicomponent programs, and use standardized, meaningful outcome measures. Large, well-designed multicenter trials with longer follow-up are needed to better understand treatment effects beyond natural recovery.",
+   "tags": [
+    "articulation disorders",
+    "mouth neoplasms",
+    "phonetics",
+    "prospective studies",
+    "speech intelligibility"
+   ]
+  },
+  {
+   "id": "10.1007/s00784-026-07323-7",
+   "pmid": "43137640",
+   "doi": "10.1007/s00784-026-07323-7",
+   "title": "Corticomotor function in patients with possible sleep bruxism and advanced tooth wear",
+   "title_zh": "疑诊睡眠磨牙与重度磨耗患者皮层运动功能TMS比较",
+   "journal": "Clinical oral investigations",
+   "date": "2026-12-04",
+   "authors": [
+    "Erkapers M",
+    "Makita R",
+    "Ernberg M",
+    "Svensson P"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43137640/",
+   "pmcid": "PMC13838788",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": 30,
+   "sample_note": "n=30",
+   "tier": "B",
+   "domain": "材料与生物材料",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "磨牙与肌电",
+   "one_line": "TMS-EMG比较30例疑SB+重度磨耗与30对照，咬肌及FDI的MT与MEP振幅/潜伏期均无显著差异（阴性结果）。",
+   "so_what": "仅背景；与q1–q5无直接关联",
+   "caution": "n=30/组、横断面、阴性结果可重复性有限",
+   "score": {
+    "final": 11.4,
+    "match": 5.0,
+    "novelty": 20.0,
+    "rigor": 35.0,
+    "impact": 5.0,
+    "transfer": 5.0
+   },
+   "heuristic": 32.4,
+   "breakdown": {
+    "topic": 7.4,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 4.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To compare excitability of corticomotor pathways, in patients with possible sleep bruxism (SB) and severe tooth wear to matched controls with no to moderate tooth wear. MATERIALS AND METHODS: Sixty participants were included: an attrition and possible SB group (n = 30) and a matched control group (n = 30). Static maximal voluntary bite force (SMVBF) was measured. Transcranial magnetic stimulation (TMS) was used to elicit motor evoked potentials (MEPs) from the masseter and the first dorsal interosseous muscle (FDI) as a control muscle. Focal TMS were performed at 100%, 120% and 150% of motor threshold (MT) to elicit MEPs. The electromyographic (EMG) response were recorded and analysed with Friedman and Mann-Whitney U-test with Bonferroni correction. RESULTS: No significant difference in the MT of masseter or FDI was found between groups. With increasing stimulus intensity, a significant increase of masseter and FDI MEP amplitudes were found in both groups (P 0.647) or FDI (P > 0.020). Stimulus intensity did not affect masseter MEP latency in either group. No significant difference in the SMVBF was found between groups (P = 0.582). CONCLUSION: No significant differences in corticomotor excitability were observed in individuals with SB and severe tooth wear compared to controls. CLINICAL RELEVANCE: No differences in masseter corticomotor excitability were detected between individuals with possible SB and severe tooth wear and matched controls using TMS during wakefulness. These findings should not be interpreted as excluding cortical involvement, particularly during sleep.",
+   "tags": [
+    "Attrition",
+    "Electromyography",
+    "Motor evoked potentials",
+    "Sleep bruxism",
+    "Transcranial magnetic stimulation"
+   ]
+  },
+  {
+   "id": "10.1016/j.joen.2026.12.001",
+   "pmid": "43143310",
+   "doi": "10.1016/j.joen.2026.12.001",
+   "title": "A Delayed Adverse Reaction to Hyaluronic Acid Filler Mimicking a Periapical Abscess",
+   "title_zh": "透明质酸填充剂迟发异物反应模拟根尖周脓肿",
+   "journal": "Journal of endodontics",
+   "date": "2026-12-05",
+   "authors": [
+    "Silva BSF",
+    "Lins da Silva B",
+    "Souza Oliveira AB",
+    "Silva RF",
+    "Freitas GP",
+    "Silva JA",
+    "Yamamoto-Silva FP",
+    "Estrela C"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143310/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "生物材料",
+   "one_line": "单例36岁男性颏部HA填充后迟发巨细胞异物反应致局部骨吸收，误诊为根尖周病变。",
+   "so_what": "仅背景",
+   "caution": "单病例、无对照、无组织学定量",
+   "score": {
+    "final": 9.2,
+    "match": 8.0,
+    "novelty": 5.0,
+    "rigor": 10.0,
+    "impact": 5.0,
+    "transfer": 5.0
+   },
+   "heuristic": 39.2,
+   "breakdown": {
+    "topic": 17.2,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "INTRODUCTION: Adverse reactions to hyaluronic acid (HA) fillers may mimic various oral and maxillofacial lesions, although involvement of the adjacent bone is uncommon. This report describes an unusual delayed foreign-body reaction to HA filler associated with localized bone resorption that mimicked an endodontic infection. METHODS: A 36-year-old man was referred for root canal retreatment of a mandibular incisor following a provisional diagnosis of periapical abscess. Clinical examination revealed an asymptomatic, yellowish vestibular nodule. Cone-beam computed tomography scans demonstrated persistent apical periodontitis associated with a previously treated tooth and a separate buccal cortical defect adjacent to a vital tooth. Because the findings suggested a nonodontogenic process, an excisional biopsy was performed. RESULTS: Histopathological examination revealed amorphous basophilic material associated with macrophages and multinucleated giant cells, consistent with a foreign-body inflammatory reaction. Subsequent history-taking disclosed previous chin augmentation with HA filler, supporting the final diagnosis of a filler-related adverse reaction with adjacent cortical bone involvement. At the 12-month follow-up, no recurrence was observed, and bone remodeling was evident. CONCLUSIONS: This case highlighted the potential for delayed HA filler reactions to mimic endodontic infections, particularly when accompanied by localized bone resorption. Comprehensive assessment of previous aesthetic procedures, careful clinicoradiographic correlation, and histopathological examination were essential for establishing the correct diagnosis and avoiding unnecessary endodontic interventions.",
+   "tags": [
+    "Adverse reaction",
+    "apical periodontitis",
+    "diagnosis",
+    "hyaluronic acid",
+    "periapical abscess"
+   ]
+  },
+  {
+   "id": "10.1111/joor.70397",
+   "pmid": "43140199",
+   "doi": "10.1111/joor.70397",
+   "title": "Self-Reported Bruxism and Associated Symptoms Among Palestinian Adolescents: A Cross-Sectional Study",
+   "title_zh": "巴勒斯坦青少年自报磨牙及相关症状横断面调查",
+   "journal": "Journal of oral rehabilitation",
+   "date": "2026-12-04",
+   "authors": [
+    "Khayat N"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43140199/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "磨牙流行",
+   "one_line": "1000名12-18岁青少年问卷，疑诊睡眠磨牙率9.7%，与口唇咬癖、睡眠障碍及心理困扰相关。",
+   "so_what": "仅背景；问卷调查，与q1–q5无交集",
+   "caution": "纯自报无多导睡眠图验证、横断面无因果",
+   "score": {
+    "final": 7.0,
+    "match": 5.0,
+    "novelty": 5.0,
+    "rigor": 15.0,
+    "impact": 5.0,
+    "transfer": 5.0
+   },
+   "heuristic": 25.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: To assess the frequency of questionnaire-based self-reported sleep bruxism (SB) and awake bruxism (AB) corresponding to 'possible' bruxism among Palestinian adolescents and to examine their associations with oral parafunctional habits, sleep disturbances, pain symptoms and psychological distress. METHODS: A cross-sectional study was conducted among 1000 adolescents aged 12-18 years from urban and rural schools across Palestine. Participants completed a structured self-administered questionnaire adapted from previous epidemiological studies that covered demographic information, single-item screening questions on possible bruxism behaviours, oral habits (e.g., cheek and lip biting, pencil biting), temporomandibular symptoms (e.g., jaw pain, joint sounds), sleep quality and psychological indicators such as sadness and fatigue. Adolescents with diagnosed temporomandibular disorders under active treatment were excluded. Statistical associations were evaluated using chi-square tests and odds ratios. RESULTS: Questionnaire-based possible sleep bruxism was reported by 9.7% of participants, with higher rates observed among males (11.4%) compared to females (8.3%). Questionnaire-based possible awake bruxism was reported by 15.0%, slightly more common in females (15.3%) than males (14.6%). A significant association was found between possible SB and AB (p ≤ 0.05), with participants reporting possible SB being approximately four times more likely to also report possible AB. Both forms of bruxism were significantly associated with reported temporomandibular symptoms, including jaw clicking, facial and neck pain, as well as daily sleep disturbances. Parafunctional habits and psychological symptoms were also linked, particularly cheek/lip biting and self-reported sadness. CONCLUSION: Questionnaire-based possible bruxism and self-reported TMD symptoms-including orofacial pain, joint sounds and psychological distress-are common among Palestinian adolescents not currently under TMD treatment. These cross-sectional, screening-based findings highlight the importance of early screening and integrative management strategies in paediatric dental and school health programs to address this multifactorial condition and prevent the long-term consequences of it.",
+   "tags": [
+    "awake bruxism",
+    "orofacial pain/TMD",
+    "sleep bruxism",
+    "stress",
+    "temporomandibular disorders (TMD)"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107223",
+   "pmid": "43139260",
+   "doi": "10.1016/j.jdent.2026.107223",
+   "title": "Acceptability of a novel hand-signalling system to enhance non-verbal communication in adult dental practice: a cross-sectional survey of dental practitioners and members of the public",
+   "title_zh": "成人牙科诊室手语沟通系统接受度调查",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-04",
+   "authors": [
+    "O'Dwyer P",
+    "Doyle F",
+    "Wallace E",
+    "Coffey N"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43139260/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "诊室沟通",
+   "one_line": "爱尔兰牙医与公众对新型手语系统的态度问卷，接受度待报告",
+   "so_what": "仅背景",
+   "caution": "便利抽样，社交媒传播偏倚",
+   "score": {
+    "final": 7.0,
+    "match": 2.0,
+    "novelty": 8.0,
+    "rigor": 20.0,
+    "impact": 5.0,
+    "transfer": 2.0
+   },
+   "heuristic": 25.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND/OBJECTIVE: Communication during dental procedures provides particular challenges, with dental instruments in the mouth prohibiting usual verbal communication. A non-verbal hand-signalling system could improve communication peri-intervention but establishing professional or public attitudes to such systems is crucial for any planned implementation. We therefore aimed to examine current attitudes and behaviours of dentists and members of the public in relation to non-verbal communication practices in the dental surgery and explore the perceived acceptability of a novel hand-signalling system for peri-operative communication. METHODS: Two de novo cross-sectional online anonymous national surveys were conducted in the Republic of Ireland. One survey was developed for registered dentists and another separate survey was developed for adult members of the general public. Dentist surveys were distributed at a national dental meeting and via national dental publications. The public survey was distributed via social media. Participants viewed images and an explanation of a proposed five-signal hand-signalling system and rated anticipated acceptability and communication-related perceptions. Analyses included affirmative-consent records, used item-specific denominators, and applied Bonferroni adjustment across 11 chi-squared comparisons, with Cramér's V. RESULTS: The respondent-level exports contained 378 dentist and 166 public records; 374 and 164, respectively, recorded affirmative consent. Among public respondents answering the attendance item, 120/140 (85.7%) had attended within the preceding year. Among dentists, 205/327 (62.7%) reported no undergraduate teaching in non-verbal communication or could not recall it; 264/329 (80.2%) reported a stopping protocol and 276/326 (84.7%) did not record the communication method. Among public respondents, 75/138 (54.3%) recalled being told how to stop or communicate, and 66/137 (48.2%) lacked confidence communicating with instruments or suction in the mouth. The proposal was acceptable or completely acceptable to 240/315 dentists (76.2%) and 106/125 public respondents (84.8%); however, 171/316 dentists (54.1%) considered the number of signals excessive. Liking and signal-number comparisons were not significant after adjustment (p=0.056 and p=0.173). CONCLUSION: The proposed hand-signalling system received favourable",
+   "tags": [
+    "communication",
+    "consent",
+    "dental practice",
+    "hand-signalling",
+    "non-verbal"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1111/jcpe.70234",
+   "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard-Length Implants: A Nationwide Retrospective Propensity-Matched Cohort Study",
+   "journal": "Journal of clinical periodontology",
+   "date_shown": "2026-11-28",
+   "score": 43.2,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
+   "days_waiting": 9
+  },
+  {
+   "id": "10.1111/iej.70317",
+   "title": "Epigenome Editing in Endodontics: Current Evidence and Translational Prospects",
+   "journal": "International endodontic journal",
+   "date_shown": "2026-11-28",
+   "score": 38.3,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
+   "days_waiting": 9
+  },
+  {
+   "id": "10.1007/s00784-026-07306-8",
+   "title": "Can preventive dental interventions trigger MRONJ? A retrospective cohort study on prevention protocols and healing time before antiresorptive therapy",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 37.8,
+   "one_line": "",
+   "cluster": "儿童口腔与预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086463/",
+   "days_waiting": 9
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107204",
+   "title": "Full-arch immediate function rehabilitations using Extramaxillary Zygomatic Implants in the severely atrophic maxillae: Retrospective study with 9.5 to 20 years of follow-up",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-11-28",
+   "score": 36.6,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085649/",
+   "days_waiting": 9
+  },
+  {
+   "id": "10.1007/s00784-026-07309-5",
+   "title": "Effects of waiting-room-initiated music on self-reported dental anxiety, physiological responses, and cortisol-oxytocin relationship during restorative dental treatment",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 34.2,
+   "one_line": "",
+   "cluster": "其他",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097174/",
+   "days_waiting": 9
+  },
+  {
+   "id": "10.1111/eos.70173",
+   "title": "Exploring the proteomic landscape of enamel beyond molar incisor hypomineralization opacities: An LC-MS study",
+   "journal": "European journal of oral sciences",
+   "date_shown": "2026-11-28",
+   "score": 32.4,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43096132/",
+   "days_waiting": 9
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}
