@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-07T10:49:21+08:00",
- "latest": "2026-12-07",
+ "updated_at": "2026-12-08T15:19:57+08:00",
+ "latest": "2026-12-08",
  "days": [
+  {
+   "date": "2026-12-08",
+   "must_title": "Reconceptualizing the Progression of Apical Periodontitis: Inflammasomes as Osteoimmune Platforms Modulating the Transition from Infection-Driven Inflammation to sustained Periapical Bone Resorption",
+   "must_title_zh": "重新认识根尖周炎的进展：炎症小体作为骨免疫平台，调控从感染驱动炎症向持续性根尖周骨吸收的转变",
+   "cluster": "骨免疫轴",
+   "count": 10,
+   "ai": true
+  },
   {
    "date": "2026-12-07",
    "must_title": "The effect of interposed soft tissue grafts at second stage surgery on gingival and prosthetic appearance: a randomized, controlled, split-mouth, prospective clinical trial",

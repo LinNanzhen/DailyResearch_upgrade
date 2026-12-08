@@ -1,0 +1,1032 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T15:19:57+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 8,
+  "prompt_tokens": 20871,
+  "completion_tokens": 26171
+ },
+ "stats": {
+  "candidates": 61,
+  "raw": 61,
+  "fetched": 22,
+  "raw_dropped_type": 9,
+  "no_abstract": 0,
+  "gated": 22,
+  "scored": 19,
+  "shown": 10,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 8,
+  "quality_failed": 0,
+  "quality_repaired": 2
+ },
+ "must_read": {
+  "id": "10.1016/j.joen.2026.12.004",
+  "pmid": "43148846",
+  "doi": "10.1016/j.joen.2026.12.004",
+  "title": "Reconceptualizing the Progression of Apical Periodontitis: Inflammasomes as Osteoimmune Platforms Modulating the Transition from Infection-Driven Inflammation to sustained Periapical Bone Resorption",
+  "title_zh": "重新认识根尖周炎的进展：炎症小体作为骨免疫平台，调控从感染驱动炎症向持续性根尖周骨吸收的转变",
+  "journal": "Journal of endodontics",
+  "date": "2026-12-07",
+  "authors": [
+   "Ríos-Osorio N",
+   "Silva EJNL",
+   "Fernández-Grisales R",
+   "Botero TM",
+   "Taha N",
+   "Guerrero-Torres M",
+   "Pertek Hatipoğlu F",
+   "Gutmann JL",
+   "Palma PJ",
+   "Muñoz-Alvear HD"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43148846/",
+  "pmcid": "",
+  "cited_by": 0,
+  "design": "review",
+  "design_label": "综述",
+  "design_level": 3,
+  "sample_n": null,
+  "sample_note": "",
+  "tier": "B",
+  "domain": "牙周与宿主免疫",
+  "methods": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "is_open_access": false,
+  "cluster": "骨免疫轴",
+  "one_line": "综述：炎症小体整合感染与无菌信号，驱动破骨介导的持续性骨吸收",
+  "so_what": "炎症小体-破骨轴可直接嫁接到种植体周免疫微环境课题",
+  "caution": "综述无原始数据，因果链未获临床验证",
+  "score": {
+   "final": 57.4,
+   "match": 55.0,
+   "novelty": 60.0,
+   "rigor": 50.0,
+   "impact": 55.0,
+   "transfer": 65.0
+  },
+  "heuristic": 62.0,
+  "breakdown": {
+   "topic": 35.0,
+   "journal": 10.0,
+   "design": 10,
+   "sample": 0.0,
+   "fresh": 7.0,
+   "method": 0.0
+  },
+  "abstract": "Apical periodontitis (AP) is traditionally regarded as a bacterial-driven inflammatory disease initiated by infection of the root canal system. However, this model does not fully explain persistent periapical lesions following substantial microbial reduction, variable healing outcomes despite similar bacterial profiles, or progressive bone destruction disproportionate to the intracanal microbial burden. These observations suggest that bacterial infection alone cannot account for the biological complexity underlying lesion persistence and progression. This review integrates current molecular, cellular, and translational evidence to examine the potential role of inflammasomes as regulators of the osteoimmune response in AP. The available evidence indicates that inflammasome activation may extend beyond a downstream inflammatory event and function as an integration platform linking microbial and sterile danger signals, regulates programmed cell death, and links innate immune activation to osteoclast-mediated bone resorption. Inflammasome signalling appears to involve multiple interconnected processes, including NF-κB-dependent priming, mitochondrial dysfunction, calcium dysregulation, ASC speck formation, caspase-1 activation, and the coordinated induction of pyroptosis, necroptosis, and PANoptosis. Cell type-specific responses may further shape disease behaviour, with macrophages acting as major inflammatory effectors, periodontal ligament fibroblasts functioning as persistent cytokine-producing stromal cells, and osteoblast injury contributing to impaired tissue repair. The proposed framework should be interpreted as a biologically plausible synthesis of current evidence rather than a definitive mechanistic model. It provides a conceptual explanation for how osteoimmune dysregulation may sustain inflammation and bone resorption after the initial microbial insult while remaining dependent on microbial priming, thereby helping to explain lesion persistence, heterogeneous healing responses, and the biological rationale for lesion resolution following successful endodontic treatment.",
+  "tags": [
+   "Apical periodontitis",
+   "Bone resorption",
+   "Enterococcus faecalis",
+   "IL-1β",
+   "NLRP3 inflammasome",
+   "Necroptosis"
+  ],
+  "deep": {
+   "title_zh": "重新认识根尖周炎的进展：炎症小体作为骨免疫平台，调控从感染驱动炎症向持续性根尖周骨吸收的转变",
+   "one_sentence": "综述提出炎症小体是整合微生物与无菌危险信号的骨免疫平台，可在微生物负荷之外自我维持根尖周骨吸收",
+   "question": "根管内微生物已被显著削减、菌群谱相似却愈合结局不同、骨破坏程度与微生物负荷不成比例——这些临床异质性该由什么机制解释？即炎症小体是否是把感染信号转译为持续性骨吸收的决定性节点，而非单纯的下游炎症事件？",
+   "design": "叙述性机制综述，整合分子、细胞与转化层面的现有证据，构建一个概念性框架；无对照、无分组、无盲法、无随访设计（摘要未说明检索策略与纳排标准）",
+   "sample_desc": "综述性文献整合，未纳入特定人群/动物/细胞样本，样本量与来源摘要未说明",
+   "findings": [
+    {
+     "claim": "传统“纯细菌驱动”模型不足以解释根尖周炎的临床异质性",
+     "evidence": "三类临床观察：根管内微生物已大幅减少后病变仍持续；菌群谱相似的病例愈合结局不同；骨破坏程度与根管内微生物负荷不成比例"
+    },
+    {
+     "claim": "炎症小体应被重新定位为信号整合平台，而非下游炎症事件",
+     "evidence": "它可同时接收微生物信号与无菌危险信号，并串联 NF-κB 依赖的 priming、线粒体功能障碍、钙稳态失调、ASC speck 形成与 caspase-1 激活的连锁过程"
+    },
+    {
+     "claim": "炎症小体把先天免疫激活与破骨细胞介导的骨吸收直接连成一条骨免疫通路",
+     "evidence": "机制方向为：炎症小体信号 → 程序性细胞死亡 → 破骨细胞活化 → 根尖周骨吸收，即骨破坏可由宿主免疫程序自我维持，与管内菌量脱钩"
+    },
+    {
+     "claim": "程序性细胞死亡以协同方式放大病变，而非单一焦亡",
+     "evidence": "协调诱导 pyroptosis（焦亡）、necroptosis（坏死性凋亡）与 PANoptosis 三种死亡程序共同参与"
+    }
+   ],
+   "effect": "未报告（综述未给出效应量与置信区间）",
+   "relation": "主要对应 q1（种植体周/根尖周免疫微环境如何决定骨结合与骨破坏转归），提供新解释：把巨噬细胞极化之外的炎症小体-程序性细胞死亡-破骨轴纳入同一骨免疫框架；同时与 q3（dysbiosis 是因还是果）相关，给出“微生物是 priming 必要条件但不足以单独决定结局”的中间立场",
+   "why": "它改变了机制理解的默认框架：从“细菌多→炎症重→骨破坏重”的线性模型，转为“微生物只负责点火（priming），炎症小体平台决定火势是否自我维持”的两阶段模型。这直接解释了三件临床上一直解释不通的事——根管治疗后为何仍有病变持续、为何菌群相似却愈合不同、为何骨破坏与管内菌量不成比例。对一个临床背景的研究生而言，它把“根管消毒即终点”的治疗逻辑，改写为“消毒 + 打断宿主自我维持环路”的双重终点",
+   "limitations": [
+    "作者自认：该框架是“biologically plausible synthesis”而非确证的机制模型，属于假说级整合，缺乏直接因果验证（如人类病变的炎症小体活性与愈合结局的前瞻性关联）",
+    "摘要未说明证据检索的范围与质量分级，无法判断所整合的分子证据有多少来自 in vitro/动物模型、多少来自人体组织，转化到临床决策的把握度存疑",
+    "框架中“巨噬细胞-成纤维细胞-成骨细胞”的细胞分工未给出细胞类型特异性的干预证据，因此尚不能指导具体靶点选择或给药策略"
+   ],
+   "transferable": "可搬用的三点：(1) 两阶段模型（microbial priming + 宿主自我维持平台）可直接套到你的 q1 种植体周炎研究，把结局指标从菌量改为炎症小体活性读数；(2) ASC speck 形成、caspase-1 活性、IL-1β 成熟体作为组织级骨免疫读数，可与单细胞/空间转录组的病变分区数据配对；(3) …",
+   "followups": [
+    "人体根尖周病变组织中 ASC speck 阳性细胞比例或 caspase-1 活性，是否与术前病变大小、术后 12 个月愈合率相关？有无前瞻性队列或对照研究（查 PubMed: apical periodontitis inflammasome caspase-1 human …",
+    "在根管治疗已达成充分微生物控制的病例中，病变持续组与愈合组的根尖周组织 IL-1β/IL-18 成熟体水平是否有差异？即炎症小体活性能否作为独立于菌量的预后标志物",
+    "靶向炎症小体（如 MCC950/NLRP3 抑制剂）在根尖周炎或种植体周炎动物模型中，是否在不改变根管/种植体表面菌量的前提下减少骨吸收？有无此类 in vivo 证据"
+   ],
+   "glossary": [
+    {
+     "en": "inflammasome",
+     "cn": "炎症小体"
+    },
+    {
+     "en": "osteimmune / osteoimmunology",
+     "cn": "骨免疫 / 骨免疫学"
+    },
+    {
+     "en": "priming",
+     "cn": "启动（信号预激）"
+    },
+    {
+     "en": "ASC speck",
+     "cn": "ASC 聚集体"
+    },
+    {
+     "en": "caspase-1",
+     "cn": "半胱天冬酶-1"
+    },
+    {
+     "en": "pyroptosis",
+     "cn": "细胞焦亡"
+    }
+   ],
+   "reading_minutes": 12,
+   "quality": {
+    "passed": true,
+    "score": 100.0,
+    "judge_score": 78.0,
+    "problems": [
+     "transferable 似乎被截断",
+     "transferable 字段第 (3) 点以省略号截断，内容不完整",
+     "transferable 与 followups 中出现摘要未提及的具体分子（IL-1β 成熟体、MCC950/NLRP3 抑制剂），虽以假设/追问形式呈现，但未标注为卡片外推，忠实性边界模糊",
+     "findings 第 3 条将'炎症小体→程序性细胞死亡→破骨细胞活化'写成单向因果链，摘要仅表述为'links innate immune activation to osteoclast-mediated bone resorption'，因果方向略有过度演绎"
+    ],
+    "repaired_by": "mimo-v2.6-flash",
+    "attempts": 1
+   }
+  }
+ },
+ "must_reads": [
+  {
+   "id": "10.1016/j.joen.2026.12.004",
+   "pmid": "43148846",
+   "doi": "10.1016/j.joen.2026.12.004",
+   "title": "Reconceptualizing the Progression of Apical Periodontitis: Inflammasomes as Osteoimmune Platforms Modulating the Transition from Infection-Driven Inflammation to sustained Periapical Bone Resorption",
+   "title_zh": "重新认识根尖周炎的进展：炎症小体作为骨免疫平台，调控从感染驱动炎症向持续性根尖周骨吸收的转变",
+   "journal": "Journal of endodontics",
+   "date": "2026-12-07",
+   "authors": [
+    "Ríos-Osorio N",
+    "Silva EJNL",
+    "Fernández-Grisales R",
+    "Botero TM",
+    "Taha N",
+    "Guerrero-Torres M",
+    "Pertek Hatipoğlu F",
+    "Gutmann JL",
+    "Palma PJ",
+    "Muñoz-Alvear HD"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148846/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "骨免疫轴",
+   "one_line": "综述：炎症小体整合感染与无菌信号，驱动破骨介导的持续性骨吸收",
+   "so_what": "炎症小体-破骨轴可直接嫁接到种植体周免疫微环境课题",
+   "caution": "综述无原始数据，因果链未获临床验证",
+   "score": {
+    "final": 57.4,
+    "match": 55.0,
+    "novelty": 60.0,
+    "rigor": 50.0,
+    "impact": 55.0,
+    "transfer": 65.0
+   },
+   "heuristic": 62.0,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "Apical periodontitis (AP) is traditionally regarded as a bacterial-driven inflammatory disease initiated by infection of the root canal system. However, this model does not fully explain persistent periapical lesions following substantial microbial reduction, variable healing outcomes despite similar bacterial profiles, or progressive bone destruction disproportionate to the intracanal microbial burden. These observations suggest that bacterial infection alone cannot account for the biological complexity underlying lesion persistence and progression. This review integrates current molecular, cellular, and translational evidence to examine the potential role of inflammasomes as regulators of the osteoimmune response in AP. The available evidence indicates that inflammasome activation may extend beyond a downstream inflammatory event and function as an integration platform linking microbial and sterile danger signals, regulates programmed cell death, and links innate immune activation to osteoclast-mediated bone resorption. Inflammasome signalling appears to involve multiple interconnected processes, including NF-κB-dependent priming, mitochondrial dysfunction, calcium dysregulation, ASC speck formation, caspase-1 activation, and the coordinated induction of pyroptosis, necroptosis, and PANoptosis. Cell type-specific responses may further shape disease behaviour, with macrophages acting as major inflammatory effectors, periodontal ligament fibroblasts functioning as persistent cytokine-producing stromal cells, and osteoblast injury contributing to impaired tissue repair. The proposed framework should be interpreted as a biologically plausible synthesis of current evidence rather than a definitive mechanistic model. It provides a conceptual explanation for how osteoimmune dysregulation may sustain inflammation and bone resorption after the initial microbial insult while remaining dependent on microbial priming, thereby helping to explain lesion persistence, heterogeneous healing responses, and the biological rationale for lesion resolution following successful endodontic treatment.",
+   "tags": [
+    "Apical periodontitis",
+    "Bone resorption",
+    "Enterococcus faecalis",
+    "IL-1β",
+    "NLRP3 inflammasome",
+    "Necroptosis"
+   ],
+   "deep": {
+    "title_zh": "重新认识根尖周炎的进展：炎症小体作为骨免疫平台，调控从感染驱动炎症向持续性根尖周骨吸收的转变",
+    "one_sentence": "综述提出炎症小体是整合微生物与无菌危险信号的骨免疫平台，可在微生物负荷之外自我维持根尖周骨吸收",
+    "question": "根管内微生物已被显著削减、菌群谱相似却愈合结局不同、骨破坏程度与微生物负荷不成比例——这些临床异质性该由什么机制解释？即炎症小体是否是把感染信号转译为持续性骨吸收的决定性节点，而非单纯的下游炎症事件？",
+    "design": "叙述性机制综述，整合分子、细胞与转化层面的现有证据，构建一个概念性框架；无对照、无分组、无盲法、无随访设计（摘要未说明检索策略与纳排标准）",
+    "sample_desc": "综述性文献整合，未纳入特定人群/动物/细胞样本，样本量与来源摘要未说明",
+    "findings": [
+     {
+      "claim": "传统“纯细菌驱动”模型不足以解释根尖周炎的临床异质性",
+      "evidence": "三类临床观察：根管内微生物已大幅减少后病变仍持续；菌群谱相似的病例愈合结局不同；骨破坏程度与根管内微生物负荷不成比例"
+     },
+     {
+      "claim": "炎症小体应被重新定位为信号整合平台，而非下游炎症事件",
+      "evidence": "它可同时接收微生物信号与无菌危险信号，并串联 NF-κB 依赖的 priming、线粒体功能障碍、钙稳态失调、ASC speck 形成与 caspase-1 激活的连锁过程"
+     },
+     {
+      "claim": "炎症小体把先天免疫激活与破骨细胞介导的骨吸收直接连成一条骨免疫通路",
+      "evidence": "机制方向为：炎症小体信号 → 程序性细胞死亡 → 破骨细胞活化 → 根尖周骨吸收，即骨破坏可由宿主免疫程序自我维持，与管内菌量脱钩"
+     },
+     {
+      "claim": "程序性细胞死亡以协同方式放大病变，而非单一焦亡",
+      "evidence": "协调诱导 pyroptosis（焦亡）、necroptosis（坏死性凋亡）与 PANoptosis 三种死亡程序共同参与"
+     }
+    ],
+    "effect": "未报告（综述未给出效应量与置信区间）",
+    "relation": "主要对应 q1（种植体周/根尖周免疫微环境如何决定骨结合与骨破坏转归），提供新解释：把巨噬细胞极化之外的炎症小体-程序性细胞死亡-破骨轴纳入同一骨免疫框架；同时与 q3（dysbiosis 是因还是果）相关，给出“微生物是 priming 必要条件但不足以单独决定结局”的中间立场",
+    "why": "它改变了机制理解的默认框架：从“细菌多→炎症重→骨破坏重”的线性模型，转为“微生物只负责点火（priming），炎症小体平台决定火势是否自我维持”的两阶段模型。这直接解释了三件临床上一直解释不通的事——根管治疗后为何仍有病变持续、为何菌群相似却愈合不同、为何骨破坏与管内菌量不成比例。对一个临床背景的研究生而言，它把“根管消毒即终点”的治疗逻辑，改写为“消毒 + 打断宿主自我维持环路”的双重终点",
+    "limitations": [
+     "作者自认：该框架是“biologically plausible synthesis”而非确证的机制模型，属于假说级整合，缺乏直接因果验证（如人类病变的炎症小体活性与愈合结局的前瞻性关联）",
+     "摘要未说明证据检索的范围与质量分级，无法判断所整合的分子证据有多少来自 in vitro/动物模型、多少来自人体组织，转化到临床决策的把握度存疑",
+     "框架中“巨噬细胞-成纤维细胞-成骨细胞”的细胞分工未给出细胞类型特异性的干预证据，因此尚不能指导具体靶点选择或给药策略"
+    ],
+    "transferable": "可搬用的三点：(1) 两阶段模型（microbial priming + 宿主自我维持平台）可直接套到你的 q1 种植体周炎研究，把结局指标从菌量改为炎症小体活性读数；(2) ASC speck 形成、caspase-1 活性、IL-1β 成熟体作为组织级骨免疫读数，可与单细胞/空间转录组的病变分区数据配对；(3) …",
+    "followups": [
+     "人体根尖周病变组织中 ASC speck 阳性细胞比例或 caspase-1 活性，是否与术前病变大小、术后 12 个月愈合率相关？有无前瞻性队列或对照研究（查 PubMed: apical periodontitis inflammasome caspase-1 human …",
+     "在根管治疗已达成充分微生物控制的病例中，病变持续组与愈合组的根尖周组织 IL-1β/IL-18 成熟体水平是否有差异？即炎症小体活性能否作为独立于菌量的预后标志物",
+     "靶向炎症小体（如 MCC950/NLRP3 抑制剂）在根尖周炎或种植体周炎动物模型中，是否在不改变根管/种植体表面菌量的前提下减少骨吸收？有无此类 in vivo 证据"
+    ],
+    "glossary": [
+     {
+      "en": "inflammasome",
+      "cn": "炎症小体"
+     },
+     {
+      "en": "osteimmune / osteoimmunology",
+      "cn": "骨免疫 / 骨免疫学"
+     },
+     {
+      "en": "priming",
+      "cn": "启动（信号预激）"
+     },
+     {
+      "en": "ASC speck",
+      "cn": "ASC 聚集体"
+     },
+     {
+      "en": "caspase-1",
+      "cn": "半胱天冬酶-1"
+     },
+     {
+      "en": "pyroptosis",
+      "cn": "细胞焦亡"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": 78.0,
+     "problems": [
+      "transferable 似乎被截断",
+      "transferable 字段第 (3) 点以省略号截断，内容不完整",
+      "transferable 与 followups 中出现摘要未提及的具体分子（IL-1β 成熟体、MCC950/NLRP3 抑制剂），虽以假设/追问形式呈现，但未标注为卡片外推，忠实性边界模糊",
+      "findings 第 3 条将'炎症小体→程序性细胞死亡→破骨细胞活化'写成单向因果链，摘要仅表述为'links innate immune activation to osteoclast-mediated bone resorption'，因果方向略有过度演绎"
+     ],
+     "repaired_by": "mimo-v2.6-flash",
+     "attempts": 1
+    }
+   }
+  },
+  {
+   "id": "10.1111/cdoe.70157",
+   "pmid": "43146616",
+   "doi": "10.1111/cdoe.70157",
+   "title": "Genetic Confounding-An Overlooked Source of Bias in Dental Epidemiology",
+   "title_zh": "遗传混杂：牙科流行病学中被忽视的偏倚来源",
+   "journal": "Community dentistry and oral epidemiology",
+   "date": "2026-12-07",
+   "authors": [
+    "Haworth S",
+    "Dudding T",
+    "Kuja-Halkola R"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43146616/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "儿童口腔与预防",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "因果推断方法",
+   "one_line": "论说多效性使基因成为暴露-结局共同因，弱关联时遗传混杂可完全解释表观效应",
+   "so_what": "设计q2孟德尔随机化前必读：工具变量选择须排除水平多效性",
+   "caution": "纯观点文章，无实证数据验证",
+   "score": {
+    "final": 38.5,
+    "match": 45.0,
+    "novelty": 40.0,
+    "rigor": 30.0,
+    "impact": 35.0,
+    "transfer": 50.0
+   },
+   "heuristic": 31.2,
+   "breakdown": {
+    "topic": 8.2,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "Confounding occurs in observational studies when a variable affects both the exposure and outcome. Nearly all human traits are influenced by genetic factors; however, these genetic factors are rarely specific to a single outcome. Instead, genes can influence multiple, apparently unrelated processes through shared mechanisms, in a phenomenon termed pleiotropy. Since genetic factors may affect both an exposure and outcome, they are a rich source of potential confounding in observational studies. The problem of genetic confounding is increasingly recognised in some research contexts, especially behavioural research, but has received little attention in dental epidemiology. This commentary introduces the concept of genetic confounding as a form of classical confounding where the confounding variable is an individual's genetic sequence. The magnitude of genetic confounding is estimated under different conditions. Where a weak association is observed and both the exposure and outcome are moderately heritable (as is the case with oral and most systemic diseases), genetic confounding is an important source of bias, which can explain this weak association in the absence of any causal association between exposure and outcome. Conversely, strong observational associations are less likely to be fully due to genetic confounding, since this would require an unusual set of conditions in order to create a sufficiently strong confounding effect. In observational studies when the exposure and/or outcome are not meaningfully genetically influenced, genetic confounding is not an important source of bias. Different approaches to address genetic confounding through study design or statistical adjustment are discussed, as is the ongoing relevance of twin and family-based studies.",
+   "tags": [
+    "confounding",
+    "family‐based studies",
+    "genetics",
+    "observational epidemiology",
+    "study design"
+   ],
+   "deep": {
+    "title_zh": "遗传混杂：牙科流行病学中被忽视的偏倚来源",
+    "one_sentence": "弱关联可能完全由遗传混杂解释，强关联则不太可能。",
+    "question": "牙科流行病学中观察到的暴露—结局关联（尤其弱关联），有多少可能只是共享遗传因素（多效性）造成的混杂，而非真实因果关系？",
+    "design": "评述性论文（commentary），非对照分组或随访研究；在不同条件下估计遗传混杂的量级，并讨论通过研究设计或统计校正加以处理的途径，以及双生子与家系研究的持续价值。摘要未说明随机、盲法、分组、剂量与随访。",
+    "sample_desc": "摘要未说明",
+    "findings": [
+     {
+      "claim": "遗传因素是观察性研究中丰富且普遍的潜在混杂来源",
+      "evidence": "几乎所有人表型都受遗传影响，且基因通常不只作用于单一结局，而是通过共享机制影响多个看似无关的过程（多效性），因此可能同时影响暴露与结局"
+     },
+     {
+      "claim": "在暴露与结局均为中度遗传的弱关联情形下，遗传混杂是重要偏倚源，可在无任何因果关联的情况下解释该弱关联",
+      "evidence": "口腔疾病及多数全身疾病正属此类情形；摘要给出的方向是：弱关联可被遗传混杂完全解释，无需暴露与结局之间存在因果关系"
+     },
+     {
+      "claim": "强观察关联不太可能完全由遗传混杂造成",
+      "evidence": "要产生足够强的混杂效应，需要一组不寻常的条件同时出现，故强关联不太可能全由遗传混杂驱动"
+     },
+     {
+      "claim": "当暴露和/或结局没有明显的遗传影响时，遗传混杂不是重要的偏倚来源",
+      "evidence": "摘要给出的条件性判断：遗传混杂的重要性取决于暴露与结局是否被遗传因素有意义地影响"
+     }
+    ],
+    "effect": "未报告（摘要称在不同条件下估计了遗传混杂的量级，但未给出具体数值或置信区间）",
+    "relation": "主要对应 q2 与 q3，提供新解释：它给'牙周炎—全身疾病关联'与'dysbiosis 是因还是果'的证据链加了一道方法学关卡——弱关联可能纯属遗传混杂，而非因果；对 q1、q4、q5 无直接涉及。",
+    "why": "它改变了对证据强度的判定标准：过去看到口腔疾病与全身疾病有统计学关联就往因果机制上推，这篇提示中度遗传性状之间的弱关联可能在零因果假设下被遗传因素完全制造出来，从而改变你读观察性研究时的怀疑起点，以及做 q2/q3 时对双生子/家系设计与遗传校正的重视程度。",
+    "limitations": [
+     "作者承认：遗传混杂在行为研究领域日益受到关注，但在牙科流行病学中几乎未被注意，即本领域缺乏对该偏倚的意识",
+     "作为评述性论文，摘要仅称'估计不同条件下的量级'，具体估计模型、参数设定与数值摘要未说明，需读正文才能判断其量化结论的可靠性",
+     "摘要仅笼统提及'通过研究设计或统计校正'的途径，未列出具体方法名称与适用条件，落地到实际研究设计需以正文为准"
+    ],
+    "transferable": "可迁移的是判定逻辑而非某个指标：在 q2（牙周炎—糖尿病/心血管等）与 q3（dysbiosis 因果地位）中，遇到弱关联先查暴露与结局各自的遗传度证据，再决定是否需要双生子/家系设计或把遗传信息纳入设计与统计校正；强关联则不必优先怀疑遗传混杂。摘要未给出可直接套用的数值阈值。",
+    "followups": [
+     "正文用什么模型在不同条件下量化遗传混杂的量级？遗传度与关联强度的参数范围是如何设定的？",
+     "文中列出的应对遗传混杂的研究设计与统计校正方法具体包括哪些？是否包含把个体遗传信息作为协变量纳入模型？",
+     "牙科流行病学中现有哪些双生子或家系数据集可用来重估 q2、q3 中的弱关联？文中是否点名引用？"
+    ],
+    "glossary": [
+     {
+      "en": "genetic confounding",
+      "cn": "遗传混杂"
+     },
+     {
+      "en": "pleiotropy",
+      "cn": "多效性"
+     },
+     {
+      "en": "heritability",
+      "cn": "遗传度（可遗传性）"
+     },
+     {
+      "en": "confounding",
+      "cn": "混杂"
+     },
+     {
+      "en": "twin and family-based studies",
+      "cn": "双生子与家系研究"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": 85.0,
+     "problems": [
+      "relation 字段引入了摘要之外的 q2/q3 研究语境（牙周炎—全身疾病、dysbiosis），虽属用户问题框架但超出摘要事实范围，需确认与预设问题清单一致",
+      "作为评述性论文无分组/样本/效应量，specific 主要靠机制与条件性判断支撑，量化内容依赖正文"
+     ],
+     "repaired_by": "mimo-v2.6-flash",
+     "attempts": 1
+    }
+   }
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1007/s00784-026-07317-5",
+   "pmid": "43147346",
+   "doi": "10.1007/s00784-026-07317-5",
+   "title": "Micronutrient status, nutrition and swallowing function in long-term survivors of head and neck cancer",
+   "title_zh": null,
+   "journal": "Clinical oral investigations",
+   "date": "2026-12-07",
+   "authors": [
+    "Denk L",
+    "Lamplmayr M",
+    "Goetz C",
+    "Ehrmann P"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43147346/",
+   "pmcid": "12507627",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": 46,
+   "sample_note": "n=46 patients",
+   "tier": "B",
+   "domain": "颌面肿瘤与分子机制",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "颌面肿瘤与分子机制",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 32.7
+   },
+   "heuristic": 38.5,
+   "breakdown": {
+    "topic": 7.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 4.5,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To characterise micronutrient and nutritional laboratory status in survivors of oral and maxillofacial cancer and to examine its association with swallowing function and dietary diversity. MATERIALS AND METHODS: In this cross-sectional study, blood samples from 46 patients treated for oral and maxillofacial tumors were analyzed for iron status, albumin, prealbumin, total protein, vitamins A, B12, D, E and K, folic acid and zinc. Dietary diversity, the International Dysphagia Diet Standardisation Initiative Food Level (IDDSI-F) and self-reported swallowing function were assessed. RESULTS: Nutritional deficits were identified in 50% of patients (vitamin deficiencies 37%, non-vitamin deficiencies 35%). Lower IDDSI-F levels were associated with non-vitamin deficiencies (p = 0.008), lower dietary diversity (p = 0.037) and poorer subjective swallowing function (p = 0.019). Patients with a percutaneous endoscopic gastrostomy (PEG) tube had lower IDDSI-F levels (p < 0.001) and dietary diversity (p = 0.009). Lower IDDSI-F levels were also associated with lower serum iron (p = 0.001), albumin (p = 0.006) and transferrin saturation (p = 0.009), which remained significant after false-discovery-rate correction, and nominally with vitamin E, prealbumin and zinc (p = 0.019-0.033). CONCLUSIONS: In this exploratory analysis, impaired swallowing function was associated with reduced dietary diversity and non-vitamin nutritional deficiencies after oral and maxillofacial tumor treatment. Long-term monitoring may help identify patients at risk. CLINICAL RELEVANCE: Routine documentation of the tolerated diet texture (IDDSI-F level), combined with targeted laboratory screening, may facilitate early identification of patients at risk for nutritional deficiencies.",
+   "tags": [
+    "Dysphagia",
+    "Head and neck cancer",
+    "IDDSI",
+    "Malnutrition",
+    "Nutritional deficiencies"
+   ]
+  },
+  {
+   "id": "10.1016/j.oraloncology.2026.108247",
+   "pmid": "43148373",
+   "doi": "10.1016/j.oraloncology.2026.108247",
+   "title": "MRI-based 3D perforator mapping in fibula free flap and anterolateral thigh flap surgery for head and neck reconstruction: a prospective clinical cohort study",
+   "title_zh": "MRI三维穿支血管映射用于头颈皮瓣重建",
+   "journal": "Oral oncology",
+   "date": "2026-12-07",
+   "authors": [
+    "Fleur de Geer A",
+    "van Alphen MJA",
+    "Ter Beek LC",
+    "Te Boekhorst AS",
+    "Plakké BI",
+    "Ruers TJM",
+    "Lohuis PJFM",
+    "Dirven R",
+    "de Koekkoek-Doll PK",
+    "Karssemakers LHE",
+    "Siepel FJ",
+    "Schreuder WH"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148373/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 21,
+   "sample_note": "n=21 patients",
+   "tier": "A",
+   "domain": "材料与生物材料",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "颌面修复",
+   "one_line": "前瞻性队列：3D-MRA建模加3D打印指导穿支定位，吻合率待报",
+   "so_what": "仅背景；与免疫/微生物/材料机制无直接关联",
+   "caution": "n=21单中心，无对照",
+   "score": {
+    "final": 23.1,
+    "match": 20.0,
+    "novelty": 45.0,
+    "rigor": 45.0,
+    "impact": 40.0,
+    "transfer": 15.0
+   },
+   "heuristic": 50.2,
+   "breakdown": {
+    "topic": 9.6,
+    "journal": 15.0,
+    "design": 15,
+    "sample": 3.6,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "INTRODUCTION: Microvascular reconstruction of head and neck defects relies on accurate identification of perforator vessels. Contrast-enhanced magnetic resonance angiography (CE-MRA)-based 3D vascular modelling combined with 3D-printing may offer an accurate, patient‑specific method for perforator mapping. This clinical cohort study prospectively evaluates 3D perforator mapping for anterolateral thigh (ALT) free flap and fibula free flap (FFF) reconstruction in patients with head and neck cancer. METHODS: Patient‑specific 3D vascular models were generated from CE-MRA scans. Perforators intended for flap elevation were selected preoperatively and incorporated into a 3D virtual surgical plan (VSP). The 3D VSP was transferred to the patient using 3D‑printed perforator localisation guides, while handheld Doppler was used as an adjunctive verification tool. The primary outcome was the concordance between the preoperatively selected and intraoperatively used perforators. Secondary outcomes included perforator localisation accuracy, pedicle length prediction accuracy, and surgeon‑reported usability and satisfaction via structured questionnaires. RESULTS: Twenty-three patients were included (ALT, n = 13; FFF, n = 10). In 21 patients, flaps were raised using the preselected perforators. Mean perforator localisation accuracy was 3.3 mm for ALT flaps and 4.8 mm for FFF. Intraoperative pedicle length differed by a signed mean of 7.8 mm and 8.5 mm from preoperative predictions for ALT flaps and FFF, respectively. Surgeons reported increased intraoperative confidence and rated the 3D workflow as useful, particularly in anatomically challenging cases. CONCLUSION: This cohort study shows that MRA‑based 3D perforator mapping may facilitate preoperative perforator selection. This approach supports personalised flap planning and may enhance precision in head and neck reconstructive surgery.",
+   "tags": [
+    "3D printing",
+    "Anterolateral thigh flap",
+    "Fibula free flap",
+    "Head and neck cancer",
+    "Magnetic resonance imaging",
+    "Perforator mapping"
+   ]
+  },
+  {
+   "id": "10.1016/j.bone.2026.118196",
+   "pmid": "43148847",
+   "doi": "10.1016/j.bone.2026.118196",
+   "title": "Areal BMD underestimates fracture risk with increasing body height - a nationwide case-control study",
+   "title_zh": "身高独立于aBMD增加骨折风险",
+   "journal": "Bone",
+   "date": "2026-12-07",
+   "authors": [
+    "Voss-Karlsen L",
+    "Langdahl B",
+    "Jensen JB",
+    "Eiken P",
+    "Hermann P",
+    "Harsløf T",
+    "Starup-Linde J"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148847/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "case_control",
+   "design_label": "病例对照",
+   "design_level": 4,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "骨质疏松",
+   "one_line": "丹麦全国登记：身高≥170cm者MOF风险独立于aBMD升高，髋部骨折在≥180cm达OR 2.6。",
+   "so_what": "仅背景",
+   "caution": "登记回顾性设计，aBMD未分层骨几何参数",
+   "score": {
+    "final": 20.4,
+    "match": 5.0,
+    "novelty": 55.0,
+    "rigor": 70.0,
+    "impact": 50.0,
+    "transfer": 5.0
+   },
+   "heuristic": 29.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 12,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Areal bone mineral density (aBMD) is affected by bone size and may underestimate fracture risk in taller individuals. We aimed to assess whether body height is associated with major osteoporotic fracture (MOF) or hip fracture independent of aBMD. METHODS: In this nationwide case-control study, dual-energy X-ray absorptiometry (DXA) data from 2000 to 2019 were linked with Danish national health registries. Cases had a first MOF within two years before or one year after DXA and were matched to controls without MOF by age, sex, and DXA date. Height was analysed in 10-cm intervals (reference: 150-160 cm). Logistic regression analyses were adjusted for aBMD and stratified by bisphosphonate use. RESULTS: The study included 16,260 non-bisphosphonate (non-BP) users and 5980 bisphosphonate (BP) users. Odds of MOF increased from height ≥ 170 cm (odds ratio (OR) 1.2, 95% confidence interval (CI) 1.1-1.3, p = 0.001) in non-BP users. Hip fracture odds increased from height ≥ 160 cm in non-BP users, with the highest odds at height ≥ 180 cm (OR 2.6, 95% CI 1.9-3.5, p < 0.001). Similar associations were observed among BP users, with the highest hip fracture odds at height ≥ 180 cm (OR 2.2, 95% CI 1.1-4.4, p = 0.032). Adjustment for aBMD T-scores generally increased ORs with increasing height. Findings were consistent across subgroup analyses. CONCLUSION: Increasing height was associated with increased fracture odds independent of aBMD, particularly for hip fractures. These findings suggest that fracture risk based on aBMD is underestimated in taller individuals and that body height should be considered in individualized fracture risk evaluation.",
+   "tags": [
+    "Anthropometry",
+    "Body height",
+    "Bone density",
+    "Hip fractures",
+    "Osteoporotic fractures"
+   ]
+  },
+  {
+   "id": "10.1111/joor.70394",
+   "pmid": "43146926",
+   "doi": "10.1111/joor.70394",
+   "title": "The Brain-TMJ Crosstalk in Temporomandibular Joint Osteoarthritis: A Narrative Review of Mechanisms and Interventions",
+   "title_zh": "脑-颞下颌关节交互调控TMJ骨关节炎",
+   "journal": "Journal of oral rehabilitation",
+   "date": "2026-12-07",
+   "authors": [
+    "Wang W",
+    "Pan H",
+    "Hu L",
+    "Gu J",
+    "Wang Y",
+    "Shi J",
+    "Xu W",
+    "Xie Z",
+    "Shi Y"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43146926/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周炎通过哪些可验证的通…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "颞下颌关节",
+   "one_line": "叙述性综述：中枢下行神经-免疫-血管-昼夜通路可驱动TMJOA疼痛与退变，CNS靶向干预有潜力。",
+   "so_what": "神经-免疫轴概念或可类比种植体周，但非直接证据",
+   "caution": "叙述性综述无预设检索策略，证据异质性大",
+   "score": {
+    "final": 17.1,
+    "match": 8.0,
+    "novelty": 40.0,
+    "rigor": 45.0,
+    "impact": 40.0,
+    "transfer": 15.0
+   },
+   "heuristic": 29.0,
+   "breakdown": {
+    "topic": 2.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "AIMS: This review examines the role of brain-TMJ crosstalk in temporomandibular joint osteoarthritis (TMJOA), with a focus on neural, molecular, vascular and circadian mechanisms that may link psychosocial factors, pain processing and joint pathology. The translational potential of central nervous system (CNS)-directed therapeutic strategies is also evaluated. METHODS: This narrative review synthesizes and critically evaluates recent advances from experimental TMJOA models, human observational and neuroimaging studies and clinical trials. Mechanistic insights covering ascending and descending neural pathways, molecular signalling networks, circadian regulation, vascular communication and neuroimaging findings related to pain are examined through a narrative synthesis. Evidence derived from broader temporomandibular disorder (TMD) populations and non-TMJ experimental models is distinguished from TMJOA-specific findings. RESULTS: Experimental studies suggest that brain-TMJ interactions may contribute to TMJOA-related pain and joint degeneration through neural pathways, molecular signalling involving neurotransmitters, neuropeptides, hormones, bone-derived factors and inflammatory mediators, as well as circadian dysregulation and neurovascular interactions. These processes have been implicated in peripheral sensitization, neurogenic inflammation and subchondral bone remodelling. Human neuroimaging studies in broader painful TMD populations have also identified alterations in central pain-processing networks, although their specific relevance to TMJOA requires further investigation. CNS-directed interventions have shown potential for managing TMD-related pain, but direct clinical evidence in TMJOA remains limited. CONCLUSION: We propose a brain-TMJ crosstalk framework that integrates neural, molecular and circadian mechanisms within a broader central-peripheral perspective on TMJOA. This framework provides a basis for investigating the relationships between joint degeneration, persistent pain and psychosocial factors and may inform future research on phenotype-based patient stratification and mechanism-informed therapeutic strategies. CLINICAL RELEVANCE: The brain-TMJ framework highlights the potential value of integrating local joint management with broader biopsychosocial approaches. Further research integrating clinical symptoms, joint pathology and central p",
+   "tags": [
+    "brain‐TMJ",
+    "neurovascular system",
+    "precision intervention",
+    "psychosocial factors",
+    "temporomandibular joint osteoarthritis"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107231",
+   "pmid": "43148750",
+   "doi": "10.1016/j.jdent.2026.107231",
+   "title": "Maximum Occlusal Bite Force in Permanent Teeth Treated with Full Pulpotomy Compared with Contralateral Vital and Root-Filled Teeth",
+   "title_zh": "全髓切术后咀嚼力与对侧对照比较",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-07",
+   "authors": [
+    "Taha NA",
+    "Al-Ta'ani SI",
+    "Abuhaija ES"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148750/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 138,
+   "sample_note": "n=138 participants",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙髓保存",
+   "one_line": "138例随访：全髓切术后咀嚼力高于对侧活力牙12.5N",
+   "so_what": "仅背景",
+   "caution": "单中心，配对设计但无功能组对照",
+   "score": {
+    "final": 15.8,
+    "match": 5.0,
+    "novelty": 20.0,
+    "rigor": 60.0,
+    "impact": 10.0,
+    "transfer": 5.0
+   },
+   "heuristic": 45.2,
+   "breakdown": {
+    "topic": 7.4,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 5.7,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To compare the maximum occlusal bite force (MOBF) in posterior teeth treated with full pulpotomy with that of contralateral vital or root-filled teeth. METHODS: Patients previously treated with full pulpotomy in posterior teeth were recalled from a prospective follow-up cohort for clinical examination and maximum occlusal bite force assessment. MOBF was measured in pulpotomy-treated teeth and their contralateral vital or root-filled counterparts using a portable occlusal force meter. Paired t-tests were used to compare MOBF between groups, and effect size was calculated using Cohen's d. The typical error of measurement was estimated from triplicate recordings to aid interpretation of clinical relevance. The influence of clinical, occlusal, and demographic variables on MOBF and paired differences was assessed using appropriate tests. RESULTS: A total of 138 participants were included. Compared with contralateral vital teeth (n = 118), pulpotomy-treated teeth exhibited a significantly higher MOBF (mean paired difference, 12.53 N; (95% confidence interval [CI], 3.94-21.11; p = 0.005), although the effect size was small (Cohen's d = 0.266). Compared with contralateral root-filled teeth (n = 20), pulpotomy-treated teeth demonstrated a significantly lower MOBF (mean paired difference, -64.69 N; 95% CI, -95.48 to -33.90; p < 0.001), with a large effect size (Cohen's d = -0.983). This difference remained significant after sensitivity analysis excluding teeth restored with occlusal-coverage restorations. Posterior occlusal contacts showed a weak positive correlation with MOBF but did not influence the paired differences; no other evaluated variables were significantly associated with MOBF differences. CONCLUSION: Full pulpotomy preserves maximum occlusal bite force at a clinically relevant magnitude similar to to vital teeth after successful treatment. Differences from root-filled teeth suggest altered functional loading patterns but require further investigation. CLINICAL SIGNIFICANCE: Successful full pulpotomy may preserve a biting capacity similar to that of vital teeth, although the implications for long-term tooth function require further investigation.",
+   "tags": [
+    "Pulpotomy",
+    "maximum bite force",
+    "root-filled teeth",
+    "vital pulp therapy"
+   ]
+  },
+  {
+   "id": "10.1016/j.joen.2026.12.002",
+   "pmid": "43148845",
+   "doi": "10.1016/j.joen.2026.12.002",
+   "title": "Mitochondrial transfer in endodontics: From intercellular rescue to therapeutic transplantation",
+   "title_zh": "牙体牙髓领域线粒体胞间转运的机制综述",
+   "journal": "Journal of endodontics",
+   "date": "2026-12-07",
+   "authors": [
+    "Gu L",
+    "Tay F"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148845/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "免疫代谢",
+   "one_line": "综述线粒体向巨噬/内皮/干细胞转运的免疫代谢与再生效应",
+   "so_what": "胞间代谢编程概念可迁移至q4材料降解物调控免疫",
+   "caution": "全部为临床前证据，坏死髓腔无数据",
+   "score": {
+    "final": 44.9,
+    "match": 40.0,
+    "novelty": 55.0,
+    "rigor": 35.0,
+    "impact": 30.0,
+    "transfer": 50.0
+   },
+   "heuristic": 55.4,
+   "breakdown": {
+    "topic": 28.4,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: Intercellular mitochondrial transfer enables donor mitochondria to alter the metabolic state and behavior of recipient cells. This narrative review examines how this process relates to endodontic disease, dentin-pulp regeneration, and experimental mitochondrial transplantation. METHODS: Experimental studies of mitochondrial transfer in pulpal injury and regeneration were reviewed. Related work addressing transplantation, intracellular fate, delivery, compatibility, and safety was included. RESULTS: Endodontically relevant evidence is primarily derived from preclinical models of vital pulp injury and regeneration. Reporter-based tracing and functional controls support putative mitochondrial donation to injured odontoblasts and pulp stromal cells. Fluorescence-based studies associate putative transfer to macrophages, endothelial cells, and dental mesenchymal stem cells with immunometabolic, angiogenic, and odontogenic responses. No studies identified in the present search directly examined transfer in partially necrotic pulps, during regenerative treatment of necrotic teeth, or within apical periodontitis lesions. In the only endodontic transplantation study identified, isolated mitochondria were introduced ex vivo into human dental pulp stem cells and were associated with increased oxidative phosphorylation, odontogenic differentiation, and dentin-pulp-like tissue formation in an ectopic model. Major unresolved issues include product quality, dose, delivery, cell targeting, persistence, mitonuclear compatibility, heteroplasmy, potency, and long-term safety. CONCLUSIONS: Preclinical findings support a possible contribution of mitochondrial transfer to cellular rescue, inflammatory regulation, and repair. Dye-independent validation, durable donor-organelle function, controlled delivery, and safety are required before clinical evaluation of mitochondrial transplantation.",
+   "tags": [
+    "angiogenesis",
+    "dental pulp stem cells",
+    "dentin-pulp regeneration",
+    "mitochondrial transfer",
+    "mitochondrial transplantation",
+    "pulpitis"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107235",
+   "pmid": "43148749",
+   "doi": "10.1016/j.jdent.2026.107235",
+   "title": "Economic Evaluations of AI Applications in Oral Health: A Systematic Review",
+   "title_zh": null,
+   "journal": "Journal of dentistry",
+   "date": "2026-12-07",
+   "authors": [
+    "Tan SHX",
+    "Yong CW",
+    "Quah B",
+    "Faquim J",
+    "Chaurasia A"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148749/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": 7,
+   "sample_note": "n=7",
+   "tier": "B",
+   "domain": "儿童口腔与预防",
+   "methods": [
+    "ml"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "儿童口腔与预防",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 34.9
+   },
+   "heuristic": 41.0,
+   "breakdown": {
+    "topic": 1.4,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 2.4,
+    "fresh": 7.0,
+    "method": 2.2
+   },
+   "abstract": "INTRODUCTION/OBJECTIVES: While artificial intelligence (AI) is increasingly used to enhance efficiency in dentistry, it is unclear if AI is value for money across oral health disciplines and applications. This systematic review summarizes evidence on the costs and cost-effectiveness of oral health interventions that adopt AI, examines methodological considerations, and identifies current knowledge gaps. DATA/SOURCES: A systematic search for economic evaluations of AI applications in oral health was conducted across PubMed, MEDLINE, Embase, Scopus, Cochrane CENTRAL and grey literature sources. STUDY SELECTION: Two reviewers independently performed title-abstract and full-text screening and data extraction. Methodological and reporting quality were assessed using JBI Checklist for Economic Evaluations, CHEC list, and Drummond and CHEERS-AI guidelines. Five cost-effectiveness analyses, one cost-benefit analysis, one cost-utility analysis, and two cost-comparisons met the inclusion criteria. CONCLUSIONS: AI was primarily used for detection and diagnosis of oral diseases (n=7) and treatment planning (n=2), with all publications utilising computer vision at technological maturity levels ranging from 'experimental proof-of-concept' to 'technology validated in relevant environment'. Reported direct costs included AI capital costs, operational costs, and direct service or treatment costs. No publications reported friction or environmental costs, although one reported monetised productivity gains. Findings on value-for-money were mixed, and six publications identified uncertainty in sensitivity analyses. Current economic evaluations of AI applications in oral health remain limited in scope, and face methodological challenges in costing without real-world clinical deployment. Future evaluations should expand into AI applications for disease risk prediction, prevention and treatment, capture more comprehensive and dynamic costs and outcomes, and consider distributional effects. CLINICAL SIGNIFICANCE: Evidence on the value-for-money of AI applications in oral health is mixed with high uncertainty. The cost-effectiveness of individual AI interventions should be further established before widescale adoption.",
+   "tags": [
+    "Artificial intelligence",
+    "Cost-Benefit Analysis",
+    "Cost-Effectiveness Analysis",
+    "Costs and Cost Analysis",
+    "Dentistry",
+    "Oral health"
+   ]
+  },
+  {
+   "id": "10.1111/cdoe.70141",
+   "pmid": "43146582",
+   "doi": "10.1111/cdoe.70141",
+   "title": "Contextual Factors Affecting the Provision of Dental Care to Children in Care and Care Leavers: A Qualitative Study",
+   "title_zh": null,
+   "journal": "Community dentistry and oral epidemiology",
+   "date": "2026-12-07",
+   "authors": [
+    "Paisi M",
+    "Witton R",
+    "Erwin J",
+    "Doughty J",
+    "Axford N",
+    "Shawe J",
+    "Kaddour S",
+    "Musa A",
+    "Booth J",
+    "Wheat H"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43146582/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "儿童口腔与预防",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "儿童口腔与预防",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 26.5
+   },
+   "heuristic": 31.2,
+   "breakdown": {
+    "topic": 8.2,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: Children and young people (CYP) who are care-experienced are particularly vulnerable to oral health inequalities. Despite evidence of high dental treatment needs, the lack of research on the provision of dental care hinders efforts to improve services and reduce oral health inequalities for them. The aim of this study was to explore the contextual factors influencing the provision of dental care for care-experienced CYP. METHODS: This qualitative study analysed data from semi-structured interviews and focus groups conducted online. Participants included 15 foster carers and 50 health and social care professionals. The data were analysed through reflexive thematic analysis. RESULTS: Interpretation of the data generated two overarching themes. The first captured how system structures shaped access to and continuity of dental care for children in care (CiC) and care leavers (CLs). This included systemic barriers that delayed or limited access, such as inconsistent service eligibility, funding arrangements, administrative processes and consent procedures. The second reflected how improving access to appropriate dental care required recognition of and responsiveness to the individual needs and circumstances of CiC and CLs. This included factors supporting more personalised and continuous care, such as dedicated referral pathways, improved information sharing, workforce training and more comprehensive oral health assessments. CONCLUSIONS: The key findings emphasise a lack of effective integration between health and social care pathways in addressing the oral health needs of care-experienced CYP. Participants identified several areas where changes in practice could significantly enhance the delivery of dental care for this group. There is a clear need for a national clinical standard to drive systemic improvements and foster positive change.",
+   "tags": [
+    "access to healthcare",
+    "care leavers",
+    "care‐experienced",
+    "health inequalities",
+    "health inequities",
+    "health promotion"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1111/jcpe.70234",
+   "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard-Length Implants: A Nationwide Retrospective Propensity-Matched Cohort Study",
+   "journal": "Journal of clinical periodontology",
+   "date_shown": "2026-11-28",
+   "score": 43.2,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
+   "days_waiting": 10
+  },
+  {
+   "id": "10.1111/iej.70317",
+   "title": "Epigenome Editing in Endodontics: Current Evidence and Translational Prospects",
+   "journal": "International endodontic journal",
+   "date_shown": "2026-11-28",
+   "score": 38.3,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
+   "days_waiting": 10
+  },
+  {
+   "id": "10.1007/s00784-026-07306-8",
+   "title": "Can preventive dental interventions trigger MRONJ? A retrospective cohort study on prevention protocols and healing time before antiresorptive therapy",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 37.8,
+   "one_line": "",
+   "cluster": "儿童口腔与预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086463/",
+   "days_waiting": 10
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107204",
+   "title": "Full-arch immediate function rehabilitations using Extramaxillary Zygomatic Implants in the severely atrophic maxillae: Retrospective study with 9.5 to 20 years of follow-up",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-11-28",
+   "score": 36.6,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085649/",
+   "days_waiting": 10
+  },
+  {
+   "id": "10.1007/s00784-026-07309-5",
+   "title": "Effects of waiting-room-initiated music on self-reported dental anxiety, physiological responses, and cortisol-oxytocin relationship during restorative dental treatment",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 34.2,
+   "one_line": "",
+   "cluster": "其他",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097174/",
+   "days_waiting": 10
+  },
+  {
+   "id": "10.1111/eos.70173",
+   "title": "Exploring the proteomic landscape of enamel beyond molar incisor hypomineralization opacities: An LC-MS study",
+   "journal": "European journal of oral sciences",
+   "date_shown": "2026-11-28",
+   "score": 32.4,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43096132/",
+   "days_waiting": 10
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}
