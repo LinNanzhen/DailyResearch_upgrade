@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-08T15:19:57+08:00",
- "latest": "2026-12-08",
+ "updated_at": "2026-12-09T14:05:55+08:00",
+ "latest": "2026-12-09",
  "days": [
+  {
+   "date": "2026-12-09",
+   "must_title": "Non-surgical management of peri-implantitis: an evidence mapping scoping review",
+   "must_title_zh": "非手术治疗种植体周炎的证据图谱：范围综述",
+   "cluster": "种植体周炎",
+   "count": 10,
+   "ai": true
+  },
   {
    "date": "2026-12-08",
    "must_title": "Reconceptualizing the Progression of Apical Periodontitis: Inflammasomes as Osteoimmune Platforms Modulating the Transition from Infection-Driven Inflammation to sustained Periapical Bone Resorption",

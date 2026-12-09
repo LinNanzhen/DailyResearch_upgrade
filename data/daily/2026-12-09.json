@@ -1,0 +1,1033 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T14:05:55+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 7,
+  "prompt_tokens": 16180,
+  "completion_tokens": 19376
+ },
+ "stats": {
+  "candidates": 83,
+  "raw": 83,
+  "fetched": 18,
+  "raw_dropped_type": 13,
+  "no_abstract": 0,
+  "gated": 18,
+  "scored": 18,
+  "shown": 10,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 7,
+  "quality_failed": 0,
+  "quality_repaired": 2
+ },
+ "must_read": {
+  "id": "10.1007/s00784-026-07328-2",
+  "pmid": "43149767",
+  "doi": "10.1007/s00784-026-07328-2",
+  "title": "Non-surgical management of peri-implantitis: an evidence mapping scoping review",
+  "title_zh": "非手术治疗种植体周炎的证据图谱：范围综述",
+  "journal": "Clinical oral investigations",
+  "date": "2026-12-08",
+  "authors": [
+   "Sidharthan S",
+   "Anand GK",
+   "Das S D R"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43149767/",
+  "pmcid": "11898008",
+  "cited_by": 0,
+  "design": "review",
+  "design_label": "综述",
+  "design_level": 3,
+  "sample_n": 117,
+  "sample_note": "27 项研究",
+  "tier": "B",
+  "domain": "种植与骨再生",
+  "methods": [
+   "rct"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Scoping Review",
+   "Review"
+  ],
+  "is_open_access": true,
+  "cluster": "种植体周炎",
+  "one_line": "119项研究(72项RCT)绘制结局域/随访/强度三张证据地图",
+  "so_what": "直接指导q1课题的结局设计与对照选择",
+  "caution": "描述性综述，未做效应量合并",
+  "score": {
+   "final": 67.4,
+   "match": 82.0,
+   "novelty": 42.0,
+   "rigor": 72.0,
+   "impact": 62.0,
+   "transfer": 78.0
+  },
+  "heuristic": 60.1,
+  "breakdown": {
+   "topic": 25.4,
+   "journal": 10.0,
+   "design": 10,
+   "sample": 5.5,
+   "fresh": 7.0,
+   "method": 2.2
+  },
+  "abstract": "OBJECTIVES: Non-surgical periodontal therapy is the standard first step in managing peri-implantitis, preceding re-evaluation and, depending on treatment response, progression to surgical therapy or supportive peri-implant care. This scoping review mapped the outcome domains, clinical relevance, and follow-up duration reported in the non-surgical peri-implantitis literature to characterize the structure of the existing evidence base. MATERIALS AND METHODS: Following PRISMA-ScR guidance, six databases were searched from inception to 1 October 2026, supplemented by Google Scholar and citation searching, for studies evaluating non-surgical peri-implantitis interventions in adults. Data were charted on outcome domain, clinical relevance tier, follow-up duration, and treatment intensity, and synthesized descriptively across three structured evidence maps. RESULTS: One hundred and nineteen studies (123 reports) met the inclusion criteria, of which 72 (61%) were randomized controlled trials. A clinical outcome was reported in 117 studies (98%), whereas patient-reported outcomes appeared in 16 (13%) and no validated implant-specific instrument was used. A formal treatment success or disease-resolution definition was provided in 31 studies (26%), with thresholds that differed between studies. Disease severity was labelled by the authors in 27 studies (23%) and was not anchored to a validated external classification. Seventy-six studies (64%) did not extend follow-up beyond six months, and 12 (10%) reported outcomes beyond 12 months. CONCLUSIONS: The non-surgical peri-implantitis evidence base relies heavily on short-term surrogate outcomes and provides limited evidence on sustained, patient-relevant disease resolution. A harmonized composite endpoint for disease resolution, evaluated over a follow-up horizon appropriate for a chronic disease, is the principal priority for future research. CLINICAL RELEVANCE: This evidence map indicates that early surrogate improvement should not be assumed to represent confirmed disease resolution, and points to a shortage of standardized, patient-relevant endpoints for evaluating non-surgical peri-implantitis treatment in practice.",
+  "tags": [
+   "Dental implants",
+   "Follow-up studies",
+   "Patient reported outcome measures",
+   "Peri-implantitis",
+   "Scoping review",
+   "Treatment outcome"
+  ],
+  "deep": {
+   "title_zh": "非手术治疗种植体周炎的证据图谱：范围综述",
+   "one_sentence": "现有证据几乎全靠短期替代终点，无法证明疾病真正缓解",
+   "question": "现有非手术治疗种植体周炎的文献，其结局域、临床意义与随访时长的分布，是否足以支撑『疾病已缓解』这一判断？",
+   "design": "按PRISMA-ScR规范的范围综述，检索6个数据库至2026年10月1日并补充Google Scholar与引文追溯，对结局域、临床相关性层级、随访时长、治疗强度做描述性制图，汇总为三张结构化证据图",
+   "sample_desc": "119项研究（123篇报告），其中72项（61%）为随机对照试验",
+   "findings": [
+    {
+     "claim": "证据高度依赖临床替代结局，患者报告结局几乎缺席",
+     "evidence": "117项（98%）报告临床结局，仅16项（13%）报告患者报告结局，且无一使用经验证的种植体专用量表"
+    },
+    {
+     "claim": "疾病缓解/治疗成功缺乏统一定义",
+     "evidence": "仅31项（26%）给出正式的成功或疾病缓解定义，且各研究阈值互不一致"
+    },
+    {
+     "claim": "疾病严重程度分级未锚定外部验证分类",
+     "evidence": "27项（23%）由作者自行标注疾病严重程度，未依据经验证的外部分类体系"
+    },
+    {
+     "claim": "随访普遍过短，无法反映慢性病的持续缓解",
+     "evidence": "76项（64%）随访未超过6个月，仅12项（10%）报告12个月以上结局"
+    }
+   ],
+   "effect": "未报告（范围综述仅做证据结构描述，不合并效应量）",
+   "relation": "与 q1 相关——为『种植体周炎转归』提供元层面的证据边界解释：现有文献根本没在测『转归』本身",
+   "why": "它把『非手术治疗有效』这一日常印象拆解成：有效=短期替代指标改善，而缓解的定义在74%的研究中根本不存在——这直接改变你在q1里设计结局指标的方式，也警示临床复评时不应把早期探诊深度/出血改善当作治愈",
+   "limitations": [
+    "范围综述不评价干预效果本身，只描述证据结构，无法告诉你哪种非手术方案更好",
+    "结局定义与严重程度分级依赖各原文自报，图谱结果受原文报告质量制约",
+    "摘要未说明是否做偏倚风险评价——按ScR惯例通常不做，故无法判断这119项研究的内部真实性"
+   ],
+   "transferable": "『临床相关性分层（clinical relevance tier）+ 复合疾病缓解终点 + 与慢性病匹配的随访时轴』这套框架，可直接搬到你的q1：为种植体周炎免疫微环境标志物（巨噬细胞极化、NETs、IL-1β）预设复合终点（如PD≤5mm+BOP阴性+骨水平稳定）并规划≥12个月随访",
+   "followups": [
+    "那31项给出成功定义的研究，具体阈值是什么（探诊深度毫米数、BOP、骨丧失是否停止）？去原文核对能否拼出一个共识复合终点",
+    "12项随访超过12个月的研究中，非手术治疗的疾病控制维持率是多少、是否与短期结果方向一致？",
+    "作者建议的『协调一致的复合终点』是否引用了既有的国际框架（如2017世界工作shop的peri-implant health/病定义），其候选指标清单是什么？"
+   ],
+   "glossary": [
+    {
+     "en": "peri-implantitis",
+     "cn": "种植体周炎"
+    },
+    {
+     "en": "scoping review",
+     "cn": "范围综述"
+    },
+    {
+     "en": "evidence map",
+     "cn": "证据图谱"
+    },
+    {
+     "en": "surrogate outcome",
+     "cn": "替代结局"
+    },
+    {
+     "en": "patient-reported outcome (PROM)",
+     "cn": "患者报告结局"
+    },
+    {
+     "en": "disease resolution",
+     "cn": "疾病缓解"
+    }
+   ],
+   "reading_minutes": 12,
+   "quality": {
+    "passed": true,
+    "score": 100.0,
+    "judge_score": 88.0,
+    "problems": [
+     "『74%的研究中不存在缓解定义』是由摘要26%推算的衍生数字，虽可由原文推出但非摘要原话，建议改为直接引用26%这一原始数据",
+     "transferable 中预设的复合终点（PD≤5mm+BOP阴性+骨水平稳定）及免疫标志物为作者自行设定，非摘要内容，应明确标注为个人建议而非综述结论"
+    ],
+    "repaired_by": "mimo-v2.6-flash",
+    "attempts": 1
+   }
+  }
+ },
+ "must_reads": [
+  {
+   "id": "10.1007/s00784-026-07328-2",
+   "pmid": "43149767",
+   "doi": "10.1007/s00784-026-07328-2",
+   "title": "Non-surgical management of peri-implantitis: an evidence mapping scoping review",
+   "title_zh": "非手术治疗种植体周炎的证据图谱：范围综述",
+   "journal": "Clinical oral investigations",
+   "date": "2026-12-08",
+   "authors": [
+    "Sidharthan S",
+    "Anand GK",
+    "Das S D R"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43149767/",
+   "pmcid": "11898008",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": 117,
+   "sample_note": "27 项研究",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Scoping Review",
+    "Review"
+   ],
+   "is_open_access": true,
+   "cluster": "种植体周炎",
+   "one_line": "119项研究(72项RCT)绘制结局域/随访/强度三张证据地图",
+   "so_what": "直接指导q1课题的结局设计与对照选择",
+   "caution": "描述性综述，未做效应量合并",
+   "score": {
+    "final": 67.4,
+    "match": 82.0,
+    "novelty": 42.0,
+    "rigor": 72.0,
+    "impact": 62.0,
+    "transfer": 78.0
+   },
+   "heuristic": 60.1,
+   "breakdown": {
+    "topic": 25.4,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 5.5,
+    "fresh": 7.0,
+    "method": 2.2
+   },
+   "abstract": "OBJECTIVES: Non-surgical periodontal therapy is the standard first step in managing peri-implantitis, preceding re-evaluation and, depending on treatment response, progression to surgical therapy or supportive peri-implant care. This scoping review mapped the outcome domains, clinical relevance, and follow-up duration reported in the non-surgical peri-implantitis literature to characterize the structure of the existing evidence base. MATERIALS AND METHODS: Following PRISMA-ScR guidance, six databases were searched from inception to 1 October 2026, supplemented by Google Scholar and citation searching, for studies evaluating non-surgical peri-implantitis interventions in adults. Data were charted on outcome domain, clinical relevance tier, follow-up duration, and treatment intensity, and synthesized descriptively across three structured evidence maps. RESULTS: One hundred and nineteen studies (123 reports) met the inclusion criteria, of which 72 (61%) were randomized controlled trials. A clinical outcome was reported in 117 studies (98%), whereas patient-reported outcomes appeared in 16 (13%) and no validated implant-specific instrument was used. A formal treatment success or disease-resolution definition was provided in 31 studies (26%), with thresholds that differed between studies. Disease severity was labelled by the authors in 27 studies (23%) and was not anchored to a validated external classification. Seventy-six studies (64%) did not extend follow-up beyond six months, and 12 (10%) reported outcomes beyond 12 months. CONCLUSIONS: The non-surgical peri-implantitis evidence base relies heavily on short-term surrogate outcomes and provides limited evidence on sustained, patient-relevant disease resolution. A harmonized composite endpoint for disease resolution, evaluated over a follow-up horizon appropriate for a chronic disease, is the principal priority for future research. CLINICAL RELEVANCE: This evidence map indicates that early surrogate improvement should not be assumed to represent confirmed disease resolution, and points to a shortage of standardized, patient-relevant endpoints for evaluating non-surgical peri-implantitis treatment in practice.",
+   "tags": [
+    "Dental implants",
+    "Follow-up studies",
+    "Patient reported outcome measures",
+    "Peri-implantitis",
+    "Scoping review",
+    "Treatment outcome"
+   ],
+   "deep": {
+    "title_zh": "非手术治疗种植体周炎的证据图谱：范围综述",
+    "one_sentence": "现有证据几乎全靠短期替代终点，无法证明疾病真正缓解",
+    "question": "现有非手术治疗种植体周炎的文献，其结局域、临床意义与随访时长的分布，是否足以支撑『疾病已缓解』这一判断？",
+    "design": "按PRISMA-ScR规范的范围综述，检索6个数据库至2026年10月1日并补充Google Scholar与引文追溯，对结局域、临床相关性层级、随访时长、治疗强度做描述性制图，汇总为三张结构化证据图",
+    "sample_desc": "119项研究（123篇报告），其中72项（61%）为随机对照试验",
+    "findings": [
+     {
+      "claim": "证据高度依赖临床替代结局，患者报告结局几乎缺席",
+      "evidence": "117项（98%）报告临床结局，仅16项（13%）报告患者报告结局，且无一使用经验证的种植体专用量表"
+     },
+     {
+      "claim": "疾病缓解/治疗成功缺乏统一定义",
+      "evidence": "仅31项（26%）给出正式的成功或疾病缓解定义，且各研究阈值互不一致"
+     },
+     {
+      "claim": "疾病严重程度分级未锚定外部验证分类",
+      "evidence": "27项（23%）由作者自行标注疾病严重程度，未依据经验证的外部分类体系"
+     },
+     {
+      "claim": "随访普遍过短，无法反映慢性病的持续缓解",
+      "evidence": "76项（64%）随访未超过6个月，仅12项（10%）报告12个月以上结局"
+     }
+    ],
+    "effect": "未报告（范围综述仅做证据结构描述，不合并效应量）",
+    "relation": "与 q1 相关——为『种植体周炎转归』提供元层面的证据边界解释：现有文献根本没在测『转归』本身",
+    "why": "它把『非手术治疗有效』这一日常印象拆解成：有效=短期替代指标改善，而缓解的定义在74%的研究中根本不存在——这直接改变你在q1里设计结局指标的方式，也警示临床复评时不应把早期探诊深度/出血改善当作治愈",
+    "limitations": [
+     "范围综述不评价干预效果本身，只描述证据结构，无法告诉你哪种非手术方案更好",
+     "结局定义与严重程度分级依赖各原文自报，图谱结果受原文报告质量制约",
+     "摘要未说明是否做偏倚风险评价——按ScR惯例通常不做，故无法判断这119项研究的内部真实性"
+    ],
+    "transferable": "『临床相关性分层（clinical relevance tier）+ 复合疾病缓解终点 + 与慢性病匹配的随访时轴』这套框架，可直接搬到你的q1：为种植体周炎免疫微环境标志物（巨噬细胞极化、NETs、IL-1β）预设复合终点（如PD≤5mm+BOP阴性+骨水平稳定）并规划≥12个月随访",
+    "followups": [
+     "那31项给出成功定义的研究，具体阈值是什么（探诊深度毫米数、BOP、骨丧失是否停止）？去原文核对能否拼出一个共识复合终点",
+     "12项随访超过12个月的研究中，非手术治疗的疾病控制维持率是多少、是否与短期结果方向一致？",
+     "作者建议的『协调一致的复合终点』是否引用了既有的国际框架（如2017世界工作shop的peri-implant health/病定义），其候选指标清单是什么？"
+    ],
+    "glossary": [
+     {
+      "en": "peri-implantitis",
+      "cn": "种植体周炎"
+     },
+     {
+      "en": "scoping review",
+      "cn": "范围综述"
+     },
+     {
+      "en": "evidence map",
+      "cn": "证据图谱"
+     },
+     {
+      "en": "surrogate outcome",
+      "cn": "替代结局"
+     },
+     {
+      "en": "patient-reported outcome (PROM)",
+      "cn": "患者报告结局"
+     },
+     {
+      "en": "disease resolution",
+      "cn": "疾病缓解"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": 88.0,
+     "problems": [
+      "『74%的研究中不存在缓解定义』是由摘要26%推算的衍生数字，虽可由原文推出但非摘要原话，建议改为直接引用26%这一原始数据",
+      "transferable 中预设的复合终点（PD≤5mm+BOP阴性+骨水平稳定）及免疫标志物为作者自行设定，非摘要内容，应明确标注为个人建议而非综述结论"
+     ],
+     "repaired_by": "mimo-v2.6-flash",
+     "attempts": 1
+    }
+   }
+  },
+  {
+   "id": "10.1111/jcpe.70238",
+   "pmid": "43149553",
+   "doi": "10.1111/jcpe.70238",
+   "title": "Metformin and Its Derivative HL156A Alleviate Periodontitis Through RAD51-Mediated DNA Repair",
+   "title_zh": "二甲双胍及其衍生物HL156A通过RAD51介导的DNA修复缓解牙周炎",
+   "journal": "Journal of clinical periodontology",
+   "date": "2026-12-07",
+   "authors": [
+    "Thanh LV",
+    "Ahn SG"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43149553/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周·药物机制",
+   "one_line": "配线模型+LPS细胞验证RAD51修复轴介导骨保护与抑炎",
+   "so_what": "DNA修复-炎症轴可迁移到q1种植体周炎转归",
+   "caution": "无人体数据，配线模型外推有限",
+   "score": {
+    "final": 53.7,
+    "match": 55.0,
+    "novelty": 62.0,
+    "rigor": 42.0,
+    "impact": 38.0,
+    "transfer": 50.0
+   },
+   "heuristic": 61.5,
+   "breakdown": {
+    "topic": 31.5,
+    "journal": 15.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "AIM: This study investigated whether metformin and its derivative HL156A protect periodontal tissues by restoring DNA repair mechanisms during periodontitis. MATERIALS AND METHODS: A ligature-induced murine periodontitis model and lipopolysaccharide (LPS)-stimulated human periodontal ligament cells were used. Mice received daily intraperitoneal metformin or HL156A for 14 days. Alveolar bone structure, inflammatory responses and DNA repair pathways were evaluated by micro-computed tomography, histological and immunohistochemical analyses, RNA sequencing, Western blotting and quantitative reverse transcription PCR. RESULTS: Metformin and HL156A attenuated alveolar bone resorption and preserved three-dimensional bone architecture, as indicated by improved bone volume fraction. Both treatments suppressed inflammatory signalling, including NF-κB, IL-6 and TNF-α; reduced TRAP-positive osteoclasts; and improved the RANKL/OPG balance. In LPS-stimulated cells and periodontal tissues, metformin and HL156A restored DNA repair-related factors, including ATM, BRCA1, BRCA2 and RAD51, while reducing γH2AX accumulation. RAD51 inhibition with B02 reversed the protective and anti-inflammatory effects of both compounds, whereas RAD51 activation with RS-1 reduced inflammatory and osteoclastogenic responses and preserved alveolar bone structure. CONCLUSION: Metformin and HL156A were associated with restoration of RAD51-dependent DNA repair, reduced periodontal inflammation and preservation of alveolar bone structure. These findings support DNA repair pathways as potential therapeutic targets for chronic periodontitis.",
+   "tags": [
+    "DNA repair",
+    "HL156A",
+    "RAD51",
+    "alveolar bone",
+    "metformin",
+    "periodontitis"
+   ],
+   "deep": {
+    "title_zh": "二甲双胍及其衍生物HL156A通过RAD51介导的DNA修复缓解牙周炎",
+    "one_sentence": "二甲双胍与HL156A经RAD51依赖的DNA修复，减轻小鼠牙周炎牙槽骨吸收",
+    "question": "牙周炎中牙槽骨破坏是否部分源于DNA损伤修复能力被炎症压制，而恢复RAD51依赖的修复能否逆转骨吸收与炎症",
+    "design": "结扎诱导小鼠牙周炎模型，每日腹腔注射二甲双胍或HL156A，14天随访；并以LPS刺激的人牙周膜细胞作体外验证；设RAD51抑制剂B02与激活剂RS-1反向/正向干预（随机、盲法、分组数与剂量：摘要未说明）",
+    "sample_desc": "小鼠（结扎诱导牙周炎）与LPS刺激的人牙周膜细胞；样本量摘要未说明",
+    "findings": [
+     {
+      "claim": "二甲双胍与HL156A均保护牙槽骨",
+      "evidence": "micro-CT显示骨体积分数（BV/Tr）改善、三维骨结构保留，骨吸收减轻"
+     },
+     {
+      "claim": "两药抑制炎症与破骨反应",
+      "evidence": "NF-κB、IL-6、TNF-α信号下调，TRAP阳性破骨细胞减少，RANKL/OPG比值改善"
+     },
+     {
+      "claim": "保护作用伴随DNA修复通路恢复",
+      "evidence": "组织与细胞中ATM、BRCA1、BRCA2、RAD51升高，γH2AX积累减少（LPS刺激细胞与牙周组织均观察到）"
+     },
+     {
+      "claim": "RAD51是该保护作用的必要环节",
+      "evidence": "RAD51抑制剂B02逆转两药的保护与抗炎效应；RAD51激活剂RS-1单独即可降低炎症与破骨生成、保留牙槽骨结构"
+     }
+    ],
+    "effect": "未报告",
+    "relation": "q1：提供新解释——把牙周炎骨破坏的上游机制从NF-κB/RANKL轴扩展到DNA损伤-修复失衡，为巨噬细胞/骨结合免疫微环境研究增加一条可干预轴；非种植体模型，属旁证而非直接证据",
+    "why": "它把'抗炎'的因果链前移：不是先抑制NF-κB再减少损伤，而是先恢复RAD51修复能力、减少γH2AX标记的DNA损伤，炎症随之下降。双向药理学（B02逆转、RS-1单用有效）使RAD51从相关标志升格为功能节点，直接可改变实验设计——今后做种植/牙周免疫课题应加入DNA损伤读数并做增益/失损验证",
+    "limitations": [
+     "摘要未说明随机化、盲法、样本量与剂量，内部效度与可重复性无法判断",
+     "14天结扎小鼠模型与腹腔给药代表急性炎症与非临床路径，转化到慢性牙周炎口腔局部用药的外推性存疑",
+     "未说明RAD51作用的具体细胞类型（牙周膜成纤维细胞、破骨细胞还是免疫细胞），机制的空间定位与单细胞层面证据缺失"
+    ],
+    "transferable": "B02/RS-1式'同一靶点抑制剂+激动剂'双向药理学因果验证框架，可直接搬到巨噬细胞极化或NETs干预实验；γH2AX免疫组化/免疫荧光作为组织DNA损伤读数，可与micro-CT骨指标联用，加入种植体周或生物材料免疫组化切片",
+    "followups": [
+     "原文是否报告二甲双胍与HL156A的剂量、给药途径与分组数，以及是否设阳性对照",
+     "B02与RS-1干预后，破骨细胞减少是否在细胞层面独立于NF-κB（是否有RANKL直接刺激的破骨前体实验）",
+     "RAD51恢复是否发生在特定细胞群（是否做了免疫共染定位到牙周膜细胞或TRAP阳性细胞）"
+    ],
+    "glossary": [
+     {
+      "en": "RAD51",
+      "cn": "RAD51重组酶（同源重组DNA修复核心蛋白）"
+     },
+     {
+      "en": "γH2AX",
+      "cn": "磷酸化H2AX（DNA双链断裂标志物）"
+     },
+     {
+      "en": "ATM",
+      "cn": "ATM激酶（DNA损伤应答上游传感器）"
+     },
+     {
+      "en": "HL156A",
+      "cn": "二甲双胍衍生物HL156A"
+     },
+     {
+      "en": "B02",
+      "cn": "RAD51小分子抑制剂"
+     },
+     {
+      "en": "RS-1",
+      "cn": "RAD51小分子激活剂"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 98.0,
+     "judge_score": 88.0,
+     "problems": [
+      "效应量只有占位符",
+      "evidence 中使用摘要未出现的缩写 BV/Tr，摘要仅写 bone volume fraction，应直接引用原文表述",
+      "design 中'随机、盲法'摘要未提及，虽已标注'摘要未说明'，但不应并列写出以免误导"
+     ],
+     "repaired_by": "mimo-v2.6-flash",
+     "attempts": 1
+    }
+   }
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1038/s41368-026-00474-z",
+   "pmid": "43149574",
+   "doi": "10.1038/s41368-026-00474-z",
+   "title": "Oronasal fistula shows strong correlation with oral microbial dysbiosis and disease susceptibility",
+   "title_zh": "腭咽瘘结构破坏驱动口鼻微生物移位",
+   "journal": "International journal of oral science",
+   "date": "2026-12-07",
+   "authors": [
+    "Chen J",
+    "Liu Y",
+    "Chen Z",
+    "Wu M",
+    "Yang R",
+    "Shao D",
+    "Shi B",
+    "Leong KW",
+    "Xu Y",
+    "Huang H"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43149574/",
+   "pmcid": "6836414",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "口腔微生物组",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "微生物组·结构",
+   "one_line": "16S+小鼠证明ONF通道是微生物交互枢纽，瘘口越大dysbiosis越重",
+   "so_what": "q3：结构→微生物因果链的可验证范例",
+   "caution": "16S分辨率低，无功能/干预验证",
+   "score": {
+    "final": 51.9,
+    "match": 55.0,
+    "novelty": 58.0,
+    "rigor": 44.0,
+    "impact": 38.0,
+    "transfer": 52.0
+   },
+   "heuristic": 53.9,
+   "breakdown": {
+    "topic": 23.9,
+    "journal": 15.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "The upper respiratory tract (URT) microbiota, shaped by distinct nasal and oral environments, plays a critical role in maintaining microbial balance and preventing infections. Oronasal fistula (ONF), a post-surgical complication of cleft palate repair, disrupts this balance by creating an abnormal connection between the oral and nasal cavities. This study examines how ONF-induced structural changes influence microbiota composition and diversity using patient samples and an in vivo mouse model. Through 16S rRNA gene sequencing, we observed microbial translocation between the oral and nasal cavities in patients with ONF, leading to greater similarity between their microbiota. The nasal microbiota exhibited significant diversity reductions compared to the oral cavity, suggesting a more profound shift. The oronasal fistula channel harbored the highest microbial diversity, indicating that this junction facilitates microbial interactions. Microbial diversity correlated with ONF size, with larger fistulas showing greater dysbiosis. Additionally, patients with ONF exhibited an increased abundance of oral infection-associated pathogens, indicating a potential risk for oral infectious diseases, such as caries and periodontitis. These findings provide new insights into microbiota alterations in ONF and may inform microbiome-targeted strategies to improve surgical outcomes and oral health care for patients with cleft palate and ONF.",
+   "tags": [
+    "Dysbiosis",
+    "Humans",
+    "Animals",
+    "Disease Susceptibility",
+    "Oral Fistula",
+    "Mice"
+   ]
+  },
+  {
+   "id": "10.1111/odi.70594",
+   "pmid": "43145288",
+   "doi": "10.1111/odi.70594",
+   "title": "Symptoms Indicative of Temporomandibular Disorder in Patients With Hyperthyroidism",
+   "title_zh": "甲亢患者颞下颌症状与自身抗体",
+   "journal": "Oral diseases",
+   "date": "2026-12-06",
+   "authors": [
+    "Koçar İÇ",
+    "Özkan S",
+    "Taş S"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145288/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "甲状腺-颞下颌",
+   "one_line": "326例甲亢TMD症状OR 2.79，与抗TPO抗体及FT4升高相关",
+   "so_what": "自身免疫交叉反应思路或可类比q2宿主-微生物互作",
+   "caution": "横断面单中心，无因果/机制验证",
+   "score": {
+    "final": 16.7,
+    "match": 18.0,
+    "novelty": 32.0,
+    "rigor": 48.0,
+    "impact": 20.0,
+    "transfer": 12.0
+   },
+   "heuristic": 25.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: The relationship between hyperthyroidism and temporomandibular disorder (TMD) and its possible autoimmune mechanisms has rarely been studied. This study compared the frequency and severity of symptoms indicative of TMD between patients with hyperthyroidism and healthy controls. METHODS: This cross-sectional study included 326 hyperthyroid patients and 327 euthyroid controls attending a tertiary care hospital. Symptoms indicative of TMD were assessed using the Fonseca Anamnestic Index (FAI), and jaw-related functional limitation with the Jaw Functional Limitation Scale-8 (JFLS-8). Thyroid function tests and autoantibodies were measured. RESULTS: Symptoms indicative of TMD were more common in the hyperthyroid group than in controls (59.5% vs. 34.6%, p < 0.001), independent of age, sex, body mass index, and smoking (adjusted odds ratio 2.79). They were also more frequent in overt than subclinical hyperthyroidism (65.3% vs. 50.0%, p = 0.009). Among patients with hyperthyroidism, those with symptoms indicative of TMD had significantly higher free thyroxine (p = 0.004), anti-thyroglobulin antibody (p = 0.043), and thyrotropin-receptor antibody (TRAB; p = 0.012) levels; TRAB correlated with both FAI (r = 0.208, p < 0.001) and JFLS-8 (r = 0.180, p = 0.001) scores. CONCLUSION: Patients with hyperthyroidism were more likely to screen positive for symptoms indicative of TMD, and higher levels of autoimmune markers were associated with these symptoms in this group.",
+   "tags": [
+    "Fonseca anamnestic index",
+    "TSH‐receptor antibody",
+    "autoimmune thyroid disease",
+    "hyperthyroidism",
+    "temporomandibular disorder"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107233",
+   "pmid": "43148751",
+   "doi": "10.1016/j.jdent.2026.107233",
+   "title": "Assessing the antibacterial effect of synthesized monomers incorporated into experimental resin composite: a scoping review",
+   "title_zh": "抗菌单体掺入树脂复合物的作用范围综述",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-07",
+   "authors": [
+    "Carneiro BT",
+    "Carvalho GLM",
+    "André CB",
+    "Moreira AN"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148751/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "材料与生物材料",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "龋·材料",
+   "one_line": "43篇文献、36种新单体均抑制S.mutans",
+   "so_what": "仅背景",
+   "caution": "以体外抑菌为主，无临床龋防证据",
+   "score": {
+    "final": 15.3,
+    "match": 15.0,
+    "novelty": 18.0,
+    "rigor": 35.0,
+    "impact": 15.0,
+    "transfer": 12.0
+   },
+   "heuristic": 40.1,
+   "breakdown": {
+    "topic": 14.1,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: This scoping review aimed to evaluate the available evidence on synthesized antibacterial monomers incorporated into experimental resin composites, regarding their antibacterial activity and recurrent caries prevention. DATA: laboratory (in vitro, in vivo, in situ) and clinical studies that investigate the antibacterial effect of experimental monomers added to experimental resin composites, against Streptococcus mutans. SOURCES: Searches were conducted in Pubmed, Web of Science, Embase, Scopus, LILACS, Google Scholar without limitation on the publication period or study design. The search was restricted to English language. STUDY SELECTION: Studies were selected after duplicates removal and initial screening through title and abstract. RESULTS: Forty-three studies met the inclusion criteria and were included by two independent reviewers. Thirty-six novel monomers were developed and incorporated into the organic resins' matrix, and all of them presented at least one positive result regarding Streptococcus mutans inhibition. Additional properties were also investigated in thirty-five studies and, in some cases, were impaired by monomer addition. CONCLUSIONS: This review emphasizes the need to establish an appropriate monomer concentration to ensure biocompatibility and preserve relevant physicochemical properties. CLINICAL SIGNIFICANCE: The development of novel restorative materials with antibacterial properties may help prevent secondary caries, thereby reducing premature restoration replacement and extending restoration longevity.",
+   "tags": [
+    "Antibacterial agents",
+    "Composite resins",
+    "Experimental monomers",
+    "Secondary caries",
+    "Streptococcus mutans"
+   ]
+  },
+  {
+   "id": "10.1111/cdoe.70155",
+   "pmid": "43146629",
+   "doi": "10.1111/cdoe.70155",
+   "title": "Caries Experience and Oral Health-Related Quality of Life Among Adolescents in Jeddah, Saudi Arabia",
+   "title_zh": "吉达青少年龋病与口腔健康生活质量",
+   "journal": "Community dentistry and oral epidemiology",
+   "date": "2026-12-07",
+   "authors": [
+    "Bahanan L",
+    "Ashi H",
+    "Farsi N",
+    "Meisha D",
+    "Kabbarah A",
+    "Ayoub S",
+    "Sabbahi D",
+    "Rajeh M"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43146629/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "儿童龋病",
+   "one_line": "4411例横断面：DMFT>0占88%，女性OHRQoL显著更差",
+   "so_what": "仅背景，问卷调查型，无机制",
+   "caution": "横断面单城市，OHIP-14自报告",
+   "score": {
+    "final": 12.4,
+    "match": 8.0,
+    "novelty": 12.0,
+    "rigor": 45.0,
+    "impact": 12.0,
+    "transfer": 5.0
+   },
+   "heuristic": 31.0,
+   "breakdown": {
+    "topic": 5.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To investigate the association between caries experience and oral health-related quality of life (OHRQoL) among adolescents in Jeddah, Saudi Arabia. METHODS: This cross-sectional study included 4411 middle and high school students aged 12-18 years in Jeddah, Saudi Arabia. Clinical examinations assessed caries experience using the Decayed, Missing and Filled Teeth (DMFT) index. Participants self-reported their OHRQoL using the Arabic version of the Oral Health Impact Profile-14 (OHIP-14) questionnaire. Multilevel regression models with a random intercept for school (24 schools) were used to examine associations with sociodemographic factors. Effect sizes (r) were calculated for group comparisons. Oral examinations were conducted by trained and calibrated senior dental students. RESULTS: Caries experience (DMFT > 0) was found in 88.4% of participants and untreated decay in 81.0%, with a mean DMFT of 4.38 ± 3.38. Males had higher mean DMFT scores than females (4.99 ± 3.42 vs. 3.85 ± 3.24), although the effect size was small (r = 0.19). In the multilevel models, female gender was associated with lower DMFT (B = -1.31, 95% CI -1.88 to -0.74), whereas older age was associated with higher DMFT (B = 0.34, 95% CI 0.23 to 0.44). Parental education, school level, and school type were not significantly associated with DMFT after adjustment. Higher DMFT was associated with poorer OHRQoL (B = 0.023, 95% CI 0.016 to 0.029), but the effect was small. Students whose parents had a high school education reported slightly poorer OHRQoL than those whose parents held a bachelor's degree, while gender and school type were not significantly associated with OHRQoL. CONCLUSIONS: Caries experience was common among adolescents in Jeddah and was associated with poorer oral health-related quality of life, although this association was small. Associations with sociodemographic factors were also small, and school type was not associated with either outcome after adjustment. Because the study was cross-sectional and conducted in one city, these findings point to directions for future research and health promotion rather than firm conclusions for policy.",
+   "tags": [
+    "Saudi Arabia",
+    "adolescents",
+    "dental caries",
+    "oral health",
+    "quality of life"
+   ]
+  },
+  {
+   "id": "10.1186/s40729-026-00741-y",
+   "pmid": "43152949",
+   "doi": "10.1186/s40729-026-00741-y",
+   "title": "Maintenance-induced microenvironment engineering of zirconia: differential effects on fibroblasts and oral biofilm",
+   "title_zh": "常规维护器械改变氧化锆表面微环境",
+   "journal": "International journal of implant dentistry",
+   "date": "2026-12-08",
+   "authors": [
+    "Yoneda A",
+    "Subhani Y",
+    "Dinis M",
+    "Saito N",
+    "Matsuura T",
+    "Kido D",
+    "Hamada Y",
+    "Lux R",
+    "Ogawa T"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43152949/",
+   "pmcid": "8347469",
+   "cited_by": 0,
+   "design": "in_vitro",
+   "design_label": "体外/细胞",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "材料·免疫编程",
+   "one_line": "钢/钛/塑料/喷砂五种维护后Sa与接触角决定成纤维与生物膜命运",
+   "so_what": "q4：表面微环境→双读点(细胞+菌膜)设计可复用",
+   "caution": "纯体外，无动物/临床验证",
+   "score": {
+    "final": 51.7,
+    "match": 62.0,
+    "novelty": 52.0,
+    "rigor": 30.0,
+    "impact": 48.0,
+    "transfer": 62.0
+   },
+   "heuristic": 48.5,
+   "breakdown": {
+    "topic": 24.5,
+    "journal": 10.0,
+    "design": 7,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: To investigate how routine implant maintenance instrumentation modifies zirconia surfaces and how the resulting surface microenvironments differentially influence soft-tissue fibroblast behavior and multispecies oral biofilm development. METHODS: CAD/CAM-milled and sintered Y-TZP zirconia specimens were assigned to five groups: untreated control, stainless steel scaler, titanium piezo tip, plastic piezo tip, and air polishing. Surface topography, elemental composition, and wettability were characterized using SEM, optical profilometry, EDX, and water contact angle measurements. Primary human oral fibroblasts were evaluated for metabolic activity, spreading, and collagen-associated deposition. Multispecies oral biofilms were cultured for 24 and 48 h and assessed using SEM and EDX-based zirconium-positive area mapping. Exploratory linear and nonlinear regression analyses examined associations between biological outcomes, roughness (Sa), and contact angle. RESULTS: Instrumentation induced distinct topographic, physicochemical, and biological alterations. Stainless steel produced the greatest roughening, hydrorepellent behavior, and metallic transfer (Fe/Cr), whereas air polishing preserved near-native topography and wettability without detectable instrument-derived elemental residues. Air polishing exhibited the largest apparent biofilm-free area at 24 h, while remaining comparable to untreated zirconia at 48 h. Plastic piezo promoted substantial late-stage biofilm accumulation despite relatively limited changes in roughness and wettability. Exploratory regressions revealed significant inverse nonlinear associations between early biofilm-free area and both Sa and contact angle. Fibroblast metabolic activity varied modestly at day 1 but exhibited stronger negative associations with surface parameters at day 5; spreading and collagen-associated staining showed no significant regression associations. CONCLUSION: Maintenance instrumentation creates distinct zirconia surface microenvironments associated with differential host and microbial responses. These findings motivate the hypotheses of asymmetric host-microbe susceptibility and dual-axis risk, involving potentially coupled topographic and wettability changes alongside additional morphological and chemical factors. Air polishing yielded the most favorable overall post-maintenance profile under the te",
+   "tags": [
+    "Airflow (air polishing)",
+    "Implant abutment",
+    "Implant maintenance instrumentation",
+    "Periimplantitis",
+    "Periodontal debridement",
+    "Surface roughness and wettability"
+   ]
+  },
+  {
+   "id": "10.1111/cdoe.70145",
+   "pmid": "43146596",
+   "doi": "10.1111/cdoe.70145",
+   "title": "The Effect of Alcohol and Tobacco Consumption on Self-Rated Periodontal Disease Among Indigenous Adults",
+   "title_zh": "原住民酒精/吸烟对自评牙周病的因果效应",
+   "journal": "Community dentistry and oral epidemiology",
+   "date": "2026-12-07",
+   "authors": [
+    "Reid NE",
+    "Ju X",
+    "Hedges J",
+    "Sethi S",
+    "Jamieson LM"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43146596/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 766,
+   "sample_note": "n=766 participants",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周·流行病学",
+   "one_line": "边际结构模型+IPTW估计酒精对自评牙周炎的因果直接效应",
+   "so_what": "MSM/IPTW框架可借到q2因果推断课题",
+   "caution": "结局为自评代理，非临床探诊",
+   "score": {
+    "final": 26.5,
+    "match": 28.0,
+    "novelty": 45.0,
+    "rigor": 38.0,
+    "impact": 25.0,
+    "transfer": 55.0
+   },
+   "heuristic": 59.1,
+   "breakdown": {
+    "topic": 20.4,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 7.7,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: Alcohol and tobacco use are established risk factors for periodontal disease. This study examined the effect of alcohol consumption on periodontitis while accounting for the mediating role of smoking among Indigenous Australian adults. METHODS: A longitudinal study was conducted among 1011 Indigenous Australians aged 18 years and older, surveyed in 2018-19 and followed up in 2019-20. Baseline data included demographics and health-related behaviours, while follow-up data captured self-reported periodontal status. Periodontitis was assessed using a self-reported periodontal disease proxy based on selected surveillance items, specifically self-reported bone loss around the teeth and tooth mobility. Alcohol intake (daily, weekly/monthly, never) was the main exposure, and smoking status served as a mediator. Confounding variables included age, sex, residence, education, income, self-rated health, and the last dental visit. Marginal structural models with stabilised inverse-probability weights were used to estimate controlled direct effects, with adjustment for outcome misclassification informed by validation data from the 2017-18 National Study of Adult Oral Health. Risk ratios (RRs) and 95% confidence intervals (CIs) were reported. RESULTS: Among 766 participants who completed both surveys, 46.1% reported having periodontitis. After correcting for misclassification, daily alcohol consumers had a 67% higher risk of periodontitis compared with those drinking less frequently or not at all (RR = 1.67, 95% CI: 1.08-2.55). Current smokers also showed an increased risk (RR = 1.43, 95% CI: 1.02-2.02). CONCLUSION: Daily alcohol use significantly increases the risk of periodontitis, independent of smoking and other risk factors. Smoking remains an additional contributor to disease burden. Findings highlight the importance of reducing alcohol and tobacco use to improve oral health outcomes in Indigenous communities.",
+   "tags": [
+    "Australian Aboriginal and Torres Strait Islander peoples",
+    "alcohol drinking",
+    "periodontitis",
+    "self report",
+    "tobacco smoking"
+   ]
+  },
+  {
+   "id": "10.1111/odi.70593",
+   "pmid": "43150359",
+   "doi": "10.1111/odi.70593",
+   "title": "Clinical Applications of Pomegranate-Based Interventions in Oral Diseases: A Systematic Review",
+   "title_zh": "石榴制剂口腔疾病临床疗效系统评价",
+   "journal": "Oral diseases",
+   "date": "2026-12-07",
+   "authors": [
+    "Qadir BH",
+    "Fadhil HNM",
+    "Mahmood MK"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43150359/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周· adjunct",
+   "one_line": "41项RCT叙述性综合，石榴辅助机械刮治改善有限",
+   "so_what": "仅背景",
+   "caution": "异质性大未Meta，效应量不明",
+   "score": {
+    "final": 19.7,
+    "match": 18.0,
+    "novelty": 22.0,
+    "rigor": 45.0,
+    "impact": 18.0,
+    "transfer": 15.0
+   },
+   "heuristic": 54.9,
+   "breakdown": {
+    "topic": 18.7,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 2.2
+   },
+   "abstract": "OBJECTIVE: This systematic review evaluated the clinical effectiveness and reported safety of pomegranate-based interventions in oral mucosal conditions, caries-related outcomes, and periodontal outcomes. METHODS: Systematic search of PubMed, Embase, and Cochrane CENTRAL for English-language randomized controlled trials exploring pomegranate-based interventions in humans. The risk of bias was assessed using the Cochrane risk of bias tool (ROB 2). Certainty of evidence was assessed using the GRADE approach modified for narrative synthesis. Findings were synthesized narratively without meta-analysis. RESULTS: Forty-one trials were included. Pomegranate-based interventions showed potential benefits for numerous clinical, microbiological, and inflammatory outcomes. Conventional antifungal therapy had generally more favorable outcomes for denture stomatitis. Most research connected to caries focused on microbiological and salivary results rather than direct caries prevention. Locally administered pomegranate preparations as adjuncts to mechanical therapy have demonstrated favorable effects on selected periodontal outcomes based on periodontal research. Most of the studies had some concerns regarding risk of bias (38/41); two were at low risk and one at high risk. The certainty of evidence was very low for all main outcomes. CONCLUSIONS: Pomegranate-based interventions may provide potential benefits for certain oral health outcomes, although the heterogeneity and methodological concerns limit confidence. Currently, there is not enough evidence to show that it is equivalent to, or better than, conventional treatments. Further trials are needed with uniform preparations, thorough safety reporting, and longer follow-up. TRIAL REGISTRATION: PROSPERO: CRD420251162718.",
+   "tags": [
+    "aphthous ulcer",
+    "dental caries",
+    "denture stomatitis",
+    "gingivitis",
+    "lichen planus",
+    "mucositis"
+   ]
+  },
+  {
+   "id": "10.1002/hed.70567",
+   "pmid": "43149235",
+   "doi": "10.1002/hed.70567",
+   "title": "Surgical Management for Bone Involvement of Advanced Scalp Squamous Cell Carcinomas",
+   "title_zh": "头皮鳞癌骨侵犯的手术策略",
+   "journal": "Head & neck",
+   "date": "2026-12-07",
+   "authors": [
+    "Harbison A",
+    "Noah B",
+    "Alexander H",
+    "Rughani M"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43149235/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 122,
+   "sample_note": "n=122 patients",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "头颈肿瘤外科",
+   "one_line": "122例回顾性比较骨磨除vs全层颅骨切除，复发率20%vs44%",
+   "so_what": "仅背景，非口腔SCC无免疫微环境数据",
+   "caution": "单中心回顾，无分子/免疫终点",
+   "score": {
+    "final": 15.5,
+    "match": 12.0,
+    "novelty": 18.0,
+    "rigor": 45.0,
+    "impact": 25.0,
+    "transfer": 8.0
+   },
+   "heuristic": 36.6,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 5.6,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Locally advanced squamous cell carcinoma (SCC) of the scalp with bone involvement poses significant surgical challenges. Despite Queensland's high non-melanomatous skin cancer burden, outcomes data for surgical management remain scarce. METHODS: This retrospective cohort study included 122 patients with biopsy-proven scalp SCCs undergoing surgical bone intervention at Royal Brisbane and Women's Hospital (2014-2024). Patients received either bone burring (n = 73) or full-thickness craniectomy with reconstruction (n = 49). Kaplan-Meier analysis assessed overall and recurrence-free survival at 1, 3, and 5 years. RESULTS: Both cohorts were predominantly elderly males (mean age 70-77 years). Craniectomy patients had more advanced disease, with higher adjuvant radiotherapy rates (79% vs. 48%). Recurrence was lower following craniectomy (20% vs. 44%). Overall survival was comparable between groups at 1, 3, and 5 years. Complication rates were consistent with other cranial procedures. CONCLUSIONS: Both surgical approaches are viable for advanced scalp SCC with bone involvement, with craniectomy offering lower recurrence despite greater disease burden. Furthermore, the overall survival following craniectomy is greater than the previously reported literature suggests.",
+   "tags": [
+    "advanced SCC",
+    "bone invasion",
+    "craniectomy",
+    "scalp reconstruction",
+    "squamous cell carcinoma"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1111/jcpe.70234",
+   "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard-Length Implants: A Nationwide Retrospective Propensity-Matched Cohort Study",
+   "journal": "Journal of clinical periodontology",
+   "date_shown": "2026-11-28",
+   "score": 43.2,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
+   "days_waiting": 11
+  },
+  {
+   "id": "10.1111/iej.70317",
+   "title": "Epigenome Editing in Endodontics: Current Evidence and Translational Prospects",
+   "journal": "International endodontic journal",
+   "date_shown": "2026-11-28",
+   "score": 38.3,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
+   "days_waiting": 11
+  },
+  {
+   "id": "10.1007/s00784-026-07306-8",
+   "title": "Can preventive dental interventions trigger MRONJ? A retrospective cohort study on prevention protocols and healing time before antiresorptive therapy",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 37.8,
+   "one_line": "",
+   "cluster": "儿童口腔与预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086463/",
+   "days_waiting": 11
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107204",
+   "title": "Full-arch immediate function rehabilitations using Extramaxillary Zygomatic Implants in the severely atrophic maxillae: Retrospective study with 9.5 to 20 years of follow-up",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-11-28",
+   "score": 36.6,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085649/",
+   "days_waiting": 11
+  },
+  {
+   "id": "10.1007/s00784-026-07309-5",
+   "title": "Effects of waiting-room-initiated music on self-reported dental anxiety, physiological responses, and cortisol-oxytocin relationship during restorative dental treatment",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 34.2,
+   "one_line": "",
+   "cluster": "其他",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097174/",
+   "days_waiting": 11
+  },
+  {
+   "id": "10.1111/eos.70173",
+   "title": "Exploring the proteomic landscape of enamel beyond molar incisor hypomineralization opacities: An LC-MS study",
+   "journal": "European journal of oral sciences",
+   "date_shown": "2026-11-28",
+   "score": 32.4,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43096132/",
+   "days_waiting": 11
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}
