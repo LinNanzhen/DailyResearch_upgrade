@@ -1,0 +1,1044 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T18:01:34+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 8,
+  "prompt_tokens": 20235,
+  "completion_tokens": 24709
+ },
+ "stats": {
+  "candidates": 160,
+  "raw": 158,
+  "fetched": 20,
+  "raw_dropped_type": 16,
+  "no_abstract": 1,
+  "gated": 20,
+  "scored": 19,
+  "shown": 10,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 8,
+  "quality_failed": 0,
+  "quality_repaired": 2
+ },
+ "must_read": {
+  "id": "10.1002/hed.70576",
+  "pmid": "43154825",
+  "doi": "10.1002/hed.70576",
+  "title": "Establishment and Characterization of a Novel Oral Carcinoma Cell Line Capturing Aspects of the Tumor Immune Microenvironment",
+  "title_zh": "建立并表征一株可捕获肿瘤免疫微环境特征的新型口腔癌细胞系",
+  "journal": "Head & neck",
+  "date": "2026-12-08",
+  "authors": [
+   "Liu R",
+   "Li C",
+   "Ma H",
+   "Jin S"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43154825/",
+  "pmcid": "",
+  "cited_by": 0,
+  "design": "animal",
+  "design_label": "动物实验",
+  "design_level": 2,
+  "sample_n": null,
+  "sample_note": "",
+  "tier": "B",
+  "domain": "口腔鳞癌的免疫微环境与微…",
+  "methods": [
+   "single-cell",
+   "organoid",
+   "multiomics"
+  ],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "is_open_access": false,
+  "cluster": "口腔鳞癌免疫",
+  "one_line": "类器官中转建同基因口腔鳞癌MTSCC，scRNA-seq示巨噬浸润与化疗耐药",
+  "so_what": "q5免疫微环境+治疗抵抗研究可直接借用该模型体系",
+  "caution": "单细胞系，体内验证有限，未做空间组学",
+  "score": {
+   "final": 63.7,
+   "match": 75.0,
+   "novelty": 65.0,
+   "rigor": 55.0,
+   "impact": 55.0,
+   "transfer": 60.0
+  },
+  "heuristic": 57.3,
+  "breakdown": {
+   "topic": 25.7,
+   "journal": 10.0,
+   "design": 9,
+   "sample": 0.0,
+   "fresh": 6.0,
+   "method": 6.6
+  },
+  "abstract": "BACKGROUND: We established MTSCC, a C57BL/6-compatible syngeneic murine oral squamous cell carcinoma cell line that preserves tumor-host features. METHODS: MTSCC was derived from a 4-nitroquinoline 1-oxide-induced tongue tumor using an intermediate organoid culture approach. Epithelial identity, tumorigenicity, chemosensitivity, whole-genome alterations, and mouse and human single-cell transcriptomes were characterized. RESULTS: MTSCC formed slow-growing tumors with dense stroma and macrophage-rich leukocyte infiltration. It showed reduced sensitivity to cisplatin, docetaxel, and 5-fluorouracil. Combined cisplatin and anti-PD-1 treatment produced the lowest mean tumor volume. Genomic analysis revealed head and neck squamous cell carcinoma-associated alterations, and human single-cell data identified a transcriptionally MTSCC-like malignant subpopulation. Mouse single-cell profiling resolved epithelial, stromal, and immune compartments. CONCLUSIONS: MTSCC provides a syngeneic immunogenic model for studies of tumor-host interactions, microenvironment remodeling, and therapeutic response.",
+  "tags": [
+   "immunogenic cell line",
+   "oral squamous cell carcinoma",
+   "organoid",
+   "syngeneic cell line",
+   "tumor microenvironment"
+  ],
+  "deep": {
+   "title_zh": "建立并表征一株可捕获肿瘤免疫微环境特征的新型口腔癌细胞系",
+   "one_sentence": "同系MTSCC细胞系慢生长、巨噬细胞浸润、化疗耐药，并保留宿主-肿瘤免疫互作。",
+   "question": "能否建立一株在C57BL/6同系宿主中保留肿瘤-宿主免疫互作、免疫浸润与治疗反应特征的口腔鳞癌细胞系，使其替代人源异种移植模型用于微环境与疗效研究？",
+   "design": "以4-NQOL诱导小鼠舌癌经类器官中间培养衍生细胞系，鉴定其上皮身份、致瘤性、化疗敏感性、全基因组改变，并以小鼠与人单细胞转录组表征；治疗比较含化疗与顺铂联合anti-PD-1，摘要未说明随机、盲法与随访细节",
+   "sample_desc": "细胞与动物模型：小鼠来源MTSCC细胞系及C57BL/6同系宿主肿瘤模型，辅以人头颈鳞癌单细胞数据；样本量与动物数量摘要未说明",
+   "findings": [
+    {
+     "claim": "MTSCC为可在C57BL/6同系宿主成瘤、保留上皮身份与致瘤性的口腔鳞癌细胞系",
+     "evidence": "经上皮身份与致瘤性鉴定确认，起源于4-NQOL诱导的舌肿瘤"
+    },
+    {
+     "claim": "MTSCC肿瘤生长缓慢，且呈间质致密、巨噬细胞为主的白细胞浸润表型",
+     "evidence": "组织学观察方向：生长缓慢、间质致密、巨噬细胞富集浸润"
+    },
+    {
+     "claim": "MTSCC对顺铂、多西他赛和5-FU的敏感性降低",
+     "evidence": "化疗敏感性比较方向：对三药均不敏感（摘要未给IC50或抑制率）"
+    },
+    {
+     "claim": "顺铂联合anti-PD-1的平均肿瘤体积在各治疗条件中最低",
+     "evidence": "治疗组间比较方向：联合组平均肿瘤体积最低"
+    }
+   ],
+   "effect": "未报告",
+   "relation": "相关于 q5（口腔鳞癌免疫微环境与治疗抵抗）：提供同系免疫完整模型这一新工具，对化疗耐药现象与anti-PD-1联合顺铂的协同方向提供初步支持，但未阐明机制；对 q1、q4 仅间接相关（巨噬细胞富集浸润可作为研究支架，但非其重点）",
+   "why": "它把研究从“人源异种移植无免疫系统”这一方法学盲区移开：C57BL/6同系+单细胞表征使巨噬细胞浸润、PD-1联合治疗的观察在免疫完整背景中可复现，改变了OSCC免疫微环境研究只能依赖移植瘤或体外共培养的实验设计前提；人源恶性亚群的转录组映射进一步提供跨物种可转化性证据",
+   "limitations": [
+    "摘要未说明样本量、随机化、盲法、随访与统计学检验，疗效比较的可信度无法评估",
+    "化疗敏感性降低仅在体外观察，未与体内治疗反应和微环境机制（如巨噬细胞极化）关联验证，因果链不完整",
+    "模型源于单一4-NQOL诱导方案，瘤谱代表性与人类HPV阴性/阳性OSCC异质性的覆盖度未知"
+   ],
+   "transferable": "把“同系免疫完整宿主+小鼠单细胞表征+跨物种人源数据映射”这一整套模型验证流程搬到q1和q5：任何拟研究种植体周炎或OSCC免疫微环境的干预实验，都应在免疫完整同系宿主中进行并做单细胞图谱质控，而非直接用裸鼠移植瘤；anti-PD-1与化疗联用的分组思路也可迁移到q1中评估免疫检查点在种植体周炎中的作用",
+   "followups": [
+    "MTSCC巨噬细胞是M1样还是M2样极化？单数据中与人OSCC恶性亚群的配体-受体互作是否指向IL-1β或CSF1轴？",
+    "顺铂耐药是否由巨噬细胞介导？用CSF1R抑制剂或氯膦酸脂质体清除巨噬细胞后敏感性能否恢复？",
+    "顺铂+anti-PD-1的协同是否有统计学显著性、效应量及T细胞克隆扩增证据，还是仅为均值趋势？"
+   ],
+   "glossary": [
+    {
+     "en": "syngeneic",
+     "cn": "同系（同基因）"
+    },
+    {
+     "en": "organoid",
+     "cn": "类器官"
+    },
+    {
+     "en": "4-nitroquinoline 1-oxide (4-NQO)",
+     "cn": "4-硝基喹啉1-氧化物"
+    },
+    {
+     "en": "tumor immune microenvironment (TIME)",
+     "cn": "肿瘤免疫微环境"
+    },
+    {
+     "en": "anti-PD-1",
+     "cn": "抗PD-1抗体"
+    },
+    {
+     "en": "single-cell transcriptomics",
+     "cn": "单细胞转录组学"
+    }
+   ],
+   "reading_minutes": 12,
+   "quality": {
+    "passed": true,
+    "score": 98.0,
+    "judge_score": 85.0,
+    "problems": [
+     "效应量只有占位符",
+     "4-NQO 误写为 4-NQOL（拼写错误，非虚构数字）",
+     "可迁移与追问中引入种植体周炎、CSF1R 等摘要外内容，属合理延伸但需读者区分推测与原文"
+    ],
+    "repaired_by": "mimo-v2.6-flash",
+    "attempts": 1
+   }
+  }
+ },
+ "must_reads": [
+  {
+   "id": "10.1002/hed.70576",
+   "pmid": "43154825",
+   "doi": "10.1002/hed.70576",
+   "title": "Establishment and Characterization of a Novel Oral Carcinoma Cell Line Capturing Aspects of the Tumor Immune Microenvironment",
+   "title_zh": "建立并表征一株可捕获肿瘤免疫微环境特征的新型口腔癌细胞系",
+   "journal": "Head & neck",
+   "date": "2026-12-08",
+   "authors": [
+    "Liu R",
+    "Li C",
+    "Ma H",
+    "Jin S"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43154825/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "口腔鳞癌的免疫微环境与微…",
+   "methods": [
+    "single-cell",
+    "organoid",
+    "multiomics"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "口腔鳞癌免疫",
+   "one_line": "类器官中转建同基因口腔鳞癌MTSCC，scRNA-seq示巨噬浸润与化疗耐药",
+   "so_what": "q5免疫微环境+治疗抵抗研究可直接借用该模型体系",
+   "caution": "单细胞系，体内验证有限，未做空间组学",
+   "score": {
+    "final": 63.7,
+    "match": 75.0,
+    "novelty": 65.0,
+    "rigor": 55.0,
+    "impact": 55.0,
+    "transfer": 60.0
+   },
+   "heuristic": 57.3,
+   "breakdown": {
+    "topic": 25.7,
+    "journal": 10.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 6.6
+   },
+   "abstract": "BACKGROUND: We established MTSCC, a C57BL/6-compatible syngeneic murine oral squamous cell carcinoma cell line that preserves tumor-host features. METHODS: MTSCC was derived from a 4-nitroquinoline 1-oxide-induced tongue tumor using an intermediate organoid culture approach. Epithelial identity, tumorigenicity, chemosensitivity, whole-genome alterations, and mouse and human single-cell transcriptomes were characterized. RESULTS: MTSCC formed slow-growing tumors with dense stroma and macrophage-rich leukocyte infiltration. It showed reduced sensitivity to cisplatin, docetaxel, and 5-fluorouracil. Combined cisplatin and anti-PD-1 treatment produced the lowest mean tumor volume. Genomic analysis revealed head and neck squamous cell carcinoma-associated alterations, and human single-cell data identified a transcriptionally MTSCC-like malignant subpopulation. Mouse single-cell profiling resolved epithelial, stromal, and immune compartments. CONCLUSIONS: MTSCC provides a syngeneic immunogenic model for studies of tumor-host interactions, microenvironment remodeling, and therapeutic response.",
+   "tags": [
+    "immunogenic cell line",
+    "oral squamous cell carcinoma",
+    "organoid",
+    "syngeneic cell line",
+    "tumor microenvironment"
+   ],
+   "deep": {
+    "title_zh": "建立并表征一株可捕获肿瘤免疫微环境特征的新型口腔癌细胞系",
+    "one_sentence": "同系MTSCC细胞系慢生长、巨噬细胞浸润、化疗耐药，并保留宿主-肿瘤免疫互作。",
+    "question": "能否建立一株在C57BL/6同系宿主中保留肿瘤-宿主免疫互作、免疫浸润与治疗反应特征的口腔鳞癌细胞系，使其替代人源异种移植模型用于微环境与疗效研究？",
+    "design": "以4-NQOL诱导小鼠舌癌经类器官中间培养衍生细胞系，鉴定其上皮身份、致瘤性、化疗敏感性、全基因组改变，并以小鼠与人单细胞转录组表征；治疗比较含化疗与顺铂联合anti-PD-1，摘要未说明随机、盲法与随访细节",
+    "sample_desc": "细胞与动物模型：小鼠来源MTSCC细胞系及C57BL/6同系宿主肿瘤模型，辅以人头颈鳞癌单细胞数据；样本量与动物数量摘要未说明",
+    "findings": [
+     {
+      "claim": "MTSCC为可在C57BL/6同系宿主成瘤、保留上皮身份与致瘤性的口腔鳞癌细胞系",
+      "evidence": "经上皮身份与致瘤性鉴定确认，起源于4-NQOL诱导的舌肿瘤"
+     },
+     {
+      "claim": "MTSCC肿瘤生长缓慢，且呈间质致密、巨噬细胞为主的白细胞浸润表型",
+      "evidence": "组织学观察方向：生长缓慢、间质致密、巨噬细胞富集浸润"
+     },
+     {
+      "claim": "MTSCC对顺铂、多西他赛和5-FU的敏感性降低",
+      "evidence": "化疗敏感性比较方向：对三药均不敏感（摘要未给IC50或抑制率）"
+     },
+     {
+      "claim": "顺铂联合anti-PD-1的平均肿瘤体积在各治疗条件中最低",
+      "evidence": "治疗组间比较方向：联合组平均肿瘤体积最低"
+     }
+    ],
+    "effect": "未报告",
+    "relation": "相关于 q5（口腔鳞癌免疫微环境与治疗抵抗）：提供同系免疫完整模型这一新工具，对化疗耐药现象与anti-PD-1联合顺铂的协同方向提供初步支持，但未阐明机制；对 q1、q4 仅间接相关（巨噬细胞富集浸润可作为研究支架，但非其重点）",
+    "why": "它把研究从“人源异种移植无免疫系统”这一方法学盲区移开：C57BL/6同系+单细胞表征使巨噬细胞浸润、PD-1联合治疗的观察在免疫完整背景中可复现，改变了OSCC免疫微环境研究只能依赖移植瘤或体外共培养的实验设计前提；人源恶性亚群的转录组映射进一步提供跨物种可转化性证据",
+    "limitations": [
+     "摘要未说明样本量、随机化、盲法、随访与统计学检验，疗效比较的可信度无法评估",
+     "化疗敏感性降低仅在体外观察，未与体内治疗反应和微环境机制（如巨噬细胞极化）关联验证，因果链不完整",
+     "模型源于单一4-NQOL诱导方案，瘤谱代表性与人类HPV阴性/阳性OSCC异质性的覆盖度未知"
+    ],
+    "transferable": "把“同系免疫完整宿主+小鼠单细胞表征+跨物种人源数据映射”这一整套模型验证流程搬到q1和q5：任何拟研究种植体周炎或OSCC免疫微环境的干预实验，都应在免疫完整同系宿主中进行并做单细胞图谱质控，而非直接用裸鼠移植瘤；anti-PD-1与化疗联用的分组思路也可迁移到q1中评估免疫检查点在种植体周炎中的作用",
+    "followups": [
+     "MTSCC巨噬细胞是M1样还是M2样极化？单数据中与人OSCC恶性亚群的配体-受体互作是否指向IL-1β或CSF1轴？",
+     "顺铂耐药是否由巨噬细胞介导？用CSF1R抑制剂或氯膦酸脂质体清除巨噬细胞后敏感性能否恢复？",
+     "顺铂+anti-PD-1的协同是否有统计学显著性、效应量及T细胞克隆扩增证据，还是仅为均值趋势？"
+    ],
+    "glossary": [
+     {
+      "en": "syngeneic",
+      "cn": "同系（同基因）"
+     },
+     {
+      "en": "organoid",
+      "cn": "类器官"
+     },
+     {
+      "en": "4-nitroquinoline 1-oxide (4-NQO)",
+      "cn": "4-硝基喹啉1-氧化物"
+     },
+     {
+      "en": "tumor immune microenvironment (TIME)",
+      "cn": "肿瘤免疫微环境"
+     },
+     {
+      "en": "anti-PD-1",
+      "cn": "抗PD-1抗体"
+     },
+     {
+      "en": "single-cell transcriptomics",
+      "cn": "单细胞转录组学"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 98.0,
+     "judge_score": 85.0,
+     "problems": [
+      "效应量只有占位符",
+      "4-NQO 误写为 4-NQOL（拼写错误，非虚构数字）",
+      "可迁移与追问中引入种植体周炎、CSF1R 等摘要外内容，属合理延伸但需读者区分推测与原文"
+     ],
+     "repaired_by": "mimo-v2.6-flash",
+     "attempts": 1
+    }
+   }
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107239",
+   "pmid": "43160481",
+   "doi": "10.1016/j.jdent.2026.107239",
+   "title": "Radiographic reference time and reported marginal bone loss around single-tooth implants: a retrospective cohort study",
+   "title_zh": "边缘骨丧失报告频率如何取决于参考X线片：一项回顾性队列研究",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-09",
+   "authors": [
+    "Farronato D",
+    "Romano L",
+    "Borgese M",
+    "Tagliabue A",
+    "Zecca PA"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43160481/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 144,
+   "sample_note": "n=144 patients",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "种植骨丧失",
+   "one_line": "种植片vs修复片为基线，>1mm骨丧失报告率差11.6个百分点",
+   "so_what": "q1纵向设计必须声明基线时点，否则骨丧失率被高估",
+   "caution": "单中心回顾，单操作者，144例",
+   "score": {
+    "final": 48.3,
+    "match": 35.0,
+    "novelty": 60.0,
+    "rigor": 50.0,
+    "impact": 65.0,
+    "transfer": 35.0
+   },
+   "heuristic": 55.3,
+   "breakdown": {
+    "topic": 17.5,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 5.8,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To quantify how much the reported frequency of marginal bone loss around single-tooth implants depends on the reference radiograph and, secondarily, to describe how interproximal probing depth and radiographic bone level relate at the same visit. METHODS: Retrospective single-operator cohort of 298 single-tooth implants in 144 patients (2006-2014). Bone level (shoulder to first bone-to-implant contact, mean of mesial and distal) was measured on calibrated digital periapical radiographs (intra-class correlation 0.96 within and 0.94 between examiners). Where a film existed after the definitive restoration, the same final radiograph was scored from the placement film and from the definitive-restoration film. Confidence intervals came from a patient-level bootstrap. RESULTS: Among 129 implants in 63 patients, loss beyond 1.0 mm was 20.9% measured from placement and 9.3% from the definitive restoration (paired difference 11.6 percentage points; 95% CI 4.9 to 18.8); beyond 0.5 mm, 38.8% and 22.5%. The difference reflected bone change between placement and the definitive restoration, which was not linearly associated with the length of that interval; afterwards, the median change was 0.00 mm, with individual changes in both directions. Probing depth and bone level were weakly associated within implants (r = 0.08; 95% CI -0.06 to 0.20). CONCLUSIONS: On the same implants and final films, the choice of reference radiograph more than halved the frequency of loss beyond 1.0 mm. In implants with little bone loss, probing depth was only weakly associated with radiographic bone level.",
+   "tags": [
+    "alveolar bone loss",
+    "cohort studies",
+    "dental implants",
+    "periodontal pocket",
+    "radiography"
+   ],
+   "deep": {
+    "title_zh": "边缘骨丧失报告频率如何取决于参考X线片：一项回顾性队列研究",
+    "one_sentence": "同一张末次片，参考片从植入口改为修复完成时，骨丧失>1.0 mm的报告比例由20.9%降至9.3%，相差逾一半。",
+    "question": "种植体周骨水平的\"骨丧失\"报告，在多大程度上由所选参考X线片决定，而非真实骨改建？探诊深度能否替代影像骨水平反映同一部位的骨状态？",
+    "design": "回顾性单术者队列；对同时存在植入口与修复完成期X线片的种植体，用同一张末次片分别以两期片为参考进行配对判读；置信区间采用患者层面bootstrap；摘要未说明盲法、随机化与随访时长。",
+    "sample_desc": "144例患者的298枚单牙种植体（2006–2014年）；其中129枚（63例患者）同时具备两期X线片纳入配对分析。",
+    "findings": [
+     {
+      "claim": "参考片选择可使>1.0 mm骨丧失的报告频率相差逾一倍",
+      "evidence": "同一末次片，以植入口为参考20.9%，以修复完成片为参考9.3%，配对差11.6个百分点（95% CI 4.9–18.8）"
+     },
+     {
+      "claim": "参考片选择对更宽松的0.5 mm阈值同样有显著影响",
+      "evidence": ">0.5 mm骨丧失：以植入口为参考38.8%，以修复完成片为参考22.5%"
+     },
+     {
+      "claim": "两参考片之间的差异来自植入口到修复完成期之间的骨变化",
+      "evidence": "该段骨变化与该时间间隔长度不呈线性关联；修复完成后骨变化中位数为0.00 mm，个体间变化方向不一"
+     },
+     {
+      "claim": "探诊深度与影像骨水平在种植体水平仅呈极弱关联",
+      "evidence": "同次就诊内 r = 0.08（95% CI -0.06 至 0.20）"
+     }
+    ],
+    "effect": "配对差11.6个百分点（95% CI 4.9–18.8）；探诊深度与骨水平相关系数 r = 0.08（95% CI -0.06 至 0.20）",
+    "relation": "与 q1（种植体周结局判定）间接相关：不涉及免疫机制，但为q1类研究中\"骨丧失\"终点的定义与比较提供了方法学警示——不同参考片会系统性改变骨结合/骨丧失结局的报告频率，属提供新解释（终点测量层面）。",
+    "why": "它改变的不是机制认知，而是实验设计与结局报告：任何以影像骨丧失为终点的种植研究，若参考片基线不统一，其发生率与组间比较可被基线选择本身放大或缩小一倍以上；同时提示探诊深度不能替代影像骨水平作为骨状态的代理指标。",
+    "limitations": [
+     "回顾性、单术者设计，且仅纳入同时具备两期X线片的种植体（129/298），存在选择偏倚风险（摘要未说明该子集与全组的可比性）",
+     "仅限单牙种植体、单一测量肩台至首个骨-种植体接触点的口径，推广至多牙种植、不同影像投照角度时的稳健性摘要未说明",
+     "探诊深度与骨水平的弱关联是在\"骨丧失较少\"的种植体中观察到的，该结论对骨丧失明显者的适用性摘要未说明"
+    ],
+    "transferable": "可移植到我的种植/骨再生课题中的两点：一是任何以影像骨丧失为终点的队列或RCT，必须预先固定并报告参考片时点（植入口 vs 修复/负载完成），必要时做双参考片敏感性分析；二是采用患者层面bootstrap处理同一患者多枚种植体的聚类数据，以及用ICC报告影像测量的检查者内/间一致性。",
+    "followups": [
+     "该子集129枚种植体与全组298枚在植入年份、骨丧失分布上是否可比？原文是否给出基线特征表？",
+     "探诊深度-骨水平的弱相关（r=0.08）在骨丧失>1.0 mm或伴种植体周炎的亚组中是否仍成立？原文是否做了分层或交互检验？",
+     "植入口到修复完成期的骨变化与间隔时长不呈线性关系——原文是否给出该间隔的分布或按间隔分组的骨变化描述？"
+    ],
+    "glossary": [
+     {
+      "en": "marginal bone loss",
+      "cn": "边缘骨丧失"
+     },
+     {
+      "en": "definitive restoration",
+      "cn": "永久修复体/最终修复"
+     },
+     {
+      "en": "reference radiograph",
+      "cn": "参考X线片/基线片"
+     },
+     {
+      "en": "bone-to-implant contact (first BIC)",
+      "cn": "首个骨-种植体接触点"
+     },
+     {
+      "en": "intraclass correlation coefficient (ICC)",
+      "cn": "组内相关系数"
+     },
+     {
+      "en": "patient-level bootstrap",
+      "cn": "患者层面bootstrap重抽样"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": 92.0,
+     "problems": [],
+     "repaired_by": "mimo-v2.6-flash",
+     "attempts": 1
+    }
+   }
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1016/j.joen.2026.12.003",
+   "pmid": "43154390",
+   "doi": "10.1016/j.joen.2026.12.003",
+   "title": "Metabolic Dysregulation Exacerbates Dendritic Cell Dysfunction and Systemic Organ Pathology in Male Murine Apical Periodontitis",
+   "title_zh": "代谢紊乱加剧树突细胞功能障碍与根尖周全身病理",
+   "journal": "Journal of endodontics",
+   "date": "2026-12-08",
+   "authors": [
+    "Hartadi C",
+    "Ghaffari M",
+    "Ali A",
+    "Molska GR",
+    "Shrestha A"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43154390/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周炎通过哪些可验证的通…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙髓免疫代谢",
+   "one_line": "高脂饮食致DC过度活化，根尖周骨丢失加重并累及心肝脾",
+   "so_what": "DC极化×代谢交互机制可借鉴于q1种植体周免疫研究",
+   "caution": "仅雄性小鼠，18周HFD，单中心动物模型",
+   "score": {
+    "final": 48.1,
+    "match": 40.0,
+    "novelty": 55.0,
+    "rigor": 50.0,
+    "impact": 35.0,
+    "transfer": 45.0
+   },
+   "heuristic": 60.0,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 10.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "INTRODUCTION: Apical periodontitis (AP) is a chronic inflammatory disease driven by microbial infection and host immune responses. Obesity-associated dyslipidemia promotes systemic inflammation, but its impact on dendritic cells (DCs) in AP remains unclear. This study investigated how dyslipidemia and a high-fat diet (HFD) altered DCs immunobiology during AP and affected systemic organs in mice. METHODS: Bone marrow-derived dendritic cells (BMDCs) were treated with palmitic acid (PA) ± lipopolysaccharide (LPS). Gene expression (RT-qPCR), cytokine secretion (ELISA), and phagocytosis were assessed. In vivo, C57BL/6J mice were fed a normal chow diet (NCD) or HFD for 18 weeks, with AP induced by pulp exposure at week 14 for the final 4 weeks. Apical bone loss was quantified by micro-CT, and immune-inflammatory responses were evaluated by histology and immunofluorescence. The heart, liver, and spleen were analyzed for mass and inflammation. Data were analyzed using ANOVA, Tukey post hoc test, and t-test. RESULTS: PA enhanced DCs activation, increasing costimulatory markers (CD80, CD83, CD86, CD40) and pro-inflammatory cytokines (IL-1β, TNF-α, IL-23), in the presence of LPS, along with elevated glycolytic gene expression. However, PA reduced phagocytosis and differentiation-related gene expression. In vivo, HFD induced obesity, hepatic steatosis, and splenic atrophy and significantly increased apical bone loss. Immune-inflammatory analysis showed a dysregulated inflammatory profile, with reduced immune cell and altered cytokine expression in the apical region. CONCLUSION: Dyslipidemia induces a dysfunctional DC phenotype marked by heightened inflammation but impaired function and markers. HFD affected systemic organs, increased apical bone resorption, and disrupted apical immune responses. Altogether, dyslipidemia is a potential link between direct cellular dysfunction in vitro and endodontic outcomes worsened by metabolic disease.",
+   "tags": [
+    "Apical periodontitis",
+    "Dendritic cells",
+    "Dyslipidemia",
+    "High-fat Diet",
+    "Metabolic reprogramming"
+   ]
+  },
+  {
+   "id": "10.1016/j.bone.2026.118205",
+   "pmid": "43160348",
+   "doi": "10.1016/j.bone.2026.118205",
+   "title": "Potential long-term effects of tuberculosis (TB) on bone health in Zimbabwean older adults: A cross-sectional study",
+   "title_zh": null,
+   "journal": "Bone",
+   "date": "2026-12-09",
+   "authors": [
+    "Breasail MÓ",
+    "Ward KA",
+    "Manyanga T",
+    "Wilson H",
+    "Pearse CM",
+    "Burton A",
+    "Gates L",
+    "Grundy C",
+    "Rolfe EL",
+    "Crabtree N",
+    "Manyara AM",
+    "Nyakoko FK"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43160348/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": 1022,
+   "sample_note": "n=1022 participants",
+   "tier": "B",
+   "domain": "口腔微生物组的失衡（dy…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "口腔微生物组的失衡（dy…",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 31.4
+   },
+   "heuristic": 37.0,
+   "breakdown": {
+    "topic": 2.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 8.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "There are over 150 million tuberculosis (TB) survivors globally. Muscle loss during acute disease is well-described, whilst effects on bone and fracture-risk remain uncertain. Limited data from high-income countries suggest osteoporosis/fracture risk is elevated post-TB; data from resource-limited high TB prevalence settings are needed. This population-based cross-sectional study of people aged ≥40 years in Harare, Zimbabwe collected sociodemographic, clinical, TB, and fracture history data, tested for HIV infection, and performed anthropometry. Dual-energy X-ray Absorptiometry (DXA) assessed total hip (TH) and femoral neck (FN) areal (a)BMD (g/cm2) and whole body (WB) fat and lean mass (kg), with appendicular lean mass index (ALMI) derived (kg/m2). Peripheral quantitative computed tomography (pQCT) assessed radial and tibial total and trabecular volumetric BMD (vBMD, mg/cm3), compressive bone strength (BSIc), cortical vBMD (mg/cm3), cortical thickness (mm), and stress-strain index (SSI, mm3). Age- and sex-adjusted linear regression determined differences in bone outcomes by TB history (model 1), with further adjustment for wealth index, food insecurity, and educational attainment (model 2), HIV status (model 3), and ALMI (model 4). 1022 participants, mean age 62.3(14.0) years had DXA and pQCT data (Male:49.3%, TB history:5.3%). Participants self-reporting a prior history of TB were younger, more likely to be male, and live with HIV than those without. Fracture history or osteoporosis prevalence did not differ by TB history. In model 1 TB history was associated with lower DXA aBMD: TH -7.1%[-11.7%; -2.5%] and FN aBMD -5.7%[-10.0%; -1.4%]; lower radial pQCT total vBMD -6.4%[-11.9%; -1.1%] trabecular vBMD -14.6%[-22.6%; -6.5%] and BSIc -12.4%[-22.0%; -2.7%]; tibial data were comparable. Radial trabecular vBMD remained robust to adjustment; though DXA and tibial pQCT differences were attenuated in model 3. Post-TB BMD differences are largely explained by HIV co-infection in Zimbabwe. However, these novel data identify trabecular deficits at a fracture-relevant site in adults with a history of TB, independent of HIV status.",
+   "tags": [
+    "Ageing",
+    "Bone architecture",
+    "Bone mineral density",
+    "Tuberculosis",
+    "pQCT"
+   ]
+  },
+  {
+   "id": "10.1111/cdoe.70150",
+   "pmid": "43155375",
+   "doi": "10.1111/cdoe.70150",
+   "title": "First 1000 Days of Life and Early Childhood Caries: Advancing Context-Specific Prevention Policy-Focused Strategies",
+   "title_zh": "生命最初1000天早期儿童龋病预防策略快速综述",
+   "journal": "Community dentistry and oral epidemiology",
+   "date": "2026-12-08",
+   "authors": [
+    "Foláyan MO",
+    "Gaffar B",
+    "Feldens CA",
+    "Coelho EMRB",
+    "Schroth RJ",
+    "Ramos-Gomez F",
+    "Lee H",
+    "Adeniyi A",
+    "El Tantawi M"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43155375/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "儿童口腔与预防",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "儿童龋病预防",
+   "one_line": "GRADE评估全球ECC预防政策，按社会生态模型分层归纳",
+   "so_what": "仅背景，与q1-q5无直接关联",
+   "caution": "快速综述非系统，政策导向非机制",
+   "score": {
+    "final": 17.7,
+    "match": 10.0,
+    "novelty": 30.0,
+    "rigor": 40.0,
+    "impact": 30.0,
+    "transfer": 15.0
+   },
+   "heuristic": 44.9,
+   "breakdown": {
+    "topic": 18.9,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: The period from conception to age two is critical for preventing early childhood caries (ECC). This study aimed to determine the global evidence on ECC prevention strategies for the first 1000 days and to advance the discourse on context-specific programmatic design. METHODS: This rapid review, registered with the Open Science Foundation (10.17605/OSF.IO/TU3RA) and conducted between August and September 2025, synthesized global evidence on national strategies for preventing ECC during the first 1000 days of life. A systematic search of PubMed, Web of Science, and Scopus was conducted to identify policies, programs, and interventions, which were analyzed using the Socio-Ecological Model (SEM) as a theoretical framework to understand influences across individual, interpersonal, organizational, community, and policy levels. Data from eligible studies were extracted, and the strength of evidence for specific interventions was assessed using the GRADE framework, with findings organized thematically to provide an overview of the global landscape and effectiveness of ECC prevention strategies. RESULTS: Analysis of interventions across 20 countries showed strategies operated across multiple socio-ecological levels. Individual-level education's success was mediated by interpersonal support through family programs and trusted community health workers. Organizationally, high-income settings employed structured clinical programs, while resource-limited areas integrated prevention into existing community systems. Policy-level actions such as sugar taxes and equity-focused programs for Indigenous communities created enabling environments for population-wide change. The evidence assessment, however, indicated that most interventions are supported by low-strength evidence, with only combined diet/oral hygiene education for new mothers reaching moderate strength. Multi-component strategies integrating education, fluoride, and sustained support showed the most promise, while single-component clinical interventions consistently failed. CONCLUSION: Overcoming the ECC implementation gap requires a paradigm shift from replicating interventions to conducting a multi-level diagnostic of a specific region. Effective, equitable, and sustainable policies must be co-designed and meticulously adapted with communities, based on their unique local contexts. Future efforts must",
+   "tags": [
+    "breast feeding",
+    "community health workers",
+    "community‐based participatory research",
+    "context‐specific interventions",
+    "dental caries",
+    "fiscal policy"
+   ]
+  },
+  {
+   "id": "10.1111/joor.70402",
+   "pmid": "43155880",
+   "doi": "10.1111/joor.70402",
+   "title": "Objective Measurement Methods in Mastication Research (1950-2025): A Scoping Review of Test Stimuli, Techniques and Terminology",
+   "title_zh": "咀嚼客观测量方法75年scoping综述",
+   "journal": "Journal of oral rehabilitation",
+   "date": "2026-12-08",
+   "authors": [
+    "Sollereder S",
+    "Adami L",
+    "Weinhäupl S",
+    "Keller N",
+    "Dharmarathna I",
+    "Karisik A",
+    "Knoflach M",
+    "Federolf P",
+    "Steele CM"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43155880/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": 961,
+   "sample_note": "961 项研究",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "咀嚼方法学",
+   "one_line": "961项研究映射测试刺激/技术/术语异质性",
+   "so_what": "仅背景",
+   "caution": "scoping级证据，不产因果",
+   "score": {
+    "final": 13.1,
+    "match": 3.0,
+    "novelty": 25.0,
+    "rigor": 45.0,
+    "impact": 12.0,
+    "transfer": 5.0
+   },
+   "heuristic": 34.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 8.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: A rich history exists across disciplines in examining food oral processing, focusing on chewing behaviours. However, differences in approaches across disciplines limit cross-comparability and clinical translation. The goal of this study is to map the heterogeneity of objective measurement methods used in mastication research and to identify recurring thematic patterns of test stimuli, measurement techniques, and performance terminology to explore translational applicability. METHODS: This review was conducted in accordance with PRISMA-ScR and JBI guidance. English full-text peer-reviewed records were identified through a six-database search (inception to February 2025). Blinded reviewers screened titles/abstracts and full texts. Data extraction followed a predefined extraction framework, with large language model support and human verification of extracted data. Eligible studies included participants > 12 years old from healthy and clinical populations and reported at least one objective mastication-related outcome. RESULTS: Of 36 092 screened records, 961 studies were included. Publication output increased over time, with 68.4% of articles published between 2010 and 2025. Dental sciences dominated (52.3%), whereas swallowing-related research remained sparse (6.3%). Most studies involved healthy samples (74.7%). Non-standardised real foods (48.5%) and standardised non-food materials (39.9%) were most commonly used. Instrumental physiological measure acquisition was identified in 48.2% of studies, mainly muscle activity patterns, optoelectronic techniques, and imaging methods. Primary analysis methods were particle-size/comminution (33.9%) and colourimetric/mixing approaches (23.8%). Objective performance indices were reported in 54.1% of studies. DISCUSSION: Objective mastication research is methodologically rich but conceptually heterogeneous. This synthesis identifies recurring patterns in test stimuli, measurement methods, and terminology, providing a foundation for future research exploring the applicability of objective mastication assessment methods to dysphagia and swallowing-related research.",
+   "tags": [
+    "chewing",
+    "food oral processing",
+    "methods",
+    "review",
+    "stimuli",
+    "terminology"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107236",
+   "pmid": "43154488",
+   "doi": "10.1016/j.jdent.2026.107236",
+   "title": "Clinical Performance of Monolithic Zirconia Restorations in Patients with Sleep Bruxism: A Narrative Systematic Review",
+   "title_zh": "磨牙症患者全瓷单冠/种植冠临床表现叙述性综述",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-08",
+   "authors": [
+    "Bister M",
+    "Hergert F",
+    "Schmitter M"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43154488/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "全锆修复耐受",
+   "one_line": "7项前瞻性研究叙述归纳，全锆冠存活良好但磨牙症亚组数据缺失",
+   "so_what": "仅材料耐久性参考，不涉及q4免疫编程机制",
+   "caution": "仅7篇，异质性大无法Meta，无磨牙症分层",
+   "score": {
+    "final": 22.3,
+    "match": 25.0,
+    "novelty": 30.0,
+    "rigor": 45.0,
+    "impact": 40.0,
+    "transfer": 25.0
+   },
+   "heuristic": 44.5,
+   "breakdown": {
+    "topic": 10.5,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: This narrative systematic review aimed to identify, critically appraise, and summarize prospective clinical evidence on the performance of tooth- and implant-supported monolithic zirconia restorations, with particular emphasis on sleep bruxism (SB), restoration survival, technical and biological complications, and wear. MATERIALS AND METHODS: PubMed, the Cochrane Library, OpenGrey, and LILACS were initially searched in June 2025, and the literature search was updated in November 2026. Prospective clinical studies reporting outcomes for monolithic zirconia restorations were evaluated. Study characteristics, restoration materials, SB assessment methods, and clinical outcomes were extracted. Due to substantial methodological and clinical heterogeneity, the evidence was summarized narratively without meta-analysis. RESULTS: Eight publications representing seven independent prospective clinical studies were included. Reported restoration survival was generally favorable. However, most studies did not provide separate outcomes for participants with and without SB. The most directly informative clinical trial reported survival rates of 95.7% versus 96.3% after one year and 95.2% versus 95.8% after three years for monolithic zirconia crowns in participants with and without SB, respectively. Wide confidence intervals, small subgroup sizes, few events, heterogeneous SB assessment, and predominantly indirect evidence limited the interpretation of these findings. CONCLUSION: Prospective studies reported favorable clinical outcomes for monolithic zirconia restorations. However, evidence directly comparing patients with and without SB remains limited. Although no clear association with increased restoration failure was detected, a clinically relevant increase in risk cannot be excluded. Further prospective studies with standardized SB assessment and longer follow-up periods are needed. CLINICAL SIGNIFICANCE: Monolithic zirconia restorations may represent a suitable treatment option for patients with sleep bruxism, particularly in load-bearing posterior regions. However, the available clinical evidence is insufficient to determine whether sleep bruxism increases the risk of restoration failure or complications. Therefore, individual risk assessment and careful treatment planning remain essential.",
+   "tags": [
+    "Sleep bruxism",
+    "Tooth crowns",
+    "fixed partial denture (bridge)",
+    "monolithic zirconia",
+    "survival rate",
+    "technical complications"
+   ]
+  },
+  {
+   "id": "10.1111/clr.70210",
+   "pmid": "43149927",
+   "doi": "10.1111/clr.70210",
+   "title": "Accuracy and Outcomes of Iliac Flap Mandibular Reconstruction With Immediate Implant-Supported Rehabilitation for Benign Tumors: A Retrospective Study",
+   "title_zh": "髂骨瓣下颌重建联合即刻种植修复良性肿瘤回顾",
+   "journal": "Clinical oral implants research",
+   "date": "2026-12-07",
+   "authors": [
+    "Yang H",
+    "Kang Y",
+    "Wang Z",
+    "Ge Y",
+    "Lu R",
+    "Lee JW",
+    "Cai Z",
+    "Shan X"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43149927/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 76,
+   "sample_note": "n=76 implants",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "下颌重建种植",
+   "one_line": "19例髂骨瓣下颌重建+76颗即刻种植，3D偏差≤2mm达80.5%",
+   "so_what": "颌面重建手术精度参考，不涉及q5免疫/微生物机制",
+   "caution": "单中心回顾，n=19，1年随访，无对照",
+   "score": {
+    "final": 20.7,
+    "match": 20.0,
+    "novelty": 45.0,
+    "rigor": 40.0,
+    "impact": 30.0,
+    "transfer": 20.0
+   },
+   "heuristic": 39.1,
+   "breakdown": {
+    "topic": 4.1,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 5.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: To evaluate the clinical outcomes of simultaneous mandibular reconstruction with a vascularized iliac flap and immediate implant-supported rehabilitation in patients with benign mandibular tumors, and to assess the accuracy of mandibular reconstruction and implant placement. METHODS: A retrospective study was conducted on patients with benign mandibular tumors who underwent mandibular reconstruction with vascularized iliac flaps and immediate implant-supported prosthetic rehabilitation at Peking University Hospital of Stomatology between June 2020 and December 2024. Mandibular reconstruction accuracy was assessed using 3D color-coded surface deviation mapping. Implant placement deviations were evaluated based on entry point, apical point, depth, and angle. The follow-up endpoint was 1 year postoperatively. RESULTS: Nineteen patients received 76 implants, all completing at least 1 year of follow-up. All iliac flaps survived without infection. Mandibular reconstruction analysis showed that 64.21% ± 12.19% of the surface had deviations ≤ 1 mm, 80.55% ± 7.60% ≤ 2 mm, and 89.19% ± 5.20% ≤ 3 mm; the maximum deviation was 7.08 ± 1.68 mm. Implant deviations were: entry point 2.35 ± 0.69 mm, apical point 2.54 ± 0.94 mm, depth 2.13 ± 1.28 mm, and angle 2.72° ± 1.89°. The implant survival rate was 100%, and the implant success rate was 98.68%. One implant developed peri-implantitis, and 10 implants in seven patients exhibited peri-implant mucositis. All stabilized after intervention. CONCLUSION: Simultaneous iliac flap reconstruction and immediate implant rehabilitation appears safe and feasible in patients with benign mandibular tumors, achieving high precision in both mandibular reconstruction and implant placement and favorable short-term clinical outcomes. Larger prospective studies with longer follow-up are warranted to confirm these findings.",
+   "tags": [
+    "immediate implant placement",
+    "jaw‐in‐a‐day",
+    "mandibular reconstruction",
+    "surgical accuracy",
+    "vascularized iliac flap"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107237",
+   "pmid": "43160480",
+   "doi": "10.1016/j.jdent.2026.107237",
+   "title": "Long-term cost-effectiveness of direct and indirect coronal restorations in permanent molars: a Markov model analysis based on Swedish register data",
+   "title_zh": "恒磨牙直接/间接冠修复长期成本效果Markov模型",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-09",
+   "authors": [
+    "Olander J",
+    "Dawson VS",
+    "Wigsten E"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43160480/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "修复经济学",
+   "one_line": "瑞典登记数据建Markov模型，直接修复终身保存牙年数不劣且成本更低",
+   "so_what": "仅背景，与q1-q5无直接关联",
+   "caution": "模型假设依赖瑞典费率，跨外推有限",
+   "score": {
+    "final": 18.5,
+    "match": 10.0,
+    "novelty": 35.0,
+    "rigor": 55.0,
+    "impact": 30.0,
+    "transfer": 10.0
+   },
+   "heuristic": 38.7,
+   "breakdown": {
+    "topic": 6.7,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: To evaluate the long-term cost-effectiveness of direct and indirect coronal restorations in permanent molars using published Swedish register-based data and a Markov state-transition model. MATERIALS AND METHODS: A Markov model was developed to compare direct and indirect coronal restorations in permanent molars. Annual transition probabilities were derived from recent published Swedish register-based cohort studies. A hypothetical cohort aged 56 years was simulated over a lifetime horizon, encompassing restoration repairs, root canal treatment, endodontic retreatment, and tooth extraction. Costs were based on present Swedish national dental fee schedule and analysed from a public payer perspective. Effectiveness was expressed as retained tooth-years. Both costs and effects were discounted at an annual rate of 3%. Deterministic one-way sensitivity analyses were performed on selected economic and clinical model parameters. An additional scenario analysis using event-specific tooth-years and a probabilistic sensitivity analysis (PSA) based on 10,000 Monte Carlo iterations were performed. RESULTS: Indirect restorations were associated with higher tooth retention. At 10 years, tooth retention was 92.3% for indirect restorations and 87.2% for direct restorations, decreasing to 77.4% and 69.1%, respectively, after 20 years. Discounted lifetime costs were €1,533.4 for indirect restorations and €1,200.8 for direct restorations, with corresponding effectiveness of 17.61 and 16.35 tooth-years. Indirect restorations resulted in an incremental cost of €332.6 and an incremental gain of 1.26 tooth-years, corresponding to an incremental cost-effectiveness ratio of €264.8 per additional tooth-year gained. The ranking of treatment strategies remained unchanged in the sensitivity analyses. In the PSA, indirect restorations were associated with higher costs and greater effectiveness than direct restorations in all 10,000 simulations. CONCLUSIONS: Indirect coronal restorations were associated with greater tooth retention but higher lifetime costs than direct restorations. Combining clinical outcomes with economic evaluation may support restorative treatment decisions aimed at preserving natural teeth.",
+   "tags": [
+    "Cost-Benefit Analysis",
+    "Crowns",
+    "Decision Support Techniques",
+    "Dental Restoration, Permanent",
+    "Root Canal Therapy",
+    "Tooth Extraction"
+   ]
+  },
+  {
+   "id": "10.1016/j.bone.2026.118200",
+   "pmid": "43148848",
+   "doi": "10.1016/j.bone.2026.118200",
+   "title": "Aberrant splicing of ALPL exon 11 as a cause of dominant childhood-onset hypophosphatasia",
+   "title_zh": "ALPL外显子11剪接变异致显性低磷性骨营养不良",
+   "journal": "Bone",
+   "date": "2026-12-07",
+   "authors": [
+    "Munov D",
+    "Geletskaya P",
+    "Feoktistov A",
+    "Kirichenko V",
+    "Nagornova T",
+    "Annenkova E",
+    "Sholokhova N",
+    "Kuzenkova L",
+    "Uvakina E",
+    "Popovich S",
+    "Korzhina E",
+    "Rachkova A"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148848/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "骨代谢遗传",
+   "one_line": "6例ALPL剪接突变致外显子11跳跃，蛋白缺失40aa，酶活下降",
+   "so_what": "仅背景；功能检测流程可借鉴",
+   "caution": "n=6、单基因家族、无体内骨表型量化",
+   "score": {
+    "final": 14.2,
+    "match": 5.0,
+    "novelty": 48.0,
+    "rigor": 40.0,
+    "impact": 15.0,
+    "transfer": 15.0
+   },
+   "heuristic": 21.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "Hypophosphatasia (HPP) is caused by pathogenic ALPL variants and may be inherited in autosomal recessive or autosomal dominant modes. Dominant-negative effect has been established mainly for missense variants, whereas the consequences of splice-altering variants that preserve the reading frame remain poorly characterised. In this study, we investigated six probands from six unrelated families residing in Russia with childhood-onset HPP carrying heterozygous canonical splice-site variants affecting ALPL exon 11: c.1309 + 2 T > C in four families and c.1190-2_1190-1inv in two. Segregation analysis supported autosomal dominant pattern, and no other pathogenic or likely pathogenic ALPL variants were identified. Functional analysis included patient-derived blood RNA assessment, minigene assay in HEK293T, U2OS and HepG2 cells, and analysis of protein expression, enzymatic activity, dimer complex formation and cell-surface localisation. Both variants caused exon 11 skipping, Δ(Ex11), generating a TNSALP protein lacking 40 amino acids within the crown domain. Mutant TNSALP was detectable, reached the cell surface and formed native complexes consistent with Δ(Ex11) homodimers and putative WT + Δ(Ex11) heterodimers. Expression of Δ(Ex11) TNSALP retained 9 ± 4.5% of wild-type activity, whereas co-expression with wild-type TNSALP reduced activity to 25.0 ± 4.5%, below the 40% threshold commonly used to define a dominant-negative effect. These findings demonstrate that ALPL splice-altering variants, whose outcomes preserve the reading frame, can generate stable, albeit severely altered TNSALP proteins with a dominant-negative effect. Thus, we provided a molecular explanation for autosomal dominant childhood-onset HPP in studied families, and emphasise the role of splicing variants in autosomal dominant HPP.",
+   "tags": [
+    "ALPL",
+    "Dominant-negative effect",
+    "Exon skipping",
+    "Hypophosphatasia",
+    "Splicing",
+    "TNSALP"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1111/jcpe.70234",
+   "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard-Length Implants: A Nationwide Retrospective Propensity-Matched Cohort Study",
+   "journal": "Journal of clinical periodontology",
+   "date_shown": "2026-11-28",
+   "score": 43.2,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
+   "days_waiting": 12
+  },
+  {
+   "id": "10.1111/iej.70317",
+   "title": "Epigenome Editing in Endodontics: Current Evidence and Translational Prospects",
+   "journal": "International endodontic journal",
+   "date_shown": "2026-11-28",
+   "score": 38.3,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
+   "days_waiting": 12
+  },
+  {
+   "id": "10.1007/s00784-026-07306-8",
+   "title": "Can preventive dental interventions trigger MRONJ? A retrospective cohort study on prevention protocols and healing time before antiresorptive therapy",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 37.8,
+   "one_line": "",
+   "cluster": "儿童口腔与预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086463/",
+   "days_waiting": 12
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107204",
+   "title": "Full-arch immediate function rehabilitations using Extramaxillary Zygomatic Implants in the severely atrophic maxillae: Retrospective study with 9.5 to 20 years of follow-up",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-11-28",
+   "score": 36.6,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085649/",
+   "days_waiting": 12
+  },
+  {
+   "id": "10.1007/s00784-026-07309-5",
+   "title": "Effects of waiting-room-initiated music on self-reported dental anxiety, physiological responses, and cortisol-oxytocin relationship during restorative dental treatment",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 34.2,
+   "one_line": "",
+   "cluster": "其他",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097174/",
+   "days_waiting": 12
+  },
+  {
+   "id": "10.1111/eos.70173",
+   "title": "Exploring the proteomic landscape of enamel beyond molar incisor hypomineralization opacities: An LC-MS study",
+   "journal": "European journal of oral sciences",
+   "date_shown": "2026-11-28",
+   "score": 32.4,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43096132/",
+   "days_waiting": 12
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}
