@@ -1,0 +1,800 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T19:09:46+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 9,
+  "prompt_tokens": 23499,
+  "completion_tokens": 28543
+ },
+ "stats": {
+  "candidates": 153,
+  "raw": 151,
+  "fetched": 21,
+  "raw_dropped_type": 13,
+  "no_abstract": 3,
+  "gated": 21,
+  "scored": 17,
+  "shown": 10,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 9,
+  "quality_failed": 0,
+  "quality_repaired": 0
+ },
+ "must_read": {
+  "id": "10.1111/jre.70189",
+  "pmid": "43168509",
+  "doi": "10.1111/jre.70189",
+  "title": "Resolvin E1-ERV1-Mediated Resolution of Inflammation Delays Periodontal Dysbiosis and Bone Loss",
+  "title_zh": "Resolvin E1-ERV1延迟牙周dysbiosis与骨吸收",
+  "journal": "Journal of periodontal research",
+  "date": "2026-12-11",
+  "authors": [
+   "Yu N",
+   "Mehrnia N",
+   "Cen L",
+   "Wu YC",
+   "Zimmerman P",
+   "Ma Y",
+   "He X",
+   "Van Dyke TE"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43168509/",
+  "pmcid": "",
+  "cited_by": 0,
+  "design": "animal",
+  "design_label": "动物实验",
+  "design_level": 2,
+  "sample_n": null,
+  "sample_note": "",
+  "tier": "B",
+  "domain": "牙周与宿主免疫",
+  "methods": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "is_open_access": false,
+  "cluster": "牙周微生态",
+  "one_line": "ERV1转基因小鼠RvE1受体高表达延迟LIP菌群α多样性峰值及骨吸收时程",
+  "so_what": "q3因果方向：宿主消退速度塑造dysbiosis时程，非纯果",
+  "caution": "单一LIP模型，16S无功能组学验证",
+  "score": {
+   "final": 65.9,
+   "match": 70.0,
+   "novelty": 72.0,
+   "rigor": 58.0,
+   "impact": 60.0,
+   "transfer": 70.0
+  },
+  "heuristic": 62.0,
+  "breakdown": {
+   "topic": 35.0,
+   "journal": 10.0,
+   "design": 9,
+   "sample": 0.0,
+   "fresh": 8.0,
+   "method": 0.0
+  },
+  "abstract": "AIM: The aim of this study was to characterize the temporal relationship between the host inflammatory response and shifts in the ligature-associated microbial community during the active destruction phase of the periodontium in a mouse ligature-induced periodontitis (LIP) model. METHODS: Using a temporal design, we characterized the ligature-associated microbial community by 16S rRNA sequencing and corresponding inflammatory/immune responses by immunohistochemistry staining in a LIP model comparing wild-type (WT) mice to ERV1 transgenic (ERV1tg) mice that overexpress receptors for the specialized pro-resolving mediator (SPM) resolvin E1 (RvE1). RESULTS: The ligature-associated microbial community exhibited increased alpha diversity during periodontal breakdown, consistent with a compositional shift away from the healthy baseline community. ERV1tg mice were associated with a delay in microbial shifts to the peak of alpha diversity. Direct between-genotype comparison of microbial composition detected few differentially abundant taxa. The mouse ligature-associated community resembles the human subgingival microbiome with respect to its multi-species nature and community diversity shifts, but not in exact microbial composition. CLASI-FISH staining revealed that spatially, a core of five bacterial genera showed distinctive geographic patterns within ligatures. The acute inflammatory phase temporally preceded the peak of alpha diversity, an ordering compatible with, but not establishing, inflammation-driven microbial change. ERV1tg mice did not exhibit an excessive inflammatory response to ligatures, and early bone loss was significantly reduced. CONCLUSION: Activation of ERV1 was associated with a delayed shift in the ligature-associated microbial community and with transient protection from early bone loss. These associations do not establish causality. The LIP model in mice has proven useful for investigating the oral microbiome/host response interaction in periodontitis by mimicking the evolution of dysbiosis and disease observed in human periodontitis.",
+  "tags": [
+   "dysbiosis",
+   "ligature‐induced periodontitis",
+   "neutrophils",
+   "oral microbiome",
+   "periodontitis",
+   "specialized pro‐resolving mediators"
+  ]
+ },
+ "must_reads": [
+  {
+   "id": "10.1111/jre.70189",
+   "pmid": "43168509",
+   "doi": "10.1111/jre.70189",
+   "title": "Resolvin E1-ERV1-Mediated Resolution of Inflammation Delays Periodontal Dysbiosis and Bone Loss",
+   "title_zh": "Resolvin E1-ERV1延迟牙周dysbiosis与骨吸收",
+   "journal": "Journal of periodontal research",
+   "date": "2026-12-11",
+   "authors": [
+    "Yu N",
+    "Mehrnia N",
+    "Cen L",
+    "Wu YC",
+    "Zimmerman P",
+    "Ma Y",
+    "He X",
+    "Van Dyke TE"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43168509/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周微生态",
+   "one_line": "ERV1转基因小鼠RvE1受体高表达延迟LIP菌群α多样性峰值及骨吸收时程",
+   "so_what": "q3因果方向：宿主消退速度塑造dysbiosis时程，非纯果",
+   "caution": "单一LIP模型，16S无功能组学验证",
+   "score": {
+    "final": 65.9,
+    "match": 70.0,
+    "novelty": 72.0,
+    "rigor": 58.0,
+    "impact": 60.0,
+    "transfer": 70.0
+   },
+   "heuristic": 62.0,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 10.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 8.0,
+    "method": 0.0
+   },
+   "abstract": "AIM: The aim of this study was to characterize the temporal relationship between the host inflammatory response and shifts in the ligature-associated microbial community during the active destruction phase of the periodontium in a mouse ligature-induced periodontitis (LIP) model. METHODS: Using a temporal design, we characterized the ligature-associated microbial community by 16S rRNA sequencing and corresponding inflammatory/immune responses by immunohistochemistry staining in a LIP model comparing wild-type (WT) mice to ERV1 transgenic (ERV1tg) mice that overexpress receptors for the specialized pro-resolving mediator (SPM) resolvin E1 (RvE1). RESULTS: The ligature-associated microbial community exhibited increased alpha diversity during periodontal breakdown, consistent with a compositional shift away from the healthy baseline community. ERV1tg mice were associated with a delay in microbial shifts to the peak of alpha diversity. Direct between-genotype comparison of microbial composition detected few differentially abundant taxa. The mouse ligature-associated community resembles the human subgingival microbiome with respect to its multi-species nature and community diversity shifts, but not in exact microbial composition. CLASI-FISH staining revealed that spatially, a core of five bacterial genera showed distinctive geographic patterns within ligatures. The acute inflammatory phase temporally preceded the peak of alpha diversity, an ordering compatible with, but not establishing, inflammation-driven microbial change. ERV1tg mice did not exhibit an excessive inflammatory response to ligatures, and early bone loss was significantly reduced. CONCLUSION: Activation of ERV1 was associated with a delayed shift in the ligature-associated microbial community and with transient protection from early bone loss. These associations do not establish causality. The LIP model in mice has proven useful for investigating the oral microbiome/host response interaction in periodontitis by mimicking the evolution of dysbiosis and disease observed in human periodontitis.",
+   "tags": [
+    "dysbiosis",
+    "ligature‐induced periodontitis",
+    "neutrophils",
+    "oral microbiome",
+    "periodontitis",
+    "specialized pro‐resolving mediators"
+   ]
+  },
+  {
+   "id": "10.1111/iej.70300",
+   "pmid": "43168432",
+   "doi": "10.1111/iej.70300",
+   "title": "Biological Aspects After Selective Caries Removal in Permanent Teeth: A Systematic Scoping Review",
+   "title_zh": "恒牙选择性龋损去除后生物学反应：系统范围综述",
+   "journal": "International endodontic journal",
+   "date": "2026-12-11",
+   "authors": [
+    "Weiler R",
+    "Scholz KJ",
+    "Knüttel H",
+    "Duncan HF",
+    "Akamp T",
+    "Pohl S",
+    "Lennon Á",
+    "Buchalla W",
+    "Widbiller M"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43168432/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "龋-牙髓",
+   "one_line": "JBI框架梳理SCR后残余细菌/牙髓反应/窝洞封闭四域证据图谱",
+   "so_what": "q3龋病微生物端背景地图，无新机制",
+   "caution": "scoping无定量合成，深度有限",
+   "score": {
+    "final": 35.5,
+    "match": 25.0,
+    "novelty": 30.0,
+    "rigor": 60.0,
+    "impact": 25.0,
+    "transfer": 25.0
+   },
+   "heuristic": 47.0,
+   "breakdown": {
+    "topic": 19.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 8.0,
+    "method": 0.0
+   },
+   "abstract": "AIM: To systematically map and analyse the available evidence on the biological processes occurring in the dentine-pulp complex following selective caries removal (SCR) in permanent teeth. METHODOLOGY: A systematic scoping review was conducted in accordance with the Joanna Briggs Institute methodology and reported following Preferred Reporting Items for Systematic reviews and Meta-Analyses extension for Scoping Reviews (PRISMA-ScR) guidelines. Based on a previously published protocol, a comprehensive, multi-step search in Ovid MEDLINE was performed using customised text-word and MeSH-based strategies for four predefined categories: 'Remaining Bacteria', 'Pulp Response', 'Cavity Seal' and 'Cavity Liner'. 'Similar Articles' searches as well as pearl-growing and berry-picking approaches were applied. Searches were updated, with the final search conducted on 10 July 2026. Studies were screened at title-abstract and full-text level by two independent reviewers. The selection focussed on original preclinical and clinical research from peer-reviewed journals providing information on biological processes after SCR. Articles could be assigned to more than one category. Data were extracted descriptively. RESULTS: Forty-two studies were included and assigned to the four categories. Overall, the evidence base was predominantly clinical and observational. Twenty-eight studies addressed 'Remaining Bacteria', demonstrating that SCR combined with restoration reduces bacterial load and diversity; surviving microorganisms showed metabolic adaptation and shifts towards less cariogenic profiles. Only five studies investigated 'Pulp Response', mainly reporting reduced inflammation, tertiary dentine formation and structural changes, with little mechanistic insight at cellular and molecular level. Five studies evaluated 'Cavity Seal', suggesting that effective sealing contributes to caries arrest through nutrient deprivation. Twenty studies assessed 'Cavity Liner', indicating potential antibacterial and remineralising effects, although findings were inconsistent. There was considerable heterogeneity in study design, observation periods, definitions of deep dentine caries, excavation endpoints and surgical protocols, which limited comparability. CONCLUSIONS: Current evidence provides a biological rationale for the clinical success of SCR, primarily through bacterial load reduction ",
+   "tags": [
+    "bacterial load",
+    "dental caries",
+    "dental pulp",
+    "dentine",
+    "selective caries excavation",
+    "selective caries removal"
+   ]
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1002/jper.70220",
+   "pmid": "43161250",
+   "doi": "10.1002/jper.70220",
+   "title": "Non-surgical periodontal therapy and cardiometabolic biomarkers: Systematic review and meta-analysis of randomized controlled trials",
+   "title_zh": "牙周非手术治疗对糖代谢/心血管标志物RCT系统评价",
+   "journal": "Journal of periodontology",
+   "date": "2026-12-09",
+   "authors": [
+    "Attias D",
+    "Haroyan-Darbinyan E"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43161250/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周炎通过哪些可验证的通…",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周-全身",
+   "one_line": "13项RCT Meta：NSPT后6个月HbA1c、CRP、IL-6均未达统计显著",
+   "so_what": "q2因果链在RCT层面证据仍不足以推翻旧假设",
+   "caution": "异质性大，6月窗口或不足以捕捉代谢改变",
+   "score": {
+    "final": 54.0,
+    "match": 50.0,
+    "novelty": 30.0,
+    "rigor": 80.0,
+    "impact": 35.0,
+    "transfer": 45.0
+   },
+   "heuristic": 71.2,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 2.2
+   },
+   "abstract": "BACKGROUND: Periodontitis may contribute to cardiometabolic dysregulation through systemic inflammation. We evaluated whether non-surgical periodontal therapy (NSPT) changes cardiometabolic biomarkers at 6 months. METHODS: Randomized controlled trials of NSPT reporting cardiometabolic outcomes were identified according to PRISMA 2020. Risk of bias was assessed using RoB 2 and certainty using GRADE. Random-effects meta-analyses were restricted to 6-month outcomes. PROSPERO: CRD420251047889. RESULTS: Thirteen randomized controlled trials met the inclusion criteria. Quantitative syntheses included six studies for HbA1c, five for C-reactive protein (CRP), five for fasting plasma glucose, four for diastolic blood pressure, and three for interleukin-6 (IL-6); studies lacking verifiable variance data were synthesized narratively. No pooled effect reached statistical significance: HbA1c mean difference (MD) -0.14% (95% CI -0.39 to 0.10), CRP MD -0.25 mg/L (-1.45 to 0.95), fasting plasma glucose MD -10.05 mg/dL (-20.36 to 0.26), diastolic blood pressure MD -2.59 mmHg (-7.57 to 2.39), and IL-6 MD 0.11 pg/mL (-0.24 to 0.47). Certainty was low or very low. CONCLUSIONS: Current randomized evidence does not establish a clinically meaningful short-term cardiometabolic benefit of NSPT, but low or very low certainty also precludes a definitive conclusion of no effect. Periodontal therapy remains indicated for periodontal health; current evidence does not support its use specifically to reduce cardiometabolic risk. PLAIN LANGUAGE SUMMARY: Gum disease causes chronic inflammation and has been linked to diabetes and cardiovascular disease. We combined randomized trials testing whether non-surgical periodontal treatment changes blood markers related to these conditions after about 6 months. Across the available studies, treatment did not produce a clear, consistent improvement in long-term blood sugar control, C-reactive protein, fasting glucose, diastolic blood pressure, or interleukin-6. The evidence was limited by the small number of studies, differences among study populations and treatment protocols, and low or very low certainty. Periodontal treatment remains important for oral health, but current trial evidence does not show that it should be used specifically to reduce cardiometabolic risk.",
+   "tags": [
+    "cardiovascular risk",
+    "metabolic biomarkers",
+    "meta‐analysis",
+    "periodontal therapy",
+    "randomized controlled trials",
+    "systemic inflammation"
+   ]
+  },
+  {
+   "id": "10.1111/eos.70179",
+   "pmid": "43161984",
+   "doi": "10.1111/eos.70179",
+   "title": "Baseline vitamin D status and vitamin D administration in relation to dental implant survival and stability: A systematic review and meta-analysis",
+   "title_zh": "维生素D状态与种植体存活/稳定：系统评价与Meta分析",
+   "journal": "European journal of oral sciences",
+   "date": "2026-12-09",
+   "authors": [
+    "Wu Q",
+    "Wu Q",
+    "Cao J",
+    "Zhang Z",
+    "Men B",
+    "Shi F"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43161984/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": 3292,
+   "sample_note": "n=3292 implants",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "种植-营养",
+   "one_line": "3292种植体Meta：VD充足vs不足生存率无显著差，补充VD提升ISQ约6点",
+   "so_what": "q1骨结合层面VD非决定性变量，可降为次要协变量",
+   "caution": "生存率仅6项研究，very low certainty",
+   "score": {
+    "final": 47.1,
+    "match": 40.0,
+    "novelty": 35.0,
+    "rigor": 70.0,
+    "impact": 30.0,
+    "transfer": 30.0
+   },
+   "heuristic": 64.6,
+   "breakdown": {
+    "topic": 20.4,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 8.0,
+    "fresh": 6.0,
+    "method": 2.2
+   },
+   "abstract": "Clinical evidence regarding vitamin D and dental implant outcomes remains inconsistent. We evaluated associations of baseline vitamin D status with implant survival and vitamin D administration with implant stability. PubMed, Web of Science, Embase, and the Cochrane Library were searched through January 2026. Clinical studies assessing baseline serum 25-hydroxyvitamin D [25(OH)D] or vitamin D administration were included. Random-effects meta-analyses used risk ratios (RRs) for survival and mean differences (MDs) in Implant Stability Quotient (ISQ) for stability. Twelve studies involving 1706 patients and 3292 implants were included. Across six studies, vitamin D sufficiency (≥30 ng/mL) showed only a minimal difference in implant survival compared with insufficiency/deficiency (<30 ng/mL) (RR = 1.01, 95% CI: 1.00-1.02; very low-certainty evidence). Across six studies, vitamin D administration was associated with higher postoperative ISQ values (MD = 6.14, 95% CI: 4.61-7.66). In five randomized trials, the association remained directionally consistent (MD = 5.89, 95% CI: 3.80-7.97; very low-certainty evidence). Baseline vitamin D sufficiency showed no clear survival advantage, whereas vitamin D administration was associated with higher postoperative implant stability; clinical implications remain uncertain because certainty of evidence was very low.",
+   "tags": [
+    "bone remodeling",
+    "calcifediol",
+    "osseointegration",
+    "risk factors",
+    "treatment outcome"
+   ]
+  },
+  {
+   "id": "10.1007/s00784-026-07298-5",
+   "pmid": "43158901",
+   "doi": "10.1007/s00784-026-07298-5",
+   "title": "Effects of class II elastics with invisalign on mandibular incisor inclination across vertical skeletal patterns: a retrospective study",
+   "title_zh": null,
+   "journal": "Clinical oral investigations",
+   "date": "2026-12-09",
+   "authors": [
+    "Deon L",
+    "Amm E",
+    "Jacquinot N",
+    "Vande Vannet B",
+    "Fawaz P"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43158901/",
+   "pmcid": "10575633",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Multicenter Study"
+   ],
+   "is_open_access": true,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 26.3
+   },
+   "heuristic": 31.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND/OBJECTIVE: This study aimed to evaluate the therapeutic effects of Class II elastics used with aligners in adult patients presenting different vertical skeletal patterns. MATERIALS AND METHODS: This multicenter retrospective study divided patients into three groups based on the SnGoGn angle: hyperdivergent (> 36°), normodivergent (28°-36°), and hypodivergent (< 28°). All patients were treated using Class II elastics and aligners. Pretreatment (Ti) and posttreatment (Tf) lateral cephalograms were analyzed. Inclusion criteria were skeletal Class I, dentoalveolar Class II, and CVMS V stage. Exclusion criteria included treatment with extractions, mini-screws, or orthognathic surgery. The primary outcome measure was the IMPA angle. Eighteen additional cephalometric variables were analyzed at Ti and Tf. All comparisons except treatment duration were considered exploratory. Intragroup variations were assessed using paired Student's t-tests, while intergroup variations were evaluated using Kruskal-Wallis and Pearson's chi-square tests. RESULTS: Eighty-one patients were included: 13 hyperdivergent, 35 normodivergent, and 33 hypodivergent. Intergroup analysis showed no significant differences in cephalometric outcomes. No significant differences were observed in the IMPA angle. Intragroup analysis revealed favorable vertical changes across all groups. Maxillary incisors were retroclined by approximately 4° overall (p = 0.00005) and by 6.92° in hyperdivergent patients (p = 0.002). The inter-incisal angle increased by 3.89° (p = 0.001), while the occlusal plane exhibited a clockwise rotation of 1.8° (p = 0.00005). Aligners also contributed to leveling the curve of Spee across all vertical patterns (p = 0.0008). Hyperdivergent patients had a treatment duration approximately 5 months shorter than the other groups (p = 0.016). CONCLUSION: Within the limitations of this retrospective study, the therapeutic effects of Class II inter-arch elastics used with aligners appeared comparable across vertical skeletal patterns in adult patients, with no statistically significant intergroup differences in cephalometric outcomes. The findings suggest that aligner treatment may provide satisfactory vertical control regardless of vertical skeletal pattern, while hyperdivergent patients showed some favorable treatment-related changes and a shorter treatment duration. Further pr",
+   "tags": [
+    "Class II malocclusion",
+    "Clear aligner",
+    "Vertical skeletal pattern"
+   ]
+  },
+  {
+   "id": "10.1111/joor.70391",
+   "pmid": "43156206",
+   "doi": "10.1111/joor.70391",
+   "title": "Nasal Obstruction-Associated Dysfunction of the Perioral Musculoskeletal System: A Potential Role for the FNIP1/AMPK/PGC-1α Pathway",
+   "title_zh": "鼻梗阻致口周咀嚼肌功能障碍：FNIP1/AMPK/PGC-1α通路",
+   "journal": "Journal of oral rehabilitation",
+   "date": "2026-12-09",
+   "authors": [
+    "Li Y",
+    "Li Y",
+    "Qiao Y",
+    "Nasih M",
+    "Wang D",
+    "Wan S",
+    "Ganji NR",
+    "Liu J",
+    "Zou R",
+    "Wang F"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43156206/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "儿童口腔与预防",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "儿童气道-肌骨",
+   "one_line": "单/双侧鼻闭塞大鼠，RNA-seq锁定FNIP1/AMPK/PGC-1α介导肌型转换与氧化应激",
+   "so_what": "仅背景；机制思路可借鉴但生物学问题不重叠",
+   "caution": "22天动物模型，时间梯度验证未达统计显著",
+   "score": {
+    "final": 13.9,
+    "match": 5.0,
+    "novelty": 40.0,
+    "rigor": 45.0,
+    "impact": 15.0,
+    "transfer": 10.0
+   },
+   "heuristic": 23.4,
+   "breakdown": {
+    "topic": 1.4,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Children who exhibit mouth breathing often demonstrate dysfunction in the perioral musculoskeletal system. However, the molecular mechanisms underlying these changes remain largely unknown. OBJECTIVE: To investigate the phenotypic changes in the masticatory muscles and mandibular under nasal obstruction (NO) conditions, and to explore the underlying mechanisms. METHODS: Unilateral nasal obstruction (UNO) and bilateral nasal obstruction (BNO) models were established by electrocautery. After 22 days, phenotypic changes in the masticatory muscles and mandible were analysed. Transcriptional sequencing was used to screen for differentially enriched pathways, and pathway activity was verified using a time gradient BNO model. RESULTS: Twenty-two days of UNO led to marked atrophy of the masticatory muscle, which was accompanied by enhanced oxidative stress, an increased proportion of Type I (slow-twitch) fibres, and enhanced oxidative metabolism. In contrast, BNO resulted in a higher proportion of Type II (fast-twitch) fibres, markedly elevated oxidative stress, reduced ATP levels and suppressed oxidative metabolism. In addition, BNO exacerbated mandibular bone resorption and compromised bone quality, which was associated with a disrupted OPG/RANKL balance. Notably, the molecular alterations observed in the BNO group exhibited a time-dependent progression. These molecular alterations were accompanied by dynamic changes in the FNIP1/AMPK/PGC-1α pathway, suggesting its potential involvement in NO-associated orofacial muscle remodelling. Further observations revealed that the activation state of this pathway exhibits significant time-dependent alterations in response to the duration of NO. CONCLUSION: The FNIP1/AMPK/PGC-1α pathway may be involved in NO-associated orofacial muscle remodelling in a degree- and time-dependent manner.",
+   "tags": [
+    "AMP‐activated protein kinase",
+    "FNIP1",
+    "mandible",
+    "masticatory muscles",
+    "muscle fibres",
+    "nasal obstruction"
+   ]
+  },
+  {
+   "id": "10.1002/hed.70561",
+   "pmid": "43162062",
+   "doi": "10.1002/hed.70561",
+   "title": "Effects of Chemoradiation and Early vs. Late Lingual Exercise Intervention on Deglutition and Tongue Muscle Function in a Translational Rat Model",
+   "title_zh": "放化疗后早期vs晚期舌肌训练对大鼠吞咽功能的影响",
+   "journal": "Head & neck",
+   "date": "2026-12-09",
+   "authors": [
+    "Schaen-Heacock N",
+    "Ciucci M",
+    "Russell J"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43162062/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "颌面肿瘤与分子机制",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "头颈肿瘤康复",
+   "one_line": "大鼠CCRT舌根模型，早期舌肌训练优于晚期，提升推舌力与食团速度",
+   "so_what": "仅背景；q5问免疫微环境与微生物组，非康复功能",
+   "caution": "单物种大鼠，外推到人类吞咽康复证据有限",
+   "score": {
+    "final": 13.0,
+    "match": 8.0,
+    "novelty": 25.0,
+    "rigor": 40.0,
+    "impact": 18.0,
+    "transfer": 5.0
+   },
+   "heuristic": 26.6,
+   "breakdown": {
+    "topic": 1.6,
+    "journal": 10.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Concomitant chemotherapy and radiation treatment (CCRT) for head and neck cancer leads to dysphagia in 2/3 of patients. Lingual exercise is a common dysphagia intervention yet is done at varying time points; early intervention is preferable. Translational models show similar findings, including potential benefits of lingual strengthening-based interventions. METHODS: This study employed a translational rat model of CCRT to the tongue base, with a progressive resistance tongue training paradigm (lingual exercise) at early and delayed time points. We measured how CCRT and timing of intervention implementation changed functional swallow outcomes and tongue muscle contractile properties. RESULTS: CCRT significantly decreased bolus speed, protrusive tongue force, and intervention participation. Intervention improved functional swallow and contractile property outcomes. CONCLUSIONS: Early versus delayed intervention improved swallow outcomes, including increased bolus speed and bolus area. This study provided translational evidence that CCRT and lingual exercise timing influence swallow function and underlying physiology, persisting beyond the acute posttreatment phase.",
+   "tags": [
+    "chemotherapy",
+    "deglutition",
+    "dysphagia",
+    "radiation",
+    "rat"
+   ]
+  },
+  {
+   "id": "10.1111/jcpe.70240",
+   "pmid": "43167560",
+   "doi": "10.1111/jcpe.70240",
+   "title": "The Ketogenic Diet Promotes Periodontal Destruction by Triggering Streptococcus danieliae-Mediated CD4+ T-Cell Activation",
+   "title_zh": "生酮饮食经S.danieliae-CD4+T轴促进牙周骨吸收",
+   "journal": "Journal of clinical periodontology",
+   "date": "2026-12-10",
+   "authors": [
+    "Gao B",
+    "Chen Y",
+    "Jiang Z",
+    "Zhao J",
+    "Gao N",
+    "Lai J",
+    "Wang Z",
+    "Zhang L",
+    "Gao Z",
+    "Wang Y",
+    "Xia H",
+    "Yang G"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43167560/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "牙周与宿主免疫",
+   "methods": [
+    "multiomics"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周免疫",
+   "one_line": "小鼠生酮饮食富集S.danieliae→CD4+T/IFN-γ→破骨分化↑→牙槽骨丧失",
+   "so_what": "q1免疫微环境多一条CD4+T/IFN-γ→破骨通路可验证",
+   "caution": "单菌接种验证，非无菌全群落",
+   "score": {
+    "final": 62.6,
+    "match": 60.0,
+    "novelty": 70.0,
+    "rigor": 55.0,
+    "impact": 55.0,
+    "transfer": 65.0
+   },
+   "heuristic": 68.2,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 15.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 2.2
+   },
+   "abstract": "AIM: To evaluate the effects of a ketogenic diet (KD) on periodontal tissues in a murine model and explore its underlying mechanisms, providing preclinical evidence for translating to humans. MATERIALS AND METHODS: C57BL/6 mice were fed a KD or normal diet (ND) for 4 months. Alveolar bone was assessed by micro-CT and tartrate-resistant acid phosphatase (TRAP) staining. Oral/intestinal microbiota and gingival transcriptome were profiled. Gingival inoculation of Streptococcus danieliae (S. danieliae) was performed to investigate the effect on alveolar bone loss, and its immune microenvironment effects were analysed by flow cytometry. The role of CD4+ T-cell-derived interferon gamma (IFN-γ) in osteoclast differentiation was verified via RT-qPCR, RNA sequencing (RNA-seq), enzyme-linked immunosorbent assay (ELISA), immunofluorescence staining (IF) and Western blot. RESULTS: Our preliminary findings suggested that KD may exacerbate periodontal bone loss and reshape the murine oral and gut microbiome, with particular enrichment of S. danieliae, which, however, warrants further validation. In a ligature-induced periodontitis model, gingivally inoculated S. danieliae exacerbated periodontal bone loss and acted synergistically with P. gingivalis. Mechanistically, it is suggested that S. danieliae activates gingival CD4+ T cells to secrete IFN-γ, which promotes osteoclast differentiation through up-regulating lipocalin-2 (Lcn2). CONCLUSIONS: These exploratory findings suggest that in a murine model, KD may promote periodontal destruction by triggering S. danieliae-mediated CD4+ T-cell activation, which promotes IFN-γ accumulation and osteoclast differentiation. This work highlights diet-microbiota-immune crosstalk in a murine model and provides a mechanistic basis for future studies investigating the relationship between KD and periodontal health.",
+   "tags": [
+    "Alveolar bone loss",
+    "CD4+ T cell",
+    "IFN‐γ",
+    "dietary pattern",
+    "dysbiosis"
+   ]
+  },
+  {
+   "id": "10.1111/eos.70180",
+   "pmid": "43161978",
+   "doi": "10.1111/eos.70180",
+   "title": "Effect of acidic storage on marginal sealing and shear bond strength of an enhanced glass ionomer sealant",
+   "title_zh": null,
+   "journal": "European journal of oral sciences",
+   "date": "2026-12-09",
+   "authors": [
+    "Almutairi A",
+    "Alhowaish LA",
+    "Al-Jobair A",
+    "Aldhafyan M",
+    "Barry S",
+    "Silikas N"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43161978/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "in_vitro",
+   "design_label": "体外/细胞",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "儿童口腔与预防",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "儿童口腔与预防",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 26.3
+   },
+   "heuristic": 30.9,
+   "breakdown": {
+    "topic": 7.9,
+    "journal": 10.0,
+    "design": 7,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "This in vitro study evaluated an enhanced glass ionomer sealant with casein phosphopeptide-amorphous calcium phosphate (CPP-ACP) in terms of shear bond strength and marginal sealing under demineralizing conditions. Fifty-four sound human premolars were sealed with GC EP (Fuji TRIAGE EP), GC (Fuji TRIAGE), or CS (Clinpro Sealant). Specimens were stored in distilled water at 37°C for 24 h, then subjected to an acidic demineralizing solution (pH 5.0) at 37°C for 7 days. Enamel minerals content at the sealant margin was monitored by Raman spectroscopy. Marginal leakage was quantified by micro-computed tomography (Micro-CT) using silver nitrate. Shear bond strength was determined according to ISO 29022, and failure modes were classified microscopically. Data were analyzed using parametric and non-parametric tests. Raman analysis showed a similar reduction in enamel mineral content across all groups. Acidic storage reduced the bond strength of CS by 38.0% and GC by 16.0%, whereas that of GC EP increased by 35.5%. Median marginal leakage was the highest for GC (77.7%), followed by GC EP (40.6%), and was absent for CS. Within the limitations of this in vitro study, the CPP-ACP-enhanced glass ionomer sealant showed less marginal leakage and higher bond strength than the conventional glass ionomer after acidic storage.",
+   "tags": [
+    "Raman spectroscopy",
+    "glass‐ionomer sealant",
+    "marginal leakage",
+    "micro‐CT",
+    "preventive dentistry",
+    "shear bond strength"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107230",
+   "pmid": "43166857",
+   "doi": "10.1016/j.jdent.2026.107230",
+   "title": "Exploring oral health in a long-term residential care unit - a cross-sectional study",
+   "title_zh": null,
+   "journal": "Journal of dentistry",
+   "date": "2026-12-10",
+   "authors": [
+    "Curtin C",
+    "McGeown D",
+    "Moloney E",
+    "Burke FM",
+    "McKenna G",
+    "Hayes M"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43166857/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周与宿主免疫",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 26.2
+   },
+   "heuristic": 30.8,
+   "breakdown": {
+    "topic": 3.8,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: While the oral health of community-dwelling older adults in Ireland has been studied, little is known about those in long-term residential care (LTRC). AIM: To describe the oral health status of dependent older adults residing in a single long stay community-based hospital in the Republic of Ireland. METHODS: This descriptive epidemiological study of residents in a single LTRC facility. A standardised oral health assessment recorded demographics, dentition, dental caries, mucosal disease, gingival condition, and denture hygiene. Medical data included diagnoses, medications, and frailty status. RESULTS: 65 residents participated (median age 85 years) which represented 93% coverage of residents in the LTRC facility. Residents had high levels of frailty, comorbidity, and polypharmacy. Dental disease levels were high with mean DMFT of 32 (IQR = 24-32). and mean Root Caries Index of 40 (IQR = 0-85). Hygiene levels were poor for both teeth and dentures. Despite near-universal completion of recent oral health risk assessments by ward staff, oral care was inconsistent and only 36.9% had accessed on-site dental services. CONCLUSIONS: This study demonstrates a substantial burden of oral disease and frailty among dependent older adults residing in this LTRC in Ireland, despite access to a free publicly funded dental service located on the community hospital campus.",
+   "tags": [
+    "frailty",
+    "older adults",
+    "oral health"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1111/jcpe.70234",
+   "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard-Length Implants: A Nationwide Retrospective Propensity-Matched Cohort Study",
+   "journal": "Journal of clinical periodontology",
+   "date_shown": "2026-11-28",
+   "score": 43.2,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
+   "days_waiting": 13
+  },
+  {
+   "id": "10.1111/iej.70317",
+   "title": "Epigenome Editing in Endodontics: Current Evidence and Translational Prospects",
+   "journal": "International endodontic journal",
+   "date_shown": "2026-11-28",
+   "score": 38.3,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
+   "days_waiting": 13
+  },
+  {
+   "id": "10.1007/s00784-026-07306-8",
+   "title": "Can preventive dental interventions trigger MRONJ? A retrospective cohort study on prevention protocols and healing time before antiresorptive therapy",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 37.8,
+   "one_line": "",
+   "cluster": "儿童口腔与预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086463/",
+   "days_waiting": 13
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107204",
+   "title": "Full-arch immediate function rehabilitations using Extramaxillary Zygomatic Implants in the severely atrophic maxillae: Retrospective study with 9.5 to 20 years of follow-up",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-11-28",
+   "score": 36.6,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085649/",
+   "days_waiting": 13
+  },
+  {
+   "id": "10.1007/s00784-026-07309-5",
+   "title": "Effects of waiting-room-initiated music on self-reported dental anxiety, physiological responses, and cortisol-oxytocin relationship during restorative dental treatment",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 34.2,
+   "one_line": "",
+   "cluster": "其他",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097174/",
+   "days_waiting": 13
+  },
+  {
+   "id": "10.1111/eos.70173",
+   "title": "Exploring the proteomic landscape of enamel beyond molar incisor hypomineralization opacities: An LC-MS study",
+   "journal": "European journal of oral sciences",
+   "date_shown": "2026-11-28",
+   "score": 32.4,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43096132/",
+   "days_waiting": 13
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}

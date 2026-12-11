@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-10T18:01:34+08:00",
- "latest": "2026-12-10",
+ "updated_at": "2026-12-11T19:09:46+08:00",
+ "latest": "2026-12-11",
  "days": [
+  {
+   "date": "2026-12-11",
+   "must_title": "Resolvin E1-ERV1-Mediated Resolution of Inflammation Delays Periodontal Dysbiosis and Bone Loss",
+   "must_title_zh": "Resolvin E1-ERV1延迟牙周dysbiosis与骨吸收",
+   "cluster": "牙周微生态",
+   "count": 10,
+   "ai": true
+  },
   {
    "date": "2026-12-10",
    "must_title": "Establishment and Characterization of a Novel Oral Carcinoma Cell Line Capturing Aspects of the Tumor Immune Microenvironment",
