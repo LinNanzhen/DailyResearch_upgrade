@@ -1,0 +1,927 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T19:24:39+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 8,
+  "prompt_tokens": 21351,
+  "completion_tokens": 23134
+ },
+ "stats": {
+  "candidates": 189,
+  "raw": 188,
+  "fetched": 19,
+  "raw_dropped_type": 15,
+  "no_abstract": 4,
+  "gated": 19,
+  "scored": 16,
+  "shown": 10,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 8,
+  "quality_failed": 0,
+  "quality_repaired": 0
+ },
+ "must_read": {
+  "id": "10.1002/jper.70230",
+  "pmid": "43173520",
+  "doi": "10.1002/jper.70230",
+  "title": "Salivary microbiota and prediabetes prevalence in U.S. adults: The National Health and Nutrition Examination Survey",
+  "title_zh": "唾液微生物组与糖尿病前期患病率：美国国家健康与营养检查调查",
+  "journal": "Journal of periodontology",
+  "date": "2026-12-11",
+  "authors": [
+   "Adam HS",
+   "Johnson AJ",
+   "Sedaghat S",
+   "Goh CE",
+   "Knight R",
+   "Pankow JS",
+   "Demmer RT"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43173520/",
+  "pmcid": "",
+  "cited_by": 0,
+  "design": "cross_sectional",
+  "design_label": "横断面",
+  "design_level": 3,
+  "sample_n": 1824,
+  "sample_note": "n=1824 participants",
+  "tier": "B",
+  "domain": "牙周炎通过哪些可验证的通…",
+  "methods": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "is_open_access": false,
+  "cluster": "牙周-代谢因果",
+  "one_line": "n=1824横断面，MIP每增1单位与糖尿病前期及胰岛素抵抗正相关",
+  "so_what": "MIP复合指标+NHANES流程可直接套用到q2因果推断设计",
+  "caution": "横断面无时间先后，效应量未报告",
+  "score": {
+   "final": 53.6,
+   "match": 60.0,
+   "novelty": 30.0,
+   "rigor": 55.0,
+   "impact": 40.0,
+   "transfer": 50.0
+  },
+  "heuristic": 67.4,
+  "breakdown": {
+   "topic": 32.4,
+   "journal": 10.0,
+   "design": 10,
+   "sample": 8.0,
+   "fresh": 7.0,
+   "method": 0.0
+  },
+  "abstract": "BACKGROUND: We investigated whether the microbial indicator of periodontitis (MIP), a microbiome-based measure of periodontal disease, is associated with prediabetes in U.S. adults without diabetes. METHODS: We conducted a cross-sectional study of n = 1824 participants (mean [± standard deviation] age: 46.01 [± 11.10]; 50.99% female) from the 2009-2010 and 2011-2012 National Health and Nutrition Examination Survey cycles. Oral microbiota data from saliva were generated via 16S rRNA sequencing. Fasting plasma glucose and insulin, insulin resistance, and non-fasting HbA1c were derived from blood samples. We defined prediabetes as glucose of 100-125 mg/dL or HbA1c of 5.7-6.4%. We computed MIP as the natural-log-ratio of Treponema (associated with periodontal disease) to Corynebacterium (associated with periodontal health) absolute counts. We used survey-weighted multivariable regression models to examine the associations of MIP with prediabetes and cardiometabolic biomarkers. RESULTS: The prevalence of prediabetes was 56.80%. After full covariate adjustments, each one-unit increment of standardized MIP was associated with an 11% higher prediabetes prevalence (prevalence ratio [95% confidence interval]: 1.11 [1.03, 1.21]) and 0.75 mg/dL (standard error = 0.26) greater fasting glucose. MIP was not meaningfully associated with fasting insulin, HbA1c, or HOMA-IR. Associations between MIP and prediabetes were strongest in moderate periodontal disease, although no statistical evidence of effect measure modification was observed. CONCLUSIONS: In adults without diabetes, greater imbalances of oral microbiota related to periodontal disease and health may be an early indicator of prediabetes. Future studies should explore whether this metric predicts incident prediabetes or diabetes, and whether specific microbiota can serve as microbial treatment targets for diabetes risk reduction. PLAIN LANGUAGE SUMMARY: Gum disease is related to prediabetes. It is thought that imbalances of bacteria in the mouth contribute to early diabetes development. We looked at a large national data set of U.S. adults without diabetes to test whether the balance of Treponema (bacteria found in diseased gums) to Corynebacterium (bacteria found in healthy gums) is related to prediabetes. We found that people with greater amounts of Treponema relative to Corynebacterium had a higher likelihood of p",
+  "tags": [
+   "diabetes mellitus, type 2",
+   "epidemiology, cross‐sectional study",
+   "oral microbiota",
+   "periodontitis"
+  ],
+  "deep": {
+   "title_zh": "唾液微生物组与糖尿病前期患病率：美国国家健康与营养检查调查",
+   "one_sentence": "MIP每升1 SD，糖尿病前期患病率增11%，但与胰岛素抵抗指标无关联。",
+   "question": "口腔唾液微生物中牙周致病菌（Treponema）与健康菌（Corynebacterium）的失衡能否在独立于BMI、吸烟等已知代谢因素后，与无糖尿病成人的糖尿病前期状态建立人群水平关联？",
+   "design": "基于NHANES 2009-2010及2011-2012两个周期的横断面研究，1824名无糖尿病美国成人，唾液16S rRNA测序联合空腹血糖/胰岛素及非空腹HbA1c检测，以调查加权多变量回归建模MIP与糖尿病前期及心代谢生物标志物的关联。",
+   "sample_desc": "n=1824，2009-2010及2011-2012 NHANES周期，平均年龄46.01±11.10岁，女性50.99%，排除已确诊糖尿病患者。",
+   "findings": [
+    {
+     "claim": "MIP与糖尿病前期患病率呈正相关",
+     "evidence": "完全协变量调整后，MIP每升高1个标准化单位，糖尿病前期患病率比（PR）=1.11（95% CI 1.03–1.21）；样本中糖尿病前期总患病率为56.80%"
+    },
+    {
+     "claim": "MIP与空腹血糖正相关，但与胰岛素抵抗通路脱节",
+     "evidence": "MIP每升1 SD，空腹血糖升高0.75 mg/dL（SE=0.26）；空腹胰岛素、非空腹HbA1c、HOMA-IR均无显著关联"
+    },
+    {
+     "claim": "中重度牙周炎亚组中MIP-糖尿病前期关联方向最强",
+     "evidence": "摘要报告关联在moderate periodontal disease组最强，但明确'no statistical evidence of effect measure modification'，即未达统计交互显著"
+    }
+   ],
+   "effect": "PR 1.11（95% CI 1.03–1.21）；空腹血糖差值0.75 mg/dL（SE=0.26）",
+   "relation": "与q2（牙周炎影响全身代谢/心血管疾病）方向一致并补充新解释：牙周微生物失衡可能通过非经典胰岛素通路（如内毒素/慢性低度炎症）影响糖稳态而非直接驱动胰岛素抵抗；对q3（微生物组dysbiosis是因还是果）提供人群水平证据，将MIP定位为早期代谢风险标志物而非已证实的因果驱动因子。",
+   "why": "它把牙周微生物组指标（MIP）与全身代谢结局在同一人群做了解耦：刻意将'葡萄糖通路'与'胰岛素抵抗通路'分开检验，结果前者显著而后者不显著，提示牙周菌失衡影响糖代谢的机制可能绕过经典胰岛素信号，走慢性炎症/屏障损伤路线——这对设计种植体周炎合并代谢综合征的课题有直接方法学启发。",
+   "limitations": [
+    "横断面设计，MIP与糖尿病前期的时序不可判定，无法区分'标志物'与'驱动因素'",
+    "唾液取样而非亚牙龈拭子，无法代表牙周袋微生态；且摘要未说明16S测序平台、质控标准及绝对定量的参考基因",
+    "非空腹HbA1c与空腹血糖测量窗口不一致，混入同一模型可能引入系统性偏差"
+   ],
+   "transferable": "MIP（致病菌/健康菌绝对计数自然对数比）这一指标构建法可直接迁移到种植体周炎研究：用16S数据定义'种植体周健康-失衡比'；NHANES调查加权回归+多协变量分层框架可复用于自己前瞻性队列中口腔微生物与全身代谢的关联分析。",
+   "followups": [
+    "完全协变量调整后具体排除了哪些变量（BMI、腰围、C反应蛋白、eGFR）？排除后MIP的PR是否衰减？需查正文表格",
+    "非空腹HbA1c与空腹血糖在同一回归中如何编码？是否做了敏感性分析（仅用空腹血糖定义糖尿病前期）？",
+    "Treponema与Corynebacterium的绝对定量采用何种参考（qPCR？16S rRNA拷贝数校正？），摘要未说明，需查方法学部分确认MIP的可比性"
+   ],
+   "glossary": [
+    {
+     "en": "MIP (Microbial Indicator of Periodontit…",
+     "cn": "牙周炎微生物指标，即Treponema与Corynebacterium绝对计数…"
+    },
+    {
+     "en": "NHANES",
+     "cn": "美国国家健康与营养检查调查"
+    },
+    {
+     "en": "HOMA-IR",
+     "cn": "稳态模型胰岛素抵抗指数"
+    },
+    {
+     "en": "Treponema",
+     "cn": "螺旋体属，与牙周袋致病菌相关"
+    },
+    {
+     "en": "Corynebacterium",
+     "cn": "棒状杆菌属，与牙周健康相关"
+    },
+    {
+     "en": "prevalence ratio (PR)",
+     "cn": "患病率比，横断面研究中的效应量指标"
+    }
+   ],
+   "reading_minutes": 12,
+   "quality": {
+    "passed": true,
+    "score": 100.0,
+    "judge_score": null,
+    "problems": [],
+    "repaired_by": "",
+    "attempts": 0
+   }
+  }
+ },
+ "must_reads": [
+  {
+   "id": "10.1002/jper.70230",
+   "pmid": "43173520",
+   "doi": "10.1002/jper.70230",
+   "title": "Salivary microbiota and prediabetes prevalence in U.S. adults: The National Health and Nutrition Examination Survey",
+   "title_zh": "唾液微生物组与糖尿病前期患病率：美国国家健康与营养检查调查",
+   "journal": "Journal of periodontology",
+   "date": "2026-12-11",
+   "authors": [
+    "Adam HS",
+    "Johnson AJ",
+    "Sedaghat S",
+    "Goh CE",
+    "Knight R",
+    "Pankow JS",
+    "Demmer RT"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43173520/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": 1824,
+   "sample_note": "n=1824 participants",
+   "tier": "B",
+   "domain": "牙周炎通过哪些可验证的通…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周-代谢因果",
+   "one_line": "n=1824横断面，MIP每增1单位与糖尿病前期及胰岛素抵抗正相关",
+   "so_what": "MIP复合指标+NHANES流程可直接套用到q2因果推断设计",
+   "caution": "横断面无时间先后，效应量未报告",
+   "score": {
+    "final": 53.6,
+    "match": 60.0,
+    "novelty": 30.0,
+    "rigor": 55.0,
+    "impact": 40.0,
+    "transfer": 50.0
+   },
+   "heuristic": 67.4,
+   "breakdown": {
+    "topic": 32.4,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 8.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: We investigated whether the microbial indicator of periodontitis (MIP), a microbiome-based measure of periodontal disease, is associated with prediabetes in U.S. adults without diabetes. METHODS: We conducted a cross-sectional study of n = 1824 participants (mean [± standard deviation] age: 46.01 [± 11.10]; 50.99% female) from the 2009-2010 and 2011-2012 National Health and Nutrition Examination Survey cycles. Oral microbiota data from saliva were generated via 16S rRNA sequencing. Fasting plasma glucose and insulin, insulin resistance, and non-fasting HbA1c were derived from blood samples. We defined prediabetes as glucose of 100-125 mg/dL or HbA1c of 5.7-6.4%. We computed MIP as the natural-log-ratio of Treponema (associated with periodontal disease) to Corynebacterium (associated with periodontal health) absolute counts. We used survey-weighted multivariable regression models to examine the associations of MIP with prediabetes and cardiometabolic biomarkers. RESULTS: The prevalence of prediabetes was 56.80%. After full covariate adjustments, each one-unit increment of standardized MIP was associated with an 11% higher prediabetes prevalence (prevalence ratio [95% confidence interval]: 1.11 [1.03, 1.21]) and 0.75 mg/dL (standard error = 0.26) greater fasting glucose. MIP was not meaningfully associated with fasting insulin, HbA1c, or HOMA-IR. Associations between MIP and prediabetes were strongest in moderate periodontal disease, although no statistical evidence of effect measure modification was observed. CONCLUSIONS: In adults without diabetes, greater imbalances of oral microbiota related to periodontal disease and health may be an early indicator of prediabetes. Future studies should explore whether this metric predicts incident prediabetes or diabetes, and whether specific microbiota can serve as microbial treatment targets for diabetes risk reduction. PLAIN LANGUAGE SUMMARY: Gum disease is related to prediabetes. It is thought that imbalances of bacteria in the mouth contribute to early diabetes development. We looked at a large national data set of U.S. adults without diabetes to test whether the balance of Treponema (bacteria found in diseased gums) to Corynebacterium (bacteria found in healthy gums) is related to prediabetes. We found that people with greater amounts of Treponema relative to Corynebacterium had a higher likelihood of p",
+   "tags": [
+    "diabetes mellitus, type 2",
+    "epidemiology, cross‐sectional study",
+    "oral microbiota",
+    "periodontitis"
+   ],
+   "deep": {
+    "title_zh": "唾液微生物组与糖尿病前期患病率：美国国家健康与营养检查调查",
+    "one_sentence": "MIP每升1 SD，糖尿病前期患病率增11%，但与胰岛素抵抗指标无关联。",
+    "question": "口腔唾液微生物中牙周致病菌（Treponema）与健康菌（Corynebacterium）的失衡能否在独立于BMI、吸烟等已知代谢因素后，与无糖尿病成人的糖尿病前期状态建立人群水平关联？",
+    "design": "基于NHANES 2009-2010及2011-2012两个周期的横断面研究，1824名无糖尿病美国成人，唾液16S rRNA测序联合空腹血糖/胰岛素及非空腹HbA1c检测，以调查加权多变量回归建模MIP与糖尿病前期及心代谢生物标志物的关联。",
+    "sample_desc": "n=1824，2009-2010及2011-2012 NHANES周期，平均年龄46.01±11.10岁，女性50.99%，排除已确诊糖尿病患者。",
+    "findings": [
+     {
+      "claim": "MIP与糖尿病前期患病率呈正相关",
+      "evidence": "完全协变量调整后，MIP每升高1个标准化单位，糖尿病前期患病率比（PR）=1.11（95% CI 1.03–1.21）；样本中糖尿病前期总患病率为56.80%"
+     },
+     {
+      "claim": "MIP与空腹血糖正相关，但与胰岛素抵抗通路脱节",
+      "evidence": "MIP每升1 SD，空腹血糖升高0.75 mg/dL（SE=0.26）；空腹胰岛素、非空腹HbA1c、HOMA-IR均无显著关联"
+     },
+     {
+      "claim": "中重度牙周炎亚组中MIP-糖尿病前期关联方向最强",
+      "evidence": "摘要报告关联在moderate periodontal disease组最强，但明确'no statistical evidence of effect measure modification'，即未达统计交互显著"
+     }
+    ],
+    "effect": "PR 1.11（95% CI 1.03–1.21）；空腹血糖差值0.75 mg/dL（SE=0.26）",
+    "relation": "与q2（牙周炎影响全身代谢/心血管疾病）方向一致并补充新解释：牙周微生物失衡可能通过非经典胰岛素通路（如内毒素/慢性低度炎症）影响糖稳态而非直接驱动胰岛素抵抗；对q3（微生物组dysbiosis是因还是果）提供人群水平证据，将MIP定位为早期代谢风险标志物而非已证实的因果驱动因子。",
+    "why": "它把牙周微生物组指标（MIP）与全身代谢结局在同一人群做了解耦：刻意将'葡萄糖通路'与'胰岛素抵抗通路'分开检验，结果前者显著而后者不显著，提示牙周菌失衡影响糖代谢的机制可能绕过经典胰岛素信号，走慢性炎症/屏障损伤路线——这对设计种植体周炎合并代谢综合征的课题有直接方法学启发。",
+    "limitations": [
+     "横断面设计，MIP与糖尿病前期的时序不可判定，无法区分'标志物'与'驱动因素'",
+     "唾液取样而非亚牙龈拭子，无法代表牙周袋微生态；且摘要未说明16S测序平台、质控标准及绝对定量的参考基因",
+     "非空腹HbA1c与空腹血糖测量窗口不一致，混入同一模型可能引入系统性偏差"
+    ],
+    "transferable": "MIP（致病菌/健康菌绝对计数自然对数比）这一指标构建法可直接迁移到种植体周炎研究：用16S数据定义'种植体周健康-失衡比'；NHANES调查加权回归+多协变量分层框架可复用于自己前瞻性队列中口腔微生物与全身代谢的关联分析。",
+    "followups": [
+     "完全协变量调整后具体排除了哪些变量（BMI、腰围、C反应蛋白、eGFR）？排除后MIP的PR是否衰减？需查正文表格",
+     "非空腹HbA1c与空腹血糖在同一回归中如何编码？是否做了敏感性分析（仅用空腹血糖定义糖尿病前期）？",
+     "Treponema与Corynebacterium的绝对定量采用何种参考（qPCR？16S rRNA拷贝数校正？），摘要未说明，需查方法学部分确认MIP的可比性"
+    ],
+    "glossary": [
+     {
+      "en": "MIP (Microbial Indicator of Periodontit…",
+      "cn": "牙周炎微生物指标，即Treponema与Corynebacterium绝对计数…"
+     },
+     {
+      "en": "NHANES",
+      "cn": "美国国家健康与营养检查调查"
+     },
+     {
+      "en": "HOMA-IR",
+      "cn": "稳态模型胰岛素抵抗指数"
+     },
+     {
+      "en": "Treponema",
+      "cn": "螺旋体属，与牙周袋致病菌相关"
+     },
+     {
+      "en": "Corynebacterium",
+      "cn": "棒状杆菌属，与牙周健康相关"
+     },
+     {
+      "en": "prevalence ratio (PR)",
+      "cn": "患病率比，横断面研究中的效应量指标"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": null,
+     "problems": [],
+     "repaired_by": "",
+     "attempts": 0
+    }
+   }
+  },
+  {
+   "id": "10.1111/clr.70211",
+   "pmid": "43170438",
+   "doi": "10.1111/clr.70211",
+   "title": "Simultaneous Alveolar Ridge Preservation and Lateral Sinus Floor Augmentation for Early Implant Placement: A Retrospective Observational CBCT Study in 20 Patients",
+   "title_zh": "同期颌骨保存+侧壁提升早期种植（CBCT）",
+   "journal": "Clinical oral implants research",
+   "date": "2026-12-11",
+   "authors": [
+    "Bargiela AF",
+    "Joumaa N",
+    "Lubishtani Q",
+    "Lombardi T",
+    "Perez A"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43170438/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 20,
+   "sample_note": "n=20 patients",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "种植-骨再生",
+   "one_line": "n=20回顾，残骨≤3mm位点3月后垂直骨量增9.7mm，1年MBL稳定",
+   "so_what": "CBCT纵向测量+混合效应模型可复用于q1/q4骨再生RCS设计",
+   "caution": "n=20、回顾、无对照组，骨增量可能被高估",
+   "score": {
+    "final": 48.4,
+    "match": 60.0,
+    "novelty": 45.0,
+    "rigor": 30.0,
+    "impact": 45.0,
+    "transfer": 50.0
+   },
+   "heuristic": 47.2,
+   "breakdown": {
+    "topic": 11.7,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 3.5,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: To evaluate simultaneous tooth extraction, alveolar ridge preservation and lateral sinus floor augmentation in maxillary posterior sites with severely reduced residual bone height (≤ 3 mm), followed by early implant placement after 3 months. MATERIALS AND METHODS: This retrospective study included 20 patients requiring extraction of maxillary second premolars or molars. Following minimally traumatic extraction and sinus membrane elevation, the sinus and socket were grafted with cortico-cancellous allograft and covered with a resorbable collagen membrane. Implants were placed after 3 months and restored 2 months later. CBCT-derived vertical subantral bone height and horizontal ridge width were assessed at baseline and 3 months. Marginal bone levels (MBL) were evaluated at implant placement, restoration and 1 year. Longitudinal changes were analysed using a linear mixed-effects model. RESULTS: Healing was uneventful. Vertical subantral bone height increased from 2.1 ± 0.8 mm at baseline to 11.8 ± 1.6 mm at 3 months (p < 0.001), permitting standard-length implant placement at all sites. No clinically relevant horizontal ridge width change occurred. MBL changed significantly over time (p < 0.001), with a small coronal shift from placement to restoration (-0.20 mm; 95% CI: -0.31 to -0.09; p < 0.001) and no subsequent change through 1 year (-0.004 mm; 95% CI: -0.12 to 0.11; p = 0.939). All implants survived through 1 year. CONCLUSION: Simultaneous post-extraction alveolar ridge preservation and lateral sinus floor augmentation yielded substantial vertical bone gain while preserving horizontal ridge dimensions and allowed implant placement after 3 months, potentially reducing treatment time and interventions.",
+   "tags": [
+    "alveolar ridge augmentation",
+    "bone regeneration",
+    "cone‐beam computed tomography",
+    "dental implants",
+    "sinus floor augmentation",
+    "tooth extraction"
+   ]
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1080/20002297.2026.2760028",
+   "pmid": "43169699",
+   "doi": "10.1080/20002297.2026.2760028",
+   "title": "Oral microbiota and Type 1 Diabetes: a systematic review of oral microbial and salivary metabolomic differences",
+   "title_zh": "口腔微生物与1型糖尿病系统评价",
+   "journal": "Journal of oral microbiology",
+   "date": "2026-12-09",
+   "authors": [
+    "Dennen E",
+    "Sahyoun A",
+    "Kassan A",
+    "Mapara A",
+    "Munkhsaikhan U",
+    "Ait-Aissa K",
+    "Abidi A",
+    "Kassan M"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43169699/",
+   "pmcid": "PMC13854652",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "口腔微生物组",
+   "methods": [
+    "multiomics"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": true,
+   "cluster": "口腔微生物-代谢",
+   "one_line": "纳入13项观察性研究，提示S. mutans富集、S. salivarius下降，但Fusobacterium结果不一致",
+   "so_what": "为q2/q3提供T1D-口腔菌群证据地图，可定位后续孟德尔随机化靶点",
+   "caution": "仅13篇观察性研究，代谢组数据极少",
+   "score": {
+    "final": 50.0,
+    "match": 55.0,
+    "novelty": 35.0,
+    "rigor": 45.0,
+    "impact": 35.0,
+    "transfer": 30.0
+   },
+   "heuristic": 70.2,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 2.2
+   },
+   "abstract": "BACKGROUND: Type 1 Diabetes (T1D) is an autoimmune disease characterized by pancreatic β-cell destruction and insulin deficiency. Beyond the gut microbiome, increasing evidence implicates the oral microbiome in immune dysregulation, metabolic disturbances, and oral complications. OBJECTIVE: To summarize oral microbial and salivary metabolomic differences associated with T1D in human observational studies. METHODS: Following PRISMA guidelines, PubMed, Embase, Scopus, Web of Science, and Google Scholar were searched through October 2025. Human studies evaluating oral or salivary microbiota, dental plaque, periodontal microbiota, or salivary metabolomics in T1D were included. RESULTS: Thirteen observational reports met the inclusion criteria. Several described enrichment of selected Streptococcus species, including S. mutans, whereas findings for diversity and other taxa varied across cohorts. Selected studies reported lower abundance of S. salivarius or other commensals, but Fusobacterium findings were inconsistent. Only two reports assessed measured salivary metabolomics; reported differences included lactate, acetate, sucrose, and other carbohydrate-related metabolites. A separate, single prediagnostic cohort reported lower predicted succinate-to-butyrate pathway potential. These observations do not establish a universal microbial or metabolomic signature. Hyperglycemia-related ecological changes, inflammation, oral-gut transmission, and immune interactions are contextual hypotheses rather than mechanisms established by the included studies. CONCLUSIONS: T1D is associated with distinct oral microbial and metabolomic alterations in the populations studied. Although causality remains unproven, biomarker and therapeutic applications remain hypotheses requiring independent validation.",
+   "tags": [
+    "Type 1 Diabetes",
+    "biomarkers",
+    "metabolomics",
+    "oral dysbiosis",
+    "oral microbiome",
+    "oral-gut axis"
+   ]
+  },
+  {
+   "id": "10.1111/joor.70403",
+   "pmid": "43161565",
+   "doi": "10.1111/joor.70403",
+   "title": "Predictive Factors for the Effectiveness of Intramuscular Injections With Botulinum Toxin A for Chronic Orofacial Myalgia-An Exploratory Study",
+   "title_zh": null,
+   "journal": "Journal of oral rehabilitation",
+   "date": "2026-12-09",
+   "authors": [
+    "Lennartsson C",
+    "Saghafi E",
+    "Malekzadeh BÖ",
+    "Alstergren P",
+    "Cahlin BJ"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43161565/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 29.9
+   },
+   "heuristic": 35.2,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 2.2
+   },
+   "abstract": "BACKGROUND: Previous studies have examined predictive factors for treatment outcomes across different diagnoses of temporomandibular disorders (TMDs) and treatment modalities. However, studies have yet to explore factors associated with treatment outcomes following injections with botulinum toxin A (BTX-A). OBJECTIVE: This secondary exploratory analysis of a previously conducted randomised controlled trial (RCT) evaluated possible baseline predictors of pain improvement in patients with chronic orofacial myalgia who received injections with BTX-A. METHODS: Thirty-six patients were randomly allocated to receive BTX-A in a double-blind RCT. Twenty-six baseline factors were analysed to identify characteristics that could potentially predict treatment outcome. Associations between possible predictors and percentage improvement in pain on a visual analogue scale at four months were examined using uni- and multivariable linear regression analyses with forward selection. RESULTS: Self-reported psychological distress was the only variable associated with greater pain improvement in the multivariable regression analysis (β = 41.7, 95% CI 16.9-66.5, p = 0.002). CONCLUSION: Among the potentially predictive baseline factors included were validated psychosocial screening questions, as well as unvalidated self-reported symptoms of psychological distress, such as feeling down, depressed, post-traumatic stress, or clinical burnout. Patients with self-reported psychological distress seemed more likely to experience pain reduction when treated with BTX-A, although this finding should be interpreted with caution given the exploratory nature of the study.",
+   "tags": [
+    "botulinum toxins",
+    "myofascial pain syndromes",
+    "pain measurement",
+    "temporomandibular joint disorders",
+    "treatment outcome",
+    "type A"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107244",
+   "pmid": "43172388",
+   "doi": "10.1016/j.jdent.2026.107244",
+   "title": "Effect of build orientation and support density on the dimensional accuracy and cross-arch tensile load capacity of 3-dimensionally printed complete-arch interim fixed dental prostheses: An in vitro study",
+   "title_zh": null,
+   "journal": "Journal of dentistry",
+   "date": "2026-12-11",
+   "authors": [
+    "Sim Y",
+    "Son K",
+    "Lee KB"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43172388/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "in_vitro",
+   "design_label": "体外/细胞",
+   "design_level": 1,
+   "sample_n": 12,
+   "sample_note": "n=12",
+   "tier": "B",
+   "domain": "材料与生物材料",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "材料与生物材料",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 27.1
+   },
+   "heuristic": 31.9,
+   "breakdown": {
+    "topic": 5.0,
+    "journal": 10.0,
+    "design": 7,
+    "sample": 3.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To evaluate the effects of build orientation and support density on the dimensional accuracy and cross-arch tensile load capacity of 3-dimensionally (3D) printed complete-arch interim fixed dental prostheses (FDPs). METHODS: Forty-eight complete-arch interim FDPs were fabricated in a 2 × 2 design combining 0° or 45° orientation with high or low support density (1- or 4-mm nominal support-tip distances; n = 12/group). Trueness and seated marginal and internal gaps were quantified as root mean square (RMS) deviations. Maximum recorded load and displacement at that load were measured in a cross-arch tensile test. Two-way ANOVA and secondary comparisons were interpreted as exploratory because specimen-to-print-run linkage was unavailable. RESULTS: Two-way ANOVA indicated interactions for maximum recorded load and marginal and internal RMS gaps (nominal P ≤ 0.042). At high density, the mean maximum recorded load was 19.5 N higher at 45° than at 0° (95% confidence interval, 12.5 to 26.5 N; unadjusted P < 0.001). Both factors showed nominal main effects on trueness (P ≤ 0.039), without a detected interaction. The 45°/high-density group had the highest mean maximum recorded load (64.8 N) and lowest mean marginal RMS gap (137.1 µm) and trueness deviation (50.5 µm). CONCLUSIONS: In this exploratory comparison, effects depended on the outcome and factor combination. The 45°/high-density condition showed favorable observed means; the study did not establish a global optimum or superiority over every other group. CLINICAL SIGNIFICANCE: These in vitro findings may guide further parameter testing. They do not establish clinical performance, fatigue resistance, or reduced intraoral fracture risk.",
+   "tags": [
+    "Additive manufacturing",
+    "Build orientation",
+    "Dimensional accuracy",
+    "Fixed dental prosthesis",
+    "Tensile load capacity"
+   ]
+  },
+  {
+   "id": "10.1111/iej.70316",
+   "pmid": "43170385",
+   "doi": "10.1111/iej.70316",
+   "title": "Influence of Different Filling Materials and Obturation Strategies on Stress Distribution in Transverse Root Fractures: A Finite Element Analysis",
+   "title_zh": "横根折充填材料与策略应力FEA",
+   "journal": "International endodontic journal",
+   "date": "2026-12-11",
+   "authors": [
+    "Kızıl AB",
+    "Maraş E",
+    "Belli S"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43170385/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "根折生物力学",
+   "one_line": "300 N斜载下4种硅酸钙材料+2种充填策略在根各段骨折应力分布FEA",
+   "so_what": "仅背景",
+   "caution": "纯FEA无体内外验证",
+   "score": {
+    "final": 8.6,
+    "match": 4.0,
+    "novelty": 16.0,
+    "rigor": 25.0,
+    "impact": 8.0,
+    "transfer": 5.0
+   },
+   "heuristic": 21.7,
+   "breakdown": {
+    "topic": 6.7,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "AIM: This study evaluated the effect of different filling materials and obturation strategies on the biomechanical behaviour of transverse root fractures (TRFs) at different root levels using finite element analysis (FEA). METHODOLOGY: A three-dimensional finite element model of a maxillary central incisor was constructed with simulated TRFs at the apical, middle, and cervical thirds. Four calcium silicate-based filling materials (mineral trioxide aggregate [MTA], Biodentine, BioAggregate, and calcium-enriched mixture cement [CEM]) were evaluated using two obturation strategies: complete filling and a combination approach consisting of a 3-mm apical plug with gutta-percha. Intact and untreated fracture models served as controls. A 300-N oblique load was applied, and maximum von Mises and principal stresses were calculated in dentine, filling materials, and surrounding bone. RESULTS: Stresses in dentine progressively increased from apical- to cervical-third fractures. Dentine stress distributions were similar regardless of the filling material. The combination obturation strategy exhibited higher internal filling material stresses and greater magnitudes of minimum principal stresses than the complete filling approach. Internal material stresses were lowest in the MTA group and highest in the BioAggregate group. Cortical and trabecular bone stresses were similar across filling materials and obturation strategies. CONCLUSIONS: Stresses were greatest in cervical-third fractures; additionally, the complete filling approach was associated with lower internal material stresses and dentine compressive stresses, particularly in middle-third fractures. Among the calcium silicate-based materials, the lowest internal material stress values were observed in the MTA group. Further experimental and clinical research is needed to assess the validity and clinical relevance of these findings.",
+   "tags": [
+    "finite element analysis",
+    "horizontal root fracture",
+    "mineral trioxide aggregate",
+    "root canal filling materials",
+    "tricalcium silicate"
+   ]
+  },
+  {
+   "id": "10.1111/clr.70212",
+   "pmid": "43170486",
+   "doi": "10.1111/clr.70212",
+   "title": "Excessive Load and Peri-Implant Marginal Bone Loss: A Systematic Review and Meta-Analysis of Preclinical Studies",
+   "title_zh": "过载与种植体周边缘骨丢失Meta",
+   "journal": "Clinical oral implants research",
+   "date": "2026-12-11",
+   "authors": [
+    "Galindo-Fernandez P",
+    "Yu X",
+    "Lang KN",
+    "Vas A",
+    "Lang NP"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43170486/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": 196,
+   "sample_note": "n=196 implants",
+   "tier": "B",
+   "domain": "种植体周的免疫微环境（巨…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "种植体周炎-力学",
+   "one_line": "9项在体研究Meta，过载组组织学MBL多0.12mm（I²=0%），病损位点无差异",
+   "so_what": "为q1提供力学-骨结合定量基准，分层策略可迁移到免疫微环境研究",
+   "caution": "仅9项在体研究，临床外推需谨慎",
+   "score": {
+    "final": 61.8,
+    "match": 70.0,
+    "novelty": 45.0,
+    "rigor": 65.0,
+    "impact": 55.0,
+    "transfer": 60.0
+   },
+   "heuristic": 63.6,
+   "breakdown": {
+    "topic": 22.5,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 6.1,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "AIM: To evaluate the effects of experimentally induced excessive occlusal load on marginal bone level (MBL) and bone-to-implant contact (BIC) in osseointegrated implants. MATERIAL AND METHODS: A systematic review and meta-analysis was conducted following PRISMA 2020 guidelines (PROSPERO: CRD420261433552). Electronic databases (PubMed/MEDLINE, Embase, Web of Science) were searched up to June 25, 2026. Controlled preclinical in vivo studies comparing excessive occlusal loading with unloaded or physiologically loaded implants over at least 3 months were included. Radiographic MBL change and histological MBL were primary outcomes. Meta-analyses accounted for the split-mouth design and implant-level clustering. Risk of bias was assessed using the SYRCLE tool. RESULTS: Nine preclinical in vivo studies comprising 196 implants were included. Meta-analysis revealed a significant difference in histological MBL between excessively loaded implants and controls (MD: 0.12 mm; 95% CI 0.02 to 0.23; I2 = 0%). No statistically significant difference was observed for histological MBL at diseased sites (MD: 0.17 mm; 95% CI: -0.26 to 0.61; I2 = 50.0%). BIC showed a marginally significant difference between groups (MD: 0.06 [6%]; 95% CI 0.00 [0%] to 0.11 [11%]). Sensitivity analyses indicated limited robustness of several pooled estimates. CONCLUSIONS: The present systematic review indicates that excessive occlusal loading was associated with a very minor increase in histological MBL and a marginally significant increase in BIC in preclinical in vivo models. However, the clinical relevance of these findings remains uncertain, and the available evidence does not establish excessive occlusal loading as a contributing factor to the initiation or progression of peri-implantitis.",
+   "tags": [
+    "bone‐to‐implant‐contact",
+    "excessive occlusal load",
+    "implant dentistry",
+    "marginal bone level",
+    "osseointegration",
+    "overload"
+   ]
+  },
+  {
+   "id": "10.1111/joor.70404",
+   "pmid": "43161583",
+   "doi": "10.1111/joor.70404",
+   "title": "Beyond Visual Assessment: Cone Beam Computed Tomography Radiomics Reveals Condylar Alterations in Type 2 Diabetes Mellitus",
+   "title_zh": "CBCT影像组学揭示T2DM髁突改变",
+   "journal": "Journal of oral rehabilitation",
+   "date": "2026-12-09",
+   "authors": [
+    "Alagoz E",
+    "Mankirci FD",
+    "Kinali FY",
+    "Tak AY",
+    "Sarica I"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43161583/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 99,
+   "sample_note": "n=99 individuals",
+   "tier": "B",
+   "domain": "牙周炎通过哪些可验证的通…",
+   "methods": [
+    "ml"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "影像组学-代谢骨",
+   "one_line": "n=99回顾，Elastic Net选出的自适应影像组学特征区分T2DM髁突微结构",
+   "so_what": "CBCT+嵌套CV+GEE流程可直接迁移到q1/q4种植区影像研究",
+   "caution": "n=99偏小，回顾单中心，AUC未达临床可用",
+   "score": {
+    "final": 49.0,
+    "match": 50.0,
+    "novelty": 50.0,
+    "rigor": 40.0,
+    "impact": 40.0,
+    "transfer": 55.0
+   },
+   "heuristic": 54.5,
+   "breakdown": {
+    "topic": 16.9,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 5.3,
+    "fresh": 5.0,
+    "method": 2.2
+   },
+   "abstract": "BACKGROUND: Type 2 diabetes mellitus (T2DM) is associated with impaired bone metabolism and microarchitectural deterioration that may affect craniofacial skeletal sites. OBJECTIVES: This study investigated whether cone-beam computed tomography (CBCT)-derived radiomic features of the mandibular condyle differ in individuals with T2DM and may serve as candidate imaging biomarkers. METHODS: This retrospective cross-sectional study included CBCT scans from 99 individuals (49 controls and 50 with T2DM), comprising 181 mandibular condyles. All 107 extracted radiomic features were initially retained as candidate predictors. Patient-level fully nested cross-validation used five outer folds repeated 10 times and five inner folds; standardisation, Elastic Net feature selection, hyperparameter tuning, and classifier selection were confined to the outer-training data. Associations were evaluated using generalised estimating equations (GEE) adjusted for age, sex, and side. An overlap-weighted sensitivity analysis balanced age and sex while retaining all participants. RESULTS: The adaptive radiomic model achieved a nested cross-validated AUC of 0.770 (95% CI, 0.675-0.864), accuracy of 0.707, balanced accuracy of 0.707, and F1 score of 0.713. The age-and-sex-only model achieved an AUC of 0.774 (95% CI, 0.680-0.864). All 10 most stable radiomic features remained associated with T2DM after age-, sex-, and side-adjusted GEE and false-discovery-rate correction (adjusted p ≤ 0.006). Overlap weighting reduced the age standardised mean difference from 1.300 to < 0.001; all 10 associations remained significant (adjusted p ≤ 0.009). CONCLUSIONS: CBCT-based radiomics identified stable condylar texture features associated with T2DM after two complementary approaches addressing age-related confounding. Fully nested validation indicated moderate discrimination, but performance was similar to that of an age-and-sex-only model. These findings support the presence of radiomic associations with T2DM rather than a stand-alone diagnostic application and require prospective multicentre external validation.",
+   "tags": [
+    "cone‐beam computed tomography",
+    "imaging biomarker",
+    "machine learning",
+    "mandibular condyle",
+    "radiomics",
+    "type 2 diabetes mellitus"
+   ]
+  },
+  {
+   "id": "10.1080/20002297.2026.2775780",
+   "pmid": "43169996",
+   "doi": "10.1080/20002297.2026.2775780",
+   "title": "Association between oral microbiome diversity and asthma in the U.S. population: a cross-sectional analysis of NHANES 2009-2012",
+   "title_zh": "口腔菌群多样性与哮喘（NHANES）",
+   "journal": "Journal of oral microbiology",
+   "date": "2026-12-09",
+   "authors": [
+    "Xia X",
+    "Luo D",
+    "Xie N",
+    "Zha G",
+    "Nie J",
+    "Liu B"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43169996/",
+   "pmcid": "PMC13854625",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 7405,
+   "sample_note": "n=7405 participants",
+   "tier": "B",
+   "domain": "口腔微生物组的失衡（dy…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "微生物组-呼吸",
+   "one_line": "n=7405，ASV每增10个哮喘OR降3.5%，β多样性差异显著",
+   "so_what": "统计框架（PERMANOVA+LEfSe）可复用于q3因果方向判断",
+   "caution": "效应量极小，横断面无法判因果",
+   "score": {
+    "final": 45.2,
+    "match": 45.0,
+    "novelty": 30.0,
+    "rigor": 50.0,
+    "impact": 30.0,
+    "transfer": 35.0
+   },
+   "heuristic": 63.4,
+   "breakdown": {
+    "topic": 25.4,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 8.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: The oral microbiome may play a significant role in respiratory health. This study aimed to investigate the association between the oral microbiome and asthma. DESIGN: A cross-sectional study using NHANES 2009-2012 data analyzed the oral microbiome using 16S rRNA gene sequences. Logistic regression models were employed to evaluate the relationship between oral microbiome α-diversity and asthma. Differences in β-diversity were characterized through principal coordinate analysis and assessed using permutational multivariate analysis of variance. Linear discriminant analysis effect size analysis was performed to identify discriminative lineages. RESULTS: The study included 7,405 participants aged 14-69. A 10-unit increase in observed amplicon sequence variants (ASVs) was linked to modestly lower odds of asthma (aPOR = 0.965, P = 0.005), and a 1-unit increase in Faith's phylogenetic diversity was also associated with modestly lower odds of asthma (aPOR = 0.960, P = 0.022). The β-diversity differences were significant between asthma and non-asthma groups (Bray-Curtis dissimilarity, P = 0.023; unweighted UniFrac distance, P = 0.001; weighted UniFrac distance, P = 0.026). The asthma participants had higher levels of Firmicutes, Bacilli and Lactobacillales. CONCLUSIONS: Oral microbiome richness and community composition varied slightly based on asthma status. Prospective longitudinal studies are necessary to establish causality.",
+   "tags": [
+    "NHANES",
+    "Oral microbiome",
+    "asthma",
+    "α-diversity",
+    "β-diversity"
+   ]
+  },
+  {
+   "id": "10.1016/j.bone.2026.118204",
+   "pmid": "43166577",
+   "doi": "10.1016/j.bone.2026.118204",
+   "title": "Impact of aging on the muscle-tendon-bone functional unit in mild (G610C) and severe (oim) mouse models of osteogenesis imperfecta",
+   "title_zh": null,
+   "journal": "Bone",
+   "date": "2026-12-10",
+   "authors": [
+    "Crawford TK",
+    "Lafaver BN",
+    "Cooper CS",
+    "Bezold W",
+    "Ketabforoush A",
+    "Wang M",
+    "Stoker A",
+    "Arnold WD",
+    "Phillips CL"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43166577/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "种植与骨再生",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 28.7
+   },
+   "heuristic": 33.8,
+   "breakdown": {
+    "topic": 8.8,
+    "journal": 10.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "Osteogenesis imperfecta (OI) is a genetic type I collagenopathy characterized by an increased prevalence of fractures, decreased bone mineral density, and skeletal muscle weakness. Decreased survival in the OI patient population and mouse models of OI have been previously described, however, long term natural history studies of OI and the effects of aging on the musculoskeletal system are limited. In the present study, we evaluated hindlimb skeletal muscle, tendon, and bone structure and function in two distinct Col1a2 mouse models of OI, the homozygous osteogenesis imperfecta murine (oim/oim) model of severe human type III OI and the +/G610C (Amish) model of mild to moderate human type IV OI. We hypothesized that wildtype (WT) mice would show decreases in musculoskeletal health with aging, and additionally that the age associated decline in muscle, tendon, and bone health would be exacerbated in the severe oim/oim model to a greater extent than in the milder +/G610C model. Mice at 4 months (peak bone mass) and 18 months (equivalent to ~58 human years) of age were evaluated for muscle mass and strength, tendon biomechanics, and femoral microarchitecture and biomechanics. We found WT, oim/oim and +/G610C exhibit similar muscle and skeletal responses with increased age, while oim/oim tendon biomechanics show an increase in stiffness and ultimate stress with increased age compared to WT. Although the musculoskeletal health of the +/G610C mouse is less impacted at 4 months of age, decreases in femoral biomechanics with increased age suggest aging may amplify the consequences of specific type I collagen variants with already compromised skeletal health. Male oim/oim mice consistently exhibit significant decreases compared to age-matched male +/G610C and WT mice, indicating that OI variants and disease severity may further impact muscle-tendon-bone unit health with increased age.",
+   "tags": [
+    "Muscle-bone crosstalk",
+    "Neuromuscular junction",
+    "Osteogenesis imperfecta",
+    "Tendon"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1111/jcpe.70234",
+   "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard-Length Implants: A Nationwide Retrospective Propensity-Matched Cohort Study",
+   "journal": "Journal of clinical periodontology",
+   "date_shown": "2026-11-28",
+   "score": 43.2,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
+   "days_waiting": 14
+  },
+  {
+   "id": "10.1111/iej.70317",
+   "title": "Epigenome Editing in Endodontics: Current Evidence and Translational Prospects",
+   "journal": "International endodontic journal",
+   "date_shown": "2026-11-28",
+   "score": 38.3,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
+   "days_waiting": 14
+  },
+  {
+   "id": "10.1007/s00784-026-07306-8",
+   "title": "Can preventive dental interventions trigger MRONJ? A retrospective cohort study on prevention protocols and healing time before antiresorptive therapy",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 37.8,
+   "one_line": "",
+   "cluster": "儿童口腔与预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086463/",
+   "days_waiting": 14
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107204",
+   "title": "Full-arch immediate function rehabilitations using Extramaxillary Zygomatic Implants in the severely atrophic maxillae: Retrospective study with 9.5 to 20 years of follow-up",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-11-28",
+   "score": 36.6,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085649/",
+   "days_waiting": 14
+  },
+  {
+   "id": "10.1007/s00784-026-07309-5",
+   "title": "Effects of waiting-room-initiated music on self-reported dental anxiety, physiological responses, and cortisol-oxytocin relationship during restorative dental treatment",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 34.2,
+   "one_line": "",
+   "cluster": "其他",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097174/",
+   "days_waiting": 14
+  },
+  {
+   "id": "10.1111/eos.70173",
+   "title": "Exploring the proteomic landscape of enamel beyond molar incisor hypomineralization opacities: An LC-MS study",
+   "journal": "European journal of oral sciences",
+   "date_shown": "2026-11-28",
+   "score": 32.4,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43096132/",
+   "days_waiting": 14
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}

@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-11T19:09:46+08:00",
- "latest": "2026-12-11",
+ "updated_at": "2026-12-12T19:24:39+08:00",
+ "latest": "2026-12-12",
  "days": [
+  {
+   "date": "2026-12-12",
+   "must_title": "Salivary microbiota and prediabetes prevalence in U.S. adults: The National Health and Nutrition Examination Survey",
+   "must_title_zh": "唾液微生物组与糖尿病前期患病率：美国国家健康与营养检查调查",
+   "cluster": "牙周-代谢因果",
+   "count": 10,
+   "ai": true
+  },
   {
    "date": "2026-12-11",
    "must_title": "Resolvin E1-ERV1-Mediated Resolution of Inflammation Delays Periodontal Dysbiosis and Bone Loss",
