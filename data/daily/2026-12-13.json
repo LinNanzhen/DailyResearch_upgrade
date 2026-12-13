@@ -1,0 +1,870 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T17:18:59+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 8,
+  "prompt_tokens": 26099,
+  "completion_tokens": 19584
+ },
+ "stats": {
+  "candidates": 151,
+  "raw": 151,
+  "fetched": 8,
+  "raw_dropped_type": 14,
+  "no_abstract": 4,
+  "gated": 8,
+  "scored": 8,
+  "shown": 8,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 8,
+  "quality_failed": 0,
+  "quality_repaired": 0
+ },
+ "must_read": {
+  "id": "10.1016/j.oraloncology.2026.108272",
+  "pmid": "43172119",
+  "doi": "10.1016/j.oraloncology.2026.108272",
+  "title": "Sensory recovery following tunneled facial artery myomucosal (t-FAMM) flap versus free flap reconstruction of oral cavity and tongue defects: A comparative observational study",
+  "title_zh": "隧道式面动脉肌黏膜瓣（t-FAMM）与非神经化游离瓣修复口腔/舌缺损后感觉恢复的比较观察研究",
+  "journal": "Oral oncology",
+  "date": "2026-12-11",
+  "authors": [
+   "Mohsen-Breen R",
+   "Philteos J",
+   "Feng AL"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43172119/",
+  "pmcid": "",
+  "cited_by": 0,
+  "design": "cohort",
+  "design_label": "队列",
+  "design_level": 5,
+  "sample_n": 12,
+  "sample_note": "n=12 patients",
+  "tier": "A",
+  "domain": "其他",
+  "methods": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "is_open_access": false,
+  "cluster": "颌面重建",
+  "one_line": "12例定量感觉测试示带神经t-FAMM感觉恢复显著优于无神经游离瓣",
+  "so_what": "仅背景",
+  "caution": "n=6/6单中心无随机",
+  "score": {
+   "final": 16.7,
+   "match": 15.0,
+   "novelty": 40.0,
+   "rigor": 25.0,
+   "impact": 20.0,
+   "transfer": 10.0
+  },
+  "heuristic": 39.0,
+  "breakdown": {
+   "topic": 0.0,
+   "journal": 15.0,
+   "design": 15,
+   "sample": 3.0,
+   "fresh": 6.0,
+   "method": 0.0
+  },
+  "abstract": "BACKGROUND: The tunneled facial artery myomucosal (tFAMM) flap is a versatile locoregional option for reconstructing oral cavity defects, with advantages over free tissue transfer including single site surgery and earlier return to oral intake. Emerging evidence suggests that tFAMM reconstructions also achieve more sensory recovery compared to free flaps, but prior studies have not directly compared the two techniques. OBJECTIVE: To compare intraoral sensory recovery between patients reconstructed with tFAMM flaps and patients reconstructed with non-innervated free flaps following oral cavity or tongue resection. METHODS: A comparative observational study was performed at MEE in 12 patients at least two months after oral cavity reconstruction (6 tFAMM, 6 free flap). Standardized quantitative sensory testing assessed pressure, fine-touch, two-point discrimination, and temperature at the reconstructed site. RESULTS: Median Mackinnon-Dellon sensory recovery score was significantly higher in the tFAMM vs free flap group (median 4.0, range 3-6 vs. median 0.5, range 0-2; p = 0.002). All tFAMM patients achieved Good-or-better sensory recovery, whereas all free flap patients were classified as Poor (p = 0.002). On exploratory modality-level analysis, tFAMM patients scored significantly higher on deep pressure (p = 0.006) and fine touch (p = 0.015), with favorable but non-significant trends in two-point and temperature discrimination. CONCLUSIONS: Patients reconstructed with the tFAMM flap demonstrated more complete sensory recovery than those with free flaps. These findings support consideration of the FAMM flap as an alternative reconstructive option for oral cavity and tongue defects, though larger prospective studies are needed to confirm these findings.",
+  "tags": [
+   "FAMM flap",
+   "Facial artery myomucosal flap",
+   "Free flap reconstruction",
+   "Locoregional flap",
+   "Mackinnon-Dellon scale",
+   "Oral cavity reconstruction"
+  ],
+  "deep": {
+   "title_zh": "隧道式面动脉肌黏膜瓣（t-FAMM）与非神经化游离瓣修复口腔/舌缺损后感觉恢复的比较观察研究",
+   "one_sentence": "t-FAMM组感觉恢复显著优于非神经化游离瓣（MD评分4.0 vs 0.5，p=0.002）",
+   "question": "携带感觉神经的t-FAMM皮瓣能否在口腔/舌缺损重建后实现可量化、有功能意义的轴突再生，而非仅停留在'有/无神经支配'的二分类判断？",
+   "design": "单中心（MEE）前后对照观察研究；按术式分组：t-FAMM 6例 vs 非神经化游离瓣 6例；术后≥2个月行标准化定量感觉测试（压力、细触、两点辨别、温度）",
+   "sample_desc": "12例患者（6 t-FAMM，6 游离瓣），单中心MEE；原发诊断（口腔癌/舌癌）、缺损大小、皮瓣是否吻合神经、随访时长摘要未说明",
+   "findings": [
+    {
+     "claim": "t-FAMM组整体感觉恢复显著优于非神经化游离瓣组",
+     "evidence": "Mackinnon-Dellon评分：t-FAMM中位4.0（范围3–6）vs 游离瓣中位0.5（范围0–2），p=0.002；t-FAMM组6/6达Good-or-better，游离瓣组6/6为Poor，p=0.002"
+    },
+    {
+     "claim": "模态层面深压觉与精细触觉差异显著，两点辨别觉与温度觉仅呈有利趋势",
+     "evidence": "深压觉p=0.006，精细触觉p=0.015；两点辨别觉与温度觉方向一致但未达统计显著（摘要未报告具体p值）"
+    }
+   ],
+   "effect": "摘要仅给出中位数、范围及p值，未报告效应量（Cohen's d / Hedges' g）或置信区间；未报告各组SD或IQR",
+   "relation": "与q5（口腔鳞癌）有间接关联：入组患者为口腔/舌切除术后重建，大概率含OSCC病例，但论文聚焦术式比较与神经再生，未涉及肿瘤免疫微环境或微生物组。对q1–q4无直接关联。",
+   "why": "机制层面改变有限；核心价值在于：(1) 首次直接对比t-FAMM与游离瓣的定量感觉数据，把'感觉恢复'从主观描述推进到模态分解级别；(2) 为口腔/颌面重建中'神经化皮瓣是否值得多一台吻合操作'提供了可量化的感知获益证据。",
+   "limitations": [
+    "n=12（每组6例），无随机化、无盲法（测试者是否知晓术式摘要未说明），统计效力不足以检测两点辨别觉与温度觉的组间差异",
+    "单中心、无预设样本量计算，未报告原发诊断构成（癌性vs非癌性）及缺损体积，异质性无法控制",
+    "仅术后≥2个月单一时点，无纵向轨迹，无法区分早期轴突再生与晚期髓鞘化对评分的贡献"
+   ],
+   "transferable": "模态分解式定量感觉测试（QST）+ Mackinnon-Dellon分级：可移植到任何涉及神经再生的口腔/颌面术式比较（如舌神经移植后、骨移植后骨膜感觉恢复），作为终点指标优于单纯VAS",
+   "followups": [
+    "MEE中心是否公开了12例患者的原发诊断、缺损Fisch分级/体积、t-FAMM皮瓣中感觉神经（面动脉伴行神经 vs 眶下神经分支）的具体吻合方式？——需查全文方法或作者通信",
+    "游离瓣组使用的是哪种皮瓣（前臂远端、股前外侧、颏下岛状瓣）？不同游离瓣本身含不含感觉神经？若含而术后无恢复，则排除'皮瓣自身神经未吻合'这一混杂",
+    "2个月时点是否足以排除t-FAMM组中'神经瘤/瘢痕粘连导致轴突长入受阻'的患者？需看全文是否有排除标准及中位术后时间（2–18个月？跨度？）"
+   ],
+   "glossary": [
+    {
+     "en": "t-FAMM flap",
+     "cn": "隧道式面动脉肌黏膜瓣（肌层+黏膜层，沿面动脉供血，经皮下隧道转移）"
+    },
+    {
+     "en": "Mackinnon-Dellon score",
+     "cn": "Mackinnon-Dellon感觉恢复评分（0=无感觉，1=轻触可辨，2=两…"
+    },
+    {
+     "en": "quantitative sensory testing (QST)",
+     "cn": "定量感觉测试（分模态测量压力阈值、细触、两点辨别距离、冷/热觉）"
+    },
+    {
+     "en": "non-innervated free flap",
+     "cn": "非神经化游离皮瓣（游离血管吻合但未吻合感觉神经）"
+    }
+   ],
+   "reading_minutes": 12,
+   "quality": {
+    "passed": true,
+    "score": 100.0,
+    "judge_score": null,
+    "problems": [],
+    "repaired_by": "",
+    "attempts": 0
+   }
+  }
+ },
+ "must_reads": [
+  {
+   "id": "10.1016/j.oraloncology.2026.108272",
+   "pmid": "43172119",
+   "doi": "10.1016/j.oraloncology.2026.108272",
+   "title": "Sensory recovery following tunneled facial artery myomucosal (t-FAMM) flap versus free flap reconstruction of oral cavity and tongue defects: A comparative observational study",
+   "title_zh": "隧道式面动脉肌黏膜瓣（t-FAMM）与非神经化游离瓣修复口腔/舌缺损后感觉恢复的比较观察研究",
+   "journal": "Oral oncology",
+   "date": "2026-12-11",
+   "authors": [
+    "Mohsen-Breen R",
+    "Philteos J",
+    "Feng AL"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43172119/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 12,
+   "sample_note": "n=12 patients",
+   "tier": "A",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "颌面重建",
+   "one_line": "12例定量感觉测试示带神经t-FAMM感觉恢复显著优于无神经游离瓣",
+   "so_what": "仅背景",
+   "caution": "n=6/6单中心无随机",
+   "score": {
+    "final": 16.7,
+    "match": 15.0,
+    "novelty": 40.0,
+    "rigor": 25.0,
+    "impact": 20.0,
+    "transfer": 10.0
+   },
+   "heuristic": 39.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 15.0,
+    "design": 15,
+    "sample": 3.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: The tunneled facial artery myomucosal (tFAMM) flap is a versatile locoregional option for reconstructing oral cavity defects, with advantages over free tissue transfer including single site surgery and earlier return to oral intake. Emerging evidence suggests that tFAMM reconstructions also achieve more sensory recovery compared to free flaps, but prior studies have not directly compared the two techniques. OBJECTIVE: To compare intraoral sensory recovery between patients reconstructed with tFAMM flaps and patients reconstructed with non-innervated free flaps following oral cavity or tongue resection. METHODS: A comparative observational study was performed at MEE in 12 patients at least two months after oral cavity reconstruction (6 tFAMM, 6 free flap). Standardized quantitative sensory testing assessed pressure, fine-touch, two-point discrimination, and temperature at the reconstructed site. RESULTS: Median Mackinnon-Dellon sensory recovery score was significantly higher in the tFAMM vs free flap group (median 4.0, range 3-6 vs. median 0.5, range 0-2; p = 0.002). All tFAMM patients achieved Good-or-better sensory recovery, whereas all free flap patients were classified as Poor (p = 0.002). On exploratory modality-level analysis, tFAMM patients scored significantly higher on deep pressure (p = 0.006) and fine touch (p = 0.015), with favorable but non-significant trends in two-point and temperature discrimination. CONCLUSIONS: Patients reconstructed with the tFAMM flap demonstrated more complete sensory recovery than those with free flaps. These findings support consideration of the FAMM flap as an alternative reconstructive option for oral cavity and tongue defects, though larger prospective studies are needed to confirm these findings.",
+   "tags": [
+    "FAMM flap",
+    "Facial artery myomucosal flap",
+    "Free flap reconstruction",
+    "Locoregional flap",
+    "Mackinnon-Dellon scale",
+    "Oral cavity reconstruction"
+   ],
+   "deep": {
+    "title_zh": "隧道式面动脉肌黏膜瓣（t-FAMM）与非神经化游离瓣修复口腔/舌缺损后感觉恢复的比较观察研究",
+    "one_sentence": "t-FAMM组感觉恢复显著优于非神经化游离瓣（MD评分4.0 vs 0.5，p=0.002）",
+    "question": "携带感觉神经的t-FAMM皮瓣能否在口腔/舌缺损重建后实现可量化、有功能意义的轴突再生，而非仅停留在'有/无神经支配'的二分类判断？",
+    "design": "单中心（MEE）前后对照观察研究；按术式分组：t-FAMM 6例 vs 非神经化游离瓣 6例；术后≥2个月行标准化定量感觉测试（压力、细触、两点辨别、温度）",
+    "sample_desc": "12例患者（6 t-FAMM，6 游离瓣），单中心MEE；原发诊断（口腔癌/舌癌）、缺损大小、皮瓣是否吻合神经、随访时长摘要未说明",
+    "findings": [
+     {
+      "claim": "t-FAMM组整体感觉恢复显著优于非神经化游离瓣组",
+      "evidence": "Mackinnon-Dellon评分：t-FAMM中位4.0（范围3–6）vs 游离瓣中位0.5（范围0–2），p=0.002；t-FAMM组6/6达Good-or-better，游离瓣组6/6为Poor，p=0.002"
+     },
+     {
+      "claim": "模态层面深压觉与精细触觉差异显著，两点辨别觉与温度觉仅呈有利趋势",
+      "evidence": "深压觉p=0.006，精细触觉p=0.015；两点辨别觉与温度觉方向一致但未达统计显著（摘要未报告具体p值）"
+     }
+    ],
+    "effect": "摘要仅给出中位数、范围及p值，未报告效应量（Cohen's d / Hedges' g）或置信区间；未报告各组SD或IQR",
+    "relation": "与q5（口腔鳞癌）有间接关联：入组患者为口腔/舌切除术后重建，大概率含OSCC病例，但论文聚焦术式比较与神经再生，未涉及肿瘤免疫微环境或微生物组。对q1–q4无直接关联。",
+    "why": "机制层面改变有限；核心价值在于：(1) 首次直接对比t-FAMM与游离瓣的定量感觉数据，把'感觉恢复'从主观描述推进到模态分解级别；(2) 为口腔/颌面重建中'神经化皮瓣是否值得多一台吻合操作'提供了可量化的感知获益证据。",
+    "limitations": [
+     "n=12（每组6例），无随机化、无盲法（测试者是否知晓术式摘要未说明），统计效力不足以检测两点辨别觉与温度觉的组间差异",
+     "单中心、无预设样本量计算，未报告原发诊断构成（癌性vs非癌性）及缺损体积，异质性无法控制",
+     "仅术后≥2个月单一时点，无纵向轨迹，无法区分早期轴突再生与晚期髓鞘化对评分的贡献"
+    ],
+    "transferable": "模态分解式定量感觉测试（QST）+ Mackinnon-Dellon分级：可移植到任何涉及神经再生的口腔/颌面术式比较（如舌神经移植后、骨移植后骨膜感觉恢复），作为终点指标优于单纯VAS",
+    "followups": [
+     "MEE中心是否公开了12例患者的原发诊断、缺损Fisch分级/体积、t-FAMM皮瓣中感觉神经（面动脉伴行神经 vs 眶下神经分支）的具体吻合方式？——需查全文方法或作者通信",
+     "游离瓣组使用的是哪种皮瓣（前臂远端、股前外侧、颏下岛状瓣）？不同游离瓣本身含不含感觉神经？若含而术后无恢复，则排除'皮瓣自身神经未吻合'这一混杂",
+     "2个月时点是否足以排除t-FAMM组中'神经瘤/瘢痕粘连导致轴突长入受阻'的患者？需看全文是否有排除标准及中位术后时间（2–18个月？跨度？）"
+    ],
+    "glossary": [
+     {
+      "en": "t-FAMM flap",
+      "cn": "隧道式面动脉肌黏膜瓣（肌层+黏膜层，沿面动脉供血，经皮下隧道转移）"
+     },
+     {
+      "en": "Mackinnon-Dellon score",
+      "cn": "Mackinnon-Dellon感觉恢复评分（0=无感觉，1=轻触可辨，2=两…"
+     },
+     {
+      "en": "quantitative sensory testing (QST)",
+      "cn": "定量感觉测试（分模态测量压力阈值、细触、两点辨别距离、冷/热觉）"
+     },
+     {
+      "en": "non-innervated free flap",
+      "cn": "非神经化游离皮瓣（游离血管吻合但未吻合感觉神经）"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": null,
+     "problems": [],
+     "repaired_by": "",
+     "attempts": 0
+    }
+   }
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107245",
+   "pmid": "43172385",
+   "doi": "10.1016/j.jdent.2026.107245",
+   "title": "Enhancement of dentine and enamel mineralization using fluoride varnish fortified with strontium-doped bioactive glass-ceramic: an in-vitro investigation",
+   "title_zh": "氟漆联合锶掺杂生物活性玻璃陶瓷增强牙本质与牙釉质矿化的体外研究",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-11",
+   "authors": [
+    "Ye Z",
+    "Yuan R",
+    "Li J",
+    "Lo ECM",
+    "Leung KCM"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43172385/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "防龋生物材料",
+   "one_line": "体外pH循环下FV+SBGC龋损深度低于SDF，micro-CT/SEM验证",
+   "so_what": "仅背景",
+   "caution": "纯体外无生物终点",
+   "score": {
+    "final": 16.6,
+    "match": 10.0,
+    "novelty": 30.0,
+    "rigor": 25.0,
+    "impact": 10.0,
+    "transfer": 10.0
+   },
+   "heuristic": 57.0,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To evaluate the mineralization properties of fluoride varnish (FV) fortified with strontium-doped bioactive glass-ceramic (SBGC) on dentine and enamel. METHODS: Dentine and enamel blocks were surface-treated with FV fortified with SBGC (7.5 wt% SBGC in 5% sodium fluoride varnish) (FV+SBGC) and subsequently subjected to pH cycling. The lesion depth and mineral loss were assessed by micro-computer tomography (micro-CT). Surface morphology was observed using Scanning Electron Microscopy (SEM), and elemental analysis for strontium and fluoride was performed with Energy-dispersive spectroscopy (EDS). Crystal characteristics were studied using X-ray Diffraction spectroscopy (XRD). Dentine collagen degradation was evaluated using Fourier Transform Infrared spectroscopy (FTIR). FV and deionized water were used as controls, and silver diamine fluoride (SDF) was used as a comparison. RESULTS: Dentine treated with FV+SBGC exhibited the lowest mineral loss (0.421 ± 0.110 g/cm³) compared to SDF (p<0.001) and water (p<0.0001), and the shallowest lesion depth (134.0 ± 28.0 µm) (p<0.05). FV+SBGC-treated enamel exhibited the shallowest lesion depth (318.0 ± 50.1 µm) (p<0.05). SEM revealed mineral deposition in dentine and enamel treated with FV+SBGC, and XRD demonstrated higher crystallinity index values. FTIR analysis showed the lowest [amide I/HPO₄²⁻] ratio in the FV+SBGC group (0.479 ± 0.030), indicating superior dentine matrix preservation. CONCLUSIONS: FV fortified with SBGC significantly enhances mineralization in dentine and enamel, reduces mineral loss, optimizes apatite crystal structure, and preserves the organic matrix of dentine. It may be potentially useful for caries prevention. CLINICAL SIGNIFICANCE: If clinical efficacy is established, sodium fluoride varnish fortified with strontium-dope bioactive glass ceramic can serve as an effective measure for caries prevention in clinical practice.",
+   "tags": [
+    "bioactive glass-ceramic",
+    "caries",
+    "dentine",
+    "enamel",
+    "remineralization",
+    "strontium"
+   ],
+   "deep": {
+    "title_zh": "氟漆联合锶掺杂生物活性玻璃陶瓷增强牙本质与牙釉质矿化的体外研究",
+    "one_sentence": "FV+SBGC体外矿化与胶原保存优于SDF及对照，但无免疫或临床证据",
+    "question": "锶掺杂生物活性玻璃陶瓷掺入氟漆后，F⁻与Sr²⁺/Ca²⁺能否在酸蚀条件下协同实现磷灰石修复与胶原基质保护，且矿化效果是否超越SDF",
+    "design": "体外实验：牙本质/牙釉质块表面涂布FV+SBGC（7.5 wt% SBGC + 5% NaF），经pH循环后检测；对照为FV和去离子水，比较组为SDF；摘要未说明随机、盲法、每组n值及随访",
+    "sample_desc": "摘要未说明（未报告牙块来源、n值、制备批次）",
+    "findings": [
+     {
+      "claim": "牙本质矿化损失最低",
+      "evidence": "FV+SBGC组0.421±0.110 g/cm³，显著低于SDF（p<0.001）和去离子水（p<0.0001）"
+     },
+     {
+      "claim": "牙本质病变深度最浅",
+      "evidence": "134.0±28.0 µm，优于对照组（p<0.05）"
+     },
+     {
+      "claim": "牙釉质病变深度最浅",
+      "evidence": "318.0±50.1 µm（p<0.05），摘要未给出SDF及对照的釉质具体数值"
+     },
+     {
+      "claim": "处理面可见矿物沉积",
+      "evidence": "SEM观察到FV+SBGC组牙本质与牙釉质表面有矿物沉积（定性描述，无定量覆盖面积）"
+     }
+    ],
+    "effect": "未报告（摘要仅给出均值±SD及p值，无置信区间、无SDF绝对矿化损失差值）",
+    "relation": "主要对应q4（材料表面/降解产物如何改变宿主反应与再生结局），但本文仅覆盖矿化端，完全未涉及免疫微环境（巨噬细胞、NETs、IL-1β）；对q3（龋病与微生物组）仅边缘相关——材料改变了基质环境但无离体含菌实验，无法判断对dysbiosis的影响",
+    "why": "价值有限：它给出一组可复现的体外矿化定量基准（micro-CT g/cm³ + FTIR胶原指标），如果你将来做'生物活性玻璃陶瓷降解产物对种植体周骨免疫的编程效应'，可把本文的FV+SBGC矿化组作为材料端对照，但机制上它不能回答任何免疫或微生物组问题",
+    "limitations": [
+     "纯体外无机/有机检测，无细胞共培养、无离体含菌实验、无动物植入，无法触及q4关注的'材料编程宿主免疫'核心问题",
+     "摘要未说明pH循环的具体参数（酸pH值、酸暴露时长、循环次数）及牙块来源与n值，可重复性与外推性受限",
+     "SDF比较组的浓度、涂抹方式与接触时间未交代，仅凭p值无法判断FV+SBGC相对SDF的绝对矿化优势是否具有临床意义"
+    ],
+    "transferable": "micro-CT定量矿化损失（g/cm³）+ FTIR [amide I/HPO₄²⁻]作为胶原-矿物关联指标，可直接搬到你的生物材料-骨再生课题中，用来量化材料降解产物对有机基质完整性的影响，替代单纯的SEM定性描述",
+    "followups": [
+     "查全文Methods：pH循环的酸pH值（4.5? 6?）、每轮酸暴露与中和时间、总循环次数分别是多少？",
+     "查全文是否附ICP-OES或ICP-MS数据：Sr²⁺、Ca²⁺、F⁻的释放动力学曲线，释放峰值是否落在pH循环的中和期？",
+     "FV+SBGC组与SDF组牙本质矿化损失的绝对差值（g/cm³）是多少？作者是否讨论了该差值是否达到临床相关阈值（如文献中常用的0.1 g/cm³）？"
+    ],
+    "glossary": [
+     {
+      "en": "bioactive glass-ceramic",
+      "cn": "生物活性玻璃陶瓷"
+     },
+     {
+      "en": "strontium-doped",
+      "cn": "锶掺杂"
+     },
+     {
+      "en": "pH cycling",
+      "cn": "pH循环（酸蚀-中和模拟口腔交替环境）"
+     },
+     {
+      "en": "crystallinity index",
+      "cn": "结晶度指数（XRD）"
+     },
+     {
+      "en": "[amide I/HPO₄²⁻] ratio",
+      "cn": "酰胺I峰/磷酸盐峰比值（反映胶原-矿物结合状态）"
+     },
+     {
+      "en": "silver diamine fluoride (SDF)",
+      "cn": "氟化氨银"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": null,
+     "problems": [],
+     "repaired_by": "",
+     "attempts": 0
+    }
+   }
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1007/s00784-026-07322-8",
+   "pmid": "43161342",
+   "doi": "10.1007/s00784-026-07322-8",
+   "title": "Serum hepatic aminotransferase levels decrease after non-surgical root canal treatment in young adults with apical periodontitis: an exploratory study",
+   "title_zh": "RCT后根尖周炎患者肝酶下降",
+   "journal": "Clinical oral investigations",
+   "date": "2026-12-10",
+   "authors": [
+    "González-Quintanilla D",
+    "Hernández M",
+    "Vega C",
+    "Villalobos T",
+    "Hernández-Ríos P",
+    "Baeza M",
+    "Bordagaray MJ",
+    "Chaparro A",
+    "Vernal R",
+    "Araneda S",
+    "Paula-Lima A",
+    "Jakovljevic A"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43161342/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": 33,
+   "sample_note": "n=33 participants",
+   "tier": "B",
+   "domain": "牙周炎通过哪些可验证的通…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙髓-系统炎症",
+   "one_line": "33人前瞻性队列示RCT后ALT/AST随根尖病变缩小而下降，相关非因果",
+   "so_what": "仅背景",
+   "caution": "n=33无对照，ELISA测肝酶推全身",
+   "score": {
+    "final": 15.8,
+    "match": 10.0,
+    "novelty": 15.0,
+    "rigor": 25.0,
+    "impact": 5.0,
+    "transfer": 5.0
+   },
+   "heuristic": 65.8,
+   "breakdown": {
+    "topic": 28.7,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 4.1,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "AIM: To explore within-subject longitudinal changes in serum aminotransferase levels after non-surgical root canal treatment (RCT) in young adults with apical periodontitis (AP). METHODOLOGY: A prospective single-cohort study included adults aged 18-40 years with primary AP and an apical lesion of endodontic origin (ALEO). Participants underwent standardized RCT and were assessed at baseline, 1 month, and 6 months. Radiographic evaluation included PAI scores and ALEO diameter. Serum alanine aminotransferase (ALT) and aspartate aminotransferase (AST) levels were quantified by ELISA, while high-sensitivity C-reactive protein (hsCRP) was measured as a systemic inflammatory marker. Paired analyses and correlations were performed with STATA V16 package. RESULTS: A total of 33 participants were enrolled. PAI scores and ALEO diameter decreased progressively after RCT (p 0.05). At baseline, AST and ALT correlated positively with ALEO diameter (rho = 0.38 and 0.39; p 0.05). CONCLUSIONS: RCT and periapical healing were associated with decreased serum ALT and AST levels over 6 months. These findings support a potential link between chronic apical infection and liver-related biochemical markers, warranting further controlled investigations. CLINICAL RELEVANCE: Periapical lesions were associated with circulating aminotransferase levels, which decreased alongside periapical healing following RCT. These findings support a potential link between chronic apical infection and liver biochemical markers, reinforcing timely RCT beyond local disease control. CLINICAL TRIAL REGISTRATION: Not applicable. This was an observational prospective cohort study​.",
+   "tags": [
+    "Alanine aminotransferase",
+    "Aspartate aminotransferase",
+    "Hepatic aminotransferases",
+    "Periapical periodontitis",
+    "Root canal treatment"
+   ]
+  },
+  {
+   "id": "10.1016/j.bone.2026.118188",
+   "pmid": "43166578",
+   "doi": "10.1016/j.bone.2026.118188",
+   "title": "Racial differences in 3D-Shaper-derived bone density at the hip and association with fracture",
+   "title_zh": "3D-Shaper髋部骨密度种族差异",
+   "journal": "Bone",
+   "date": "2026-12-10",
+   "authors": [
+    "Rawal R",
+    "Aloeyi N",
+    "Agarwal S",
+    "Germosen C",
+    "Colon I",
+    "Barry J",
+    "Del Orbe M",
+    "Bucovsky M",
+    "Walker M"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43166578/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 295,
+   "sample_note": "n=295",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "骨密度影像",
+   "one_line": "937人多民族队列示3D-Shaper皮质骨密度种族差异在调整DXA后消失",
+   "so_what": "仅背景",
+   "caution": "非口腔，与种植骨无关",
+   "score": {
+    "final": 14.4,
+    "match": 0.0,
+    "novelty": 30.0,
+    "rigor": 60.0,
+    "impact": 10.0,
+    "transfer": 0.0
+   },
+   "heuristic": 36.6,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 6.6,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "3D-Shaper software derives cortical and trabecular hip bone parameters from DXA images, but data describing racial/ethnic differences and fracture associations in diverse populations are limited. We evaluated 3D-Shaper-derived cortical surface BMD (Ct sBMD), trabecular volumetric BMD (Tb vBMD), and integral vBMD in 937 older adults from a multiethnic, population-based New York City cohort (469 Caribbean Hispanic [CH], 208 non-Hispanic Black [NHB], 192 non-Hispanic White [NHW] participants, and 68 other race/ethnicity). Associations with race/ethnicity and historical adult fracture were assessed using multivariable-adjusted models and fracture discrimination was compared with DXA and HR-pQCT. Multivariable-adjusted Ct sBMD was 4.8% lower in CH vs. NHB and 4.0% higher in NHB vs. NHW (both p = 0.002). Integral and Tb vBMD were 6.3-10.2% higher in CH vs. NHW and 7.2-10.5% higher in NHB vs. NHW (all p < 0.001). After additional adjustment for hip aBMD, Ct sBMD differences were no longer significant, whereas racial/ethnic differences in Tb and integral vBMD persisted. Fracture (n = 295) vs. no fracture (n = 627) had lower 3D-Shaper indices (p < 0.001), DXA hip aBMD (p < 0.05), and HR-pQCT strength estimates (p < 0.001). Higher adjusted 3D-Shaper, DXA, and HR-pQCT measures were each associated with lower odds of historical fracture, with similar discriminative ability across imaging modalities. After adjustment for aBMD, 3D-Shaper associations with fracture were no longer significant. The association between fracture and Tb vBMD also differed between CH and NHW participants after adjustment. 3D-Shaper may provide additional insight into compartment-specific skeletal differences across racial/ethnic groups, although its fracture-related information may largely overlap with that captured by aBMD.",
+   "tags": [
+    "3D-Shaper",
+    "Cortical surface",
+    "DXA",
+    "Fracture",
+    "Race",
+    "Trabecular vBMD"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107242",
+   "pmid": "43172387",
+   "doi": "10.1016/j.jdent.2026.107242",
+   "title": "Drink-dependent Bisphenol A Release from Dental Filling Resin composites: An in Vitro Study",
+   "title_zh": "树脂充填体BPA释放与饮品交互",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-11",
+   "authors": [
+    "Aliberti A",
+    "Piscopo M",
+    "Garcia-Godoy F",
+    "Duca FD",
+    "Prati C",
+    "Ausiello P"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43172387/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "in_vitro",
+   "design_label": "体外/细胞",
+   "design_level": 1,
+   "sample_n": 336,
+   "sample_note": "n=336 specimens",
+   "tier": "B",
+   "domain": "材料与生物材料",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "材料-毒理",
+   "one_line": "336件试样UHPLC-MS/MS示酸性饮品5min即检出BPA，材料×饮品×时间交互显著",
+   "so_what": "仅背景",
+   "caution": "体外浸泡无体内PK",
+   "score": {
+    "final": 14.2,
+    "match": 10.0,
+    "novelty": 30.0,
+    "rigor": 30.0,
+    "impact": 10.0,
+    "transfer": 10.0
+   },
+   "heuristic": 37.2,
+   "breakdown": {
+    "topic": 7.4,
+    "journal": 10.0,
+    "design": 7,
+    "sample": 6.7,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To evaluate the combined influence of restorative material, drink type, and exposure duration on the occurrence and magnitude of quantifiable bisphenol A (BPA) concentrations from resin-based dental filling composites during the first hour of immersion. METHODS: Three restorative composites (Admira Fusion 5, Evetric Filling Material, and Clearfil Majesty ES-2) were immersed in Coca-Cola®, Lemon Soda®, Red Bull® and Lete® naturally sparkling mineral water for 0, 1, 5, or 60 min (n = 7 per condition; 336 specimens). BPA was quantified using ultra-high-performance liquid chromatography-tandem mass spectrometry (UHPLC-MS/MS; limit of quantification: 0.10 µg/L). Data were analyzed by aligned rank transform ANOVA with Tukey-adjusted post hoc comparisons (α = 0.05). RESULTS: A significant material × drink × time interaction was observed (p < 0.001). BPA remained below the quantification limit at 0 and 1 min in all groups. At 5 min, quantifiable BPA was detected in Evetric Filling Material and Clearfil Majesty ES-2 exposed to acidic drinks. At 60 min, both composites exhibited quantifiable BPA in all extraction media, whereas Admira Fusion 5 showed quantifiable concentrations only in Coca-Cola® and some Lemon Soda® specimens. The highest concentration was recorded for Clearfil Majesty ES-2 in Coca-Cola® at 60 min (1.018 ± 0.068 µg/L), followed by Evetric Filling Material (0.918 ± 0.044 µg/L). SIGNIFICANCE: The occurrence and magnitude of quantifiable BPA concentrations varied across the investigated restorative materials, extraction media, and exposure durations. These findings highlight the importance of considering specific material-environment combinations when evaluating BPA elution under controlled in vitro conditions.",
+   "tags": [
+    "Bisphenol A",
+    "dental materials",
+    "extraction media",
+    "resin-based composites"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107241",
+   "pmid": "43166858",
+   "doi": "10.1016/j.jdent.2026.107241",
+   "title": "Between-Dentist Variation in Operative Intervention for Suspicious Occlusal Caries Lesions and Estimation of Individual Practice Rates",
+   "title_zh": "龋损干预牙医间变异与操作率",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-10",
+   "authors": [
+    "Lam QT",
+    "Wang YL",
+    "Fan FY",
+    "Peng TY",
+    "Feng SW",
+    "Vu G",
+    "Le MHN",
+    "Le NQK",
+    "Lee IT"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43166858/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "龋病管理",
+   "one_line": "83名牙医2899颗患牙示同深度龋损干预率跨牙医差异大，vignette可校准预测",
+   "so_what": "仅背景",
+   "caution": "横断面无因果，操作率≠疗效",
+   "score": {
+    "final": 14.0,
+    "match": 5.0,
+    "novelty": 30.0,
+    "rigor": 50.0,
+    "impact": 15.0,
+    "transfer": 10.0
+   },
+   "heuristic": 27.7,
+   "breakdown": {
+    "topic": 6.7,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To describe between-dentist variation in operative intervention within self-assigned depth categories and compare vignette-based and clinical-record estimates of individual observed intervention rates. METHODS: This exploratory secondary analysis linked 2,899 lesions from 83 US dentists to a post-study 16-case photographic vignette. Intervention meant a lesion recorded as surgically opened. We described within-depth rates and dentist percentiles of model-estimated rates over the same lesions. Vignette scores were preparation proportions. In 77 dentists, calibration using other dentists' data mapped vignette scores or ten-record proportions to another period's observed rate in different patients. Other dentists' mean provided a comparator. Mean absolute error (MAE) measured discrepancies. A separately calibrated adjusted target used observed rates minus those expected from study design and recorded lesion and patient features. Fitted-model simulations estimated error assuming constant dentist tendencies. RESULTS: Among 41 dentists with at least ten inner-enamel-judged lesions, 11 intervened on none and ten on all. Model-estimated all-lesion rates were 9% and 90% at the 10th and 90th dentist percentiles. Calibrated MAE was 26.9 percentage points for the vignette and 17.4 for ten records: a paired advantage of 9.5 points (95% confidence interval 4.5-15.7). In these simulations, expected ten-record MAE was 11.7 points (simulation interval 10.2-13.3). For the secondary adjusted target, the borderline advantage was 3.8 points (0.03-9.2). CONCLUSIONS: Recorded intervention rates differed substantially between dentists within their self-assigned depth categories. Clinical records estimated another period's observed rate more closely than the vignette, although errors remained substantial and the adjusted-target advantage was smaller and borderline. CLINICAL SIGNIFICANCE: Record assessed lesions, including those managed without preparation, and summarize intervention counts and rates within estimated-depth categories. Inner-enamel cases offer a focused starting point for reviewing activity, patient context and management rationale. Vignettes can support discussion of how clinical cues inform decisions.",
+   "tags": [
+    "Case vignettes",
+    "Clinical decision-making",
+    "Clinical records",
+    "Dental caries",
+    "Occlusal lesions",
+    "Practice variation"
+   ]
+  },
+  {
+   "id": "10.1007/s00784-026-07329-1",
+   "pmid": "43167444",
+   "doi": "10.1007/s00784-026-07329-1",
+   "title": "Prospective clinical study on the clinical behavior of monolithic three-unit fixed dental prostheses made of IPS e.max ZirCAD Prime - Three-year clinical results",
+   "title_zh": "单体ZirCAD Prime三单位桥三年随访",
+   "journal": "Clinical oral investigations",
+   "date": "2026-12-11",
+   "authors": [
+    "Keul C",
+    "Edelhoff D",
+    "Schweiger J",
+    "Schubert O",
+    "Güth JF",
+    "Liebermann A"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43167444/",
+   "pmcid": "PMC13855675",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 20,
+   "sample_note": "n=20",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "氧化锒修复",
+   "one_line": "20例单体3Y/5Y氧化锒三单位桥三年存活率100%，FDI评分无劣化",
+   "so_what": "仅背景",
+   "caution": "n=20单中心无脱落",
+   "score": {
+    "final": 12.2,
+    "match": 5.0,
+    "novelty": 15.0,
+    "rigor": 30.0,
+    "impact": 10.0,
+    "transfer": 5.0
+   },
+   "heuristic": 42.1,
+   "breakdown": {
+    "topic": 7.6,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 3.5,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To evaluate the clinical performance of tooth-supported three-unit fixed dental prostheses (FDPs) composed of shade-graded monolithic 3Y-TZP (Tetragonal Zirconia Polycrystal)/5Y-PSZ (Partially Stabilized Zirconia) zirconia over a three-year period, in terms of survival rate and restoration quality using modified FDI criteria. MATERIALS AND METHODS: Maxillary or mandibular three-unit FDPs (N = 20) were fabricated using a subtractive milling technology (PrograMill PM7, Ivoclar) and high-translucent shade-graded monolithic zirconia (IPS e.max ZirCAD Prime, Ivoclar). A universal resin cement (Variolink Esthetic DC, Ivoclar) was used to bond all FDPs. FDPs were assessed four weeks after cementation (baseline) as well as one, two, and three years later. Evaluating the restorations' survival and complication rates was the primary objective. Additionally, the quality of the restorations was assessed using modified and chosen FDI (World Dental Federation) standards, which include biological, functional, and aesthetic factors. RESULTS: At one, two, and three years, twenty FDPs were assessed. The survival rate was 95.5%. No technical complications were noted. Abutment teeth showed normal vitality at all follow-ups, no additional root canal treatment was needed over 36 months. Significant changes could be observed over 36-months for the parameter patients view (improvement, p = 0.014), for the parameter postoperative hypersensitivity (improvement, p = 0.014), and functional form (deterioration, p = 0.045). One biological complication was reported (secondary caries, followed by renewal of the FDP). All FDI parameters showed a result of \"clinically acceptable\" or better. CONCLUSIONS: At three years, monolithic shade-graded zirconia FDPs showed 95.5% survival. One major biological complication occurred, which led to a renewal of the FDP. No technical complications were reported after 36 months.",
+   "tags": [
+    "3Y-TZP",
+    "5Y-PSZ",
+    "CAD/CAM",
+    "all-ceramic",
+    "fixed dental prostheses",
+    "monolithic zirconia"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107243",
+   "pmid": "43172386",
+   "doi": "10.1016/j.jdent.2026.107243",
+   "title": "Impact of chairside additive manufacturing workflows on the fabrication and fit accuracy of definitive resin‑based crowns",
+   "title_zh": "椅旁增材制造树脂冠适配精度",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-11",
+   "authors": [
+    "Şencan B",
+    "Demirel M",
+    "Türksayar AAD",
+    "Dönmez MB"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43172386/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "材料与生物材料",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "数字化修复",
+   "one_line": "数字模型比较三种增材与一种减材工艺，外表面偏差铣削最优，内表面DLP最优",
+   "so_what": "仅背景",
+   "caution": "纯数字/台架无临床适配",
+   "score": {
+    "final": 11.4,
+    "match": 5.0,
+    "novelty": 25.0,
+    "rigor": 30.0,
+    "impact": 10.0,
+    "transfer": 5.0
+   },
+   "heuristic": 29.4,
+   "breakdown": {
+    "topic": 7.4,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To compare fabrication and fit accuracy of definitive crowns produced from resin-based and polymer-infiltrated ceramic network materials using chairside additive and subtractive manufacturing workflows. METHODS: A digitized metal model with a prepared molar was used to design crowns fabricated using digital light processing (Crowntec; AM-CT), tilted stereolithography (Irix Max; AM-IM), digital press stereolithography (Ceramic Crown; AM-CC), or milling (Vita Enamic; SM-VE). Digitized crowns were assessed for external, internal, marginal, and overall deviations and average gaps. Precision was operationally assessed using absolute deviations from corresponding workflow means, indicating within-workflow dispersion. External and internal RMS values and absolute deviations of average gaps were analyzed using Kruskal-Wallis and Bonferroni-adjusted Dunn tests; remaining outcomes were analyzed using Welch's ANOVA and Games-Howell tests (α = 0.05). RESULTS: SM-VE showed lower external deviations than AM-IM and AM-CC, whereas AM-CT showed the lowest internal deviations (P ≤ 0.021). AM-CT and SM-VE showed lower marginal and overall deviations than AM-IM and AM-CC (P ≤ 0.013). SM-VE showed the greatest external and overall precision (P ≤ 0.014), while AM-CT and SM-VE showed greater internal precision than AM-IM and AM-CC (P ≤ 0.041). AM-CT showed the lowest average gaps (P ≤ 0.004), and AM-CT and SM-VE showed greater average gap precision than AM-CC (P ≤ 0.002). CONCLUSIONS: Workflow performance was outcome dependent, with no single workflow performing best across all outcomes. These laboratory findings do not establish clinical superiority. CLINICAL SIGNIFICANCE: Chairside workflow performance varied by outcome, with no single workflow performing best across all measures. The findings inform comparisons of initial fabrication accuracy and uncemented fit but do not establish clinical acceptability or superiority. Clinical selection requires additional evidence on mechanical performance, cementation, and long-term outcomes.",
+   "tags": [
+    "Chairside additive manufacturing",
+    "Fabrication accuracy",
+    "Fit accuracy",
+    "definitive resin crown"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1111/jcpe.70234",
+   "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard-Length Implants: A Nationwide Retrospective Propensity-Matched Cohort Study",
+   "journal": "Journal of clinical periodontology",
+   "date_shown": "2026-11-28",
+   "score": 43.2,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
+   "days_waiting": 15
+  },
+  {
+   "id": "10.1111/iej.70317",
+   "title": "Epigenome Editing in Endodontics: Current Evidence and Translational Prospects",
+   "journal": "International endodontic journal",
+   "date_shown": "2026-11-28",
+   "score": 38.3,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
+   "days_waiting": 15
+  },
+  {
+   "id": "10.1007/s00784-026-07306-8",
+   "title": "Can preventive dental interventions trigger MRONJ? A retrospective cohort study on prevention protocols and healing time before antiresorptive therapy",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 37.8,
+   "one_line": "",
+   "cluster": "儿童口腔与预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086463/",
+   "days_waiting": 15
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107204",
+   "title": "Full-arch immediate function rehabilitations using Extramaxillary Zygomatic Implants in the severely atrophic maxillae: Retrospective study with 9.5 to 20 years of follow-up",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-11-28",
+   "score": 36.6,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085649/",
+   "days_waiting": 15
+  },
+  {
+   "id": "10.1007/s00784-026-07309-5",
+   "title": "Effects of waiting-room-initiated music on self-reported dental anxiety, physiological responses, and cortisol-oxytocin relationship during restorative dental treatment",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 34.2,
+   "one_line": "",
+   "cluster": "其他",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097174/",
+   "days_waiting": 15
+  },
+  {
+   "id": "10.1111/eos.70173",
+   "title": "Exploring the proteomic landscape of enamel beyond molar incisor hypomineralization opacities: An LC-MS study",
+   "journal": "European journal of oral sciences",
+   "date_shown": "2026-11-28",
+   "score": 32.4,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43096132/",
+   "days_waiting": 15
+  }
+ ],
+ "weekly": {},
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}

@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-12T19:24:39+08:00",
- "latest": "2026-12-12",
+ "updated_at": "2026-12-13T17:18:59+08:00",
+ "latest": "2026-12-13",
  "days": [
+  {
+   "date": "2026-12-13",
+   "must_title": "Sensory recovery following tunneled facial artery myomucosal (t-FAMM) flap versus free flap reconstruction of oral cavity and tongue defects: A comparative observational study",
+   "must_title_zh": "隧道式面动脉肌黏膜瓣（t-FAMM）与非神经化游离瓣修复口腔/舌缺损后感觉恢复的比较观察研究",
+   "cluster": "颌面重建",
+   "count": 8,
+   "ai": true
+  },
   {
    "date": "2026-12-12",
    "must_title": "Salivary microbiota and prediabetes prevalence in U.S. adults: The National Health and Nutrition Examination Survey",
