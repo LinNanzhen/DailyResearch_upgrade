@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-13T17:18:59+08:00",
- "latest": "2026-12-13",
+ "updated_at": "2026-12-14T17:40:27+08:00",
+ "latest": "2026-12-14",
  "days": [
+  {
+   "date": "2026-12-14",
+   "must_title": "Revisiting Löe's \"Experimental Gingivitis in Man\": A 21-Day Randomised Controlled Trial of Mouthrinses",
+   "must_title_zh": "21天实验性龈炎中六种漱口的RCT",
+   "cluster": "牙周宿主免疫",
+   "count": 8,
+   "ai": true
+  },
   {
    "date": "2026-12-13",
    "must_title": "Sensory recovery following tunneled facial artery myomucosal (t-FAMM) flap versus free flap reconstruction of oral cavity and tongue defects: A comparative observational study",

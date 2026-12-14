@@ -1,0 +1,669 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T17:40:27+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 12570,
+  "completion_tokens": 17050
+ },
+ "stats": {
+  "candidates": 133,
+  "raw": 133,
+  "fetched": 8,
+  "raw_dropped_type": 12,
+  "no_abstract": 2,
+  "gated": 8,
+  "scored": 5,
+  "shown": 8,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 6,
+  "quality_failed": 0,
+  "quality_repaired": 0
+ },
+ "must_read": {
+  "id": "10.1016/j.jdent.2026.107246",
+  "pmid": "43180053",
+  "doi": "10.1016/j.jdent.2026.107246",
+  "title": "Revisiting Löe's \"Experimental Gingivitis in Man\": A 21-Day Randomised Controlled Trial of Mouthrinses",
+  "title_zh": "21天实验性龈炎中六种漱口的RCT",
+  "journal": "Journal of dentistry",
+  "date": "2026-12-12",
+  "authors": [
+   "Nova O",
+   "Spahr A",
+   "Divnić-Resnik T",
+   "Strauss FJ"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43180053/",
+  "pmcid": "",
+  "cited_by": 0,
+  "design": "rct",
+  "design_label": "随机对照",
+  "design_level": 6,
+  "sample_n": null,
+  "sample_note": "",
+  "tier": "B",
+  "domain": "牙周与宿主免疫",
+  "methods": [
+   "rct"
+  ],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "is_open_access": false,
+  "cluster": "牙周宿主免疫",
+  "one_line": "69例RCT，仅含醇0.2%CHX显著降GI，其余活性漱口只控斑不抗炎",
+  "so_what": "实验性龈炎模型+多时间点LMM设计可直接移植到种植体周龈炎(q1)",
+  "caution": "21天短程、仅临床指数无细胞因子/转录组终点",
+  "score": {
+   "final": 38.8,
+   "match": 25.0,
+   "novelty": 40.0,
+   "rigor": 65.0,
+   "impact": 35.0,
+   "transfer": 45.0
+  },
+  "heuristic": 40.3,
+  "breakdown": {
+   "topic": 4.1,
+   "journal": 10.0,
+   "design": 18,
+   "sample": 0.0,
+   "fresh": 6.0,
+   "method": 2.2
+  },
+  "abstract": "OBJECTIVES: To compare the effects of six mouthrinses on plaque accumulation and gingival inflammation during a 21-day experimental gingivitis model and whether improvements in plaque control were accompanied by improvements in gingival indices METHODS: Sixty-nine healthy participants were randomly allocated to six groups: 0.2% chlorhexidine (CHX) with or without alcohol, essential oils (EO) with or without alcohol, an aloe vera herbal rinse, or distilled water (control). Participants rinsed twice daily and refrained from mechanical cleaning in one maxillary quadrant for 21 days. Plaque Index (PI), Rustogi Modified Navy Plaque Index, Gingival Index (GI), and Papillary Bleeding Index (PBI) were assessed at baseline and days 7, 14, and 21. Linear mixed models with Hochberg adjustment compared each rinse with water. RESULTS: All five active mouthrinses significantly reduced PI compared with water at days 7 and 21. However, only alcohol-containing 0.2% CHX significantly reduced GI at days 14 and 21 (mean differences: 0.42 and 0.43, respectively; both p ≤ 0.003). At day 21, all active rinses reduced PBI, while the proportion of plaque-free sites ranged from 27% (water) to 61% (CHX with alcohol). An exploratory, unadjusted comparison suggested a difference in PBI between alcohol-containing and alcohol-free CHX at day 21 (mean difference 0.28, 95% CI 0.004 to 0.556, p = 0.047), although this finding should be interpreted cautiously given the multiple comparisons performed. CONCLUSIONS: Although all active mouthrinses reduced plaque accumulation, alcohol-containing 0.2% CHX was the only formulation to significantly reduce Gingival Index scores at days 14 and 21. However, all active mouthrinses significantly reduced Papillary Bleeding Index scores at day 21. CLINICAL SIGNIFICANCE: During 21 days without mechanical cleaning, alcohol-containing 0.2% CHX showed the most consistent reductions in plaque and gingival indices relative to water. However, evidence of superiority over other active formulations was limited.",
+  "tags": [
+   "Chlorhexidine",
+   "Dental plaque",
+   "Essential oils",
+   "Gingivitis",
+   "Mouthwashes",
+   "Plant extracts"
+  ]
+ },
+ "must_reads": [
+  {
+   "id": "10.1016/j.jdent.2026.107246",
+   "pmid": "43180053",
+   "doi": "10.1016/j.jdent.2026.107246",
+   "title": "Revisiting Löe's \"Experimental Gingivitis in Man\": A 21-Day Randomised Controlled Trial of Mouthrinses",
+   "title_zh": "21天实验性龈炎中六种漱口的RCT",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-12",
+   "authors": [
+    "Nova O",
+    "Spahr A",
+    "Divnić-Resnik T",
+    "Strauss FJ"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43180053/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周宿主免疫",
+   "one_line": "69例RCT，仅含醇0.2%CHX显著降GI，其余活性漱口只控斑不抗炎",
+   "so_what": "实验性龈炎模型+多时间点LMM设计可直接移植到种植体周龈炎(q1)",
+   "caution": "21天短程、仅临床指数无细胞因子/转录组终点",
+   "score": {
+    "final": 38.8,
+    "match": 25.0,
+    "novelty": 40.0,
+    "rigor": 65.0,
+    "impact": 35.0,
+    "transfer": 45.0
+   },
+   "heuristic": 40.3,
+   "breakdown": {
+    "topic": 4.1,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 2.2
+   },
+   "abstract": "OBJECTIVES: To compare the effects of six mouthrinses on plaque accumulation and gingival inflammation during a 21-day experimental gingivitis model and whether improvements in plaque control were accompanied by improvements in gingival indices METHODS: Sixty-nine healthy participants were randomly allocated to six groups: 0.2% chlorhexidine (CHX) with or without alcohol, essential oils (EO) with or without alcohol, an aloe vera herbal rinse, or distilled water (control). Participants rinsed twice daily and refrained from mechanical cleaning in one maxillary quadrant for 21 days. Plaque Index (PI), Rustogi Modified Navy Plaque Index, Gingival Index (GI), and Papillary Bleeding Index (PBI) were assessed at baseline and days 7, 14, and 21. Linear mixed models with Hochberg adjustment compared each rinse with water. RESULTS: All five active mouthrinses significantly reduced PI compared with water at days 7 and 21. However, only alcohol-containing 0.2% CHX significantly reduced GI at days 14 and 21 (mean differences: 0.42 and 0.43, respectively; both p ≤ 0.003). At day 21, all active rinses reduced PBI, while the proportion of plaque-free sites ranged from 27% (water) to 61% (CHX with alcohol). An exploratory, unadjusted comparison suggested a difference in PBI between alcohol-containing and alcohol-free CHX at day 21 (mean difference 0.28, 95% CI 0.004 to 0.556, p = 0.047), although this finding should be interpreted cautiously given the multiple comparisons performed. CONCLUSIONS: Although all active mouthrinses reduced plaque accumulation, alcohol-containing 0.2% CHX was the only formulation to significantly reduce Gingival Index scores at days 14 and 21. However, all active mouthrinses significantly reduced Papillary Bleeding Index scores at day 21. CLINICAL SIGNIFICANCE: During 21 days without mechanical cleaning, alcohol-containing 0.2% CHX showed the most consistent reductions in plaque and gingival indices relative to water. However, evidence of superiority over other active formulations was limited.",
+   "tags": [
+    "Chlorhexidine",
+    "Dental plaque",
+    "Essential oils",
+    "Gingivitis",
+    "Mouthwashes",
+    "Plant extracts"
+   ]
+  },
+  {
+   "id": "10.1111/cdoe.70164",
+   "pmid": "43180449",
+   "doi": "10.1111/cdoe.70164",
+   "title": "Household Food Insecurity Partially Mediates the Association Between Household Income and Active Dental Caries Among Brazilian Schoolchildren",
+   "title_zh": "食物不安全中介收入与龋的因果路径",
+   "journal": "Community dentistry and oral epidemiology",
+   "date": "2026-12-12",
+   "authors": [
+    "Ferreira FM",
+    "Li H",
+    "Prata IM",
+    "Firmino RT",
+    "Nascimento GG",
+    "Peres KG",
+    "Granville-Garcia AF",
+    "Peres MA"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43180449/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "儿童龋病/方法",
+   "one_line": "463名12岁儿童，IPTW+层级中介分析：HFI中介收入→龋≥12.5%效应",
+   "so_what": "因果中介框架(IPTW+潜在结果)可直接用于q3判断dysbiosis是因果还是标志物",
+   "caution": "横断面无法确立时间先后，中介推断受未测混杂威胁",
+   "score": {
+    "final": 29.1,
+    "match": 10.0,
+    "novelty": 35.0,
+    "rigor": 45.0,
+    "impact": 25.0,
+    "transfer": 40.0
+   },
+   "heuristic": 39.6,
+   "breakdown": {
+    "topic": 13.6,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: To investigate whether household food insecurity (HFI) may mediate the association between income and dental caries in schoolchildren. METHODS: A school-based cross-sectional study was conducted in 2023 involving 463 12-year-olds from Brazil. The data included demographic, socioeconomic, and behavioural questions; the Brazilian version of the U.S. Household Food Security Survey Module; and dental examinations. The exposure was equivalised household income (EHI), the outcome was the number of active caries surfaces (ACS), and the mediator was HFI. Analyses employed Inverse Probability of Treatment Weighting (IPTW) and hierarchical causal mediation approach, considering the potential outcome framework. RESULTS: The two-level variance-components negative binomial regression analysis revealed a total effect of EHI on ACS with a mean ratio of 1.40 (95% CI: 1.04-1.87). The controlled direct effect, adjusting for IPTW by random effects modelling, was 1.35 (95% CI: 1.00-1.82). These findings were consistent with a potential mediating role of HFI, accounting for at least 12.5% of the EHI-ACS association under the model assumptions. CONCLUSION: HFI partially mediates the effect of EHI on active caries among Brazilian schoolchildren under the study conditions. Policies/interventions focused on ensuring food security may contribute to reducing the caries burden among socioeconomically disadvantaged schoolchildren.",
+   "tags": [
+    "adolescent",
+    "causality",
+    "dental caries",
+    "food insecurity",
+    "income",
+    "mediation analysis"
+   ]
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1016/j.bone.2026.118206",
+   "pmid": "43179958",
+   "doi": "10.1016/j.bone.2026.118206",
+   "title": "Skeletal disease burden is associated with impaired physical function in adults with autosomal dominant osteopetrosis",
+   "title_zh": null,
+   "journal": "Bone",
+   "date": "2026-12-12",
+   "authors": [
+    "Warden SJ",
+    "Imel EA",
+    "Liu Z",
+    "Parks-Schenck C",
+    "Gebregziabher N",
+    "Gerard-O'Riley R",
+    "Hart M",
+    "Fuchs RK",
+    "Polgreen LE",
+    "Econs MJ"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43179958/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": 48,
+   "sample_note": "n=48 adults",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 25.9
+   },
+   "heuristic": 30.5,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 4.5,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "PURPOSE: Autosomal dominant osteopetrosis (ADO) is characterized by impaired bone quality and increased fracture risk, but the relationship between skeletal disease burden and physical function is poorly characterized. We evaluated physical performance and self-reported physical function in adults with ADO and examined whether greater skeletal disease burden was associated with worse function. METHODS: Cross-sectional data from 48 adults with ADO were compared with 144 age- and sex-matched controls and normative reference data. Performance was assessed using gait speed, grip strength, five-times sit-to-stand (5×-STS), STS power, and six-minute walk distance (6MWD). Function was assessed using the SF-36 Physical Function (PF) and PROMIS PF. Within ADO, disease burden was characterized by lifetime fractures and bone mineral density (BMD), and associations with performance/function were assessed. RESULTS: Greater fractures were associated with poorer performance/function for all outcomes except grip strength (rho = -0.38 to -0.55, all q ≤ 0.02). Similar inverse associations were observed with BMD, with the strongest associations between spine BMD and SF-36 and PROMIS PF (rho = -0.61 to -0.68, all q ≤ 0.001). Compared with matched controls, participants with ADO had slower gait, longer 5×-STS time, lower STS power, shorter 6MWD, and lower SF-36 PF and PROMIS PF (all p < 0.003). Performance and function in ADO averaged 0.5-0.9 SD below normative values. CONCLUSIONS: In adults with ADO, greater skeletal disease burden was consistently associated with worse performance and function. These relationships indicate presence of a functional impairment that varies with the skeletal phenotype, providing support for incorporating standardized functional measures in clinical care and future therapeutic trials.",
+   "tags": [
+    "Bone",
+    "Mobility",
+    "Muscle",
+    "Osteopetrosis",
+    "Rare bone disease",
+    "Strength"
+   ]
+  },
+  {
+   "id": "10.1016/j.oraloncology.2026.108245",
+   "pmid": "43179895",
+   "doi": "10.1016/j.oraloncology.2026.108245",
+   "title": "Pathological depth of invasion as a prognostic factor in minor salivary gland carcinoma of the oral cavity: focus on adenoid cystic and mucoepidermoid carcinoma",
+   "title_zh": "口小唾液腺癌pDOI的预后价值",
+   "journal": "Oral oncology",
+   "date": "2026-12-12",
+   "authors": [
+    "Gazzini L",
+    "Dallari V",
+    "Brigiari G",
+    "Tagliabue M",
+    "Berardinis R",
+    "Maffini F",
+    "Ferri A",
+    "Petruzzi G",
+    "Mazzola F",
+    "Laura E",
+    "Fermi M",
+    "Ferrari M"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43179895/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 172,
+   "sample_note": "n=172 patients",
+   "tier": "A",
+   "domain": "口腔鳞癌的免疫微环境与微…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "颌面肿瘤",
+   "one_line": "172例多中心回顾，pDOI每增1mm OS/DSS/DFS均恶化，ACC与MEC亚组有差异",
+   "so_what": "仅背景；pDOI概念可借鉴但瘤种与免疫/微生物机制无关",
+   "caution": "回顾性、ACC亚组n=71且DFS未达显著",
+   "score": {
+    "final": 18.9,
+    "match": 10.0,
+    "novelty": 25.0,
+    "rigor": 55.0,
+    "impact": 20.0,
+    "transfer": 10.0
+   },
+   "heuristic": 53.1,
+   "breakdown": {
+    "topic": 11.1,
+    "journal": 15.0,
+    "design": 15,
+    "sample": 6.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "PURPOSE: To evaluate the prognostic significance of pathological depth of invasion (pDOI) in oral cavity minor salivary gland carcinomas (MSGCs), with a specific focus on adenoid cystic carcinoma (ACC) and mucoepidermoid carcinoma (MEC). METHODS: This multicenter retrospective study included 172 patients surgically treated for oral cavity MSGCs at 12 Italian centers between 2003 and 2021. pDOI was analyzed as a continuous variable in relation to overall survival (OS), disease-specific survival (DSS), and disease-free survival (DFS). Histology-specific analyses focused on ACC (n = 71) and MEC (n = 51). RESULTS: In the overall cohort, each 1-mm increase in pDOI was associated with worse OS (hazard ratio [HR] 1.05, 95% confidence interval [CI] 1.02-1.09; p = 0.005), DSS (HR 1.08, 95% CI 1.05-1.12; p < 0.001), and DFS (HR 1.04, 95% CI 1.02-1.07; p = 0.002). Histology-specific analyses showed associations with worse OS in both ACC (p = 0.046) and MEC (p = 0.011). Associations with DSS and DFS were significant in MEC (p < 0.001 and p = 0.015, respectively), but did not reach statistical significance in ACC (p = 0.051 and p = 0.082, respectively). DOI categories used for oral squamous cell carcinoma (OSCC) showed limited prognostic discrimination. CONCLUSION: Greater pDOI was associated with poorer survival outcomes in the overall cohort, with histology-specific findings suggesting potential prognostic relevance in ACC and MEC. Histological heterogeneity and the limited number of events warrant cautious interpretation and validation in larger histology-specific cohorts.",
+   "tags": [
+    "Adenoid cystic carcinoma",
+    "Depth of invasion",
+    "Minor salivary gland carcinoma",
+    "Mucoepidermoid carcinoma",
+    "Oral cavity",
+    "Prognosis"
+   ]
+  },
+  {
+   "id": "10.1111/cdoe.70148",
+   "pmid": "43180446",
+   "doi": "10.1111/cdoe.70148",
+   "title": "Geographic Accessibility of Public Dental Services in the Northern Emirates of the United Arab Emirates: Towards a Spatial Service Planning Model",
+   "title_zh": null,
+   "journal": "Community dentistry and oral epidemiology",
+   "date": "2026-12-12",
+   "authors": [
+    "Alhmoudi AK",
+    "Aletawyi AB",
+    "Tennant M",
+    "Marashdeh MM",
+    "Park JS",
+    "Kruger E"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43180446/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 26.3
+   },
+   "heuristic": 31.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To assess spatial accessibility to public primary dental services and identify accessibility-based priority areas for targeted workforce enhancement and alternative service delivery models across the Northern Emirates. METHODS: Spatial accessibility was assessed using the Enhanced Two-Step Floating Catchment Area (E2SFCA) model, incorporating full-time equivalent (FTE) general dentist supply and Emirati population demand across the Northern Emirates. A total of 63 geocoded public dental facility locations and corresponding general dentist FTE data were obtained from the Emirates Health Services (EHS) registry for 2024. Network-distance catchments of 5, 10, 15, and 20 km were applied. Two complementary analytical approaches were conducted to capture distinct dimensions of spatial accessibility: the first examined workforce-based accessibility patterns, while the second applied spatial clustering analysis to identify statistically significant geographic clusters of low accessibility to inform targeted service planning and alternative service delivery models. RESULTS: Within a 20 km catchment threshold under the E2SFCA model, the proportion of the local population residing within modelled catchment areas was high across all emirates. In the first analytics approach, Ajman demonstrated high modelled spatial coverage (97.9%), yet recorded a comparatively lower mean accessibility score (0.000498), suggesting workforce supply-demand pressure rather than geographic exclusion. In contrast, Fujairah recorded the highest mean accessibility score (0.000851), indicating relatively stronger supply in relation to local population demand, while 11.3% of the population remained outside the modelled catchment areas. In the second analytical approach, Getis-Ord Gi* hotspot analysis revealed predominantly scattered cold spots, with some broader clusters, rather than large contiguous areas of low accessibility across the five Northern Emirates. This dispersed pattern suggests that flexible outreach models, such as mobile dental clinics and domiciliary dental care, may be more appropriate than fixed-facility expansion for addressing isolated pockets. A broader cross-boundary coldspot may indicate a potential accessibility concern for consideration in the future service planning. CONCLUSION: Integrating E2SFCA modelling with spatial clustering analysis provided a pract",
+   "tags": []
+  },
+  {
+   "id": "10.1111/cdoe.70163",
+   "pmid": "43180445",
+   "doi": "10.1111/cdoe.70163",
+   "title": "Improving Oral Health Outcomes for Māori Diabetic Patients Through Staff Wānanga at a Māori Health Provider",
+   "title_zh": null,
+   "journal": "Community dentistry and oral epidemiology",
+   "date": "2026-12-12",
+   "authors": [
+    "Lacey JK",
+    "Clark M",
+    "Willing E"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43180445/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周炎通过哪些可验证的通…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周炎通过哪些可验证的通…",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 25.4
+   },
+   "heuristic": 29.9,
+   "breakdown": {
+    "topic": 7.9,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: Diabetes and periodontal diseases impact the lives of Māori, the indigenous peoples of Aotearoa New Zealand, with more Māori than non-Māori suffering from a greater prevalence of both chronic diseases. This research worked in partnership with the Ora Toa Primary Health Organisation, an iwi (tribe) led Māori Health Provider in Porirua, New Zealand. The aim of the study was to identify opportunities within the service to integrate oral health into the management of diabetic patients. METHODS: This Kaupapa Māori research engaged with 10 health care workers from the Ora Toa Primary Health Organisation that were directly involved in the care of diabetic patients. Participants were invited to engage in one community wānanga, which is a traditional method of Māori knowledge transmission involving open discussion, reflection and sharing between researchers and participants. The wānanga was audio recorded and transcribed verbatim, with a thematic analysis conducted to identify themes reflecting the feasibility of integrating oral health care into diabetes management. RESULTS: Four themes were identified: (1) perceived patient barriers to oral health care; (2) patient empowerment; (3) strengthened referral systems; and (4) improved oral health promotion. Overall, participants agreed there was a need to integrate oral health into the management of their diabetic patients. CONCLUSIONS: To improve the oral health of Māori living with diabetes, there is a need for oral health to feature as part of diabetes management. As an iwi-led Māori Health Provider, there is an opportunity to provide cross-disciplinary and Kaupapa Māori models of service delivery to promote oral health equity. Such integration should include strengths-based delivery of care that empowers patients and promotes oral health.",
+   "tags": [
+    "New Zealand",
+    "diabetes",
+    "health care worker",
+    "indigenous peoples",
+    "oral health"
+   ]
+  },
+  {
+   "id": "10.1016/j.oraloncology.2026.108267",
+   "pmid": "43179894",
+   "doi": "10.1016/j.oraloncology.2026.108267",
+   "title": "Surgery-based versus radiotherapy-based initial treatment for T1-T3 external auditory canal squamous cell carcinoma: a retrospective multicenter target trial emulation",
+   "title_zh": "T1-3外耳道SCC手术vs放疗目标试验模拟",
+   "journal": "Oral oncology",
+   "date": "2026-12-12",
+   "authors": [
+    "Wu CN",
+    "Chen WC",
+    "Wang YM",
+    "Luo SD",
+    "Li SH",
+    "Yang YH",
+    "Hwang CF",
+    "Chan KC",
+    "Yang CH"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43179894/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 44,
+   "sample_note": "n=44",
+   "tier": "A",
+   "domain": "其他",
+   "methods": [
+    "causal"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "颌面肿瘤",
+   "one_line": "n=44回顾性目标试验模拟，PS-IPW加权后ESS仅42，OS/DFS差异未定",
+   "so_what": "仅背景；目标试验模拟框架可借但瘤位与样本量远不及q5需求",
+   "caution": "RT组仅11例，加权后ESS≈42，统计效能极低",
+   "score": {
+    "final": 15.3,
+    "match": 5.0,
+    "novelty": 35.0,
+    "rigor": 30.0,
+    "impact": 15.0,
+    "transfer": 20.0
+   },
+   "heuristic": 42.6,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 15.0,
+    "design": 15,
+    "sample": 4.4,
+    "fresh": 6.0,
+    "method": 2.2
+   },
+   "abstract": "OBJECTIVE: External auditory canal squamous cell carcinoma (EAC SCC) is rare, and evidence comparing initial treatment strategies for T1-T3 disease is limited. We emulated a target trial to compare surgery-based with radiotherapy-based initial treatment strategies in patients with T1-T3 EAC SCC. STUDY DESIGN: Retrospective multicenter cohort study (target trial emulation). SETTING: Multicenter clinical database across tertiary referral centers, 2007-2022. METHODS: We specified the protocol of a hypothetical pragmatic trial and emulated it with the Chang Gung Research Database linked to the Taiwan Cancer Registry. Fifty-five patients with clinical T1-T3 disease (surgery-based, n = 44; radiotherapy-based, n = 11) were followed from diagnosis. Measured confounding was addressed with propensity score based inverse probability of treatment weighting, multiple imputation, and robust variance estimation. Outcomes were overall survival (OS), time to progression (TTP), and disease-specific survival (DSS). RESULTS: Weighting substantially improved covariate balance (effective sample size, 42.1 and 8.9), with residual imbalance in T category. Hazard ratios for the surgery-based versus the radiotherapy-based strategy were 0.59 (95 % CI, 0.21-1.63) for OS, 0.80 (0.17-3.66) for TTP, 0.50 (0.13-1.94) for cause-specific DSS, and 0.53 (0.13-2.11) for subdistribution DSS. Weighted 2-year OS was 89.2 % versus 60.3 % (mortality risk difference, -29 percentage points; 95 % CI, -62 to 4). The OS hazard ratio was 0.25 (0.07-0.92) within 24 months and 1.34 (0.32-5.69) thereafter. CONCLUSION: Hazard ratios for death and disease-specific death favored a surgery-based initial strategy, but the estimates were imprecise, compatible with no difference, and vulnerable to residual confounding. These hypothesis-generating findings require confirmation in larger collaborative studies.",
+   "tags": [
+    "External auditory canal carcinoma",
+    "Propensity score",
+    "Radiotherapy",
+    "Squamous cell carcinoma",
+    "Surgery",
+    "Target trial emulation"
+   ]
+  },
+  {
+   "id": "10.1111/cdoe.70160",
+   "pmid": "43180447",
+   "doi": "10.1111/cdoe.70160",
+   "title": "Distributional Cost-Effectiveness Analysis of Mandibular Two-Implant Overdenture Versus Conventional Dentures Among Adults Aged 55 Years and Older With Mandibular Edentulism in Brazil",
+   "title_zh": "下颌双种植体覆盖义齿分配性CEA",
+   "journal": "Community dentistry and oral epidemiology",
+   "date": "2026-12-12",
+   "authors": [
+    "Schulz S",
+    "Listl S"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43180447/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "种植/卫生经济",
+   "one_line": "基于已发表CEA扩展分配性分析，最穷五分位未修复率19.7% vs 最富2.0%",
+   "so_what": "仅背景；卫生经济学方法不服务于q1-q5任何机制问题",
+   "caution": "模型依赖文献假设，非实证数据",
+   "score": {
+    "final": 13.0,
+    "match": 5.0,
+    "novelty": 25.0,
+    "rigor": 35.0,
+    "impact": 20.0,
+    "transfer": 5.0
+   },
+   "heuristic": 33.3,
+   "breakdown": {
+    "topic": 7.3,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To evaluate the distributional benefits and costs of mandibular two-implant overdentures compared with conventional mandibular prostheses across income quintiles and, through this comparison, illustrate the use of distributional cost-effectiveness analysis (DCEA) in oral health. METHODS: An already published cost-effectiveness analysis (CEA) was used and extended to a DCEA. Income quintile was used as the equity-relevant variable. National oral health survey data from Brazil (2023) were used to estimate the distribution of oral health states across quintiles, and a literature review informed assumption. Quintile-specific population benefits and costs were calculated. Equity was assessed using the slope index of inequality, the Gini index, and the Kolm-Pollak equally distributed equivalent (EDE). RESULTS: Substantial inequalities were observed, with unrehabilitated mandibular edentulism affecting 19.7% of the poorest quintile compared with 2.0% of the richest quintile. Across the entire modelled population, including recipients and non-recipients, mean accumulated quality-adjusted prosthesis years (QAPYs) per person were 11.49 under the mandibular two-implant overdenture strategy and 10.98 under the conventional prosthesis strategy. The Gini index was lower for mandibular two-implant overdentures (0.01) than for conventional prostheses (0.02), as was the slope index of inequality (0.57 vs. 1.64). On the equity-impact plane, mandibular two-implant overdentures provided higher population net health benefits (NHB) and reduced relative inequality. However, the equity-adjusted decision depended on assumptions about the threshold, inequality aversion, and the distribution of opportunity costs. CONCLUSIONS: Distributional cost-effectiveness analysis showed that conclusions may differ from conventional cost-effectiveness analysis by making explicit the trade-offs between net health benefits and their distribution across income groups.",
+   "tags": [
+    "dental implants",
+    "dental prosthesis",
+    "distributional cost‐effectiveness analysis",
+    "economic evaluations",
+    "edentulous mouth",
+    "health equity"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1111/jcpe.70234",
+   "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard-Length Implants: A Nationwide Retrospective Propensity-Matched Cohort Study",
+   "journal": "Journal of clinical periodontology",
+   "date_shown": "2026-11-28",
+   "score": 43.2,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
+   "days_waiting": 16
+  },
+  {
+   "id": "10.1111/iej.70317",
+   "title": "Epigenome Editing in Endodontics: Current Evidence and Translational Prospects",
+   "journal": "International endodontic journal",
+   "date_shown": "2026-11-28",
+   "score": 38.3,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
+   "days_waiting": 16
+  },
+  {
+   "id": "10.1007/s00784-026-07306-8",
+   "title": "Can preventive dental interventions trigger MRONJ? A retrospective cohort study on prevention protocols and healing time before antiresorptive therapy",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 37.8,
+   "one_line": "",
+   "cluster": "儿童口腔与预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086463/",
+   "days_waiting": 16
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107204",
+   "title": "Full-arch immediate function rehabilitations using Extramaxillary Zygomatic Implants in the severely atrophic maxillae: Retrospective study with 9.5 to 20 years of follow-up",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-11-28",
+   "score": 36.6,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085649/",
+   "days_waiting": 16
+  },
+  {
+   "id": "10.1007/s00784-026-07309-5",
+   "title": "Effects of waiting-room-initiated music on self-reported dental anxiety, physiological responses, and cortisol-oxytocin relationship during restorative dental treatment",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 34.2,
+   "one_line": "",
+   "cluster": "其他",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097174/",
+   "days_waiting": 16
+  },
+  {
+   "id": "10.1111/eos.70173",
+   "title": "Exploring the proteomic landscape of enamel beyond molar incisor hypomineralization opacities: An LC-MS study",
+   "journal": "European journal of oral sciences",
+   "date_shown": "2026-11-28",
+   "score": 32.4,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43096132/",
+   "days_waiting": 16
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}
