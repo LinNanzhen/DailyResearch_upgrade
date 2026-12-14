@@ -200,7 +200,7 @@
           <div><dt>诊断 / 证据</dt><dd>${findings ? `<ul class="findings">${findings}</ul>` : ""}${deep.effect ? `<p class="effect"><span>效应量</span>${esc(deep.effect)}</p>` : ""}</dd></div>
           <div><dt>处理 / 与我</dt><dd>${esc(deep.relation)}${deep.transferable ? `<p class="transfer">可迁移：${esc(deep.transferable)}</p>` : ""}</dd></div>
         </dl>`
-      : `<p class="fallback-note">这一班没有接模型，所以没有精读卡。下面是摘要原文；接入后会变成「主诉 / 检查 / 诊断 / 处理」四段。</p>
+      : `<p class="fallback-note">未生成通过检查的精读卡，以下仅显示摘要。</p>
          <p class="fallback">${esc((p.abstract || "").slice(0, 1200))}…</p>`;
 
     const limits = (deep.limitations || []).length
@@ -215,6 +215,13 @@
       ? `<p class="glossary">${deep.glossary.map((g) => `<span><b>${esc(g.en)}</b> ${esc(g.cn)}</span>`).join(" ")}</p>`
       : "";
 
+    const f = p.figure;
+    const hasFigure = f &&
+      /^https:\/\/pmc-oa-opendata\.s3\.amazonaws\.com\/PMC\d+\.\d+\/[\w.-]+\.(?:jpe?g|png|gif|webp)$/i.test(f.url) &&
+      /^https:\/\/pmc\.ncbi\.nlm\.nih\.gov\/articles\/PMC\d+\/$/.test(f.source) &&
+      /^https:\/\/creativecommons\.org\/(?:licenses\/by\/[\d.]+|publicdomain\/zero\/1\.0)\/$/.test(f.license_url);
+    const originalFigure = hasFigure ? `<figure><a href="${esc(f.source)}" target="_blank" rel="noopener"><img loading="lazy" src="${esc(f.url)}" alt="原文 ${esc(f.label)}" style="max-width:100%;height:auto"></a><figcaption class="muted">原文 ${esc(f.label)} · ${esc(f.credit)} · <a href="${esc(f.license_url)}">${esc(f.license)}</a></figcaption></figure>` : "";
+    const basis = p.evidence_basis ? `<p class="muted">解读依据：${p.evidence_basis === "open_fulltext" ? "开放全文摘录" : "仅摘要"}</p>` : "";
     const pdf = p.pmcid ? `https://europepmc.org/articles/${esc(p.pmcid)}?pdf=render` : "";
 
     return `
@@ -229,6 +236,8 @@
             ${p.one_line ? `<p class="one-sentence">${esc(p.one_line)}</p>` : ""}
             ${scoreBlock(p.score)}
           </header>
+          ${basis}
+          ${originalFigure}
           ${chart}
           ${limits}
           ${asks}
@@ -248,8 +257,8 @@
   function qualityBadge(p) {
     const q = p.deep && p.deep.quality;
     if (!q) return "";
-    const label = q.repaired_by ? `质检 ${Math.round(q.score)} · ${q.repaired_by} 重写` : `质检 ${Math.round(q.score)}`;
-    return `<span class="tier ${q.passed ? "" : "tier-bad"}">${esc(label)}</span>`;
+    const label = q.repaired_by ? `结构 ${Math.round(q.score)} · ${q.repaired_by} 重写` : `结构 ${Math.round(q.score)}`;
+    return `<span class="tier ${q.passed ? "" : "tier-bad"}">${esc(label)} · ${q.judge_score == null ? "未经模型复核" : `模型复核 ${Math.round(q.judge_score)}`}</span>`;
   }
 
   function renderMust(d) {

@@ -7,7 +7,7 @@ from __future__ import annotations
 import json
 import sys
 import unittest
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -255,7 +255,7 @@ class TestRender(unittest.TestCase):
         json.dumps(day, ensure_ascii=False)  # must be serialisable
 
     def test_backlog_rotation(self):
-        items = [{"id": "old", "date_shown": "2026-10-30", "score": 50}]
+        items = [{"id": "old", "date_shown": (date.today() - timedelta(days=1)).isoformat(), "score": 50}]
         picks = [fake_paper(id="new")]
         kept = render.update_backlog(items, picks, max_age=21, quota=3)
         ids = [i["id"] for i in kept]

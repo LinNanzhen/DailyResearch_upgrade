@@ -36,7 +36,6 @@ jobs:
 
       - name: Repair deep-read cards
         env:
-          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
           AGNES_API_KEY: ${{ secrets.AGNES_API_KEY || secrets.AGNES }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}

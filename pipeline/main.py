@@ -9,7 +9,7 @@ import traceback
 from datetime import date, timedelta
 from typing import Any, Dict, List
 
-from . import analyze, fetch, quality, render, score
+from . import analyze, article_source, fetch, quality, render, score
 from .llm import AgnesLLM, LLMError
 from .settings import ROOT, load_profile, journal_tiers
 
@@ -120,16 +120,23 @@ def run(args: argparse.Namespace) -> int:
     log(f"[4/6] 选定：精读 {len(musts)} 篇 + 速览 {len(scans)} 篇")
 
     ai_ok = use_llm and any(p.get("ai") for p in musts + scans if p)
-    judge_client = quality.make_judge(profile)
-    repair_client = quality.make_repair(profile)
+    can_read = llm.enabled and not args.no_llm
+    judge_client = quality.make_judge(profile) if can_read else None
+    repair_client = quality.make_repair(profile) if can_read else None
     if judge_client:
-        log(f"      质检模型：{judge_client.model}（opencode go）")
+        log(f"      质检模型：{judge_client.model}（Agnes）")
     if repair_client:
-        log(f"      修复模型：{repair_client.model}（opencode go）")
+        log(f"      修复模型：{repair_client.model}（Agnes）")
 
     for idx, m in enumerate(musts, start=1):
+        source = article_source.lookup(m)
+        m["evidence_basis"] = "open_fulltext" if source.get("evidence") else "abstract"
+        for key in ("pmcid", "evidence", "figure"):
+            if source.get(key):
+                m[key] = source[key]
+        log(f"      精读 {idx} 来源：{m['evidence_basis']}｜原图 {bool(m.get('figure'))}")
         deep = None
-        if ai_ok:
+        if can_read:
             try:
                 deep = analyze.deep_read(llm, profile, m)
             except (LLMError, Exception) as exc:  # noqa: BLE001
@@ -141,9 +148,9 @@ def run(args: argparse.Namespace) -> int:
             deep, m, profile,
             judge_client=judge_client,
             repair_client=repair_client,
-            primary_client=llm if llm.enabled else None,
+            primary_client=llm if can_read else None,
         )
-        m["deep"] = deep
+        m["deep"] = deep if record["passed"] else None
         if record["passed"]:
             log(f"      精读卡 {idx} 质检通过（{record['score']:.0f} 分"
                 + (f"，judge {record['judge_score']:.0f}" if record.get("judge_score") is not None else "")
@@ -192,7 +199,8 @@ def run(args: argparse.Namespace) -> int:
         "ai": bool(ai_ok),
         "feedback_files": feedback.get("files", 0),
         "calls": llm.usage().get("calls", 0),
-        "quality_failed": len([m for m in musts if ((m.get("deep") or {}).get("quality") or {}).get("passed") is False]),
+        "quality_failed": sum(not m.get("deep") for m in musts) if can_read else 0,
+        "original_figures": sum(bool(m.get("figure")) for m in musts),
         "quality_repaired": len([m for m in musts if ((m.get("deep") or {}).get("quality") or {}).get("repaired_by")]),
     }
     day = render.build_day(

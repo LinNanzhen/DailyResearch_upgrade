@@ -162,11 +162,11 @@ class TestHeaders(unittest.TestCase):
 class TestClientFactory(unittest.TestCase):
     def test_missing_key(self):
         with patch.dict("os.environ", {}, clear=True):
-            self.assertIsNone(quality.make_client({"model": "mimo-v2.6-flash", "enabled": True}))
+            self.assertIsNone(quality.make_judge({"quality": {"judge": {"enabled": True}}}))
 
     def test_disabled(self):
-        with patch.dict("os.environ", {"OPENCODE_API_KEY": "x"}, clear=True):
-            self.assertIsNone(quality.make_client({"enabled": False}))
+        with patch.dict("os.environ", {"AGNES_API_KEY": "x"}, clear=True):
+            self.assertIsNone(quality.make_judge({"quality": {"enabled": False}}))
 
 
 if __name__ == "__main__":

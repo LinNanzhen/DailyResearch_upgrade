@@ -45,11 +45,10 @@ GitHub Actions 每天 05:30 自动跑：**一封邮件 + 一个网页**，内容
 
 ## 接入（3 步，约 5 分钟）
 
-1. **拿 Key**：到 [platform.agnes-ai.com](https://platform.agnes-ai.com) 注册 → API Keys → 新建；质检还需要 [OpenCode Go](https://opencode.ai/console) 的 `OPENCODE_API_KEY`（见下文「质检与自动修复」）。
+1. **拿 Key**：到 [platform.agnes-ai.com](https://platform.agnes-ai.com) 注册 → API Keys → 新建；精读、事实复核和重写共用这个 Key。
    模型用 `agnes-2.5-flash`（OpenAI 兼容，当前限免；价格以 [官方定价页](https://agnes-ai.com/docs/pricing) 为准）。
 2. **存 Secret**：本仓库 `Settings → Secrets and variables → Actions → New repository secret`
    - Name: `AGNES_API_KEY`（也兼容你已有的 `AGNES`）｜Secret: 你的 Agnes Key
-   - Name: `OPENCODE_API_KEY`（可选，质检 + MiMo 重写）｜Secret: OpenCode Go 的 Key
    - Name: `RESEND_API_KEY`（可选，邮件）｜Secret: Resend 的 Key
 3. **开权限并试跑**：`Settings → Actions → General → Workflow permissions` 选 **Read and write**；
    然后 `Actions → daily-digest → Run workflow` 手动跑一次。
@@ -98,27 +97,13 @@ Gmail 要先开两步验证才能生成[应用专用密码](https://myaccount.go
 
 ## 质检与自动修复
 
-每张精读卡生成后要过三道关，全部记录在 `deep.quality` 里，页面和邮件都会显示「质检 92 · 已重写」这类标记。
+精读、模型复核和最多一次重写都用配置中的 Agnes 模型，不需要 OpenCode。修复仍不通过时，当天只显示摘要；没有模型复核时不会把结构分说成事实复核分。
 
-| 层 | 谁来做 | 查什么 | 失败后 |
-|---|---|---|---|
-| 1. 规则质检 | 本地代码，无需 Key | 字段为空/占位符、证据不足 2 条、追问不足、文本截断、多条证据文案重复 | 进第 2 层 |
-| 2. 评委复核 | OpenCode Go（默认 `glm-5.3-flash`） | 完整性、是否忠实于摘要（禁止编造数字）、是否具体 | 进第 3 层 |
-| 3. 重写 | OpenCode Go（`mimo-v2.6-flash`） | 带着前两层的 `problems` 重新生成，再走一次规则质检 + 评委 | 仍不过就标记「质检未过」 |
+### 原文图和全文
 
-### 需要加一个 Secret
+只对已选精读尝试匹配 DOI/PMID，通过 [PMC Cloud Service](https://pmc.ncbi.nlm.nih.gov/tools/cloud/) 读取许可明确的开放正文。将可取得的结果、方法和讨论摘录传给 Agnes，并区分「开放全文摘录」与「仅摘要」。每篇最多显示一张可确认许可、未见独立版权声明的论文原图；优先结果图，标明来源与许可证。图片直接链接到 PMC 的原始媒体文件，不使用模型生成图。不满足条件时保留原文链接和摘要，不强行配图。
 
-`OPENCODE_API_KEY`（Settings → Secrets and variables → Actions）。
-
-获取方式：登录 [OpenCode Console](https://opencode.ai/console)，订阅 Go（$10/月），在 Console 复制 API key。模型走 OpenAI 兼容端点：
-
-```
-https://opencode.ai/inference/go/openai/v1
-model: glm-5.3-flash   # 质检
-model: mimo-v2.6-flash # 重写
-```
-
-没有这个 Key 时，第 1 层规则质检仍然工作，只是不会调用评委、也不会自动重写；卡片上会显示规则质检的分数。
+没有可用全文时，可通过[科研通](https://www.ablesci.com/)按 DOI 另作个人阅读。不会自动发布求助、消耗积分或将科研通互助文件、截图及图表放到邮件或公开归档中。
 
 ### 修复已经生成的那一天
 
@@ -128,7 +113,7 @@ model: mimo-v2.6-flash # 重写
 - **本地**：
 
 ```bash
-export OPENCODE_API_KEY=...
+export AGNES_API_KEY=...
 python -m pipeline.repair --date 2026-11-11
 python -m pipeline.repair --date 2026-11-11 --dry-run   # 只看分数，不写文件
 ```
@@ -183,7 +168,7 @@ export AGNES_API_KEY=sk-...        # 不设也能跑，只是没有精读卡
 python -m pipeline.main --dry-run  # 只看排序，不写文件
 python -m pipeline.main            # 写入 data/ notes/ state/
 
-python -m unittest discover -s tests -v   # 28 个离线测试
+python -m unittest discover -s tests -v   # 离线测试
 python -m http.server 8000                # 打开 http://localhost:8000
 ```
 

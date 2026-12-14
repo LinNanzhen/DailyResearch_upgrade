@@ -1,8 +1,7 @@
 """Repair an existing digest in place: python -m pipeline.repair --date 2026-11-11
 
 Useful when a run produced empty or truncated deep-read cards and you don't want
-to wait for tomorrow's crawl. Requires OPENCODE_API_KEY (MiMo-V2.6-Flash via
-OpenCode Go). Cards that already pass the gate are left untouched.
+to wait for tomorrow's crawl. Requires AGNES_API_KEY. Cards that already pass the gate are left untouched.
 """
 from __future__ import annotations
 
@@ -27,10 +26,8 @@ def repair_day(date: str, profile: Dict[str, Any], dry_run: bool = False, send_e
     repair_client = quality.make_repair(profile)
     primary = quality.primary_client(profile)
     if not repair_client and not (primary and primary.enabled):
-        print("缺少 OPENCODE_API_KEY，且没有可用的 AGNES_API_KEY，无法修复。")
+        print("没有可用的 AGNES_API_KEY，无法修复。")
         return 2
-    if not repair_client:
-        print("提示：未配置 OPENCODE_API_KEY，本次用 Agnes 重试；配置后会自动改用 MiMo-V2.6-Flash。")
     print(f"评委：{judge.model if judge else '仅规则'}｜修复：{repair_client.model if repair_client else primary.model}｜共 {len(musts)} 篇精读")
 
     repaired = 0

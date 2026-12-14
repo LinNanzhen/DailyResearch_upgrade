@@ -11,6 +11,8 @@ Nothing is sent when no credentials are present; the digest itself still runs.
 """
 from __future__ import annotations
 
+from .article_source import safe_figure
+
 import html as html_lib
 import os
 import smtplib
@@ -81,7 +83,8 @@ def quality_note(p: Dict[str, Any]) -> str:
     q = ((p.get("deep") or {}).get("quality") or {})
     if not q:
         return ""
-    label = f"质检 {round(float(q.get('score') or 0))} 分"
+    label = f"结构 {round(float(q.get('score') or 0))} 分"
+    label += f" · 模型复核 {q['judge_score']:.0f}" if q.get("judge_score") is not None else " · 未经模型复核"
     if q.get("repaired_by"):
         label += f" · 由 {q['repaired_by']} 重写"
     if not q.get("passed"):
@@ -111,6 +114,14 @@ def _must_read_block(p: Dict[str, Any], day: Dict[str, Any], cfg: Dict[str, Any]
     score_txt = f"{round(float(score))}" if score is not None else "—"
 
     rows: List[str] = []
+    if p.get("evidence_basis"):
+        basis = "开放全文摘录" if p["evidence_basis"] == "open_fulltext" else "仅摘要"
+        rows.append(f'<tr><td style="padding-top:10px;color:{MUTED}">解读依据：{basis}</td></tr>')
+    if figure := safe_figure(p):
+        rows.append(f"""<tr><td style="padding-top:15px">
+          <a href="{_esc(figure['source'])}"><img alt="原文 {_esc(figure['label'])}" src="{_esc(figure['url'])}" style="max-width:100%;height:auto;display:block"></a>
+          <div style="font-size:12px;color:{MUTED}"><a href="{_esc(figure['source'])}">原文 {_esc(figure['label'])}</a> · {_esc(figure['credit'])} · <a href="{_esc(figure['license_url'])}">{_esc(figure['license'])}</a></div>
+        </td></tr>""")
     if deep:
         findings = deep.get("findings") or []
         findings_html = "".join(
@@ -160,7 +171,7 @@ def _must_read_block(p: Dict[str, Any], day: Dict[str, Any], cfg: Dict[str, Any]
         rows.append(f"""
         <tr><td style="padding:18px 0 0">
           <div style="font-family:{MONO};font-size:10.5px;line-height:1.7;color:{MUTED};border-left:2px solid {BORDER};padding:8px 12px">
-            本次未接入模型，没有精读卡。下面是摘要。
+            未生成通过检查的精读卡，以下仅显示摘要。
           </div>
           <div style="font-size:14px;line-height:1.8;color:{MUTED};margin-top:12px">{_esc((p.get("abstract") or "")[:900])}…</div>
         </td></tr>""")

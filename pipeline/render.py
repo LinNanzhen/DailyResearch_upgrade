@@ -6,6 +6,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
+from .article_source import safe_figure
 from .settings import DAILY_DIR, DATA_DIR, NOTES_DIR, ROOT, STATE_DIR
 
 CST = timezone(timedelta(hours=8))
@@ -40,6 +41,10 @@ def paper_payload(p: Dict[str, Any]) -> Dict[str, Any]:
     out = {k: p.get(k) for k in keys}
     out["abstract"] = (p.get("abstract") or "")[:2400]
     out["tags"] = (p.get("keywords") or [])[:6]
+    if p.get("evidence_basis"):
+        out["evidence_basis"] = p["evidence_basis"]
+    if paper_figure := safe_figure(p):
+        out["figure"] = paper_figure
     return out
 
 
@@ -244,9 +249,15 @@ def _must_markdown(must: Dict[str, Any], index: int, total: int) -> List[str]:
         f"- 链接：{must.get('url')}",
         "",
     ]
+    if figure := safe_figure(must):
+        lines += [f"![{figure['label']}]({figure['url']})",
+                  f"[原文]({figure['source']}) · {figure['credit']} · [{figure['license']}]({figure['license_url']})", ""]
+    if must.get("evidence_basis"):
+        basis = "开放全文摘录" if must["evidence_basis"] == "open_fulltext" else "仅摘要"
+        lines += [f"解读依据：{basis}。", ""]
     if not deep:
         return lines + [
-            "> 本次未启用模型，没有生成精读卡。以下为摘要原文。",
+            "> 未生成通过检查的精读卡，以下仅显示摘要。",
             "",
             f"{must.get('abstract', '')[:1200]}",
             "",
