@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-15T08:11:06+08:00",
+ "updated_at": "2026-12-15T23:37:26+08:00",
  "latest": "2026-12-15",
  "days": [
   {
    "date": "2026-12-15",
-   "must_title": "An Episymbiotic Bacterium Suppresses Prophage Activation to Protect Its Host Bacterium under Oxidative Competition",
-   "must_title_zh": "共生菌抑制噬菌体激活保护宿主菌",
-   "cluster": "口腔微生物组",
-   "count": 8,
+   "must_title": "Management of Dental Biofilm-Induced Gingivitis: The EFP S3-Level Clinical Practice Guideline",
+   "must_title_zh": "牙菌膜性牙龈炎管理：EFP S3级临床实践指南",
+   "cluster": "牙周指南",
+   "count": 10,
    "ai": true
   },
   {
