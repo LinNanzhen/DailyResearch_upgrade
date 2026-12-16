@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-15T23:37:26+08:00",
- "latest": "2026-12-15",
+ "updated_at": "2026-12-16T17:37:17+08:00",
+ "latest": "2026-12-16",
  "days": [
+  {
+   "date": "2026-12-16",
+   "must_title": "Osseointegration: A Regenerative Checkpoint Framework From Surgical Trauma to Functional Loading",
+   "must_title_zh": "骨结合：从手术创伤到功能性负载的再生检查点框架",
+   "cluster": "种植体周免疫",
+   "count": 10,
+   "ai": true
+  },
   {
    "date": "2026-12-15",
    "must_title": "Management of Dental Biofilm-Induced Gingivitis: The EFP S3-Level Clinical Practice Guideline",

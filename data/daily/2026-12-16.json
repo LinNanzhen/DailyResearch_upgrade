@@ -1,0 +1,923 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T17:37:17+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 13877,
+  "completion_tokens": 18212
+ },
+ "stats": {
+  "candidates": 86,
+  "raw": 86,
+  "fetched": 13,
+  "raw_dropped_type": 7,
+  "no_abstract": 0,
+  "gated": 13,
+  "scored": 7,
+  "shown": 10,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 6,
+  "quality_failed": 1,
+  "original_figures": 0,
+  "quality_repaired": 0
+ },
+ "must_read": {
+  "id": "10.1111/jre.70198",
+  "pmid": "43190352",
+  "doi": "10.1111/jre.70198",
+  "title": "Osseointegration: A Regenerative Checkpoint Framework From Surgical Trauma to Functional Loading",
+  "title_zh": "骨结合：从手术创伤到功能性负载的再生检查点框架",
+  "journal": "Journal of periodontal research",
+  "date": "2026-12-15",
+  "authors": [
+   "Gruber R",
+   "Kampleitner C",
+   "Miron RJ",
+   "Helms J"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43190352/",
+  "pmcid": "",
+  "cited_by": 0,
+  "design": "review",
+  "design_label": "综述",
+  "design_level": 3,
+  "sample_n": null,
+  "sample_note": "",
+  "tier": "B",
+  "domain": "种植与骨再生",
+  "methods": [
+   "single-cell"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "is_open_access": false,
+  "cluster": "种植体周免疫",
+  "one_line": "将骨结合重构为五段再生检查点，串联scRNA-seq/空间组学揭示巨噬-破骨-血管-祖细胞互作",
+  "so_what": "q1直接可用：按检查点设计免疫干预时间窗；q4材料表面可在特定检查点编程",
+  "caution": "叙述性综述非系统检索，五段框架未经独立验证",
+  "score": {
+   "final": 65.8,
+   "match": 82.0,
+   "novelty": 55.0,
+   "rigor": 45.0,
+   "impact": 60.0,
+   "transfer": 72.0
+  },
+  "heuristic": 64.2,
+  "breakdown": {
+   "topic": 35.0,
+   "journal": 10.0,
+   "design": 10,
+   "sample": 0.0,
+   "fresh": 7.0,
+   "method": 2.2
+  },
+  "abstract": "Osseointegration is the biological foundation of implant dentistry, yet it is often described as a static bone-implant contact rather than as a dynamic regenerative process. Classical histology established the sequence of clot formation, tissue resorption, and new bone deposition, while single-cell RNA sequencing, lineage tracing, spatial technologies, and contemporary skeletal biology now reveal the cellular interactions that organize this sequence. This narrative review interprets implant placement as a controlled bone injury that initiates an early catabolic phase of osteocyte damage, inflammatory recruitment, vascular reorganization, and osteoclast-mediated clearance, followed by an anabolic phase in which vascular-associated skeletal stem and progenitor cells generate woven bone. Neutrophils, macrophages, osteocytes, osteoclasts, endothelial cells, and osteogenic progenitors are integrated with RANKL, WNT, BMP, chemokine, and mechanotransduction pathways, and with the distinct biology of contact and distance osteogenesis. This review is organized around five interacting regenerative checkpoints: (1) preservation of viable peri-implant bone; (2) formation of an organized fibrin matrix and a resolving osteoimmune response; (3) restoration of local perfusion and establishment of a supportive vascular microenvironment; (4) recruitment and osteogenic commitment of skeletal progenitors; and (5) mechanical protection of the interface until secondary stability develops. This framework connects surgical trauma, implant design and surface properties, immediate placement, host regenerative reserve, and loading to either mineralized integration or fibrous repair, while distinguishing biological plausibility from clinically validated recommendations.",
+  "tags": [
+   "angiogenesis",
+   "bone regeneration",
+   "dental implants",
+   "mechanobiology",
+   "osseointegration",
+   "osteoimmunology"
+  ],
+  "evidence_basis": "abstract",
+  "deep": {
+   "title_zh": "骨结合：从手术创伤到功能性负载的再生检查点框架",
+   "one_sentence": "骨结合是受控骨损伤后五个序贯再生检查点的动态过程，而非静态骨-植体接触。",
+   "question": "骨结合能否被拆解为可独立干预的序贯再生检查点，且任一检查点失败是否决定性地使结局从矿化结合转为纤维修复？",
+   "design": "叙述性综述（narrative review）；无检索策略、纳入排除标准或偏倚评估报告；整合经典组织学序列、单细胞RNA测序、谱系示踪、空间组学与当代骨骼生物学文献，构建五交互检查点概念框架。",
+   "sample_desc": "现有材料未说明",
+   "findings": [
+    {
+     "claim": "种植体植入本质上是一次受控骨损伤，先经历分解代谢期（骨细胞损伤→炎症细胞募集→血管重排→破骨介导清除），再进入合成代谢期（血管相关骨骼干细胞/祖细胞生成编织骨）",
+     "evidence": "摘要将经典组织学序列（血凝块形成→组织吸收→新骨沉积）与scRNA-seq、谱系示踪、空间技术数据对接，但未报告具体数据集、细胞簇占比或时间窗数值"
+    },
+    {
+     "claim": "骨结合成败取决于五个交互检查点是否依次通过：①保留存活种植体周围骨；②有序纤维蛋白基质形成与骨免疫应答消退；③局部灌注恢复与血管微环境建立；④骨骼祖细胞募集与成骨定向；⑤二级稳定性形成前的力学保护",
+     "evidence": "五检查点为作者原创归纳；摘要未报告各检查点的时间窗、定量阈值或失败后的具体组织学表现"
+    },
+    {
+     "claim": "接触性成骨（contact osteogenesis）与距离性成骨（distance osteogenesis）在细胞来源与通路权重上存在生物学差异，不应混同",
+     "evidence": "摘要并列RANKL、WNT、BMP、趋化因子、力学转导通路并显式区分两类成骨，但未给出差异的具体分子标志物或动物验证数据"
+    },
+    {
+     "claim": "手术创伤、种植体设计与表面特性、即刻植入、宿主再生储备、负载状态为统一输入变量，输出为矿化结合或纤维修复两种结局",
+     "evidence": "摘要末段明确列出输入-输出关系，并强调须区分'生物学合理性（biological plausibility）'与'临床已验证建议'"
+    }
+   ],
+   "effect": "未报告（叙述性综述，无定量效应量与置信区间）",
+   "relation": "直接对应q1（种植体周免疫微环境中巨噬细胞极化、NETs、IL-1β轴如何决定骨结合成败）与q4（材料表面如何编程宿主免疫改变再生结局）；对q1提供新解释：将免疫应答定位为五检查点中第②点的'可消退'事件而非持续炎症，对q4提供新框架：表面特性被纳入输入变量但需经检查点④⑤的验证才能转化为再生收益。",
+   "why": "把'骨结合'从一个静态组织学终点改写为一条有方向、可中断的再生流水线，给临床医生一个'卡在哪一步'的诊断语言；同时把种植体表面从'促进骨贴附'升级为'编程检查点②③④的免疫-血管-祖细胞事件'，直接改变术前设计与术后随访节点的设计逻辑。",
+   "limitations": [
+    "叙述性综述，无系统检索、PRISMA流程或偏倚风险评估，五检查点的时序与交互权重缺乏定量验证，存在选择性引用风险",
+    "摘要将单细胞/空间组学、谱系示踪等作为支撑但未标注具体队列规模、物种或是否有人体数据，'生物学合理性'与'临床已验证'的边界在正文前无法核实",
+    "五检查点之间的交互（如检查点③血管恢复失败是否可被④祖细胞募集代偿）未给出阈值或动物实验佐证，临床转化路径模糊"
+   ],
+   "transferable": "（1）五检查点可改写为种植术后0-7天/2-4周/3-6月/6-12月的分阶段随访评估指标（微穿孔、纤维蛋白厚度、微血管密度、Osterix/Runx2表达、微动监测）；（2）接触vs距离成骨的区分可直接指导羟基磷灰石/钛酸铈等表面改性的设计目标——目标是启动距离成骨的Wnt/BMP信号而非仅接触成骨的机械互锁；（3…",
+   "followups": [
+    "检查点②中'纤维蛋白基质有序性'在人体种植体周围如何定量（μCT+偏振光？ELISA纤维蛋白原/纤溶酶原激活物比值？），现有哪篇RCT或前瞻性队列给过时间窗？",
+    "即刻植入（immediate placement）场景下，检查点①'保留存活周围骨'与检查点③'灌注恢复'在种植体周围<1 mm骨壁时是否互斥？有无小动物模型（大鼠/兔）量化最小存活骨厚度？",
+    "五检查点框架能否与孟德尔随机化结合：用RANKL/WNT/BMP通路相关SNP作为工具变量，检验检查点④'祖细胞成骨定向'是否为骨结合的因果环节而非仅仅是伴随现象？"
+   ],
+   "glossary": [
+    {
+     "en": "contact osteogenesis",
+     "cn": "接触性成骨（新骨直接沉积于植体表面）"
+    },
+    {
+     "en": "distance osteogenesis",
+     "cn": "距离性成骨（骨从周围骨小梁向内生长，不直接接触植体）"
+    },
+    {
+     "en": "regenerative checkpoint",
+     "cn": "再生检查点（序贯再生过程中必须通过的关键节点）"
+    },
+    {
+     "en": "fibrous repair",
+     "cn": "纤维修复（以纤维组织替代矿化骨，骨结合失败）"
+    },
+    {
+     "en": "skeletal stem/progenitor cells",
+     "cn": "骨骼干细胞/祖细胞（血管周围MSC谱系）"
+    },
+    {
+     "en": "secondary stability",
+     "cn": "二级稳定性（骨-植体界面矿化结合后的机械稳固）"
+    }
+   ],
+   "reading_minutes": 12,
+   "quality": {
+    "passed": true,
+    "score": 100.0,
+    "judge_score": null,
+    "problems": [
+     "transferable 似乎被截断"
+    ],
+    "repaired_by": "",
+    "attempts": 0
+   }
+  }
+ },
+ "must_reads": [
+  {
+   "id": "10.1111/jre.70198",
+   "pmid": "43190352",
+   "doi": "10.1111/jre.70198",
+   "title": "Osseointegration: A Regenerative Checkpoint Framework From Surgical Trauma to Functional Loading",
+   "title_zh": "骨结合：从手术创伤到功能性负载的再生检查点框架",
+   "journal": "Journal of periodontal research",
+   "date": "2026-12-15",
+   "authors": [
+    "Gruber R",
+    "Kampleitner C",
+    "Miron RJ",
+    "Helms J"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43190352/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [
+    "single-cell"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "种植体周免疫",
+   "one_line": "将骨结合重构为五段再生检查点，串联scRNA-seq/空间组学揭示巨噬-破骨-血管-祖细胞互作",
+   "so_what": "q1直接可用：按检查点设计免疫干预时间窗；q4材料表面可在特定检查点编程",
+   "caution": "叙述性综述非系统检索，五段框架未经独立验证",
+   "score": {
+    "final": 65.8,
+    "match": 82.0,
+    "novelty": 55.0,
+    "rigor": 45.0,
+    "impact": 60.0,
+    "transfer": 72.0
+   },
+   "heuristic": 64.2,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 2.2
+   },
+   "abstract": "Osseointegration is the biological foundation of implant dentistry, yet it is often described as a static bone-implant contact rather than as a dynamic regenerative process. Classical histology established the sequence of clot formation, tissue resorption, and new bone deposition, while single-cell RNA sequencing, lineage tracing, spatial technologies, and contemporary skeletal biology now reveal the cellular interactions that organize this sequence. This narrative review interprets implant placement as a controlled bone injury that initiates an early catabolic phase of osteocyte damage, inflammatory recruitment, vascular reorganization, and osteoclast-mediated clearance, followed by an anabolic phase in which vascular-associated skeletal stem and progenitor cells generate woven bone. Neutrophils, macrophages, osteocytes, osteoclasts, endothelial cells, and osteogenic progenitors are integrated with RANKL, WNT, BMP, chemokine, and mechanotransduction pathways, and with the distinct biology of contact and distance osteogenesis. This review is organized around five interacting regenerative checkpoints: (1) preservation of viable peri-implant bone; (2) formation of an organized fibrin matrix and a resolving osteoimmune response; (3) restoration of local perfusion and establishment of a supportive vascular microenvironment; (4) recruitment and osteogenic commitment of skeletal progenitors; and (5) mechanical protection of the interface until secondary stability develops. This framework connects surgical trauma, implant design and surface properties, immediate placement, host regenerative reserve, and loading to either mineralized integration or fibrous repair, while distinguishing biological plausibility from clinically validated recommendations.",
+   "tags": [
+    "angiogenesis",
+    "bone regeneration",
+    "dental implants",
+    "mechanobiology",
+    "osseointegration",
+    "osteoimmunology"
+   ],
+   "evidence_basis": "abstract",
+   "deep": {
+    "title_zh": "骨结合：从手术创伤到功能性负载的再生检查点框架",
+    "one_sentence": "骨结合是受控骨损伤后五个序贯再生检查点的动态过程，而非静态骨-植体接触。",
+    "question": "骨结合能否被拆解为可独立干预的序贯再生检查点，且任一检查点失败是否决定性地使结局从矿化结合转为纤维修复？",
+    "design": "叙述性综述（narrative review）；无检索策略、纳入排除标准或偏倚评估报告；整合经典组织学序列、单细胞RNA测序、谱系示踪、空间组学与当代骨骼生物学文献，构建五交互检查点概念框架。",
+    "sample_desc": "现有材料未说明",
+    "findings": [
+     {
+      "claim": "种植体植入本质上是一次受控骨损伤，先经历分解代谢期（骨细胞损伤→炎症细胞募集→血管重排→破骨介导清除），再进入合成代谢期（血管相关骨骼干细胞/祖细胞生成编织骨）",
+      "evidence": "摘要将经典组织学序列（血凝块形成→组织吸收→新骨沉积）与scRNA-seq、谱系示踪、空间技术数据对接，但未报告具体数据集、细胞簇占比或时间窗数值"
+     },
+     {
+      "claim": "骨结合成败取决于五个交互检查点是否依次通过：①保留存活种植体周围骨；②有序纤维蛋白基质形成与骨免疫应答消退；③局部灌注恢复与血管微环境建立；④骨骼祖细胞募集与成骨定向；⑤二级稳定性形成前的力学保护",
+      "evidence": "五检查点为作者原创归纳；摘要未报告各检查点的时间窗、定量阈值或失败后的具体组织学表现"
+     },
+     {
+      "claim": "接触性成骨（contact osteogenesis）与距离性成骨（distance osteogenesis）在细胞来源与通路权重上存在生物学差异，不应混同",
+      "evidence": "摘要并列RANKL、WNT、BMP、趋化因子、力学转导通路并显式区分两类成骨，但未给出差异的具体分子标志物或动物验证数据"
+     },
+     {
+      "claim": "手术创伤、种植体设计与表面特性、即刻植入、宿主再生储备、负载状态为统一输入变量，输出为矿化结合或纤维修复两种结局",
+      "evidence": "摘要末段明确列出输入-输出关系，并强调须区分'生物学合理性（biological plausibility）'与'临床已验证建议'"
+     }
+    ],
+    "effect": "未报告（叙述性综述，无定量效应量与置信区间）",
+    "relation": "直接对应q1（种植体周免疫微环境中巨噬细胞极化、NETs、IL-1β轴如何决定骨结合成败）与q4（材料表面如何编程宿主免疫改变再生结局）；对q1提供新解释：将免疫应答定位为五检查点中第②点的'可消退'事件而非持续炎症，对q4提供新框架：表面特性被纳入输入变量但需经检查点④⑤的验证才能转化为再生收益。",
+    "why": "把'骨结合'从一个静态组织学终点改写为一条有方向、可中断的再生流水线，给临床医生一个'卡在哪一步'的诊断语言；同时把种植体表面从'促进骨贴附'升级为'编程检查点②③④的免疫-血管-祖细胞事件'，直接改变术前设计与术后随访节点的设计逻辑。",
+    "limitations": [
+     "叙述性综述，无系统检索、PRISMA流程或偏倚风险评估，五检查点的时序与交互权重缺乏定量验证，存在选择性引用风险",
+     "摘要将单细胞/空间组学、谱系示踪等作为支撑但未标注具体队列规模、物种或是否有人体数据，'生物学合理性'与'临床已验证'的边界在正文前无法核实",
+     "五检查点之间的交互（如检查点③血管恢复失败是否可被④祖细胞募集代偿）未给出阈值或动物实验佐证，临床转化路径模糊"
+    ],
+    "transferable": "（1）五检查点可改写为种植术后0-7天/2-4周/3-6月/6-12月的分阶段随访评估指标（微穿孔、纤维蛋白厚度、微血管密度、Osterix/Runx2表达、微动监测）；（2）接触vs距离成骨的区分可直接指导羟基磷灰石/钛酸铈等表面改性的设计目标——目标是启动距离成骨的Wnt/BMP信号而非仅接触成骨的机械互锁；（3…",
+    "followups": [
+     "检查点②中'纤维蛋白基质有序性'在人体种植体周围如何定量（μCT+偏振光？ELISA纤维蛋白原/纤溶酶原激活物比值？），现有哪篇RCT或前瞻性队列给过时间窗？",
+     "即刻植入（immediate placement）场景下，检查点①'保留存活周围骨'与检查点③'灌注恢复'在种植体周围<1 mm骨壁时是否互斥？有无小动物模型（大鼠/兔）量化最小存活骨厚度？",
+     "五检查点框架能否与孟德尔随机化结合：用RANKL/WNT/BMP通路相关SNP作为工具变量，检验检查点④'祖细胞成骨定向'是否为骨结合的因果环节而非仅仅是伴随现象？"
+    ],
+    "glossary": [
+     {
+      "en": "contact osteogenesis",
+      "cn": "接触性成骨（新骨直接沉积于植体表面）"
+     },
+     {
+      "en": "distance osteogenesis",
+      "cn": "距离性成骨（骨从周围骨小梁向内生长，不直接接触植体）"
+     },
+     {
+      "en": "regenerative checkpoint",
+      "cn": "再生检查点（序贯再生过程中必须通过的关键节点）"
+     },
+     {
+      "en": "fibrous repair",
+      "cn": "纤维修复（以纤维组织替代矿化骨，骨结合失败）"
+     },
+     {
+      "en": "skeletal stem/progenitor cells",
+      "cn": "骨骼干细胞/祖细胞（血管周围MSC谱系）"
+     },
+     {
+      "en": "secondary stability",
+      "cn": "二级稳定性（骨-植体界面矿化结合后的机械稳固）"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": null,
+     "problems": [
+      "transferable 似乎被截断"
+     ],
+     "repaired_by": "",
+     "attempts": 0
+    }
+   }
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107250",
+   "pmid": "43192796",
+   "doi": "10.1016/j.jdent.2026.107250",
+   "title": "Investigating the Impact of Varied Post Preparation Depths and Widths on the Trueness of Five Intraoral Scanners",
+   "title_zh": null,
+   "journal": "Journal of dentistry",
+   "date": "2026-12-15",
+   "authors": [
+    "Masri MA",
+    "Jaghsi AA"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43192796/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": 660,
+   "sample_note": "n=660 scans",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙体牙髓与龋病",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 27.5
+   },
+   "heuristic": 32.3,
+   "breakdown": {
+    "topic": 1.7,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 7.5,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To compare the trueness and completeness of direct digital post-space impressions obtained with five intraoral scanners (IOSs) across different preparation widths and depths. METHODS: Eighty maxillary anterior teeth meeting predefined eligibility criteria were decoronated and allocated to 16 preparation geometries according to post-space entrance width (1.6, 1.8, 2.1, or 2.3 mm) and depth (6, 8, 10, or 12 mm). Following endodontic treatment and standardized post-space preparation, each tooth was scanned twice with each of the five IOSs: Primescan, Medit i900, Trios 4, Trios 5, and Emerald S, yielding 800 STL files. Ten acquisitions per scanner-geometry were compared with micro-computed tomography reference models using CloudCompare. Root mean square (RMS) deviations were calculated when the apical extent was captured; otherwise, captured depth was measured. Log-transformed outcomes were analyzed using linear mixed-effects models accounting for repeated acquisitions within teeth, with Bonferroni-adjusted pairwise comparisons (α=.05). Reliability was assessed using intraclass correlation coefficients. RESULTS: RMS was evaluated in 660 scans and captured depth in 140, with significant scanner × geometry interactions for both outcomes (P≤.001). Primescan generally had the lowest RMS deviations, with significantly lower values than Trios 4 in 13 geometries and Trios 5 in 11 (adjusted P<.05). Trios scanners showed intermediate deviations, whereas Medit i900 and Emerald S exhibited higher deviations in selected geometries. Significant within-scanner RMS differences were more frequent for Emerald S and Medit i900. Both failed to capture the apex in seven geometries; Medit i900 captured significantly greater depth in two (adjusted P≤.028). Reliability was excellent. CONCLUSIONS: Scanner type and preparation geometry influenced the trueness and completeness of direct post-space acquisition. CLINICAL SIGNIFICANCE: Under controlled laboratory conditions, all scanners captured the apical extent of 6-mm-deep post spaces. At 1.6 × 12 mm, only Primescan captured complete geometry, whereas Trios 4/5 showed limited missing apical wall regions. Scan completeness should be verified before post-and-core fabrication; restoration adaptation was not evaluated.",
+   "tags": [],
+   "evidence_basis": "abstract"
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1038/s41467-026-79920-9",
+   "pmid": "43187618",
+   "doi": "10.1038/s41467-026-79920-9",
+   "title": "Retinoid signaling promotes frontonasal identity while repressing maxillary identity during craniofacial development",
+   "title_zh": null,
+   "journal": "Nature communications",
+   "date": "2026-12-14",
+   "authors": [
+    "Xu L",
+    "Dang Y",
+    "Wu Y",
+    "Omi-Sugihara M",
+    "Tsujimoto T",
+    "Wang Q",
+    "Nie X",
+    "Motooka D",
+    "Ohara H",
+    "Inubushi T",
+    "Yamaguchi M",
+    "Sandell LL"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43187618/",
+   "pmcid": "PMC13869767",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "牙周与宿主免疫",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 27.2
+   },
+   "heuristic": 32.0,
+   "breakdown": {
+    "topic": 2.0,
+    "journal": 15.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "Vertebrate facial development requires specification of embryonic facial prominences, modulated by epigenetic mechanisms that regulate the expression of essential genes in cranial neural crest cells (CNCCs). Here, using Rdh10 deficient mice, in which the frontonasal process (FNP) undergoes transformation toward a maxillary process-like identity during embryonic craniofacial development, we show that retinoid signaling not only supports FNP formation by activating FNP specific genes but also represses maxillary gene programs in frontonasal CNCCs. Consistent with this, reduced retinoid signaling results in ectopic expression of the maxillary transcription factors including Meis2. Further analysis identified Meis2 as a retinoid target, with reduced RARA and H3K27me3 occupancy at its regulatory region upon loss of Rdh10. These results not only advance our understanding of frontonasal prominence specification during embryonic craniofacial development and the evolutionary diversification of craniofacial structures but also offers valuable insights into the etiology and pathogenesis of craniofacial malformations such as orofacial clefts.",
+   "tags": []
+  },
+  {
+   "id": "10.1016/j.bone.2026.118210",
+   "pmid": "43186750",
+   "doi": "10.1016/j.bone.2026.118210",
+   "title": "Sulfate biology in skeletal development and mineralisation: A review on emerging mechanisms and clinical implications",
+   "title_zh": null,
+   "journal": "Bone",
+   "date": "2026-12-14",
+   "authors": [
+    "Lee KD",
+    "Summers KM",
+    "Eiby YA",
+    "Dawson PA"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43186750/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [
+    "multiomics"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 24.0
+   },
+   "heuristic": 28.2,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 2.2
+   },
+   "abstract": "Sulfate is an essential inorganic anion that supports skeletal development and maintenance, yet its role in bone biology remains under-recognised. Through its central role in sulfation reactions, sulfate maintains glycosaminoglycan structure, extracellular matrix organisation, and signalling pathways fundamental to cartilage and skeletal development. Genetic studies have established that severe defects in sulfate transport and sulfation cause skeletal dysplasias, while experimental models provide strong evidence that altered sulfate availability influences skeletal growth and endochondral ossification. Sulfate availability is regulated through a coordinated network involving dietary intake, metabolism, renal handling and numerous sulfate biology genes. Disruption of these pathways impairs proteoglycan sulfation, alters signalling, and contributes to skeletal abnormalities ranging from reduced bone mineral density to severe chondrodysplasias. Emerging transcriptomic studies further identify sulfate-related genes whose expression is associated with skeletal mineralisation pathways. However, these associations do not establish causal roles in mineralisation, and functional studies are required to determine whether the identified genes directly regulate skeletal development or reflect downstream consequences of mineralising cell differentiation.. Clinically, sulfate deficiency is of particular concern during critical periods of development. Preterm infants are especially vulnerable, as they rapidly develop sulfate deficiency owing to immature renal sulfate reabsorption, limited endogenous sulfate production, and the abrupt loss of placental sulfate supply at a time when skeletal mineralisation is accelerating rapidly. These observations raise the hypothesis that inadequate sulfate availability may contribute to osteopenia of prematurity. However, direct evidence establishing a causal role is currently lacking. Despite its importance, sulfate is rarely measured in clinical practice. This review synthesizes molecular, developmental and clinical evidence linking sulfate metabolism to skeletal growth and mineralisation, highlighting sulfate biology as an under-recognised determinant of skeletal development and a candidate pathway for further diagnostic and therapeutic innovation.",
+   "tags": [
+    "Bone mineralisation",
+    "Glycosaminoglycans",
+    "Skeletal development",
+    "Sulfate",
+    "Sulfate transporters",
+    "Sulfation"
+   ]
+  },
+  {
+   "id": "10.1007/s00784-026-07332-6",
+   "pmid": "43190799",
+   "doi": "10.1007/s00784-026-07332-6",
+   "title": "What keeps patients in hospital? penicillin resistance and anaerobic pathogens in odontogenic abscesses - an 8 year retrospective cohort study",
+   "title_zh": "牙源性脓肿中耐酶青霉素与厌氧菌对住院时长影响",
+   "journal": "Clinical oral investigations",
+   "date": "2026-12-15",
+   "authors": [
+    "Berkessy K",
+    "Groessing L",
+    "Rieder M",
+    "Barradas A",
+    "Zemann W",
+    "Michael S"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43190799/",
+   "pmcid": "9775288",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 889,
+   "sample_note": "n=889 adults",
+   "tier": "B",
+   "domain": "牙周炎通过哪些可验证的通…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "口腔感染",
+   "one_line": "889例回顾：耐酶青霉素+3.9天LOS，Prevotella/Fusobacterium+0.5天；贝叶斯层级模型",
+   "so_what": "仅背景；统计方法可借，但单中心回顾不满足因果推断要求",
+   "caution": "单中心回顾、培养瓶口偏倚、LOS多因素混杂",
+   "score": {
+    "final": 20.2,
+    "match": 25.0,
+    "novelty": 30.0,
+    "rigor": 35.0,
+    "impact": 30.0,
+    "transfer": 15.0
+   },
+   "heuristic": 43.9,
+   "breakdown": {
+    "topic": 4.1,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 7.9,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To assess the association of culture-derived microbial groups and penicillin resistance with length of hospital stay (LOS) in adults hospitalized for surgically treated odontogenic abscesses. MATERIALS AND METHODS: This retrospective cohort study included 889 adults hospitalized with surgically drained odontogenic abscesses between 2018 and 2025. Organisms cultured from intraoperative swabs were classified into 13 groups. LOS was analysed with a discrete-time model of daily discharge adjusted for age, sex, diabetes mellitus, malignancy, antiresorptive therapy and osteonecrosis; after a single joint likelihood-ratio test, group-specific associations were estimated with a Bayesian hierarchical model. RESULTS: Median LOS was 5 days (interquartile range 4-6). The microbial groups were jointly associated with LOS (p < 0.001). Penicillin resistance (6.6%) showed the strongest association, with an adjusted increase of 3.9 days (95% credible interval [CrI] 2.1-6.3). Anaerobic Gram-negative rods (mainly Prevotella and Fusobacterium) were associated with 0.5 additional days (95% CrI 0.1-0.9) and fungi with 1.7 days (95% CrI 0.2-3.0), the latter being sensitive to the seven longest stays. Enterococci, aerobic Gram-negative rods and other atypical organisms showed no clear association. CONCLUSIONS: Penicillin resistance and common oral anaerobes, rather than atypical pathogens, were associated with a prolonged hospital stay. These observational findings do not establish causality. CLINICAL RELEVANCE: Penicillin resistance, rather than the detection of atypical organisms, should prompt timely adjustment of antibiotic therapy; the microbial profile alone does not justify changing empirical treatment.",
+   "tags": [
+    "Hospitalized patients",
+    "Length of stay",
+    "Microbiology",
+    "Odontogenic abscess",
+    "Penicillin resistance",
+    "Retrospective cohort"
+   ]
+  },
+  {
+   "id": "10.1111/joor.70401",
+   "pmid": "43191397",
+   "doi": "10.1111/joor.70401",
+   "title": "Salivary Stress- and Pain-Related Biomarkers and Their Associations With Clinical and Psychological Features in Burning Mouth Syndrome",
+   "title_zh": "灼口综合征唾液应激/疼痛生物标志物与临床心理特征",
+   "journal": "Journal of oral rehabilitation",
+   "date": "2026-12-15",
+   "authors": [
+    "López-Pintor RM",
+    "Fernández Herranz A",
+    "Arce Paniagua ME",
+    "Caponio VCA",
+    "Ramírez L",
+    "Ivaylova K",
+    "Gonzalo V",
+    "González-Serrano J"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43191397/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "case_control",
+   "design_label": "病例对照",
+   "design_level": 4,
+   "sample_n": 26,
+   "sample_note": "n=26 patients",
+   "tier": "B",
+   "domain": "颌面肿瘤与分子机制",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "黏膜病",
+   "one_line": "26例BMS vs 26对照：皮质醇/多巴胺/β-内啡肽/α-淀粉酶无组间显著差异",
+   "so_what": "仅背景",
+   "caution": "n=26/组，ELISA灵敏度有限，阴性结果统计效力不足",
+   "score": {
+    "final": 10.0,
+    "match": 3.0,
+    "novelty": 12.0,
+    "rigor": 20.0,
+    "impact": 8.0,
+    "transfer": 3.0
+   },
+   "heuristic": 39.8,
+   "breakdown": {
+    "topic": 7.0,
+    "journal": 10.0,
+    "design": 12,
+    "sample": 3.8,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Burning Mouth Syndrome (BMS) is a chronic orofacial pain disorder with a multifactorial pathophysiology involving neuropathic, neuroendocrine and psychological mechanisms. OBJECTIVES: To compare salivary concentrations of cortisol, dopamine, β-endorphin and α-amylase between patients with BMS and controls, and to explore their associations with pain, psychological symptoms and oral health-related quality of life (OHRQoL). METHODS: This case-control observational study included 26 patients with BMS and 26 controls with comparable age and sex distributions. Unstimulated whole saliva was collected under standardized conditions and analysed using enzyme-linked immunosorbent assays to determine cortisol, dopamine, β-endorphin and α-amylase concentrations. Patients with BMS underwent clinical assessment and completed validated questionnaires evaluating pain intensity (VAS, McGill Pain Questionnaire), OHRQoL (OHIP-14), anxiety (GAD-7), depression (PHQ-9), somatic symptoms (PHQ-15) and psychological distress (SCL-90-R). RESULTS: No significant between-group differences were observed in salivary cortisol, dopamine, β-endorphin or α-amylase levels. Unadjusted analyses revealed positive correlations between α-amylase and β-endorphin. Within the BMS group, dopamine correlated positively with cortisol and negatively with anxiety scores. Cortisol was positively correlated with pain-related descriptors, while α-amylase was positively correlated with paranoid ideation scores. However, none of these biomarker-questionnaire correlations remained significant after Benjamini-Hochberg correction. CONCLUSION: Salivary cortisol, dopamine, β-endorphin and α-amylase levels did not discriminate between patients with BMS and controls. Although exploratory correlations suggested associations with pain-related and psychological variables. Further studies with larger samples are needed to clarify the potential relevance of these biomarkers and their clinical relevance.",
+   "tags": [
+    "burning mouth syndrome",
+    "cortisol",
+    "dopamine",
+    "saliva",
+    "α‐amylase",
+    "β‐endorphin"
+   ]
+  },
+  {
+   "id": "10.1007/s00784-026-07330-8",
+   "pmid": "43190815",
+   "doi": "10.1007/s00784-026-07330-8",
+   "title": "Transmucosal healing with simultaneous bone grafting in immediate and non-immediate implant placement: a systematic review and single-arm meta-analysis",
+   "title_zh": "同期植骨下透黏膜愈合种植体结局：系统评价与Meta",
+   "journal": "Clinical oral investigations",
+   "date": "2026-12-15",
+   "authors": [
+    "Liguori MG",
+    "Benincasa G",
+    "Pachiou A",
+    "Marchetti E",
+    "Thoma DS",
+    "Joda T"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43190815/",
+   "pmcid": "6704362",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": 441,
+   "sample_note": "n=441 patients",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": true,
+   "cluster": "种植骨再生",
+   "one_line": "20项研究441例显示同期植骨+透黏膜愈合存留率高，但单臂无对照无法归因",
+   "so_what": "临床决策参考；对机制课题无增量，可作背景引用",
+   "caution": "单臂Meta，混合前后瞻，偏倚风险未统一量化",
+   "score": {
+    "final": 41.5,
+    "match": 32.0,
+    "novelty": 28.0,
+    "rigor": 50.0,
+    "impact": 48.0,
+    "transfer": 20.0
+   },
+   "heuristic": 63.8,
+   "breakdown": {
+    "topic": 19.5,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 7.1,
+    "fresh": 7.0,
+    "method": 2.2
+   },
+   "abstract": "OBJECTIVES: To systematically evaluate the clinical and radiographic peri-implant outcomes of transmucosal healing in dental implants placed with simultaneous bone grafting procedures. METHODS: A systematic search of four electronic databases was conducted to identify clinical studies assessing a transmucosal (non-submerged, one-stage) implant healing mode combined with simultaneous bone grafting. Eligibility criteria were defined according to the PICOT framework. Randomized clinical trials, controlled studies, prospective and retrospective observational studies, and case series were considered. Primary outcome included implant survival, while secondary outcomes comprised marginal bone level changes, early complications and clinical parameters. Study selection, data extraction, and risk of bias assessment were independently performed by two reviewers. Outcomes were stratified by timing whenever feasible. RESULTS: Twenty studies including 441 patients and 474 dental implants were analyzed. Follow-up ranged from 4 months to 10 years. Implant survival was consistently high across the included studies. Pooled implant survival was 99.99% (95% CI: 99.43%-100.00%) for immediate and 100.0% for non-immediate implant placement (short-term, 95% CI: 99.87%-100.00%). The pooled early-complication rate remained low (5.7% for immediate and 6.4% for non-immediate protocols). Intra-surgical re-entry evaluations consistently demonstrated a favorable defect resolution combined with limited vertical bone remodeling. Marginal bone loss remained low for both, non-immediate (0.50 mm) and immediate (0.63 mm) implant placement protocols, although a considerable heterogeneity was observed across studies. CONCLUSIONS: Transmucosal healing combined with simultaneous bone grafting may be considered a treatment option, with high implant survival, low complication rates and limited interdental marginal bone loss. As these estimates derive from single-arm data, they do not allow conclusions on the relative efficacy of transmucosal versus submerged healing. CLINICAL RELEVANCE: Transmucosal healing with simultaneous bone grafting was associated with high implant survival, low complication rates, and limited interdental marginal bone loss.These findings support its use as a one-stage treatment option in selected cases, potentially avoiding a second surgical procedure.",
+   "tags": [
+    "Bone augmentation",
+    "Dental implants",
+    "Systematic review",
+    "Transmucosal healing. Guided bone regeneration"
+   ]
+  },
+  {
+   "id": "10.1111/odi.70604",
+   "pmid": "43190491",
+   "doi": "10.1111/odi.70604",
+   "title": "5/6 Nephrectomy Induces Subchondral Bone Loss and TMJ-OA-Like Cartilage Change in Mandibular Condyle",
+   "title_zh": null,
+   "journal": "Oral diseases",
+   "date": "2026-12-15",
+   "authors": [
+    "Yoshida M",
+    "Yanoshita M",
+    "Hirose N",
+    "Kita D",
+    "Kubo N",
+    "Ito S",
+    "Ogata S",
+    "Tanimoto K"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43190491/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "种植与骨再生",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 23.8
+   },
+   "heuristic": 28.0,
+   "breakdown": {
+    "topic": 2.0,
+    "journal": 10.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: Chronic kidney disease disrupts mineral homeostasis and is associated with skeletal abnormalities. Although chronic kidney disease has been associated with temporomandibular disorder symptoms, its effects on temporomandibular joint tissues remain unclear. This study aimed to characterize temporomandibular joint alterations in a 5/6 nephrectomy rat model. METHODS: Male Wistar rats underwent 5/6 nephrectomy at four and 5 weeks of age. Renal status and temporomandibular joint morphology were evaluated at 14 weeks using biochemical, micro-computed tomographic, histological, immunohistochemical, and western blot analyses. RESULTS: Nephrectomized rats exhibited renal abnormalities, reduced renal klotho expression, and elevated serum phosphate and parathyroid hormone levels. In the condyle, bone mineral density and bone volume fraction decreased, bone surface density increased, and condylar length shortened. Histological analyses revealed reduced osteocyte density, cartilage matrix loss, increased osteoclast density, cartilage thinning, and more nucleus-deficient hypertrophic chondrocytes. Receptor activator of nuclear factor kappa-B ligand and parathyroid hormone receptor type 1 expression increased, whereas osteoprotegerin and alkaline phosphatase expression decreased. CONCLUSIONS: Chronic kidney disease was associated with reduced bone mass, condylar shortening, cartilage matrix loss, and altered bone remodeling markers. These findings suggest that chronic kidney disease-associated mineral and bone disorders may affect the temporomandibular joint.",
+   "tags": []
+  },
+  {
+   "id": "10.1111/eos.70182",
+   "pmid": "43191402",
+   "doi": "10.1111/eos.70182",
+   "title": "Does higher push-out bond strength reflect dye penetration and apatite-like precipitation in resin-modified calcium silicate cements?",
+   "title_zh": null,
+   "journal": "European journal of oral sciences",
+   "date": "2026-12-15",
+   "authors": [
+    "Tsuchiya K",
+    "Tomokiyo A",
+    "Matinlinna JP",
+    "Min KS",
+    "Toida Y",
+    "Tsoi JKH",
+    "Sano H",
+    "Sauro S"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43191402/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": 5,
+   "sample_note": "n=5",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙体牙髓与龋病",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 22.8
+   },
+   "heuristic": 26.8,
+   "breakdown": {
+    "topic": 1.7,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 2.1,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "Resin-modified calcium silicate cements (RMCSCs) aim to improve the handling and clinical performance of conventional calcium silicate-based cements (CSCs). This study compared dye penetration, apatite-like precipitation, and push-out bond strength (POBS). NEX-MTA (NMTA), Biodentine (BD), TheraCal LC (LC), TheraCal PT (PT), and Super MTA Paste (SMTA) were evaluated using standardized human root dentin discs. For confocal laser scanning microscopy, specimens were immersed in rhodamine B after 1- or 28-d of phosphate-buffered saline (PBS) storage (n = 5/group/time point). POBS was evaluated after 28-d of PBS storage (n = 10/group), and apatite-like precipitation was assessed using Fourier-transform infrared spectroscopy (FTIR) (n = 3/group). At 28-d, NMTA (14.4% ± 2.2%) and SMTA (8.7% ± 2.3%) showed significantly higher percentages of high-intensity pixels in adjacent dentinal tubules than BD (1.7% ± 0.6%), PT (0.90% ± 0.30%), and LC (0.70% ± 0.10%). FTIR detected apatite-like precipitation in NMTA, LC, PT, and SMTA in PBS. POBS was significantly higher for LC (15.36 ± 4.72 MPa) and PT (14.07 ± 3.48 MPa) than for BD and NMTA, with no significant differences among LC, PT, and SMTA (12.18 ± 4.17 MPa). Descriptive comparisons suggested that higher POBS in RMCSCs was not consistently accompanied by lower dye penetration, whereas apatite-like precipitation was observed in materials with varying POBS values.",
+   "tags": [
+    "apatite‐like precipitation",
+    "calcium silicate cement",
+    "confocal microscopy",
+    "dye penetration",
+    "push‐out bond strength"
+   ]
+  },
+  {
+   "id": "10.1111/joor.70405",
+   "pmid": "43188393",
+   "doi": "10.1111/joor.70405",
+   "title": "Factors Associated With Obstructive Sleep Apnea in Patients With Maxillo-Mandibular Deformities",
+   "title_zh": null,
+   "journal": "Journal of oral rehabilitation",
+   "date": "2026-12-14",
+   "authors": [
+    "Kerbrat A",
+    "Rivals I",
+    "Niérat MC",
+    "Arnulf I",
+    "Similowski T",
+    "Bertolus C",
+    "Rouch P",
+    "Schouman T",
+    "Attali V"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43188393/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 18.7
+   },
+   "heuristic": 22.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Maxillomandibular deformities (MMD) are characterized by abnormal craniofacial dimensions that may constitute a risk factor for obstructive sleep apnea (OSA). The actual prevalence of OSA in patients with MMD remains unclear, as do the criteria for identifying patients at risk. The aim of this study was to assess the prevalence of OSA in adult patients with MMD undergoing orthognathic surgery (OGS) and explore potential predictive clinical or anatomical factors. METHODS: One hundred patients were included consecutively before OGS. All participants underwent clinical examination, nocturnal polysomnography, cephalometric analysis, and computed tomography measurements of the upper airways. They were compared to 64 age-, sex- and BMI-matched healthy controls. Four predictive models were developed as exploratory, using elastic-net penalized logistic regression to identify OSA predictors (defined as AHI ≥ 5/h). The reference model included age and snoring plus at least one symptom, while the three extended models included facial height ratio and Frankfort-mandibular plane angle (M1), SNA and SNB angles (M2) and pharyngeal dimensions (M3). RESULTS: The prevalence of AHI ≥ 5/h in MMD patients was 20%, similar to the control group. The median AHI was 1.6 [0.3-3.9]. Only 4% had AHI ≥ 15/h. Age and the presence of loud snoring combined with another OSA-related symptom (such as nycturia or sleepiness) were independent predictors of AHI ≥ 5/h (optimism-corrected AUC of 0.756). The addition of cephalometric measurements or pharyngeal dimensions did not consistently improve OSA prediction. CONCLUSION: In adults with MMD, the prevalence of OSA is not elevated compared to the general population. Age and symptoms emerged as predictive factors for OSA. Consequently, OSA screening before surgery should be targeted to patients over the age of 50 and those reporting loud snoring plus other symptoms. Neither cephalometric variables nor pharyngeal dimensions have predictive power, but this conclusion is limited by the small number of patients and must be confirmed in a larger sample.",
+   "tags": [
+    "craniofacial anatomy",
+    "maxillomandibular deformities (MMD)",
+    "obstructive sleep apnea (OSA)",
+    "orthognathic surgery"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1111/jcpe.70234",
+   "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard-Length Implants: A Nationwide Retrospective Propensity-Matched Cohort Study",
+   "journal": "Journal of clinical periodontology",
+   "date_shown": "2026-11-28",
+   "score": 43.2,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
+   "days_waiting": 18
+  },
+  {
+   "id": "10.1111/iej.70317",
+   "title": "Epigenome Editing in Endodontics: Current Evidence and Translational Prospects",
+   "journal": "International endodontic journal",
+   "date_shown": "2026-11-28",
+   "score": 38.3,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
+   "days_waiting": 18
+  },
+  {
+   "id": "10.1007/s00784-026-07306-8",
+   "title": "Can preventive dental interventions trigger MRONJ? A retrospective cohort study on prevention protocols and healing time before antiresorptive therapy",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 37.8,
+   "one_line": "",
+   "cluster": "儿童口腔与预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086463/",
+   "days_waiting": 18
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107204",
+   "title": "Full-arch immediate function rehabilitations using Extramaxillary Zygomatic Implants in the severely atrophic maxillae: Retrospective study with 9.5 to 20 years of follow-up",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-11-28",
+   "score": 36.6,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085649/",
+   "days_waiting": 18
+  },
+  {
+   "id": "10.1007/s00784-026-07309-5",
+   "title": "Effects of waiting-room-initiated music on self-reported dental anxiety, physiological responses, and cortisol-oxytocin relationship during restorative dental treatment",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 34.2,
+   "one_line": "",
+   "cluster": "其他",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097174/",
+   "days_waiting": 18
+  },
+  {
+   "id": "10.1111/eos.70173",
+   "title": "Exploring the proteomic landscape of enamel beyond molar incisor hypomineralization opacities: An LC-MS study",
+   "journal": "European journal of oral sciences",
+   "date_shown": "2026-11-28",
+   "score": 32.4,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43096132/",
+   "days_waiting": 18
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}
