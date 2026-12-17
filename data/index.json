@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-16T17:37:17+08:00",
- "latest": "2026-12-16",
+ "updated_at": "2026-12-17T09:54:48+08:00",
+ "latest": "2026-12-17",
  "days": [
+  {
+   "date": "2026-12-17",
+   "must_title": "Engineered Lysins Reduce Porphyromonas gingivalis in Polymicrobial Biofilms",
+   "must_title_zh": "膜活性肽工程化Lysin降低多菌生物膜中牙龈卟啉单胞菌",
+   "cluster": "牙周微生物干预",
+   "count": 10,
+   "ai": true
+  },
   {
    "date": "2026-12-16",
    "must_title": "Osseointegration: A Regenerative Checkpoint Framework From Surgical Trauma to Functional Loading",
