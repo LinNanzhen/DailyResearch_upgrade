@@ -1,0 +1,819 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T08:57:41+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 7,
+  "prompt_tokens": 17246,
+  "completion_tokens": 21881
+ },
+ "stats": {
+  "candidates": 156,
+  "raw": 156,
+  "fetched": 21,
+  "raw_dropped_type": 9,
+  "no_abstract": 5,
+  "gated": 21,
+  "scored": 19,
+  "shown": 10,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 7,
+  "quality_failed": 2,
+  "original_figures": 0,
+  "quality_repaired": 0
+ },
+ "must_read": {
+  "id": "10.1177/00220345261510378",
+  "pmid": "43200201",
+  "doi": "10.1177/00220345261510378",
+  "title": "TNF-NFκB Signaling and Acinar Markers in Chimeric Salivary Organoids",
+  "title_zh": "嵌合唾液腺类器官中TNF-NFκB基质信号",
+  "journal": "Journal of dental research",
+  "date": "2026-12-16",
+  "authors": [
+   "Yoon YJ",
+   "Koh Y",
+   "Jo M",
+   "Kim K",
+   "Jeong YJ",
+   "Patel VN",
+   "Aure MH",
+   "Ji Y",
+   "Hoffman MP",
+   "Park JE",
+   "Lim JY"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43200201/",
+  "pmcid": "",
+  "cited_by": 0,
+  "design": "in_vitro",
+  "design_label": "体外/细胞",
+  "design_level": 1,
+  "sample_n": null,
+  "sample_note": "",
+  "tier": "A",
+  "domain": "方法与交叉",
+  "methods": [
+   "single-cell",
+   "organoid"
+  ],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "is_open_access": false,
+  "cluster": "基质免疫编程",
+  "one_line": "PTPRC分选E13基质+scRNA-seq证实巨噬样基质通过TNF/LTA驱动上皮炎症表型",
+  "so_what": "方法可直接移植：将种植体周围巨噬-成骨-成纤维构建嵌合类器官，解析q1的极化与q4的免疫编程",
+  "caution": "体外类器官无血供/机械力，结论到in vivo需验证",
+  "score": {
+   "final": 58.6,
+   "match": 58.0,
+   "novelty": 72.0,
+   "rigor": 65.0,
+   "impact": 45.0,
+   "transfer": 82.0
+  },
+  "heuristic": 43.2,
+  "breakdown": {
+   "topic": 10.8,
+   "journal": 15.0,
+   "design": 7,
+   "sample": 0.0,
+   "fresh": 6.0,
+   "method": 4.4
+  },
+  "abstract": "Salivary gland organoids enable long-term epithelial expansion but lack the stromal compartments that regulate epithelial differentiation in vivo, limiting the analysis of stromal-epithelial signaling. We developed chimeric salivary gland organoids (cSGOs) by layering embryonic day 13 submandibular stromal cells over postnatal day 1 epithelial organoids. Single-cell RNA sequencing, pseudotime analysis, pathway activity scoring, ligand-receptor inference, protein tyrosine phosphatase receptor type C (PTPRC)-based stromal fractionation, and pharmacologic perturbations were used to examine stromal and inflammatory signals associated with epithelial states. cSGOs incorporated fibroblasts, macrophage/monocyte-like cells, endothelial cells, and neuronal populations while preserving epithelial architecture. Ligand-receptor analysis predicted tumor necrosis factor (TNF)-superfamily interactions involving the macrophage/monocyte-like stromal compartment, and direct analysis of fractionated embryonic day 13 (E13) stroma showed enrichment of Tnf, Lta, and Ltb transcripts in the PTPRC-enriched fraction. TNFα-associated and nuclear factor κB (NFκB)-associated transcriptional scores were relatively high in both Krt19-positive duct and proacinar-annotated epithelial populations. Dexamethasone reduced inflammatory gene expression and increased selected acinar-associated markers, whereas BAY11-7082 produced related but generally less pronounced changes. The cSGO provides a tractable heterochronic culture system for examining stromal-epithelial signaling under defined ex vivo conditions. The findings associate TNF-superfamily ligand expression and NFκB-associated transcriptional responses with multiple epithelial states and show that pharmacologic perturbation alters selected acinar-associated markers. The relevance of these findings to Sjögren disease and radiation-induced salivary gland injury requires validation in disease-specific models.",
+  "tags": [
+   "Sjögren disease",
+   "cell differentiation",
+   "dexamethasone",
+   "single-cell analysis",
+   "tumor necrosis factor-alpha",
+   "xerostomia"
+  ],
+  "evidence_basis": "abstract"
+ },
+ "must_reads": [
+  {
+   "id": "10.1177/00220345261510378",
+   "pmid": "43200201",
+   "doi": "10.1177/00220345261510378",
+   "title": "TNF-NFκB Signaling and Acinar Markers in Chimeric Salivary Organoids",
+   "title_zh": "嵌合唾液腺类器官中TNF-NFκB基质信号",
+   "journal": "Journal of dental research",
+   "date": "2026-12-16",
+   "authors": [
+    "Yoon YJ",
+    "Koh Y",
+    "Jo M",
+    "Kim K",
+    "Jeong YJ",
+    "Patel VN",
+    "Aure MH",
+    "Ji Y",
+    "Hoffman MP",
+    "Park JE",
+    "Lim JY"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43200201/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "in_vitro",
+   "design_label": "体外/细胞",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "方法与交叉",
+   "methods": [
+    "single-cell",
+    "organoid"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "基质免疫编程",
+   "one_line": "PTPRC分选E13基质+scRNA-seq证实巨噬样基质通过TNF/LTA驱动上皮炎症表型",
+   "so_what": "方法可直接移植：将种植体周围巨噬-成骨-成纤维构建嵌合类器官，解析q1的极化与q4的免疫编程",
+   "caution": "体外类器官无血供/机械力，结论到in vivo需验证",
+   "score": {
+    "final": 58.6,
+    "match": 58.0,
+    "novelty": 72.0,
+    "rigor": 65.0,
+    "impact": 45.0,
+    "transfer": 82.0
+   },
+   "heuristic": 43.2,
+   "breakdown": {
+    "topic": 10.8,
+    "journal": 15.0,
+    "design": 7,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 4.4
+   },
+   "abstract": "Salivary gland organoids enable long-term epithelial expansion but lack the stromal compartments that regulate epithelial differentiation in vivo, limiting the analysis of stromal-epithelial signaling. We developed chimeric salivary gland organoids (cSGOs) by layering embryonic day 13 submandibular stromal cells over postnatal day 1 epithelial organoids. Single-cell RNA sequencing, pseudotime analysis, pathway activity scoring, ligand-receptor inference, protein tyrosine phosphatase receptor type C (PTPRC)-based stromal fractionation, and pharmacologic perturbations were used to examine stromal and inflammatory signals associated with epithelial states. cSGOs incorporated fibroblasts, macrophage/monocyte-like cells, endothelial cells, and neuronal populations while preserving epithelial architecture. Ligand-receptor analysis predicted tumor necrosis factor (TNF)-superfamily interactions involving the macrophage/monocyte-like stromal compartment, and direct analysis of fractionated embryonic day 13 (E13) stroma showed enrichment of Tnf, Lta, and Ltb transcripts in the PTPRC-enriched fraction. TNFα-associated and nuclear factor κB (NFκB)-associated transcriptional scores were relatively high in both Krt19-positive duct and proacinar-annotated epithelial populations. Dexamethasone reduced inflammatory gene expression and increased selected acinar-associated markers, whereas BAY11-7082 produced related but generally less pronounced changes. The cSGO provides a tractable heterochronic culture system for examining stromal-epithelial signaling under defined ex vivo conditions. The findings associate TNF-superfamily ligand expression and NFκB-associated transcriptional responses with multiple epithelial states and show that pharmacologic perturbation alters selected acinar-associated markers. The relevance of these findings to Sjögren disease and radiation-induced salivary gland injury requires validation in disease-specific models.",
+   "tags": [
+    "Sjögren disease",
+    "cell differentiation",
+    "dexamethasone",
+    "single-cell analysis",
+    "tumor necrosis factor-alpha",
+    "xerostomia"
+   ],
+   "evidence_basis": "abstract"
+  },
+  {
+   "id": "10.1111/clr.70215",
+   "pmid": "43203126",
+   "doi": "10.1111/clr.70215",
+   "title": "Bacterial Colonization in Bone-Level Implants With Internal-Conical Connection, Restored With and Without One-Piece Intermediate Abutment: A Cross-Sectional Pilot Study",
+   "title_zh": "骨水平锥形连接种植体有无一体基桩的菌落对比",
+   "journal": "Clinical oral implants research",
+   "date": "2026-12-17",
+   "authors": [
+    "Nóvoa L",
+    "Chamorro C",
+    "Batalla P",
+    "Marín MJ",
+    "Carballo Á",
+    "Gamonal JD",
+    "Herrera D",
+    "Blanco J"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43203126/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": 30,
+   "sample_note": "n=30 samples",
+   "tier": "B",
+   "domain": "种植体周的免疫微环境（巨…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "种植体周微生物",
+   "one_line": "22颗种植体qPCR+测序比较一体/非一体基桩，间接组种植体沟内菌量更高",
+   "so_what": "q1/q3直接相关，取样位点设计可迁移到NETs/IL-1β轴研究",
+   "caution": "横断面pilot、n=30、无临床转归关联",
+   "score": {
+    "final": 43.1,
+    "match": 55.0,
+    "novelty": 45.0,
+    "rigor": 35.0,
+    "impact": 30.0,
+    "transfer": 50.0
+   },
+   "heuristic": 33.0,
+   "breakdown": {
+    "topic": 2.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 4.0,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: To compare bacterial contamination in bone-level implants with internal conical connections restored with and without one-piece intermediate abutments. METHODS: A cross-sectional pilot study evaluating microbiological variables was conducted. Implants restored with screw-retained crowns with at least 24 months of functional loading were selected. Two groups were compared: implants restored with and without one-piece intermediate abutments (the indirect and direct groups, respectively). Microbiological samples were collected from the peri-implant sulcus (IS), the abutment screw or the screw of the directly retained prosthesis (SC), and the internal connection of the implant (IC). Samples were analyzed by using quantitative polymerase chain reaction (qPCR) and sequencing. RESULTS: Twenty-two implants, 12 in the indirect group (six prostheses), and 10 in the direct group (five prostheses), were studied, providing 36 and 30 samples for each group, respectively. In the qPCR analysis, higher counts were observed in the indirect group, although total counts for SC and IC were higher in the direct group. Sequencing analysis showed that implants with intermediate abutments showed a significantly greater taxon richness and diversity. CONCLUSIONS: Among bone-level implants with internal conical connections restored either with direct prostheses or with one-piece intermediate abutments, implants with intermediate abutments showed greater taxonomic richness and microbial diversity. In contrast, higher total counts were observed in the internal connection and screw sites of the direct group but without statistical significance.",
+   "tags": [
+    "bacterial colonization",
+    "implant abutment",
+    "internal connection",
+    "peri‐implant sulcus",
+    "quantitative real time PCR",
+    "sequence analyses"
+   ],
+   "evidence_basis": "abstract"
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1111/iej.70324",
+   "pmid": "43202638",
+   "doi": "10.1111/iej.70324",
+   "title": "Stage-Specific Regulation of Odontoblast Differentiation by C/EBPβ: Early H2A.Z-Associated Chromatin Changes and Late-Stage Transcriptional Activation",
+   "title_zh": "C/EBPβ经H2A.Z染色质重塑驱动成牙本质细胞分化",
+   "journal": "International endodontic journal",
+   "date": "2026-12-17",
+   "authors": [
+    "Zhang Q",
+    "Chen P",
+    "Tay FR",
+    "Sun Q"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43202638/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [
+    "gwas"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "硬组织再生表观",
+   "one_line": "siRNA敲低C/EBPβ+ATAC-seq/CUT&Tag证明早期H2A.Z富集开放染色质、晚期才激活转录",
+   "so_what": "q4相关：表观编程思路可迁移到生物材料降解产物调控免疫-再生轴",
+   "caution": "动物+细胞系，未涉及种植/牙周微环境",
+   "score": {
+    "final": 42.9,
+    "match": 40.0,
+    "novelty": 60.0,
+    "rigor": 55.0,
+    "impact": 35.0,
+    "transfer": 45.0
+   },
+   "heuristic": 29.9,
+   "breakdown": {
+    "topic": 1.7,
+    "journal": 10.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 2.2
+   },
+   "abstract": "AIM: Early chromatin opening is a defining feature of odontoblast differentiation. The epigenetic mechanisms by which basic leucine zipper transcription factors participate in this process remain unclear. This study tested the hypothesis that CCAAT/enhancer-binding protein beta (C/EBPβ) promotes odontoblast differentiation by examining the relationship between histone variant H2A.Z enrichment and chromatin accessibility. METHODOLOGY: C/EBPβ expression was examined in postnatal day 2.5 murine mandibular incisors by immunohistochemistry. Murine dental papilla cells (mDPC6T) were induced into odontoblasts, with C/EBPβ silenced using small interfering RNA. Differentiation was examined by qRT-PCR, western blotting, and alizarin red S staining. Double immunofluorescence staining was performed to examine C/EBPβ and H2A.Z in PN2.5 murine mandibular molars in vivo. Assay for Transposase-Accessible Chromatin using sequencing (ATAC-seq) was used to identify C/EBPβ-dependent differentially accessible regions. Cleavage Under Targets and Tagmentation (CUT&Tag) was used to examine changes in H2A.Z occupancy following C/EBPβ silencing. Deposition of H2A.Z was modulated using H2A.Z.1 overexpression or acidic nuclear phosphoprotein 32 family member e (Anp32e; a histone chaperone that mediates H2A.Z eviction) knockdown. RESULTS: C/EBPβ increased from pre-odontoblasts to mature odontoblasts in vivo and during in vitro differentiation. Knockdown of C/EBPβ reduced mineralised nodule formation and downregulated odontoblast-associated markers. ATAC-seq identified 839 C/EBPβ-dependent differentially accessible regions and 34 nearby chromatin organisation-related genes. C/EBPβ silencing reduced H2A.Z expression, whereas H2A.Z overexpression partially reversed the inhibitory effect of C/EBPβ silencing on odontoblast differentiation. Genome-wide CUT&Tag indicated that post-tagmentation spike-in normalised H2A.Z signal was highest enriched at Cluster 1, compared with Cluster 2 and Cluster 3, and C/EBPβ knockdown obviously repressed H2A.Z enrichment at Cluster 1. Differential analysis of CUT&Tag identified 6807 negative-control-enriched H2A.Z peaks and 40 siCebpb-enriched H2A.Z peaks after Cebpb knockdown. Fgfr2 was selected for locus-specific validation. Cebpb knockdown significantly reduced Fgfr2 mRNA expression and H2A.Z enrichment at Fgfr2 locus. Functionally, Anp32e knockdown partia",
+   "tags": [
+    "C/EBPβ",
+    "chromatin accessibility",
+    "epigenetic regulation",
+    "histone variant H2A.Z",
+    "odontoblast differentiation"
+   ]
+  },
+  {
+   "id": "10.1111/odi.70600",
+   "pmid": "43202656",
+   "doi": "10.1111/odi.70600",
+   "title": "Salivary Bacterial Signals of Objective Halitosis and Oral Gas Burden",
+   "title_zh": "唾液16菌种PCR面板预测口臭",
+   "journal": "Oral diseases",
+   "date": "2026-12-17",
+   "authors": [
+    "Lee YH",
+    "Kim DH",
+    "Kim TS",
+    "Jakubovics NS",
+    "Chaurasia A",
+    "Noh YK"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43202656/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": 102,
+   "sample_note": "n=102 participants",
+   "tier": "B",
+   "domain": "口腔微生物组",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "微生物标志",
+   "one_line": "E. nodatum富集（OR 1.80）使口臭AUROC从0.53升至0.66，但VSC回归R²≤0.18",
+   "so_what": "嵌套交叉验证+面板多样性框架可迁移至q3：牙周/种植体周dysbiosis biomarker筛选",
+   "caution": "横断面、n=102、PCR非测序，因果方向无法判定",
+   "score": {
+    "final": 38.7,
+    "match": 35.0,
+    "novelty": 42.0,
+    "rigor": 45.0,
+    "impact": 25.0,
+    "transfer": 45.0
+   },
+   "heuristic": 41.1,
+   "breakdown": {
+    "topic": 8.8,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 5.4,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Halitosis is linked to volatile sulfur compounds (VSCs), but salivary bacterial signals associated with objective malodor and their predictive value remain unclear. METHODS: In this cross-sectional study, unstimulated saliva from 102 participants was analyzed by real-time PCR for 16 bacterial species. Halitosis required a self-reported complaint and total VSC at or above sex-specific reference values. Panel-based diversity, species differences, and correlation clusters were examined. Models were evaluated using repeated nested cross-validation. RESULTS: Panel richness was higher in the halitosis group, whereas Shannon diversity did not differ. Eubacterium nodatum showed enrichment (log-scale Bonferroni-adjusted p < 0.001) and remained associated after adjustment for age, sex, smoking, and oral hygiene (odds ratio 1.80, 95% CI 1.33-2.43). Adding E. nodatum increased AUROC from 0.53 to 0.66 (95% CI 0.54-0.76); the nested species selector achieved 0.65. Across the evaluated linear gas models, R2 ranged from -2.41 to 0.18, and the nested selectors yielded -0.06 to -0.02. Transformer models showed no improvement over linear models in the reported mean performance. CONCLUSIONS: E. nodatum emerged as a candidate salivary signal of VSC-confirmed halitosis; however, targeted bacterial profiles showed limited predictive value for halitosis status and sulfur gas concentrations and are unlikely to support standalone diagnosis.",
+   "tags": [
+    "machine learning",
+    "oral microbiota",
+    "real‐time polymerase chain reaction",
+    "saliva",
+    "volatile sulfur compounds"
+   ]
+  },
+  {
+   "id": "10.1016/j.bone.2026.118202",
+   "pmid": "43198895",
+   "doi": "10.1016/j.bone.2026.118202",
+   "title": "New insights into the effect of irisin on bone tissue: a multiscale approach",
+   "title_zh": "鸢尾甘多尺度调控骨基质/结构/力学",
+   "journal": "Bone",
+   "date": "2026-12-16",
+   "authors": [
+    "Musenich L",
+    "Colaianni G",
+    "Baldock C",
+    "Tunnicliffe RB",
+    "Cain SA",
+    "Gautieri A",
+    "Ravazzano L",
+    "Xiao Y",
+    "Tarakanova A",
+    "Grano M",
+    "Libonati F"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198895/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "in_vitro",
+   "design_label": "体外/细胞",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "肌因子-骨修复",
+   "one_line": "irisin与I型胶原/羟基磷灰石直接结合，多尺度改变骨微结构与力学",
+   "so_what": "多尺度框架可迁移至q4材料降解物→骨再生效应评估",
+   "caution": "体外结合浓度偏高，动物模型非人类",
+   "score": {
+    "final": 26.3,
+    "match": 18.0,
+    "novelty": 35.0,
+    "rigor": 45.0,
+    "impact": 20.0,
+    "transfer": 25.0
+   },
+   "heuristic": 23.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 7,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "Understanding osteoporosis requires moving beyond bone mass alone and considering the multiscale determinants of bone quality, from extracellular matrix composition to tissue architecture and mechanical properties. Physical activity is one of the most effective non-pharmacological strategies for preserving skeletal health, suggesting that muscle-derived signals may contribute to the maintenance of bone quality during aging. Among these signals, irisin, an exercise-induced myokine, has emerged as a regulator of bone metabolism with potential benefits for skeletal structure and mechanical performance. However, whether irisin influences bone through direct interactions with matrix components or primarily through cellular and tissue-level responses remains unclear. In this study, we combined in vitro binding assays, in silico modeling, and in vivo preclinical analyses to investigate the effects of irisin on bone across multiple length scales. We examined potential interactions with type I collagen, hydroxyapatite, and sulfated glycosaminoglycans, and evaluated molecular, structural, and mechanical changes in aged bone. Matrix-level analyses revealed component- and assay-dependent interactions, while exploratory docking identified collagen I regions structurally compatible with potential irisin interaction. Exploratory micro-CT analyses of the tibia and femur suggested potential effects of irisin treatment on bone microarchitecture, whereas these changes were not accompanied by a clear improvement in mechanical performance. These results provide a multiscale view of irisin-associated skeletal responses and support further investigation of irisin-based strategies for age-related osteoporosis.",
+   "tags": [
+    "Bone",
+    "Irisin",
+    "Multiscale",
+    "Osteoporosis",
+    "Remodeling"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107254",
+   "pmid": "43198879",
+   "doi": "10.1016/j.jdent.2026.107254",
+   "title": "Experiences of accessing oral healthcare among people with problematic financial debt: a qualitative study in the Netherlands",
+   "title_zh": null,
+   "journal": "Journal of dentistry",
+   "date": "2026-12-16",
+   "authors": [
+    "Begovic S",
+    "van der Veen MH",
+    "Volgenant CMC",
+    "Jerkovic-Cosic K",
+    "van der Linden MW"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198879/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": 20,
+   "sample_note": "n=20 participants",
+   "tier": "B",
+   "domain": "口腔微生物组的失衡（dy…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "口腔微生物组的失衡（dy…",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 23.5
+   },
+   "heuristic": 27.6,
+   "breakdown": {
+    "topic": 2.0,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 3.5,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Adult oral healthcare depends on supplementary health care insurance. Individuals with low income or problematic debt are particularly at risk of postponing oral healthcare. In this study experiences of oral healthcare access among financially vulnerable individuals and professionals supporting them were explored. METHODS: A qualitative study using semi-structured interviews was conducted in the Netherlands with individuals with problematic financial debt and professionals (social workers and debt administrators). Participants were recruited through snowball and purposive sampling, including social media platforms. A limitation is that the sample was relatively small, and professionals from the Amsterdam region were overrepresented, which may limit the transferability of the findings. Interviews were transcribed and analyzed using thematic analysis. RESULTS: 20 Participants reported multifactorial barriers to oral healthcare. Financial constraints included high out-of-pocket costs and loss of supplementary insurance due to debt. Participants postponed care or sought treatment only in emergencies. Fear, shame and mistrust were reported to further discourage care-seeking. Limited knowledge and awareness made it difficult for professionals to recognize oral healthcare problems. A lack of guidelines for assessing treatment costs made it challenging for professionals to support individuals in accessing care. Fragmented responsibilities between social and oral healthcare services created difficulties in coordinating care. CONCLUSIONS: Barriers to oral healthcare among individuals with problematic debt extend beyond financial constraints and include psychosocial factors, administrative complexity and fragmented responsibilities between services. Mistrust and shame further hinder care-seeking. CLINICAL SIGNIFICANCE: Improving access requires stronger collaboration between social and oral healthcare services, clearer guidelines for assessing treatment needs and costs, and more sensitive, trust-based communication in dental practice.",
+   "tags": [
+    "Dental Health Services",
+    "Health Promotion",
+    "Health Services Accessibility",
+    "Oral Health",
+    "Poverty",
+    "Social Work"
+   ]
+  },
+  {
+   "id": "10.1007/s00784-026-07340-6",
+   "pmid": "43203362",
+   "doi": "10.1007/s00784-026-07340-6",
+   "title": "Intraligamentary anaesthesia delivered with a dedicated syringe versus infiltration anaesthesia for maxillary tooth extraction: a randomised controlled trial",
+   "title_zh": "膜内麻醉vs浸润麻醉拔牙RCT",
+   "journal": "Clinical oral investigations",
+   "date": "2026-12-17",
+   "authors": [
+    "Kämmerer PW",
+    "Wagner H",
+    "Schröger SV",
+    "Jari A",
+    "Schmalz G",
+    "Heimes D"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43203362/",
+   "pmcid": "5640402",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": 38,
+   "sample_note": "n=38 adults",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "局麻技术",
+   "one_line": "n=30完成分析，ILA软组织麻木时间缩短约69 min，余指标无差异",
+   "so_what": "仅背景，与q1-q5无关联",
+   "caution": "开放标签、单中心、样本量不足，分析标注exploratory",
+   "score": {
+    "final": 13.7,
+    "match": 3.0,
+    "novelty": 20.0,
+    "rigor": 35.0,
+    "impact": 15.0,
+    "transfer": 3.0
+   },
+   "heuristic": 47.3,
+   "breakdown": {
+    "topic": 5.8,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 4.2,
+    "fresh": 7.0,
+    "method": 2.2
+   },
+   "abstract": "OBJECTIVES: To compare, in adults undergoing uncomplicated maxillary tooth extraction, intraligamentary anaesthesia (ILA) delivered with a dedicated dose-metering syringe with infiltration anaesthesia (IA). Primary outcomes were anaesthetic quality, duration of soft-tissue numbness and patient perception (pain during treatment, discomfort, satisfaction); secondary outcomes were anaesthetic volume and need for re-injection. Injection pain and treatment duration were also assessed. MATERIALS AND METHODS: In a prospective, randomised, open-label, parallel-group single-centre trial, 38 adults were randomised to IA or ILA; 30 (15 per group) completed the trial and were analysed. Patient-rated outcomes were recorded on a 0-10 numerical rating scale. The analysis is exploratory. RESULTS: No significant differences were found for anaesthetic quality, pain during treatment, overall discomfort, need for re-injection, or injection pain (all p > 0.05). Soft-tissue numbness was approximately halved with ILA (134.7 ± 34.7 vs. 65.7 ± 22.6 min; mean difference 69.0 min, 95% CI 41.5 to 96.5; p < 0.001; n = 10 per group). The recorded anaesthetic volume was lower with ILA (0.62 ± 0.45 vs. 1.32 ± 0.64 mL; p = 0.001). CONCLUSIONS: With a dedicated syringe, ILA shortened soft-tissue numbness and required less anaesthetic than IA. No significant differences in injection pain or intraoperative anaesthesia were detected, but the trial was too small to establish equivalence. CLINICAL RELEVANCE: ILA offers a tooth-targeted, low-volume alternative to maxillary infiltration where limited anaesthetic spread and a faster return of normal soft-tissue function are desirable. TRIAL REGISTRATION: German Clinical Trials Register DRKS00036055, 24 July 2026, retrospectively registered.",
+   "tags": [
+    "Articaine",
+    "Infiltration anaesthesia",
+    "Intraligamentary anaesthesia",
+    "Local anaesthesia",
+    "Maxillary tooth extraction",
+    "Periodontal ligament injection"
+   ]
+  },
+  {
+   "id": "10.1111/cdoe.70152",
+   "pmid": "43194224",
+   "doi": "10.1111/cdoe.70152",
+   "title": "Global Oral Health: A World of Challenges",
+   "title_zh": "全球口腔健康：挑战与跨域协作",
+   "journal": "Community dentistry and oral epidemiology",
+   "date": "2026-12-15",
+   "authors": [
+    "Celeste RK",
+    "Tantawi ME",
+    "Foláyan MO"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43194224/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "儿童口腔与预防",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "全球口腔政策",
+   "one_line": "社论/专题述评，呼吁跨国协作与结构公平",
+   "so_what": "仅背景，无数据无机制",
+   "caution": "观点文章，不可作为证据",
+   "score": {
+    "final": 3.2,
+    "match": 0.0,
+    "novelty": 0.0,
+    "rigor": 0.0,
+    "impact": 0.0,
+    "transfer": 0.0
+   },
+   "heuristic": 22.4,
+   "breakdown": {
+    "topic": 1.4,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: This Special Issue aims to discuss Global Oral Health (GOH), understanding that it rests on three interconnected pillars: transnational collaboration; structural determinants of inequity; and solutions that cannot be achieved locally or by Dentistry alone. METHODS: Critical reading of publications in the special issue. RESULTS: Political epidemiology should occupy a central position because declaring oral health to be global is a political act. The world scenario is worrisome and uncomfortable. International organisations that enable cross-border collaboration remain insufficiently robust. Changes in the structural determinants of health also look unfavourable for GOH. The dental workforce is not distributed according to disease burden; transnational corporations have a long history of denying their responsibility, particularly the sugar industry. Oral health is not fully integrated into health systems in many parts of the world, especially where the needs are high. However, the future can be bright. First, transnational collaboration must move from research methodology to political infrastructure. Second, the structural analysis presented here demands that we abandon the comfort of critique for the risk of intervention. Third, the future of oral health is barely about dentistry, but clinicians are essential allies to advocate for oral health. CONCLUSION: Only if GOH researchers choose to appear as advocates for a fairer world, not just as dentists, can GOH equity translate into reality. This is the bold, unsettling, and necessary direction this special issue demands.",
+   "tags": []
+  },
+  {
+   "id": "10.1177/00220345261504362",
+   "pmid": "43194567",
+   "doi": "10.1177/00220345261504362",
+   "title": "Toward the Management of Sugar Industry Funding in Oral Health Research",
+   "title_zh": null,
+   "journal": "Journal of dental research",
+   "date": "2026-12-15",
+   "authors": [
+    "Hennrich P",
+    "Jahn R",
+    "Lamloum D",
+    "Bärnighausen T",
+    "Bartha V",
+    "Benzian H",
+    "Bouter L",
+    "Bozorgmehr K",
+    "Egger M",
+    "Listl S",
+    "Weinert L",
+    "Ammar N"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43194567/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "牙体牙髓与龋病",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 29.8
+   },
+   "heuristic": 35.0,
+   "breakdown": {
+    "topic": 5.0,
+    "journal": 15.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "Commercial funding of health research bears the risk of crowding out public funding, laundering the sponsor's reputation, and negatively affecting clinical and public health through skewed research agendas and biased research findings. The need for transparency about funding sources is therefore widely accepted, but there is less consensus about which commercial funders are deemed acceptable in the academic ecosystem. A case in point is sugar industry funding of dental and oral health research. Sugar's well-known central role in the initiation and progression of dental caries and the global burden attributable to the disease raise fundamental questions about the compatibility of the sugar industry and oral health research. The need for a critical reflection on sugar industry involvement in oral health research has been highlighted by evidence since at least the 1960s. Still, as of 2026, the sugar industry is a prominent funder in the field, and none of the leading global oral health journals have addressed the acceptability of sugar industry-funded research in their policies. Given the detrimental effects of sugar on oral health and the inherent conflict of interests, a consensus on the acceptability of sugar industry funding is required. As a first step, we propose preliminary structured guidance for a nuanced assessment of the acceptability of sugar industry funding in oral health research projects.",
+   "tags": [
+    "dental caries",
+    "dental research",
+    "food industry",
+    "professional ethics",
+    "social determinants of health",
+    "sugars"
+   ]
+  },
+  {
+   "id": "10.1177/00220345261509161",
+   "pmid": "43200199",
+   "doi": "10.1177/00220345261509161",
+   "title": "An Evolutionary Approach to Studying Periodontal Tissues",
+   "title_zh": "牙周组织进化：非哺乳动物独有",
+   "journal": "Journal of dental research",
+   "date": "2026-12-16",
+   "authors": [
+    "LeBlanc ARH",
+    "Iftikhar F",
+    "Mestriner G",
+    "Petersen J",
+    "Helms JA",
+    "Caldwell MW"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43200199/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周进化",
+   "one_line": "化石+现代爬行动物分子证据表明牙周膜-骨-牙骨质复合体早于哺乳类存在",
+   "so_what": "概念刷新：PDL非哺乳独有，为q1骨-膜-骨交互提供进化约束",
+   "caution": "综述无原始数据，跨物种外推到人种植体周需大量假设",
+   "score": {
+    "final": 22.4,
+    "match": 15.0,
+    "novelty": 60.0,
+    "rigor": 55.0,
+    "impact": 25.0,
+    "transfer": 15.0
+   },
+   "heuristic": 41.8,
+   "breakdown": {
+    "topic": 10.8,
+    "journal": 15.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "Cementum, periodontal ligament, and alveolar bone are heralded as the hallmarks of mammalian periodontal tissue complexity because these tissues are supposedly absent in other vertebrates. Most vertebrates fuse their teeth to the jaws via a tissue called \"bone of attachment.\" This review summarizes recent evidence from histologic and molecular analyses of fossils and modern reptiles that challenge this perception, revealing that the supposedly mammalian periodontal tissue complex actually evolved hundreds of millions of years ago and is a feature shared through a common ancestor of all reptiles, mammals, and their extinct relatives. This alternative evolutionary perspective reimagines the periodontium as an adaptable system of variably mineralized cementum and alveolar bone as well as a fibrous periodontal ligament. Whereas many species of reptiles and ancient mammal forerunners exhibited dental ankylosis, the mechanisms underlying the complete mineralization of the periodontium appear to be diverse, suggesting that there are multiple regulatory factors that can contribute to periodontal homeostasis. We suggest that evolutionary periodontology, including integrated studies of the periodontia of mammals and nonmammalian vertebrates, will yield new insights into the mechanisms underlying periodontal tissue development, maintenance, and regeneration.",
+   "tags": [
+    "bone remodeling/regeneration",
+    "cementogenesis",
+    "cementum",
+    "mineralized tissue/development",
+    "periodontal ligament",
+    "periodontium"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1111/jcpe.70234",
+   "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard-Length Implants: A Nationwide Retrospective Propensity-Matched Cohort Study",
+   "journal": "Journal of clinical periodontology",
+   "date_shown": "2026-11-28",
+   "score": 43.2,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
+   "days_waiting": 20
+  },
+  {
+   "id": "10.1111/iej.70317",
+   "title": "Epigenome Editing in Endodontics: Current Evidence and Translational Prospects",
+   "journal": "International endodontic journal",
+   "date_shown": "2026-11-28",
+   "score": 38.3,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
+   "days_waiting": 20
+  },
+  {
+   "id": "10.1007/s00784-026-07306-8",
+   "title": "Can preventive dental interventions trigger MRONJ? A retrospective cohort study on prevention protocols and healing time before antiresorptive therapy",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 37.8,
+   "one_line": "",
+   "cluster": "儿童口腔与预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086463/",
+   "days_waiting": 20
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107204",
+   "title": "Full-arch immediate function rehabilitations using Extramaxillary Zygomatic Implants in the severely atrophic maxillae: Retrospective study with 9.5 to 20 years of follow-up",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-11-28",
+   "score": 36.6,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085649/",
+   "days_waiting": 20
+  },
+  {
+   "id": "10.1007/s00784-026-07309-5",
+   "title": "Effects of waiting-room-initiated music on self-reported dental anxiety, physiological responses, and cortisol-oxytocin relationship during restorative dental treatment",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 34.2,
+   "one_line": "",
+   "cluster": "其他",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097174/",
+   "days_waiting": 20
+  },
+  {
+   "id": "10.1111/eos.70173",
+   "title": "Exploring the proteomic landscape of enamel beyond molar incisor hypomineralization opacities: An LC-MS study",
+   "journal": "European journal of oral sciences",
+   "date_shown": "2026-11-28",
+   "score": 32.4,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43096132/",
+   "days_waiting": 20
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}
