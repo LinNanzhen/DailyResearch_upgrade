@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-19T08:53:14+08:00",
- "latest": "2026-12-19",
+ "updated_at": "2026-12-20T07:59:24+08:00",
+ "latest": "2026-12-20",
  "days": [
+  {
+   "date": "2026-12-20",
+   "must_title": "Targeting chemokine CCR7 axis attenuates aberrant ossification following physeal fracture",
+   "must_title_zh": "抗CCR7抗体减轻骨骺损伤后异位骨化",
+   "cluster": "免疫-骨愈合",
+   "count": 10,
+   "ai": true
+  },
   {
    "date": "2026-12-19",
    "must_title": "Gingival fibroblast states and inflammatory programs in periodontitis: a cross-cohort single-cell study",

@@ -1,0 +1,851 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T07:59:24+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 8,
+  "prompt_tokens": 23959,
+  "completion_tokens": 20830
+ },
+ "stats": {
+  "candidates": 120,
+  "raw": 120,
+  "fetched": 13,
+  "raw_dropped_type": 7,
+  "no_abstract": 1,
+  "gated": 13,
+  "scored": 13,
+  "shown": 10,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 8,
+  "quality_failed": 1,
+  "original_figures": 0,
+  "quality_repaired": 0
+ },
+ "must_read": {
+  "id": "10.1016/j.bone.2026.118215",
+  "pmid": "43211892",
+  "doi": "10.1016/j.bone.2026.118215",
+  "title": "Targeting chemokine CCR7 axis attenuates aberrant ossification following physeal fracture",
+  "title_zh": "抗CCR7抗体减轻骨骺损伤后异位骨化",
+  "journal": "Bone",
+  "date": "2026-12-18",
+  "authors": [
+   "Sakai Y",
+   "Matsuoka M",
+   "Fukuda R",
+   "Ike S",
+   "Kawae Y",
+   "Shimizu H",
+   "Ebata T",
+   "Homan K",
+   "Onodera T",
+   "Iwasaki N"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43211892/",
+  "pmcid": "",
+  "cited_by": 0,
+  "design": "cohort",
+  "design_label": "队列",
+  "design_level": 5,
+  "sample_n": null,
+  "sample_note": "",
+  "tier": "B",
+  "domain": "牙周炎通过哪些可验证的通…",
+  "methods": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "is_open_access": false,
+  "cluster": "免疫-骨愈合",
+  "one_line": "小鼠全层骨骺损伤后抗CCR7抗体降低异位骨体积并保护生长板高度",
+  "so_what": "CCR7-趋化因子轴可直接移植到q1/q4：干预种植体周免疫-骨愈合界面",
+  "caution": "3周龄幼鼠骨骺模型、非成年骨",
+  "score": {
+   "final": 50.9,
+   "match": 55.0,
+   "novelty": 60.0,
+   "rigor": 55.0,
+   "impact": 50.0,
+   "transfer": 60.0
+  },
+  "heuristic": 33.0,
+  "breakdown": {
+   "topic": 2.0,
+   "journal": 10.0,
+   "design": 15,
+   "sample": 0.0,
+   "fresh": 6.0,
+   "method": 0.0
+  },
+  "abstract": "Physeal (growth plate) fractures in pediatric patients frequently heal via pathological bony bridge formation, leading to severe angular deformities and limb-length discrepancy. While genetic ablation of chemokine receptor CCR7 prevents aberrant ossification, pharmacological targeting remains unestablished. Here, we investigated whether systemic administration of an anti-CCR7 neutralizing antibody mitigates post-traumatic bony bridge formation without compromising physiological bone growth. Full-thickness proximal tibial physeal injuries were created in three-week-old female C57BL/6J mice. Animals received intraperitoneal injections of anti-CCR7 neutralizing antibody or isotype control immunoglobulin G twice weekly for two weeks. High-resolution micro-computed tomography revealed that anti-CCR7 treatment significantly reduced ectopic bone volume at 2, 3, and 5 weeks post-injury, preserved residual growth plate height, and markedly suppressed the tibial length drop ratio compared with controls. Ki-67 immunostaining demonstrated that CCR7 blockade specifically attenuated cellular hyperproliferation directly within the injury site, while preserving proliferation in adjacent and contralateral growth plates. In vitro RNA sequencing and quantitative real-time polymerase chain reaction confirmed down-regulation of cell-cycle progression machinery (Top2a and Mcm6) and modulation of inflammatory signaling, particularly the interleukin-17 pathway, alongside reduced Osterix expression. Systemic safety was confirmed by unaffected longitudinal body growth and body weight trajectories. These findings establish proof-of-concept that short-term pharmacological targeting of the CCR7 axis selectively dampens the local hyper-proliferative response at the physeal fracture site, preventing bony bridge formation and growth arrest, and providing a non-invasive therapeutic alternative to surgical intervention in pediatric physeal trauma.",
+  "tags": [
+   "Antibody therapy",
+   "Bony bridge",
+   "CCR7",
+   "Chemokine",
+   "Growth plate",
+   "Physeal injury"
+  ],
+  "evidence_basis": "abstract"
+ },
+ "must_reads": [
+  {
+   "id": "10.1016/j.bone.2026.118215",
+   "pmid": "43211892",
+   "doi": "10.1016/j.bone.2026.118215",
+   "title": "Targeting chemokine CCR7 axis attenuates aberrant ossification following physeal fracture",
+   "title_zh": "抗CCR7抗体减轻骨骺损伤后异位骨化",
+   "journal": "Bone",
+   "date": "2026-12-18",
+   "authors": [
+    "Sakai Y",
+    "Matsuoka M",
+    "Fukuda R",
+    "Ike S",
+    "Kawae Y",
+    "Shimizu H",
+    "Ebata T",
+    "Homan K",
+    "Onodera T",
+    "Iwasaki N"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211892/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周炎通过哪些可验证的通…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "免疫-骨愈合",
+   "one_line": "小鼠全层骨骺损伤后抗CCR7抗体降低异位骨体积并保护生长板高度",
+   "so_what": "CCR7-趋化因子轴可直接移植到q1/q4：干预种植体周免疫-骨愈合界面",
+   "caution": "3周龄幼鼠骨骺模型、非成年骨",
+   "score": {
+    "final": 50.9,
+    "match": 55.0,
+    "novelty": 60.0,
+    "rigor": 55.0,
+    "impact": 50.0,
+    "transfer": 60.0
+   },
+   "heuristic": 33.0,
+   "breakdown": {
+    "topic": 2.0,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "Physeal (growth plate) fractures in pediatric patients frequently heal via pathological bony bridge formation, leading to severe angular deformities and limb-length discrepancy. While genetic ablation of chemokine receptor CCR7 prevents aberrant ossification, pharmacological targeting remains unestablished. Here, we investigated whether systemic administration of an anti-CCR7 neutralizing antibody mitigates post-traumatic bony bridge formation without compromising physiological bone growth. Full-thickness proximal tibial physeal injuries were created in three-week-old female C57BL/6J mice. Animals received intraperitoneal injections of anti-CCR7 neutralizing antibody or isotype control immunoglobulin G twice weekly for two weeks. High-resolution micro-computed tomography revealed that anti-CCR7 treatment significantly reduced ectopic bone volume at 2, 3, and 5 weeks post-injury, preserved residual growth plate height, and markedly suppressed the tibial length drop ratio compared with controls. Ki-67 immunostaining demonstrated that CCR7 blockade specifically attenuated cellular hyperproliferation directly within the injury site, while preserving proliferation in adjacent and contralateral growth plates. In vitro RNA sequencing and quantitative real-time polymerase chain reaction confirmed down-regulation of cell-cycle progression machinery (Top2a and Mcm6) and modulation of inflammatory signaling, particularly the interleukin-17 pathway, alongside reduced Osterix expression. Systemic safety was confirmed by unaffected longitudinal body growth and body weight trajectories. These findings establish proof-of-concept that short-term pharmacological targeting of the CCR7 axis selectively dampens the local hyper-proliferative response at the physeal fracture site, preventing bony bridge formation and growth arrest, and providing a non-invasive therapeutic alternative to surgical intervention in pediatric physeal trauma.",
+   "tags": [
+    "Antibody therapy",
+    "Bony bridge",
+    "CCR7",
+    "Chemokine",
+    "Growth plate",
+    "Physeal injury"
+   ],
+   "evidence_basis": "abstract"
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107259",
+   "pmid": "43212005",
+   "doi": "10.1016/j.jdent.2026.107259",
+   "title": "From Tooth Replacement to Tooth Regeneration: A Scoping Review of Anti-USAG-1 Antibody Therapy, Stem Cell-Based Approaches, and Translational Barriers",
+   "title_zh": "从牙齿替代到牙齿再生：抗USAG-1抗体疗法、干细胞策略与转化障碍的范围综述",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-18",
+   "authors": [
+    "Alkhatib M",
+    "Alkhatib D"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212005/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": 79,
+   "sample_note": "79 项研究",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙齿再生",
+   "one_line": "纳入79项研究，按起始组织/终点/转化瓶颈分类映射全领域",
+   "so_what": "转化瓶颈表格可借鉴为q4课题设计checklist",
+   "caution": "描述性综述、无新实验数据",
+   "score": {
+    "final": 36.0,
+    "match": 30.0,
+    "novelty": 45.0,
+    "rigor": 45.0,
+    "impact": 35.0,
+    "transfer": 35.0
+   },
+   "heuristic": 33.1,
+   "breakdown": {
+    "topic": 2.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 5.1,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To map molecular induction, whole-tooth bioengineering, biological-root replacement and retained-tooth rescue by starting tissues, intended products, demonstrated endpoints and translational requirements. DATA: Original peer-reviewed studies of tooth development, engineered teeth, bio-root regeneration and enabling technologies were eligible. Evidence was charted and synthesized descriptively. SOURCES: PubMed/MEDLINE and Scopus were searched from inception. Google Scholar, trial registries, targeted bio-root searching and citation checks supplemented retrieval through 16 August 2026. STUDY SELECTION: The original selection yielded 76 studies; Ruan et al. (2018), Young et al. (2002) and Kassai et al. (2005) were included during revision, yielding 79 studies (2002-2026): 42 whole-tooth/tooth-germ, 22 bio-root/repair, 11 molecular-induction and four enabling studies. Models comprised 55 small-animal/developmental in vivo, 14 large-animal in vivo, two nonhuman-primate in vivo, one human pilot and seven in vitro/ex vivo-only studies. Molecular induction altered odontogenesis in selected developmental contexts. Bioengineered teeth erupted and showed experimental functional responses in animals. Bio-roots supported prosthetic crowns, with variable yield. The human pilot revitalized existing immature teeth rather than replacing missing teeth. CONCLUSIONS: Tooth-development pathways can be reactivated, dental tissues bioengineered and root-periodontal units restored experimentally. Reproducible de novo human tooth replacement remains unproven. Translation requires anatomical control, reproducible manufacturing and long-term safety and function. CLINICAL SIGNIFICANCE: Evidence does not support routine de novo tooth replacement. Developmental rescue and repair of existing teeth should be distinguished from replacement of a missing tooth.",
+   "tags": [
+    "SOSTDC1",
+    "USAG-1",
+    "bio-root",
+    "bioengineered tooth",
+    "stem cells",
+    "tooth regeneration"
+   ],
+   "evidence_basis": "abstract",
+   "deep": {
+    "title_zh": "从牙齿替代到牙齿再生：抗USAG-1抗体疗法、干细胞策略与转化障碍的范围综述",
+    "one_sentence": "现有证据不支持失牙位点脱牙再生，仅证实发育挽救与修复可行",
+    "question": "牙齿发育通路能否在失牙位点被重新激活以实现可重复的脱牙新生，还是现有数据仅能支撑对未萌出/未发育完成牙胚的挽救与对已有牙根的修复？",
+    "design": "范围综述；检索PubMed/Scopus建库至2026-08-16，辅以Google Scholar、试验注册库、生物牙根定向检索与引文追踪；纳入79篇原始研究（2002–2026），按分子诱导（11篇）、整体牙/牙胚工程（42篇）、生物牙根/修复（22篇）、使能技术（4篇）四域描述性综合，未做定量Meta",
+    "sample_desc": "79篇文献涵盖55项小型动物/发育期体内、14项大型动物体内、2项非人灵长类体内、1项人体先导研究、7项体外/离体研究；具体每篇样本量与分组现有材料未说明",
+    "findings": [
+     {
+      "claim": "分子诱导可在选定发育时间窗内改变齿发生，但未在失牙位点实现从头牙再生",
+      "evidence": "11篇分子诱导研究中，通路重激活仅限于特定发育背景（如USAG-1抗体干预早期牙板），无一项在成年缺失牙槽窝中生成完整功能牙"
+     },
+     {
+      "claim": "生物工程牙在动物模型中可萌出并产生实验性功能反应",
+      "evidence": "42篇整体牙/牙胚工程中，多数为小鼠/大鼠/兔模型，萌出与咀嚼反应有记录但现有材料未报告标准化咬合力或牙髓存活数据"
+     },
+     {
+      "claim": "生物牙根可支撑修复冠，但产率不稳定",
+      "evidence": "22篇生物牙根/修复研究中，作者概括为variable yield，未给出统一成功率或失败模式分布"
+     },
+     {
+      "claim": "唯一人体先导研究实现的是未成熟恒牙的再活力化，而非缺牙替代",
+      "evidence": "1项human pilot将现有未发育完成牙根与牙髓挽救，未涉及脱牙位点新牙生成"
+     }
+    ],
+    "effect": "未报告",
+    "relation": "与q4（生物材料/工程化组织如何塑造再生结局）最相关，但角度不同：本文聚焦牙齿组织本身的生物制造与发育挽救，而非种植体/牙周界面免疫微环境；对q1无直接贡献，对q3无涉及。它提供的新解释是：再生牙研究的终点定义（rescue vs. de novo replacement）在临床决策中必须分开，混淆二者会高估当前证据的适用场景。",
+    "why": "它把再生牙领域从'能不能长出来'推进到'长出来的东西是否可重复、可定位、可长期承载咬合'，并明确用1项人体数据把rescue与replacement做了硬性切割，改变了'再生牙即将临床应用'的模糊叙事。",
+    "limitations": [
+     "范围综述仅做描述性综合，未对79篇做定量合并或质量评分，无法判断不同动物模型间效应是否可外推",
+     "唯一人体数据为单中心先导（1项），且对象为未成熟牙再活力化，对缺牙患者的可推广性为零",
+     "检索截至2026-08，但四域分类标准由作者自定义，'使能技术'仅4篇，可能低估工程化培养/3D打印等交叉进展"
+    ],
+    "transferable": "四域分类框架（分子诱导/整体牙/生物牙根/使能）可直接搬入骨再生或种植体周围再生课题的文献映射；'解剖学控制+可重复制造+长期功能'三门槛可改写成自身课题（如种植体周骨缺损再生）的转化标准清单；'rescue vs. replacement'终点分离逻辑可迁移到牙周再生（修复现有支持组织 vs. 重建已丧失的牙槽骨）",
+    "followups": [
+     "抗USAG-1抗体在小鼠中重激活齿发生的时间窗具体是多少天（E12.5–E14.5?），超出该窗后通路是否关闭——需回溯原文引用的USAG-1相关实验方案",
+     "14项大型动物体内研究中，犬/羊模型是否记录了咬合后牙根-牙周膜-骨界面愈合的组织学评分，还是仅记录萌出时间——决定能否类比种植体骨结合机制",
+     "该综述将'生物牙根支撑修复冠'与'种植体支撑修复冠'放在同一临床终点下，但两者界面（牙周膜 vs. 骨结合）的力学传递与免疫微环境完全不同，原文是否讨论了这一差异——若无，则临床意义声明过强"
+    ],
+    "glossary": [
+     {
+      "en": "Anti-USAG-1 antibody",
+      "cn": "抗USAG-1抗体（干预成骨/齿发生通路的分子诱导工具）"
+     },
+     {
+      "en": "Scoping review",
+      "cn": "范围综述（按预设框架映射文献，描述性综合，不做定量效应量合并）"
+     },
+     {
+      "en": "Bio-root",
+      "cn": "生物牙根（工程化再生的牙根-牙周膜单元，用于支撑冠部修复）"
+     },
+     {
+      "en": "Developmental rescue",
+      "cn": "发育挽救（对未萌出/未发育完成的牙胚进行再活力化或诱导完成发育）"
+     },
+     {
+      "en": "De novo tooth replacement",
+      "cn": "从头牙齿替代（在完全缺牙的牙槽位点生成全新功能牙）"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 98.0,
+     "judge_score": null,
+     "problems": [
+      "效应量只有占位符"
+     ],
+     "repaired_by": "",
+     "attempts": 0
+    }
+   }
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1002/hed.70572",
+   "pmid": "43210970",
+   "doi": "10.1002/hed.70572",
+   "title": "\"Redifferentiating\" the Resistant: A Scoping Review of Epigenetic Mechanisms and Therapeutic Translation in Radioiodine-Refractory Differentiated Thyroid Cancer",
+   "title_zh": "RAI抵抗分化型甲状腺癌表观机制与再分化综述",
+   "journal": "Head & neck",
+   "date": "2026-12-18",
+   "authors": [
+    "Gupta K",
+    "Mehta V",
+    "Di Cristofano A",
+    "Bloomgarden N",
+    "Smith RV"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210970/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "甲状腺癌表观遗传",
+   "one_line": "51篇梳理RAI抵抗DTC表观机制，DNMT/HDAC抑制剂临床未证实",
+   "so_what": "仅背景，非OSCC不推进q5",
+   "caution": "以预临床实验为主，临床转化未证实",
+   "score": {
+    "final": 13.4,
+    "match": 15.0,
+    "novelty": 20.0,
+    "rigor": 35.0,
+    "impact": 10.0,
+    "transfer": 15.0
+   },
+   "heuristic": 26.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Differentiated thyroid carcinoma (DTC) is treated with surgery with or without postoperative radioiodine (RAI) therapy, but advanced tumors may develop RAI resistance. Epigenetic mechanisms have emerged as potential targets for redifferentiation. This scoping review characterizes the literature on epigenetic mechanisms underlying RAI-refractory DTC (RAIR-DTC) and evaluates their therapeutic relevance. METHODS: A systematic literature search was conducted to identify studies evaluating epigenetic mechanisms involved in RAI refractoriness and redifferentiation in DTC. RESULTS: Fifty-one studies were included. Evidence was mostly experimental, implicating DNA methylation, histone acetylation, chromatin remodeling, and non-coding RNAs. Epigenetic interventions increased thyroid differentiation markers and functional iodide uptake. However, DNMT and HDAC inhibitors did not consistently restore RAI avidity in patients or produce objective tumor responses. BET inhibitors and combination strategies remain predominantly preclinical. CONCLUSIONS: Epigenetic mechanisms represent promising targets for redifferentiation in RAIR-DTC on an experimental level, but a substantial gap remains between preclinical findings and demonstrated clinical efficacy.",
+   "tags": [
+    "DNA methylation",
+    "differentiated thyroid cancer",
+    "epigenetics",
+    "radioiodine refractory",
+    "redifferentiation"
+   ]
+  },
+  {
+   "id": "10.1016/j.joen.2026.12.006",
+   "pmid": "43205706",
+   "doi": "10.1016/j.joen.2026.12.006",
+   "title": "Irrigation-Dependent Effects of Collagen Crosslinking on the Mechanical Integrity of Dentin: A Proof-of-Concept Study",
+   "title_zh": "冲洗方案对胶原交联牙本质力学性能的影响（概念验证）",
+   "journal": "Journal of endodontics",
+   "date": "2026-12-17",
+   "authors": [
+    "Rath PP",
+    "Kishen A",
+    "Neelakantan P"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205706/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "根管消毒与胶原交联",
+   "one_line": "证明NaOCl-EDTA-NaOCl较NaOCl-EDTA更利于EDC/NHS交联增效",
+   "so_what": "仅背景，纯力学终点无免疫维度",
+   "caution": "体外牙本质块，无细胞/动物验证",
+   "score": {
+    "final": 12.1,
+    "match": 10.0,
+    "novelty": 25.0,
+    "rigor": 20.0,
+    "impact": 15.0,
+    "transfer": 10.0
+   },
+   "heuristic": 30.2,
+   "breakdown": {
+    "topic": 9.2,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "INTRODUCTION: Root canal irrigation protocols alter dentin ultrastructure and collagen architecture. Yet it remains unknown whether the mechanical benefits of collagen crosslinking are influenced by the irrigation regimen. This study tested the hypothesis that the effects of collagen crosslinking on dentin mechanical properties depend on the irrigation protocol. METHODS: Radicular dentin and coronal dentin blocks were treated with sodium hypochlorite (NaOCl), NaOCl followed by ethylenediaminetetraacetic acid (NaOCl-EDTA), or NaOCl-EDTA-NaOCl and examined by transmission electron microscopy (TEM) and Fourier-transform infrared spectroscopy (FTIR), respectively. NaOCl-EDTA and NaOCl-EDTA-NaOCl-treated dentin were treated with the collagen crosslinker 1-ethyl-3-(3-dimethylaminopropyl)carbodiimide/N-hydroxysuccinimide (EDC/NHS). Surface morphology was examined by scanning electron microscopy (SEM), and elastic modulus was measured by 3-point bending and analyzed by one-way ANOVA with Bonferroni testing (P = .01). RESULTS: NaOCl-EDTA exposed collagen fibrils, whereas NaOCl-EDTA-NaOCl produced collagen fragmentation and surface erosion. The mineral-to-matrix ratio was significantly higher after NaOCl-EDTA-NaOCl than after NaOCl-EDTA (P .01). CONCLUSIONS: EDC/NHS selectively reinforced dentin exposed to NaOCl-EDTA-NaOCl but not NaOCl-EDTA. This highlights that the effectiveness of dentin biomodification is dependent on the ultrastructural state of the collagen matrix determined by irrigation-induced alterations.",
+   "tags": [
+    "collagen crosslinking",
+    "dentin",
+    "elastic modulus",
+    "ethylenediaminetetraacetic acid",
+    "irrigation",
+    "sodium hypochlorite"
+   ]
+  },
+  {
+   "id": "10.1111/cdoe.70149",
+   "pmid": "43212772",
+   "doi": "10.1111/cdoe.70149",
+   "title": "Implementation Strategies Used for Oral Health Integration Into Schools of Low- and Middle-Income Countries: A Scoping Review",
+   "title_zh": "中低收入国家学校口腔健康干预实施策略范围综述",
+   "journal": "Community dentistry and oral epidemiology",
+   "date": "2026-12-18",
+   "authors": [
+    "Raveendran R",
+    "Krishna Boddicherla Mahesh Kumar R",
+    "Hebbar P",
+    "Chilgod L"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212772/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": 52,
+   "sample_note": "52 项研究",
+   "tier": "B",
+   "domain": "儿童口腔与预防",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "公共卫生实施",
+   "one_line": "梳理52项LMIC学校口腔干预的实施路径，未形成可操作策略共识",
+   "so_what": "仅背景，与q1-q5无机制关联",
+   "caution": "范围综述无效应量整合",
+   "score": {
+    "final": 11.6,
+    "match": 5.0,
+    "novelty": 15.0,
+    "rigor": 40.0,
+    "impact": 10.0,
+    "transfer": 5.0
+   },
+   "heuristic": 32.0,
+   "breakdown": {
+    "topic": 1.4,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 4.6,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Oral diseases are largely preventable, yet access to oral healthcare in low- and middle-income countries (LMICs) is limited. Schools are a feasible delivery platform, but little is known about how oral health strategies are specified and delivered in them. OBJECTIVES: To identify, map and synthesise evidence on implementation strategies used for oral health integration into schools of LMICs. METHODS: The review followed the updated JBI methodological guidance and was reported according to PRISMA-ScR. Eligibility criteria (PCC framework): school-aged children (3-17 years) and school staff delivering school-based interventions (Population); LMICs as classified by the World Bank (Context); and preventive, promotive, curative, rehabilitative and educational strategies for oral health integration into schools (Concept). Eligible studies were peer-reviewed primary research published in English between 2003 and 2024. SOURCES OF EVIDENCE: PubMed, Scopus and Embase were searched with query strings (22/10/2024). Screening and deduplication were done in Rayyan by three independent reviewers. CHARTING METHODS: data were charted using a structured Google Sheets form. The charted variables were study characteristics (WHO region, country, year, design, age group, sex, school type, setting, funding, consent); the specification elements of Proctor et al. (actor, action, target, temporality, dose, justification, implementation outcomes) and the strategy categories of Powell et al. (plan, educate, finance, restructure, quality management, policy context). Data was analysed using the Implementation Strategy Integrity Framework (ISIF) domains of specification, rigour, user responsiveness, mechanism activation and context and were summarised narratively and presented as study counts. RESULTS: Of 1909 identified records, 52 studies from 16 LMICs were included. By WHO region, 35 studies were from South-East Asia, 9 from Africa, 5 from the Eastern Mediterranean, 2 from the Western Pacific and 1 from the Americas. None were from Europe. Thirty-eight studies were interventional and 14 were observational. Oral health education was the most frequently charted strategy (n = 51), followed by planning (n = 30). Strategies were delivered by dental professionals (n = 31), trained teachers (n = 24) and peers (n = 9), mainly to schoolchildren (n = 47). Adherence to planned delivery",
+   "tags": []
+  },
+  {
+   "id": "10.1016/j.bone.2026.118213",
+   "pmid": "43211893",
+   "doi": "10.1016/j.bone.2026.118213",
+   "title": "A direct p53-β-catenin regulatory axis restrains Fgfr3+ endosteal stromal cell activity in male mice",
+   "title_zh": "p53-β-catenin轴抑制Fgfr3+骨内膜基质细胞",
+   "journal": "Bone",
+   "date": "2026-12-18",
+   "authors": [
+    "Nakai Y",
+    "Pham KM",
+    "Ono W",
+    "Ono N"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211893/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "口腔微生物组的失衡（dy…",
+   "methods": [
+    "multiomics"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "骨形成机制",
+   "one_line": "诱导性敲除示p53经抑制Wnt/β-catenin限制Fgfr3+骨内膜干细胞成骨活性",
+   "so_what": "p53-Wnt轴可为q4中材料降解-骨愈合实验设计提供分子锚点",
+   "caution": "仅雄性小鼠、无雌性验证",
+   "score": {
+    "final": 39.4,
+    "match": 30.0,
+    "novelty": 55.0,
+    "rigor": 50.0,
+    "impact": 35.0,
+    "transfer": 30.0
+   },
+   "heuristic": 40.0,
+   "breakdown": {
+    "topic": 12.8,
+    "journal": 10.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 2.2
+   },
+   "abstract": "The tumor suppressor p53 is widely recognized as the guardian of the genome, preventing tumorigenesis by regulating cell-cycle arrest, apoptosis, and differentiation. In the skeletal system, endosteal stromal cells expressing fibroblast growth factor receptor 3 (Fgfr3+) serve as skeletal stem/progenitor cells that support postnatal osteogenesis. We previously showed that p53 loss in these cells induces osteosarcoma-like lesions by enhancing their clonogenicity, proliferation, and osteogenic differentiation. However, the molecular mechanisms by which p53 restrains excessive osteogenic activity remain poorly understood. To identify the immediate downstream pathways targeted by p53 in Fgfr3+ endosteal stromal cells, we performed transcriptomic analyses following acute p53 deletion using inducible Fgfr3-creER; Trp53fl/fl; R26RtdTomato (Fgfr3-Trp53 cKO) mice pulsed with tamoxifen at postnatal day 21. All experiments used male mice or cells derived from them. Gene Ontology analysis revealed significant enrichment of canonical Wnt signaling pathways, including increased expression of Ctnnb1 (encoding β-catenin), indicating activation of β-catenin-dependent transcriptional programs in p53-deficient cells. CUT&RUN analysis further demonstrated direct binding of p53 to regulatory regions of Ctnnb1, supporting a model in which p53 transcriptionally represses β-catenin signaling. To determine the functional significance of this pathway, we generated endosteal stromal cell-specific p53/β-catenin double knock-out mice (Fgfr3-creER; Trp53fl/fl; Ctnnb1fl/fl; R26RtdTomato; Fgfr3-Trp53/βcat dKO). Concomitant deletion of Ctnnb1 markedly attenuated the enhanced osteogenic phenotype associated with p53 deficiency, suggesting a possible contribution of β-catenin signaling to the osteogenic phenotype associated with p53 loss. Collectively, these findings support a model in which p53 restrains osteogenic activity in Fgfr3+ endosteal stromal cells, potentially through transcriptional regulation of Ctnnb1 and associated Wnt/β-catenin signaling.",
+   "tags": []
+  },
+  {
+   "id": "10.1111/odi.70595",
+   "pmid": "43207315",
+   "doi": "10.1111/odi.70595",
+   "title": "Bleomycin-Containing Rat Models Show the Highest Concordance With Human Oral Submucous Fibrosis",
+   "title_zh": "博来霉素型大鼠口腔黏膜下纤维化模型多维一致性评价",
+   "journal": "Oral diseases",
+   "date": "2026-12-17",
+   "authors": [
+    "Li H",
+    "Ye L",
+    "Chen S",
+    "Wang Y",
+    "Liu M",
+    "Cheng F",
+    "Zeng X",
+    "Zhou Y",
+    "Li J"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207315/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周炎通过哪些可验证的通…",
+   "methods": [
+    "multiomics"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "OSF动物模型",
+   "one_line": "六型大鼠OSF模型经转录组与胶原构型多维比对，博来霉素组最接近人",
+   "so_what": "多维fidelity评分法可借用于q4/q5模型构建",
+   "caution": "纯动物，未设人类队列验证",
+   "score": {
+    "final": 31.2,
+    "match": 20.0,
+    "novelty": 40.0,
+    "rigor": 50.0,
+    "impact": 30.0,
+    "transfer": 35.0
+   },
+   "heuristic": 28.2,
+   "breakdown": {
+    "topic": 2.0,
+    "journal": 10.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 2.2
+   },
+   "abstract": "OBJECTIVE: This study aimed to systematically evaluate commonly used rat models of oral submucous fibrosis (OSF) against human disease and identify protocols that exhibit the strongest clinicopathological and molecular concordance. METHODS: Six Sprague-Dawley rat models were established using bleomycin, arecoline, mechanical friction, or combined interventions. Model fidelity was assessed against human OSF across phenotypic, histopathological, collagen-architectural, transcriptomic, pathway and molecular dimensions. RESULTS: Bleomycin and combined arecoline-bleomycin treatment induced the earliest and most severe disease-like phenotypes, including mucosal whitening, restricted mouth opening, epithelial atrophy, fibrosis, increased collagen deposition and alignment, and enhanced collagen and myofibroblast activation markers. Their collagen architecture more closely resembled that of advanced human OSF, whereas arecoline-only and mechanically induced models showed greater similarity to milder or earlier-stage disease. Cross-species analyses further showed that bleomycin-containing models had the strongest transcriptomic, pathway-level, and network-level concordance with human disease and reproduced conserved changes in candidate molecular markers. CONCLUSIONS: This study establishes a human-anchored framework for evaluating experimental OSF models and identifies bleomycin-containing protocols as those with the strongest clinicopathological and molecular concordance among the models evaluated. These models provide platforms for investigating oral pathological and molecular alterations but do not capture the etiological complexity or systemic context of human OSF.",
+   "tags": [
+    "animal",
+    "bleomycin",
+    "disease models",
+    "oral potentially malignant disorder",
+    "oral submucous fibrosis",
+    "transcriptomics"
+   ]
+  },
+  {
+   "id": "10.1111/odi.70596",
+   "pmid": "43207296",
+   "doi": "10.1111/odi.70596",
+   "title": "Retinal and Choroidal Structural Alterations in Relation With Periodontal Disease Continuum: A Cross-Sectional Observational Study",
+   "title_zh": "牙周病与视网膜/脉络膜OCT结构关联",
+   "journal": "Oral diseases",
+   "date": "2026-12-17",
+   "authors": [
+    "Çalişir M",
+    "Çakir Erdil ZB",
+    "Bilen A",
+    "Akıllı H",
+    "Buduneli N"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207296/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 80,
+   "sample_note": "n=80 participants",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周-全身关联",
+   "one_line": "n=80横断面OCT示牙周病越重GCL越薄、脉络膜越厚，调整年龄后仍显著",
+   "so_what": "仅背景；横断面无因果，不推进q2可验证通路",
+   "caution": "n=80、未控吸烟/糖尿病/高血压",
+   "score": {
+    "final": 18.7,
+    "match": 20.0,
+    "novelty": 25.0,
+    "rigor": 30.0,
+    "impact": 15.0,
+    "transfer": 10.0
+   },
+   "heuristic": 55.5,
+   "breakdown": {
+    "topic": 20.4,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 5.1,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: To investigate the possible association between clinical periodontal status and retinal nerve fiber layer (RNFL), ganglion cell layer (GCL), inner plexiform layer (IPL), and choroidal thickness assessed using spectral-domain optical coherence tomography (SD-OCT). METHODS: This cross-sectional study included participants with available OCT records, classified as periodontally healthy, gingivitis, Stage I-II periodontitis, or Stage III-IV periodontitis. Full-mouth clinical periodontal parameters including plaque index, probing pocket depth, clinical attachment level, and bleeding on probing were recorded. OCT parameters were obtained from patient files. Data were tested statistically. RESULTS: A total of 80 participants were analyzed. GCL thickness decreased, whereas choroidal thickness increased progressively with increasing periodontal disease severity (both p < 0.001). After adjusting for age, significant associations persisted for choroidal thickness (r = 0.454, p < 0.001) and GCL thickness (partial r = -0.373, p = 0.001), although a significant group and age interaction was observed for GCL. No significant age-adjusted associations were observed for IPL or RNFL thickness. CONCLUSION: Within the limits of the present cross-sectional study, it may be suggested that periodontal disease severity and ocular structural parameters may have an association. Longitudinal studies are needed to better clarify the possible association and its clinical relevance.",
+   "tags": [
+    "gingivitis",
+    "optical coherence",
+    "periodontal index",
+    "periodontitis",
+    "retinal degeneration",
+    "retinal ganglion cells"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107258",
+   "pmid": "43205573",
+   "doi": "10.1016/j.jdent.2026.107258",
+   "title": "Inhibiting enamel caries lesion progression with sodium fluoride varnish and polyvinylpyrrolidone-iodine: An in vitro study",
+   "title_zh": "氟+碘仿体外抑制人工釉质龋进展",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-17",
+   "authors": [
+    "Ge KX",
+    "Xu VW",
+    "Yin IX",
+    "Niu JY",
+    "Zhao IS",
+    "Chu CH"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205573/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "in_vitro",
+   "design_label": "体外/细胞",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "龋病预防",
+   "one_line": "PVP-I联合2.5%氟漆体外杀伤S.mutans生物膜并减少龋斑深度",
+   "so_what": "仅背景；纯体外，与q1–q5无关",
+   "caution": "体外高浓度、无体内转化",
+   "score": {
+    "final": 12.4,
+    "match": 5.0,
+    "novelty": 20.0,
+    "rigor": 20.0,
+    "impact": 10.0,
+    "transfer": 5.0
+   },
+   "heuristic": 46.7,
+   "breakdown": {
+    "topic": 24.7,
+    "journal": 10.0,
+    "design": 7,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To evaluate the antibacterial and mineralising effects of 2.5% sodium fluoride varnish (FV) combined with 10% polyvinylpyrrolidone-iodine (PVP-I) on artificial enamel caries lesions. METHODS: In this in vitro study, human enamel blocks with artificial caries lesions were treated with PVP-I+FV, FV or deionised water before being subjected to cariogenic challenge with Streptococcus mutans (S. mutans). The morphology, viability, and quantification of biofilm were evaluated using scanning electron microscopy (SEM), confocal laser scanning microscopy (CLSM), and quantitative polymerase chain reaction (qPCR). The surface morphology, lesion depths, micro-hardness, and crystal characteristics of the enamel blocks were assessed using SEM, micro-computed tomography (micro-CT), Knoop Hardness Tester, and X-ray diffraction (XRD), respectively. RESULTS: SEM showed that bacteria with damaged structures were present on the enamel surface treated with PVP-I+FV, but not the enamel surface treated with FV and Water. CLSM showed that the dead-to-live ratio of biofilms treated with PVP-I+FV, FV and Water were 1.05±0.05, 0.39±0.02, and 0.37±0.06, respectively (p FV, Water). qPCR indicated that the values of biofilm treated with PVP-I+FV, FV and Water were 7.40±0.10, 7.68±0.17 and 7.71±0.17, respectively (p=0.004, PVP-I+FV FV,Water). XRD showed superior hydroxyapatite crystallinity in PVP-I+FV group, intermediate in FV group, and minimal in Water group. CONCLUSION: Under the conditions of this in vitro study, sequential application of PVP-I and FV demonstrated greater antibacterial activity and preservation of enamel structure than FV alone. Further clinical studies are needed to confirm its effectiveness. CLINICAL SIGNIFICANCE: Combining PVP-I with sodium fluoride varnish may provide complementary antibacterial and enamel-protective effects, offering a potential preventive approach for patients at high risk of caries.",
+   "tags": [
+    "Enamel caries lesions",
+    "antibacterial",
+    "fluoride",
+    "mineralisation",
+    "polyvinylpyrrolidone- iodine"
+   ]
+  },
+  {
+   "id": "10.1111/joor.70408",
+   "pmid": "43212674",
+   "doi": "10.1111/joor.70408",
+   "title": "Pain Catastrophizing and Hypervigilance in Patients With Temporomandibular Disorders: A Two-Center Cross-Sectional Study",
+   "title_zh": "TMD患者疼痛灾难化与高警戒双中心调查",
+   "journal": "Journal of oral rehabilitation",
+   "date": "2026-12-18",
+   "authors": [
+    "Archer AB",
+    "Cruz MC",
+    "de Oliveira IC",
+    "Silva BB",
+    "Melo G",
+    "Poluha RL",
+    "Christidis N",
+    "De la Torre Canales G",
+    "de Souza BDM"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212674/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 265,
+   "sample_note": "n=265 participants",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "TMD心理",
+   "one_line": "n=265问卷示灾难化/高警戒与下颌功能负相关、与TMD诊断正相关",
+   "so_what": "仅背景；问卷设计，研究者明确不喜欢",
+   "caution": "横断面问卷、无法因果",
+   "score": {
+    "final": 12.4,
+    "match": 5.0,
+    "novelty": 15.0,
+    "rigor": 40.0,
+    "impact": 10.0,
+    "transfer": 5.0
+   },
+   "heuristic": 37.5,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 6.5,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Pain catastrophizing and hypervigilance may contribute to temporomandibular disorders (TMD), but their relationships with TMD diagnoses and mandibular function remain unclear. OBJECTIVE: To evaluate the association between catastrophizing and hypervigilance and their relationships with mandibular function and TMD diagnoses. METHODS: This binational cross-sectional study included adults recruited at university centers in Brazil and Sweden. TMD diagnoses were established using the Diagnostic Criteria for Temporomandibular Disorders (DC/TMD). Hypervigilance and catastrophizing were assessed with the Pain Vigilance and Awareness Questionnaire (PVAQ) and Pain Catastrophizing Scale (PCS), respectively. Mandibular movements were measured with a millimetre ruler. Groups were compared using multivariable linear regression, associations with mandibular movements using partial Spearman correlations, and associations with TMD diagnoses using logistic regression, all adjusted for age, sex, and country, and p values were Holm-adjusted. RESULTS: Of 265 participants, 176 had TMD and 89 were controls. Among those with TMD, 40 had non-painful and 136 painful TMD. After adjustment for age, sex, and country, participants with TMD had higher PVAQ and PCS scores than controls (p = 0.011 and p = 0.019, respectively) and lower pain-free opening (p < 0.001). Painful TMD was associated with higher PCS scores than non-painful TMD (p = 0.046), whereas PVAQ scores did not differ. PVAQ and PCS were weakly correlated in the TMD group, with a similar but non-significant coefficient in controls. Neither was associated with mandibular movements. Neither PVAQ nor PCS was significantly associated with specific TMD diagnoses after adjustment and Holm correction, although higher PCS scores were nominally associated with arthralgia and myalgia. CONCLUSION: Catastrophizing and hypervigilance were weakly correlated, but only catastrophizing differentiated painful from non-painful TMD; neither was associated with mandibular function or specific diagnoses after correction. Longitudinal studies should examine whether they predict pain persistence and treatment response.",
+   "tags": [
+    "arthralgia",
+    "catastrophizing",
+    "hypervigilance",
+    "mandibular range of motion",
+    "myalgia",
+    "temporomandibular disorders"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1002/jper.70232",
+   "title": "Histologic, micro-computed tomography, and immunofluorescence analysis of alveolar ridge preservation using a bioactive amnion-chorion membrane: Secondary outcomes of a randomized controlled clinical study",
+   "journal": "Journal of periodontology",
+   "date_shown": "2026-11-29",
+   "score": 44.9,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43106122/",
+   "days_waiting": 21
+  },
+  {
+   "id": "10.1111/odi.70589",
+   "title": "Blood Single-Cell eQTL Atlas Reveals Immune Cell-Specific Targets for Oral Cancer",
+   "journal": "Oral diseases",
+   "date_shown": "2026-11-29",
+   "score": 43.7,
+   "one_line": "",
+   "cluster": "方法与交叉",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43104789/",
+   "days_waiting": 21
+  },
+  {
+   "id": "10.1002/hed.70569",
+   "title": "The Worst Pattern of Invasion as an Indication for Adjuvant Treatment in Patients With Oral Squamous Cell Carcinoma",
+   "journal": "Head & neck",
+   "date_shown": "2026-11-29",
+   "score": 42.3,
+   "one_line": "WPOI 4/5型OSCC用IPW校正后PORT/POCRT均显著降低局部复发（HR 0.37/0.42）",
+   "cluster": "口鳞癌治疗",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43106091/",
+   "days_waiting": 21
+  },
+  {
+   "id": "10.1016/j.bone.2026.118181",
+   "title": "A knock-in strategy identifies Prx1-expressing cells as progenitors of periodontal ligament cells, osteocytes, and cementoblasts",
+   "journal": "Bone",
+   "date_shown": "2026-11-29",
+   "score": 39.7,
+   "one_line": "",
+   "cluster": "牙周与宿主免疫",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43103480/",
+   "days_waiting": 21
+  }
+ ],
+ "weekly": {},
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}
