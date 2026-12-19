@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-18T08:57:41+08:00",
- "latest": "2026-12-18",
+ "updated_at": "2026-12-19T08:53:14+08:00",
+ "latest": "2026-12-19",
  "days": [
+  {
+   "date": "2026-12-19",
+   "must_title": "Gingival fibroblast states and inflammatory programs in periodontitis: a cross-cohort single-cell study",
+   "must_title_zh": "牙周炎牙龈纤维母细胞炎症程序：跨队列单细胞研究",
+   "cluster": "牙周纤维母细胞",
+   "count": 10,
+   "ai": true
+  },
   {
    "date": "2026-12-18",
    "must_title": "TNF-NFκB Signaling and Acinar Markers in Chimeric Salivary Organoids",

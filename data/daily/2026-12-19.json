@@ -1,0 +1,927 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T08:53:14+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 9,
+  "prompt_tokens": 26191,
+  "completion_tokens": 29589
+ },
+ "stats": {
+  "candidates": 186,
+  "raw": 186,
+  "fetched": 22,
+  "raw_dropped_type": 12,
+  "no_abstract": 4,
+  "gated": 22,
+  "scored": 22,
+  "shown": 10,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 9,
+  "quality_failed": 1,
+  "original_figures": 0,
+  "quality_repaired": 1
+ },
+ "must_read": {
+  "id": "10.1016/j.jdent.2026.107255",
+  "pmid": "43205572",
+  "doi": "10.1016/j.jdent.2026.107255",
+  "title": "Gingival fibroblast states and inflammatory programs in periodontitis: a cross-cohort single-cell study",
+  "title_zh": "牙周炎牙龈纤维母细胞炎症程序：跨队列单细胞研究",
+  "journal": "Journal of dentistry",
+  "date": "2026-12-17",
+  "authors": [
+   "Qin ZX",
+   "Wei MH",
+   "Huang AQ",
+   "Li YK",
+   "Wang X",
+   "Han-ruiHu",
+   "Kang JR",
+   "Niu W",
+   "Qin W",
+   "Niu LN"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43205572/",
+  "pmcid": "",
+  "cited_by": 0,
+  "design": "cohort",
+  "design_label": "队列",
+  "design_level": 5,
+  "sample_n": 36,
+  "sample_note": "n=36 samples",
+  "tier": "B",
+  "domain": "牙周与宿主免疫",
+  "methods": [
+   "single-cell",
+   "multiomics"
+  ],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "is_open_access": false,
+  "cluster": "牙周纤维母细胞",
+  "one_line": "双队列scRNA+bulk解析纤维母细胞炎症程序，转录重编程而非单纯比例改变",
+  "so_what": "scRNA+in silico KO设计可直接迁移到种植体周纤维母细胞",
+  "caution": "in silico KO未经湿实验验证",
+  "score": {
+   "final": 77.1,
+   "match": 82.0,
+   "novelty": 78.0,
+   "rigor": 72.0,
+   "impact": 70.0,
+   "transfer": 80.0
+  },
+  "heuristic": 74.6,
+  "breakdown": {
+   "topic": 35.0,
+   "journal": 10.0,
+   "design": 15,
+   "sample": 4.2,
+   "fresh": 6.0,
+   "method": 4.4
+  },
+  "abstract": "OBJECTIVES: Periodontal treatment removes the subgingival biofilm, yet disease often recurs at previously affected sites. Whether the increased representation of inflammatory fibroblast subsets in periodontitis reflects altered cellular composition or transcriptional reprogramming of pre-existing fibroblasts remains unresolved. METHODS: Using two single-cell transcriptomic cohorts (26 donors, 20,443 fibroblasts) and an independent bulk gingival RNA-seq cohort (36 samples), we identified shared fibroblast states and compared donor-level state proportions and within-state transcriptional programs. Subsequently, transcription-factor activity was screened, and the effects of perturbing the top candidate regulator were evaluated via in silico knockout analysis. RESULTS: In periodontitis, the fibroblast inflammatory program increased (effect 0.038; q = 3.6 × 10-4), accompanied by positive enrichment of extracellular matrix degradation, organization, and collagen formation, alongside negative enrichment of oxidative phosphorylation. Across three shared fibroblast states, the OGN/SFRP4 state proportion increased (odds ratio 17.08) with elevated within-state inflammation (P = 0.014), whereas the CFD/APOD state decreased (odds ratio 0.176) despite an increased signature in bulk RNA-seq (q = 0.040). RELA showed the greatest activity increase among candidate inflammatory transcription factors (+3.25; q = 0.0012), and its in silico knockout most strongly enriched inflammatory and TNF-NF-κB gene sets (NES 2.17 and 2.09; q = 0.015). CONCLUSIONS: In periodontitis, the fibroblast inflammatory program increases alongside a shift in OGN/SFRP4 and CFD/APOD state proportions. Limited within-state transcriptional changes suggest that altered state composition primarily drives disease-associated inflammatory changes, with RELA emerging as a candidate regulator. CLINICAL SIGNIFICANCE: Much of the fibroblast-associated inflammation in periodontitis reflects a shift in fibroblast state composition rather than reprogramming within states. Fibroblast state composition and RELA activity may therefore serve as molecular readouts for disease stratification and stromal-targeted adjunctive therapy, pending validation in longitudinal studies.",
+  "tags": [
+   "extracellular matrix",
+   "gingival fibroblasts",
+   "inflammation",
+   "periodontitis",
+   "single-cell RNA sequencing",
+   "transcriptional regulation"
+  ],
+  "evidence_basis": "abstract"
+ },
+ "must_reads": [
+  {
+   "id": "10.1016/j.jdent.2026.107255",
+   "pmid": "43205572",
+   "doi": "10.1016/j.jdent.2026.107255",
+   "title": "Gingival fibroblast states and inflammatory programs in periodontitis: a cross-cohort single-cell study",
+   "title_zh": "牙周炎牙龈纤维母细胞炎症程序：跨队列单细胞研究",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-17",
+   "authors": [
+    "Qin ZX",
+    "Wei MH",
+    "Huang AQ",
+    "Li YK",
+    "Wang X",
+    "Han-ruiHu",
+    "Kang JR",
+    "Niu W",
+    "Qin W",
+    "Niu LN"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205572/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 36,
+   "sample_note": "n=36 samples",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [
+    "single-cell",
+    "multiomics"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周纤维母细胞",
+   "one_line": "双队列scRNA+bulk解析纤维母细胞炎症程序，转录重编程而非单纯比例改变",
+   "so_what": "scRNA+in silico KO设计可直接迁移到种植体周纤维母细胞",
+   "caution": "in silico KO未经湿实验验证",
+   "score": {
+    "final": 77.1,
+    "match": 82.0,
+    "novelty": 78.0,
+    "rigor": 72.0,
+    "impact": 70.0,
+    "transfer": 80.0
+   },
+   "heuristic": 74.6,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 4.2,
+    "fresh": 6.0,
+    "method": 4.4
+   },
+   "abstract": "OBJECTIVES: Periodontal treatment removes the subgingival biofilm, yet disease often recurs at previously affected sites. Whether the increased representation of inflammatory fibroblast subsets in periodontitis reflects altered cellular composition or transcriptional reprogramming of pre-existing fibroblasts remains unresolved. METHODS: Using two single-cell transcriptomic cohorts (26 donors, 20,443 fibroblasts) and an independent bulk gingival RNA-seq cohort (36 samples), we identified shared fibroblast states and compared donor-level state proportions and within-state transcriptional programs. Subsequently, transcription-factor activity was screened, and the effects of perturbing the top candidate regulator were evaluated via in silico knockout analysis. RESULTS: In periodontitis, the fibroblast inflammatory program increased (effect 0.038; q = 3.6 × 10-4), accompanied by positive enrichment of extracellular matrix degradation, organization, and collagen formation, alongside negative enrichment of oxidative phosphorylation. Across three shared fibroblast states, the OGN/SFRP4 state proportion increased (odds ratio 17.08) with elevated within-state inflammation (P = 0.014), whereas the CFD/APOD state decreased (odds ratio 0.176) despite an increased signature in bulk RNA-seq (q = 0.040). RELA showed the greatest activity increase among candidate inflammatory transcription factors (+3.25; q = 0.0012), and its in silico knockout most strongly enriched inflammatory and TNF-NF-κB gene sets (NES 2.17 and 2.09; q = 0.015). CONCLUSIONS: In periodontitis, the fibroblast inflammatory program increases alongside a shift in OGN/SFRP4 and CFD/APOD state proportions. Limited within-state transcriptional changes suggest that altered state composition primarily drives disease-associated inflammatory changes, with RELA emerging as a candidate regulator. CLINICAL SIGNIFICANCE: Much of the fibroblast-associated inflammation in periodontitis reflects a shift in fibroblast state composition rather than reprogramming within states. Fibroblast state composition and RELA activity may therefore serve as molecular readouts for disease stratification and stromal-targeted adjunctive therapy, pending validation in longitudinal studies.",
+   "tags": [
+    "extracellular matrix",
+    "gingival fibroblasts",
+    "inflammation",
+    "periodontitis",
+    "single-cell RNA sequencing",
+    "transcriptional regulation"
+   ],
+   "evidence_basis": "abstract"
+  },
+  {
+   "id": "10.1016/j.actbio.2026.12.042",
+   "pmid": "43205688",
+   "doi": "10.1016/j.actbio.2026.12.042",
+   "title": "On-Demand Hydrogen Release Mediated by Light-Gated Quasi-two-dimensional CaSi2 Nanosheets for Synchronous Inflammation Resolution and Alveolar Bone Regeneration",
+   "title_zh": "光门控准二维CaSi₂纳米片介导按需氢气释放同步实现炎症消退与牙槽骨再生",
+   "journal": "Acta biomaterialia",
+   "date": "2026-12-17",
+   "authors": [
+    "Xia B",
+    "Hu Y",
+    "Yang Z",
+    "Zhang J",
+    "Zhang J",
+    "Yang Z",
+    "Cao J",
+    "Chen X"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205688/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "材料-骨再生",
+   "one_line": "TD-DFT设计光触发H₂释放，同步调控Nrf2/NF-κB促进牙槽骨再生",
+   "so_what": "光触发材料编程免疫思路可借鉴到种植材料设计",
+   "caution": "动物+计算，摘要用'reasonably speculated'",
+   "score": {
+    "final": 66.9,
+    "match": 70.0,
+    "novelty": 76.0,
+    "rigor": 60.0,
+    "impact": 55.0,
+    "transfer": 68.0
+   },
+   "heuristic": 65.0,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 15.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "Periodontitis management necessitates concurrent modulation of microbial infection, oxidative stress, and alveolar bone loss, yet existing monotherapies fail to address these intertwined pathologies. Herein, we construct quasi-two-dimensional calcium silicide (CaSi2) nanosheets as a carrier-free, light-triggered hydrolytic therapeutic platform for multimodal treatment. Time-dependent density functional theory (TD-DFT) calculations reveal an ultra-narrow highest occupied molecular orbital (HOMO)-lowest unoccupied molecular orbital (LUMO) gap of around 0.05 eV with 98.0% electronic transition probability, conferring exceptional photosensitivity. Moreover, excited-state charge distribution simulations identify Si atoms as photochemical active centers, where photoexcited electrons drive proton reduction to H2, achieving concerted light-gated hydrolysis kinetics. The material eliminates intracellular reactive oxygen species, accompanied by altered Nrf2 and NF-κB signaling profiles in tissues, which correlates with alleviated inflammatory phenotypes. It is reasonably speculated that sustained H2 release mediates such redox and inflammatory regulation, while the synergistic photothermal-ion effect eradicates >99% of oral biofilms. Concurrently, the hydrogen-regulated microenvironment and sustained Ca2⁺ release collaboratively restore acid-etched enamel integrity through promoted mineral deposition. In a murine periodontitis model, this intrinsic gas-ion dual-action strategy reverses alveolar bone resorption, restoring bone volume fraction to near-healthy levels. This work establishes a paradigm of dimensionality-engineered, light-responsive Zintl-phase nanomedicine that transcends conventional photothermal or passive ion-release systems. STATEMENT OF SIGNIFICANCE: Current biomaterial-based therapies for periodontitis rarely address bacterial infection, oxidative injury, and mineral loss simultaneously. We developed ultrathin calcium silicide nanosheets that, upon light irradiation, generate hydrogen, release calcium ions, and exert photothermal antibacterial activity without requiring additional carriers. Hydrogen attenuates oxidative stress and inflammation, while calcium ions promote enamel remineralization and alveolar bone regeneration. The integration of these complementary functions enables simultaneous control of the diseased microenvironment and restoration",
+   "tags": [
+    "antibacterial",
+    "hydrogen therapy",
+    "periodontitis",
+    "photocatalysis",
+    "photothermal",
+    "teeth remineralization"
+   ],
+   "evidence_basis": "abstract",
+   "deep": {
+    "title_zh": "光门控准二维CaSi₂纳米片介导按需氢气释放同步实现炎症消退与牙槽骨再生",
+    "one_sentence": "CaSi₂纳米片光催化释氢+释钙，逆转小鼠牙周骨吸收，BV/TV近恢复",
+    "question": "单一可降解无机纳米材料能否在光照触发下同时消除氧化应激、抑制炎症、杀灭生物膜并驱动骨再生，从而突破多靶点单药治疗的瓶颈？",
+    "design": "小鼠牙周炎模型，设光照射组（CaSi₂纳米片+光），对照与具体分组数现有材料未说明；随机化、盲法、剂量、随访时长现有材料未说明",
+    "sample_desc": "小鼠（具体品系、数量、牙周炎建模方法现有材料未说明）；另含TD-DFT计算与体外生物膜/牙本质实验（具体细胞系与菌种现有材料未说明）",
+    "findings": [
+     {
+      "claim": "CaSi₂准二维纳米片具有极窄HOMO-LUMO带隙与近全电子跃迁概率，赋予超常光响应",
+      "evidence": "TD-DFT计算：gap≈0.05 eV，电子跃迁概率98.0%；激发态电荷分布定位Si原子为光化学活性中心"
+     },
+     {
+      "claim": "光激发电子驱动质子还原生成H₂，实现光门控水解",
+      "evidence": "摘要描述photoexcited electrons drive proton reduction to H₂；H₂释放速率、总量、时间曲线现有材料未说明"
+     },
+     {
+      "claim": "H₂清除胞内ROS并重塑Nrf2/NF-κB信号谱，减轻炎症表型",
+      "evidence": "组织水平ROS下降、Nrf2/NF-κB信号模式改变，伴随炎症表型缓解；具体因子（IL-1β、TNF-α、MMP）数值与统计检验现有材料未说明"
+     },
+     {
+      "claim": "光热-离子协同效应清除>99%口腔生物膜",
+      "evidence": "摘要报告杀菌率>99%；目标菌种、CFU定量、光剂量现有材料未说明"
+     }
+    ],
+    "effect": "未报告（摘要仅给出>99%生物膜清除与BV/TV'近健康水平'的定性描述，无置信区间、效应量或统计检验值）",
+    "relation": "主要支撑q4（生物材料表面/降解产物如何编程宿主免疫反应改变骨与软组织再生结局）：CaSi₂降解产物（H₂、Ca²⁺、SiO₄⁴⁻）+光热效应构成多模态免疫-矿化编程。同时与q1交叉（牙周免疫微环境中Nrf2/NF-κB轴与骨吸收），但摘要未涉及巨噬细胞极化（M1/M2）或NETs，无法直接回答q1的极化机制",
+    "why": "将'气体治疗（H₂）'与'光触发无机纳米降解'耦合到单一Zintl相材料，给出一个无需载体、可降解、光门控的多靶点方案；对研究生而言，它把q4中'材料降解产物编程免疫'这一抽象命题落到了可操作的光剂量→H₂通量→Nrf2/NF-κB→BV/TV因果链上，并提示H₂可能是被低估的骨-免疫桥梁分子",
+    "limitations": [
+     "因果中介验证不足：摘要用'reasonably speculated'将H₂列为Nrf2/NF-κB调控中介，未设遮光被动水解组或H₂清除剂（如MnO₂）对照以分离H₂与Ca²⁺/光热各自贡献",
+     "动物实验设计细节（随机、盲法、样本量、牙周炎建模方案、照射参数）现有材料未说明，无法判断统计效力与可重复性",
+     "BV/TV仅报告'近健康水平'，无具体数值、无与模型组/正常组的组间比较及p值，效应强度不可量化"
+    ],
+    "transferable": "①TD-DFT筛选光响应无机纳米材料的HOMO-LUMO gap与跃迁概率作为'光敏指数'，可迁移至其他Zintl相/金属硅化物用于光催化释气设计；②'光门控+降解产物（H₂/Ca²⁺/SiO₄⁴⁻）多模态免疫-矿化编程'的机制框架可复用到q1中种植体周微环境研究，例如将H₂作为巨噬细胞极化调控变量纳入单细胞转录组实验",
+    "followups": [
+     "原文是否设有'CaSi₂纳米片+无光照'被动水解对照组？若有，该组BV/TV与Nrf2/NF-κB变化如何？（需查全文Fig. S与Table）",
+     "H₂释放通量（μmol·cm⁻²·h⁻¹）与组织穿透深度在小鼠颌骨中的药代曲线是否给出？光照剂量（mW/cm²、时长）是多少？",
+     "BV/TV具体数值（如健康组82% vs 模型组41% vs 治疗组79%）及组间统计检验（one-way ANOVA / Tukey）在正文或补充材料中位于何处？"
+    ],
+    "glossary": [
+     {
+      "en": "Zintl phase",
+      "cn": "齐特尔相（金属-主族元素化合物，含极性共价键）"
+     },
+     {
+      "en": "TD-DFT",
+      "cn": "含时密度泛函理论"
+     },
+     {
+      "en": "HOMO-LUMO gap",
+      "cn": "最高已占分子轨道-最低未占分子轨道能隙"
+     },
+     {
+      "en": "Nrf2",
+      "cn": "核因子 erythroid-derived 2-like factor 2（抗…"
+     },
+     {
+      "en": "NF-κB",
+      "cn": "核因子κB（促炎转录因子）"
+     },
+     {
+      "en": "BV/TV",
+      "cn": "骨体积/组织体积比（骨小梁定量指标）"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": null,
+     "problems": [],
+     "repaired_by": "agnes-2.5-flash",
+     "attempts": 1
+    }
+   }
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1111/iej.70323",
+   "pmid": "43200563",
+   "doi": "10.1111/iej.70323",
+   "title": "A Comparison of Preoperative Informative Videos Combined With Intraoperative Music or Virtual Reality for Patient-Reported Anxiety, Pain and Physiological Responses During Root Canal Treatment: A Randomised Clinical Trial",
+   "title_zh": "VR/音乐对根管治疗焦虑的四臂RCT",
+   "journal": "International endodontic journal",
+   "date": "2026-12-16",
+   "authors": [
+    "Alagarsamy V",
+    "Balachandran J",
+    "Janarthanam P",
+    "Parthasarathy R",
+    "Dufey-Portilla N",
+    "Gopinath VK",
+    "Dummer PMH",
+    "Nagendrababu V"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43200563/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": 28,
+   "sample_note": "n=28",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙髓-舒适",
+   "one_line": "VR组焦虑和生理指标优于音乐组，GEE分析组×时间交互显著",
+   "so_what": "仅背景，与关注领域无交集",
+   "caution": "结局以PRO为主，临床意义有限",
+   "score": {
+    "final": 21.2,
+    "match": 10.0,
+    "novelty": 35.0,
+    "rigor": 68.0,
+    "impact": 25.0,
+    "transfer": 10.0
+   },
+   "heuristic": 52.0,
+   "breakdown": {
+    "topic": 13.0,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 3.9,
+    "fresh": 5.0,
+    "method": 2.2
+   },
+   "abstract": "AIM: To compare the effects of a preoperative informative video alone, the same video followed by intraoperative music, the same video followed by intraoperative virtual reality (VR), and no preoperative video or intraoperative distraction on dental anxiety, pain and physiological responses in adults undergoing single-visit root canal treatment in posterior teeth. METHODOLOGY: This prospective, four-arm randomised clinical trial included 112 systemically healthy adults aged 18-66 years diagnosed with symptomatic irreversible pulpitis in mandibular premolars and molars. Participants were randomly allocated to video + music, video + VR, video-only and control groups (n = 28 each). Dental anxiety and pain were assessed using the Corah Dental Anxiety Scale (CDAS) and a visual analogue scale (VAS), respectively. Systolic and diastolic blood pressure, heart rate and oxygen saturation were recorded longitudinally. Outcomes were analysed using baseline-adjusted generalised estimating equations, with Holm correction for multiplicity. RESULTS: Group-by-time interactions were significant for CDAS (Holm-adjusted p = 0.006) and VAS pain (p = 0.008), but not for physiological outcomes (p ≥ 0.273). At the final assessment, no active group had a significantly different CDAS score from the control (all p ≥ 0.092); video + VR had lower CDAS scores than video alone (adjusted mean difference [AMD] -2.07; 95% CI -3.09 to -1.05; p < 0.001). VAS pain was lower with video alone and video + VR than with control (AMD -2.01 and -2.83, respectively; p ≤ 0.001), whereas video + music did not differ significantly from control (AMD -1.46; p = 0.069). Video + VR also had lower VAS scores than video + music (AMD -1.37; p = 0.049), but did not differ significantly from video alone (AMD -0.82; p = 0.196). All reported p values were Holm-adjusted. CONCLUSIONS: Video alone and video + VR yielded lower final pain scores than the control. Video + VR yielded lower final dental anxiety scores than video alone, but an additional pain benefit over video alone was not demonstrated. No significant differences in physiological trajectories were detected. These findings support the potential clinical value of preoperative procedural information, with a possible additional benefit of VR for dental anxiety.",
+   "tags": [
+    "anxiety",
+    "pain",
+    "root canal treatment",
+    "virtual reality"
+   ]
+  },
+  {
+   "id": "10.1111/odi.70597",
+   "pmid": "43207547",
+   "doi": "10.1111/odi.70597",
+   "title": "Exploring Innovation in Oral Lichen Planus Treatment: A Randomised Controlled Trial Evaluating the Clinical Efficacy of Mucoadhesive Buccal Patches Containing Clobetasol Propionate Alone or in Nutraceutical Association Versus Conventional Therapy",
+   "title_zh": "白前黏附贴片递送氯倍他索治疗OLP的RCT",
+   "journal": "Oral diseases",
+   "date": "2026-12-18",
+   "authors": [
+    "Mauceri ME",
+    "Coppini M",
+    "Di Prima G",
+    "Mauceri R",
+    "Mirto R",
+    "Morana G",
+    "La Mantia C",
+    "Buttacavoli F",
+    "Panzarella V",
+    "Giuliana G",
+    "De Caro V",
+    "Campisi G"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207547/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "材料与生物材料",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "黏膜免疫治疗",
+   "one_line": "n=48三臂RCT，贴片组与常规组无组间差异，仅时间效应",
+   "so_what": "仅背景",
+   "caution": "组间无差异，阳性结论不成立",
+   "score": {
+    "final": 19.9,
+    "match": 12.0,
+    "novelty": 40.0,
+    "rigor": 55.0,
+    "impact": 20.0,
+    "transfer": 15.0
+   },
+   "heuristic": 44.6,
+   "breakdown": {
+    "topic": 7.4,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 2.2
+   },
+   "abstract": "BACKGROUND: Oral lichen planus (OLP) is a chronic, immune-mediated inflammatory disease of the oral mucosa, and topical corticosteroids remain the first-line treatment. This randomised controlled trial evaluated whether a novel microparticulate mucoadhesive patch delivering clobetasol propionate, with or without resveratrol, could improve clinical and patient-centered outcomes compared with conventional topical therapy. METHODS: Forty-eight patients with OLP were randomised to three groups: clobetasol-resveratrol patch, clobetasol patch, or conventional clobetasol 0.05%. Lesion severity, pain and burning, morphological changes, oral health-related quality of life, and compliance were assessed using the Thongprasom score, Visual Analog Scale (VAS), Optical Coherence Tomography (OCT), OHIP-14, and a dedicated questionnaire. RESULTS: ANOVA-type statistics showed a significant effect of time for all variables (p < 0.001), with progressive improvement across all groups. No significant between-group differences were detected for Thongprasom score (p = 0.71), VAS (p = 0.62), or quality of life (p = 0.52). CONCLUSIONS: All three treatment regimens were associated with clinical improvement over the study period; however, neither mucoadhesive patch formulation demonstrated statistically significant superiority over conventional clobetasol therapy. These innovative delivery systems may address practical limitations of conventional topical formulations, particularly by enabling localised drug delivery and prolonged mucosal contact. Further studies are needed to establish whether these technological advantages translate into improved clinical outcomes and treatment adherence.",
+   "tags": [
+    "clinical trial",
+    "clobetasol",
+    "drug delivery systems",
+    "mucoadhesive patch",
+    "oral lichen planus",
+    "resveratrol"
+   ]
+  },
+  {
+   "id": "10.1016/j.archoralbio.2026.106835",
+   "pmid": "43205210",
+   "doi": "10.1016/j.archoralbio.2026.106835",
+   "title": "Genetic, epigenetic and protein-expression profile of adenomatoid odontogenic tumour: A systematic review with synthesis without meta-analysis and exploratory meta-analysis of KRAS frequency",
+   "title_zh": "腺瘤样牙源性肿瘤遗传与表观画像：系统综述",
+   "journal": "Archives of oral biology",
+   "date": "2026-12-16",
+   "authors": [
+    "Gadbail AR",
+    "Yuwanati MB",
+    "Gondivkar SM",
+    "Sarode SC"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205210/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "颌面肿瘤与分子机制",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "牙源性肿瘤",
+   "one_line": "93项研究合成，KRAS c.34G>A占67%（I²=29%），MAPK/TGF-β通路激活",
+   "so_what": "仅背景",
+   "caution": "AOT罕见，结论外推有限",
+   "score": {
+    "final": 17.0,
+    "match": 5.0,
+    "novelty": 30.0,
+    "rigor": 65.0,
+    "impact": 15.0,
+    "transfer": 10.0
+   },
+   "heuristic": 39.4,
+   "breakdown": {
+    "topic": 6.4,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: To synthesise the genetic, epigenetic and protein-expression evidence on adenomatoid odontogenic tumour (AOT) and rate its certainty. DESIGN: Systematic review (PROSPERO CRD420261507681) of MEDLINE/PubMed, Scopus and Web of Science to 27 October 2026, including original human studies of at least two AOTs. Overlapping cohorts were de-duplicated and risk of bias was assessed with Joanna Briggs Institute tools. Findings were synthesised without meta-analysis as proportions with 95% confidence intervals (CI) or effect directions, with GRADE-informed certainty; KRAS frequency was also pooled by exploratory random-effects meta-analysis. RESULTS: Ninety-three studies (95 reports; 46 independent cohorts; median 10 AOTs) were included. KRAS codon-12 mutations, mainly p.G12V and p.G12R, occurred in 49/70 de-duplicated AOTs (random-effects 67.0%, 95% CI 39.9-86.1%; I² = 29%; moderate certainty), whereas BRAF p.V600E was rare (2/49). Ki-67 indices were ≤ 5% in all five cohorts, and mitogen-activated protein kinase (MAPK), transforming growth factor-β1 (TGF-β1) and bone morphogenetic protein (BMP) pathway components were expressed (moderate certainty for expression). Calretinin stained 1/52 AOTs versus 77/80 ameloblastomas (moderate certainty), and enamel-related proteins were consistently detected (low certainty). Wnt/β-catenin, Hedgehog, epigenetic, apoptotic, angiogenic and stem-cell findings were inconsistent or came from single cohorts (very low certainty). One of 95 reports was at low risk of bias, and no study performed functional validation. CONCLUSIONS: AOT is an odontogenic epithelial neoplasm characterised by recurrent KRAS codon-12 mutation, very low proliferation and calretinin-negative, ameloblast-like differentiation. These features form a practical adjunctive diagnostic panel; how activating KRAS coexists with indolent growth remains untested.",
+   "tags": [
+    "Adenomatoid odontogenic tumour",
+    "Epigenetics",
+    "Immunohistochemistry",
+    "KRAS",
+    "Meta-analysis",
+    "Systematic review"
+   ]
+  },
+  {
+   "id": "10.1007/s00784-026-07326-4",
+   "pmid": "43203354",
+   "doi": "10.1007/s00784-026-07326-4",
+   "title": "Early-life feeding practices, dental development, and craniofacial morphology in childhood: findings from the generation R study",
+   "title_zh": "早期喂养方式与儿童恒牙萌出及颅面形态的队列证据",
+   "journal": "Clinical oral investigations",
+   "date": "2026-12-17",
+   "authors": [
+    "Chen L",
+    "Rivadeneira F",
+    "Wolvius EB",
+    "Kragt L",
+    "Dhamo B"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43203354/",
+   "pmcid": "7266684",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "儿童口腔发育",
+   "one_line": "Generation R队列：>6月纯母乳M1萌出延迟(OR 0.83)，M1部分中介喂养-颅面关联",
+   "so_what": "仅背景；队列+中介分析框架可借鉴于q2流行病学",
+   "caution": "观察性关联，无法因果推断",
+   "score": {
+    "final": 16.1,
+    "match": 12.0,
+    "novelty": 35.0,
+    "rigor": 60.0,
+    "impact": 12.0,
+    "transfer": 15.0
+   },
+   "heuristic": 22.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: This study examined associations of early feeding with dental development and craniofacial morphology, and whether first permanent molar (M1) eruption mediated feeding-craniofacial associations. MATERIALS AND METHODS: Within the Generation R Study, early feeding included breastfeeding initiation, exclusivity, mode, duration, and timing of fruit/vegetable introduction. M1 eruption was assessed from intra-oral photos at the 6-year study visit and analyzed using partial proportional-odds generalized estimating equations. At the 9-year study visit, Demirjian stages from orthopantomograms and cephalometric principal components were analyzed using ordinal logistic and linear regression, respectively. Exploratory analyses assessed whether M1 eruption mediated certain feeding-craniofacial associations. RESULTS: Breastfeeding for > 6 months was associated with less advanced M1 eruption status (OR 0.83; 95% CI: 0.71, 0.97). At the 9-year study visit, non-exclusive breastfeeding until 4 months (OR 1.24; 95% CI: 1.06, 1.45) and only bottle feeding at 2 months (OR 1.27; 95% CI: 1.07, 1.49) were associated with a more advanced first premolar stage. Mixed feeding at 2 months was associated with higher sagittal jaw scores (β = 0.14; 95% CI: 0.05, 0.23). These associations remained significant after false discovery rate correction within feeding variables, but not under broader correction. No clear indirect effects were observed. CONCLUSION: Longer breastfeeding was associated with less advanced M1 eruption, whereas non-exclusive or bottle feeding was associated with more advanced development of the first premolar, and mixed feeding with sagittal jaw morphology later in childhood. These findings require further exploration. CLINICAL RELEVANCE: Feeding history may provide context for pediatric dental and orthodontic assessment.",
+   "tags": [
+    "Cephalometry",
+    "Dentition, Permanent",
+    "Feeding behavior",
+    "Radiography, Panoramic",
+    "Tooth calcification",
+    "Tooth eruption"
+   ]
+  },
+  {
+   "id": "10.1177/00220345261510715",
+   "pmid": "43207246",
+   "doi": "10.1177/00220345261510715",
+   "title": "Periodontitis Accelerates Skeletal Muscle Aging in Mice",
+   "title_zh": "牙周炎加速中年小鼠骨骼肌转录组衰老",
+   "journal": "Journal of dental research",
+   "date": "2026-12-17",
+   "authors": [
+    "Yu HK",
+    "Zhang BC",
+    "Zhang C",
+    "Wu RY",
+    "Fan Y",
+    "Cao ZG",
+    "Sun HL",
+    "Wu YR",
+    "Zhang YF"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207246/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "牙周与宿主免疫",
+   "methods": [
+    "single-cell",
+    "multiomics"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周-全身",
+   "one_line": "LPS+结扎牙周炎模型下中年肌群p16/p21上调伴间质纤维化",
+   "so_what": "牙周-全身通路新增肌肉衰老维度，衰老评分法可复用",
+   "caution": "仅雄性小鼠，未有人体验证",
+   "score": {
+    "final": 70.5,
+    "match": 75.0,
+    "novelty": 72.0,
+    "rigor": 70.0,
+    "impact": 65.0,
+    "transfer": 60.0
+   },
+   "heuristic": 69.4,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 15.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 4.4
+   },
+   "abstract": "Biological aging drives progressive skeletal muscle dysfunction, and middle age represents a vulnerable window where elevated inflammatory stress accelerates muscular deterioration. Periodontitis, a prevalent systemic inflammatory disorder, is epidemiologically linked to poor muscle performance, yet its causal, age-dependent effects on skeletal muscle aging remain uncharacterized. Here, we established ligature- and Porphyromonas gingivalis-induced periodontitis in young (2-mo-old) and middle-aged (12-mo-old) male C57BL/6J mice to dissect muscle phenotypic changes and underlying inflammatory mechanisms. Though comparable alveolar bone loss occurred across age groups, periodontitis elevated transcriptomic aging scores and predicted biological age in both age groups, with a markedly greater magnitude in middle-aged mice, without overt myofiber atrophy. Middle-aged periodontitis-affected muscle exhibited interstitial fibrosis, impaired nuclear envelope integrity, disrupted capillary and satellite cell homeostasis and myofiber-type remodeling, and upregulated senescence markers p16/p21, accompanied by transcriptional activation of inflammaging, cellular senescence, and oxidative stress programs. Gingival single-cell RNA sequencing and muscle transcriptomics, coupled with C2C12 myocyte assays, converged on tumor necrosis factor α (TNF-α) as a key circulating mediator. TNF-α stimulation directly promoted muscle-cell aging phenotypes in cultured muscle cells. In vivo TNF-α neutralization partially rescued periodontitis-associated muscle aging signatures, fibrosis, vascular loss, myofiber-type remodeling, and senescence activation and significantly attenuated the increase in predicted biological age. Collectively, this study establishes periodontitis as a modifiable inflammatory accelerator of skeletal muscle aging, in which molecular aging signatures are detectable without overt structural wasting, and the pathogenic impact is most pronounced in middle age, and delineates systemic TNF-α signaling as a core mediator of the oral-muscle inflammatory axis.",
+   "tags": [
+    "cellular senescence",
+    "fibrosis",
+    "inflammation",
+    "myogenesis",
+    "periodontal diseases",
+    "tumor necrosis factor α"
+   ]
+  },
+  {
+   "id": "10.1111/omi.70048",
+   "pmid": "43211109",
+   "doi": "10.1111/omi.70048",
+   "title": "Porphyromonas gingivalis GroEL Impairs Salivary Gland Organoid Differentiation and Exacerbates Radiation-Induced Gland Dysfunction in Mice",
+   "title_zh": "P.gingivalis GroEL损害唾液腺类器官分化",
+   "journal": "Molecular oral microbiology",
+   "date": "2026-12-18",
+   "authors": [
+    "Lin YC",
+    "Tsai CY",
+    "Tsai YT",
+    "Lai ZH",
+    "Cheng MJ",
+    "Tsai CS",
+    "Wu CY",
+    "Salcedo EC",
+    "Lin FY",
+    "Lin YW"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211109/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [
+    "organoid",
+    "multiomics"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "口腔癌-微生物",
+   "one_line": "GroEL通过纤维化信号抑制类器官分泌分化，加重辐射后腺体损伤",
+   "so_what": "类器官+多模态方法可迁移到材料免疫编程课题",
+   "caution": "类器官简化模型，临床外推有限",
+   "score": {
+    "final": 67.6,
+    "match": 68.0,
+    "novelty": 74.0,
+    "rigor": 65.0,
+    "impact": 60.0,
+    "transfer": 72.0
+   },
+   "heuristic": 65.9,
+   "breakdown": {
+    "topic": 29.5,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 0.0,
+    "fresh": 7.0,
+    "method": 4.4
+   },
+   "abstract": "Head and neck radiotherapy frequently causes irreversible salivary gland hypofunction and xerostomia, leading to rampant caries, periodontal breakdown, and compromised oral health-related quality of life. Periodontitis is highly prevalent in patients with oral and oropharyngeal cancer, and Porphyromonas gingivalis-derived virulence factors can disseminate systemically; however, their impact on radiation‑induced salivary gland injury remains unclear. In this study, we investigated the pathogenic role of P. gingivalis GroEL, a heat shock protein 60 homolog detectable in the circulation, using a multimodal approach that combined Par‑C10‑ and primary rat salivary gland epithelial stem cell-derived organoids, primary submandibular mesenchymal cells, and a mouse model of radiation‑induced salivary gland hypofunction. Organoid differentiation, calcium‑dependent secretory responses, and transcriptomic changes were assessed by quantitative real-time PCR (qRT‑PCR), Western blotting, carbachol‑induced Ca2+ imaging, and RNA sequencing with gene set enrichment analysis. Fibrotic signaling in mesenchymal cells was examined after TGF‑β1 and GroEL stimulation. In vivo, C57BL/6 mice received systemic GroEL or control protein before and after localized head‑and‑neck irradiation, followed by longitudinal assessments of citrate‑ and pilocarpine‑stimulated salivary secretion, amylase activity, gland weight, histopathology, immune‑cell infiltration, and apoptosis. In results, GroEL dose‑dependently disrupted salivary gland organoid formation, downregulated acinar (Aqp5, Amy1) and progenitor (Sox9, K14) markers, and suppressed muscarinic receptors (Chrm1, Chrm3) and carbachol‑evoked calcium release. RNA sequencing revealed activation of inflammatory and apoptotic pathways and broad suppression of calcium signaling, salivary secretion, and neuroactive ligand-receptor interaction gene sets. In mesenchymal cells, GroEL potentiated TGF‑β1‑induced collagen I, α‑smooth muscle actin, Snail expression, and Smad2/3 phosphorylation while reducing Fgf10, indicating enhanced fibrotic remodeling and impaired epithelial support. Systemic GroEL administration significantly exacerbated radiation‑induced salivary gland hypofunction in mice, with lower salivary flow and amylase activity, reduced gland weight, severe acinar loss, stromal fibrosis, inflammatory cell infiltration, and increased apopto",
+   "tags": [
+    "GroEL",
+    "Porphyromonas gingivalis",
+    "fibrosis",
+    "radiation injury",
+    "salivary gland organoids",
+    "xerostomia"
+   ]
+  },
+  {
+   "id": "10.1111/clr.70214",
+   "pmid": "43207180",
+   "doi": "10.1111/clr.70214",
+   "title": "Adjunctive Enamel Matrix Derivative in the Reconstructive Surgical Therapy of Peri-Implantitis: 3-Year Outcomes of a Randomized Clinical Trial",
+   "title_zh": "种植体周炎再生手术联合EMD的3年RCT",
+   "journal": "Clinical oral implants research",
+   "date": "2026-12-17",
+   "authors": [
+    "Ortiz-Vigón A",
+    "Dionigi C",
+    "Regidor E",
+    "Trullenque-Eriksson A",
+    "Ichioka Y",
+    "Derks J"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207180/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": 44,
+   "sample_note": "n=44 implants",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "种植体周炎",
+   "one_line": "种植体周炎再生手术加EMD，3年PPD改善趋势p=0.09未达显著",
+   "so_what": "种植体周炎手术RCT框架可参考，但结论力不足以改变决策",
+   "caution": "n=44脱落6颗，主要终点未显著",
+   "score": {
+    "final": 66.4,
+    "match": 72.0,
+    "novelty": 58.0,
+    "rigor": 62.0,
+    "impact": 58.0,
+    "transfer": 65.0
+   },
+   "heuristic": 71.4,
+   "breakdown": {
+    "topic": 30.8,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 4.4,
+    "fresh": 6.0,
+    "method": 2.2
+   },
+   "abstract": "AIM: To evaluate the 3-year outcomes of reconstructive surgical therapy of peri-implantitis with or without adjunctive enamel matrix derivative (EMD). MATERIALS AND METHODS: Forty subjects (44 implants) with peri-implantitis were randomly allocated to reconstructive surgery with or without adjunctive EMD. Following implant surface decontamination, all defects were reconstructed using a bone substitute and resorbable collagen membrane. EMD was additionally applied in the test group. The primary outcome was probing pocket depth (PPD) change. Secondary outcomes included bleeding/suppuration on probing (BOP/SOP), marginal bone levels (MBL), buccal recession (REC), keratinized mucosa (KM), plaque, treatment success, disease resolution, and patient-reported outcomes (PROs). RESULTS: Six participants (6 implants) were lost to follow-up. At 36 months, two implants were lost, yielding survival rates of 89.5% (17/19 control) and 100% (19/19 test). Mean PPD reduction was 2.5 ± 2.5 mm and 3.6 ± 2.8 mm, respectively (p = 0.090). BOP/SOP remained frequent (66.2% ± 44.1% vs. 60.5% ± 45.1%; p = 0.713). Mean MBL gain was 0.4 ± 1.6 mm (control) and 1.1 ± 1.9 mm (test). Treatment success was 23.5% and 26.3% (p = 0.953), while disease resolution was 29.4% and 36.8%, respectively (p = 0.666). Regular SPT attendance was 71.4% and 88.9% (p = 0.231). PROs were favorable and comparable. CONCLUSIONS: No statistically significant benefit of adjunctive EMD was demonstrated at 3 years. Both groups showed clinical and radiographic improvements, although treatment success remained limited. TRIAL REGISTRATION: ISRCTN18159776 (https://www.isrctn.com/ISRCTN18159776).",
+   "tags": [
+    "bone regeneration",
+    "clinical trial",
+    "enamel matrix derivative",
+    "peri‐implant defect",
+    "peri‐implantitis",
+    "reconstructive therapy"
+   ]
+  },
+  {
+   "id": "10.1111/jcpe.70239",
+   "pmid": "43205375",
+   "doi": "10.1111/jcpe.70239",
+   "title": "Cross-Sectional Associations Between Long-Term Exposure to Ambient Air Pollution and Periodontitis: Results From the German National Cohort (NAKO)",
+   "title_zh": "NAKO队列：空气污染与牙周炎横断面关联",
+   "journal": "Journal of clinical periodontology",
+   "date": "2026-12-17",
+   "authors": [
+    "Alselwi A",
+    "Pickford R",
+    "Fayed M",
+    "Breitner-Busch S",
+    "Wolf K",
+    "Rupf S",
+    "Kocher T",
+    "Borof K",
+    "Bamberg F",
+    "Cieplik F",
+    "Greiser KH",
+    "Harth V"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205375/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周-环境",
+   "one_line": "PM2.5每升1 IQR，自报出血牙和松动牙OR分别1.05/1.11",
+   "so_what": "仅背景，不推进机制理解",
+   "caution": "横断面+自报结局，混杂未完全控制",
+   "score": {
+    "final": 28.1,
+    "match": 30.0,
+    "novelty": 42.0,
+    "rigor": 68.0,
+    "impact": 48.0,
+    "transfer": 20.0
+   },
+   "heuristic": 53.5,
+   "breakdown": {
+    "topic": 17.5,
+    "journal": 15.0,
+    "design": 15,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "AIMS: To investigate the association between long-term exposure to ambient air pollution and periodontitis in adults. MATERIALS AND METHODS: We used cross-sectional baseline data from the population-based German National Cohort (NAKO; age 19-74). We analysed full-mouth tooth counts and self-reported items (bleeding gums during tooth brushing, presence of loose teeth) in the whole study population (Level 1; N ranged from 177,016 to 188,203), as well as mean probing depth (PD), probing depth ≥ 4 mm and the number of missing teeth (half mouth) in a subset (Level 2; N ~ 20,000) in relation to annual estimates of particulate matter (PM) PM10, PM2.5 and nitrogen dioxide (NO2) from land use-regression models obtained from the EXPANSE study. RESULTS: An increase of PM2.5 by one interquartile range (IQR) was associated with a fully adjusted odds ratio of 1.05 (95% confidence interval 1.03, 1.08) for self-reported bleeding gums and 1.11 (1.07, 1.15) for the presence of loose teeth. Cubic-root-transformed mean PD was 0.009 mm higher for a one IQR increase of PM2.5 (0.004, 0.013). Associations were slightly attenuated for PM10 and NO2. CONCLUSION: This study extends existing evidence of associations between long-term exposure to ambient air pollution and periodontitis to a large German cohort exposed to comparatively low pollution levels.",
+   "tags": [
+    "German National Cohort",
+    "air pollution",
+    "cross‐sectional",
+    "periodontitis"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1111/jcpe.70234",
+   "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard-Length Implants: A Nationwide Retrospective Propensity-Matched Cohort Study",
+   "journal": "Journal of clinical periodontology",
+   "date_shown": "2026-11-28",
+   "score": 43.2,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098177/",
+   "days_waiting": 21
+  },
+  {
+   "id": "10.1111/iej.70317",
+   "title": "Epigenome Editing in Endodontics: Current Evidence and Translational Prospects",
+   "journal": "International endodontic journal",
+   "date_shown": "2026-11-28",
+   "score": 38.3,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
+   "days_waiting": 21
+  },
+  {
+   "id": "10.1007/s00784-026-07306-8",
+   "title": "Can preventive dental interventions trigger MRONJ? A retrospective cohort study on prevention protocols and healing time before antiresorptive therapy",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 37.8,
+   "one_line": "",
+   "cluster": "儿童口腔与预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086463/",
+   "days_waiting": 21
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107204",
+   "title": "Full-arch immediate function rehabilitations using Extramaxillary Zygomatic Implants in the severely atrophic maxillae: Retrospective study with 9.5 to 20 years of follow-up",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-11-28",
+   "score": 36.6,
+   "one_line": "",
+   "cluster": "种植与骨再生",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085649/",
+   "days_waiting": 21
+  },
+  {
+   "id": "10.1007/s00784-026-07309-5",
+   "title": "Effects of waiting-room-initiated music on self-reported dental anxiety, physiological responses, and cortisol-oxytocin relationship during restorative dental treatment",
+   "journal": "Clinical oral investigations",
+   "date_shown": "2026-11-28",
+   "score": 34.2,
+   "one_line": "",
+   "cluster": "其他",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097174/",
+   "days_waiting": 21
+  },
+  {
+   "id": "10.1111/eos.70173",
+   "title": "Exploring the proteomic landscape of enamel beyond molar incisor hypomineralization opacities: An LC-MS study",
+   "journal": "European journal of oral sciences",
+   "date_shown": "2026-11-28",
+   "score": 32.4,
+   "one_line": "",
+   "cluster": "牙体牙髓与龋病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43096132/",
+   "days_waiting": 21
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}
