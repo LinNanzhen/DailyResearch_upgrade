@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-20T07:59:24+08:00",
- "latest": "2026-12-20",
+ "updated_at": "2026-12-21T08:37:53+08:00",
+ "latest": "2026-12-21",
  "days": [
+  {
+   "date": "2026-12-21",
+   "must_title": "Revision Transoral Robotic Surgery for HPV-Associated Oropharyngeal Squamous Cell Carcinoma",
+   "must_title_zh": "经口机器人手术二次切除治疗HPV相关口咽鳞状细胞癌",
+   "cluster": "口咽癌外科",
+   "count": 3,
+   "ai": true
+  },
   {
    "date": "2026-12-20",
    "must_title": "Targeting chemokine CCR7 axis attenuates aberrant ossification following physeal fracture",

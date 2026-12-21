@@ -1,50 +1,6 @@
 {
- "updated_at": "2026-12-20T07:59:24+08:00",
+ "updated_at": "2026-12-21T08:37:53+08:00",
  "items": [
-  {
-   "id": "10.1002/jper.70232",
-   "title": "Histologic, micro-computed tomography, and immunofluorescence analysis of alveolar ridge preservation using a bioactive amnion-chorion membrane: Secondary outcomes of a randomized controlled clinical study",
-   "journal": "Journal of periodontology",
-   "date_shown": "2026-11-29",
-   "score": 44.9,
-   "one_line": "",
-   "cluster": "种植与骨再生",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43106122/",
-   "days_waiting": 21
-  },
-  {
-   "id": "10.1111/odi.70589",
-   "title": "Blood Single-Cell eQTL Atlas Reveals Immune Cell-Specific Targets for Oral Cancer",
-   "journal": "Oral diseases",
-   "date_shown": "2026-11-29",
-   "score": 43.7,
-   "one_line": "",
-   "cluster": "方法与交叉",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43104789/",
-   "days_waiting": 21
-  },
-  {
-   "id": "10.1002/hed.70569",
-   "title": "The Worst Pattern of Invasion as an Indication for Adjuvant Treatment in Patients With Oral Squamous Cell Carcinoma",
-   "journal": "Head & neck",
-   "date_shown": "2026-11-29",
-   "score": 42.3,
-   "one_line": "WPOI 4/5型OSCC用IPW校正后PORT/POCRT均显著降低局部复发（HR 0.37/0.42）",
-   "cluster": "口鳞癌治疗",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43106091/",
-   "days_waiting": 21
-  },
-  {
-   "id": "10.1016/j.bone.2026.118181",
-   "title": "A knock-in strategy identifies Prx1-expressing cells as progenitors of periodontal ligament cells, osteocytes, and cementoblasts",
-   "journal": "Bone",
-   "date_shown": "2026-11-29",
-   "score": 39.7,
-   "one_line": "",
-   "cluster": "牙周与宿主免疫",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43103480/",
-   "days_waiting": 21
-  },
   {
    "id": "10.1016/j.bone.2026.118215",
    "title": "Targeting chemokine CCR7 axis attenuates aberrant ossification following physeal fracture",
@@ -54,7 +10,7 @@
    "one_line": "小鼠全层骨骺损伤后抗CCR7抗体降低异位骨体积并保护生长板高度",
    "cluster": "免疫-骨愈合",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43211892/",
-   "days_waiting": 0
+   "days_waiting": 1
   },
   {
    "id": "10.1016/j.bone.2026.118213",
@@ -65,7 +21,7 @@
    "one_line": "诱导性敲除示p53经抑制Wnt/β-catenin限制Fgfr3+骨内膜干细胞成骨活性",
    "cluster": "骨形成机制",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43211893/",
-   "days_waiting": 0
+   "days_waiting": 1
   },
   {
    "id": "10.1111/odi.70595",
@@ -76,7 +32,7 @@
    "one_line": "六型大鼠OSF模型经转录组与胶原构型多维比对，博来霉素组最接近人",
    "cluster": "OSF动物模型",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43207315/",
-   "days_waiting": 0
+   "days_waiting": 1
   },
   {
    "id": "10.1111/odi.70596",
@@ -87,7 +43,7 @@
    "one_line": "n=80横断面OCT示牙周病越重GCL越薄、脉络膜越厚，调整年龄后仍显著",
    "cluster": "牙周-全身关联",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43207296/",
-   "days_waiting": 0
+   "days_waiting": 1
   },
   {
    "id": "10.1002/hed.70572",
@@ -98,7 +54,7 @@
    "one_line": "51篇梳理RAI抵抗DTC表观机制，DNMT/HDAC抑制剂临床未证实",
    "cluster": "甲状腺癌表观遗传",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43210970/",
-   "days_waiting": 0
+   "days_waiting": 1
   },
   {
    "id": "10.1016/j.jdent.2026.107258",
@@ -109,7 +65,7 @@
    "one_line": "PVP-I联合2.5%氟漆体外杀伤S.mutans生物膜并减少龋斑深度",
    "cluster": "龋病预防",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43205573/",
-   "days_waiting": 0
+   "days_waiting": 1
   },
   {
    "id": "10.1111/joor.70408",
@@ -120,7 +76,7 @@
    "one_line": "n=265问卷示灾难化/高警戒与下颌功能负相关、与TMD诊断正相关",
    "cluster": "TMD心理",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43212674/",
-   "days_waiting": 0
+   "days_waiting": 1
   },
   {
    "id": "10.1016/j.joen.2026.12.006",
@@ -131,6 +87,17 @@
    "one_line": "证明NaOCl-EDTA-NaOCl较NaOCl-EDTA更利于EDC/NHS交联增效",
    "cluster": "根管消毒与胶原交联",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43205706/",
+   "days_waiting": 1
+  },
+  {
+   "id": "10.1016/j.bone.2026.118217",
+   "title": "Long-term growth and growth hormone treatment in CSGALNACT1-related skeletal dysplasia: Three siblings with a novel homozygous nonsense variant",
+   "journal": "Bone",
+   "date_shown": "2026-12-21",
+   "score": 5.4,
+   "one_line": "3例纯合无义突变家系rhGH 8-12年，骨龄未持续加速",
+   "cluster": "遗传骨病",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43216732/",
    "days_waiting": 0
   }
  ]
