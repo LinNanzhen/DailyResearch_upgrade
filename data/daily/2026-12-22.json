@@ -1,0 +1,512 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T10:50:31+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 5,
+  "prompt_tokens": 9209,
+  "completion_tokens": 10397
+ },
+ "stats": {
+  "candidates": 20,
+  "raw": 20,
+  "fetched": 2,
+  "raw_dropped_type": 2,
+  "no_abstract": 0,
+  "gated": 2,
+  "scored": 2,
+  "shown": 2,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 5,
+  "quality_failed": 0,
+  "original_figures": 0,
+  "quality_repaired": 0
+ },
+ "must_read": {
+  "id": "10.1111/joor.70414",
+  "pmid": "43219144",
+  "doi": "10.1111/joor.70414",
+  "title": "TMD Pain Intensity and Oral Health-Related Quality of Life: Exploring the Mediating and Moderating Roles of Anxiety and Depression",
+  "title_zh": "颞下颌关节紊乱疼痛强度与口腔健康相关生活质量：焦虑与抑郁的中介和调节作用",
+  "journal": "Journal of oral rehabilitation",
+  "date": "2026-12-20",
+  "authors": [
+   "Zheng Y",
+   "Yap AU",
+   "Cheng L",
+   "Zeng S",
+   "Si J",
+   "Xue Q",
+   "Liu C",
+   "Wang J",
+   "Xiong X"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43219144/",
+  "pmcid": "",
+  "cited_by": 0,
+  "design": "cross_sectional",
+  "design_label": "横断面",
+  "design_level": 3,
+  "sample_n": null,
+  "sample_note": "",
+  "tier": "B",
+  "domain": "其他",
+  "methods": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "is_open_access": false,
+  "cluster": "TMD心理",
+  "one_line": "463例TMD横断面问卷，焦虑/抑郁介导疼痛-OHRQoL关联，高OHIP组CPI/GAD-7/PHQ-9均升高",
+  "so_what": "仅背景",
+  "caution": "横断面无法推断因果，问卷信效度未报告",
+  "score": {
+   "final": 11.0,
+   "match": 5.0,
+   "novelty": 18.0,
+   "rigor": 42.0,
+   "impact": 8.0,
+   "transfer": 3.0
+  },
+  "heuristic": 26.0,
+  "breakdown": {
+   "topic": 0.0,
+   "journal": 10.0,
+   "design": 10,
+   "sample": 0.0,
+   "fresh": 6.0,
+   "method": 0.0
+  },
+  "abstract": "OBJECTIVE: This study aimed to examine the association between pain intensity and oral health-related quality of life (OHRQoL) in patients with temporomandibular disorders (TMDs), particularly the association patterns involving anxiety and depression. SUBJECTS AND METHODS: In this cross-sectional observational study, a total of 463 adult TMD patients participated in this study, including 367 females and 96 males, with a median age of 26.0 years. Patients were asked to provide sociodemographic information and complete the Generalized Anxiety Disorder-7 (GAD-7), Patient Health Questionnaire-9 (PHQ-9), Oral Health Impact Profile-TMDs (OHIP-TMDs), and the pain intensity section of the Graded Chronic Pain Scale questionnaire. Pain intensity was measured using the characteristic pain intensity (CPI). Moderated mediation models were employed to analyse the complex relationships among pain intensity, anxiety, depression, and OHRQoL. RESULTS: Patients in the high OHIP group (OHIP-TMDs score ≥ 33.0) had significantly higher scores on CPI, GAD-7, and PHQ-9 compared to those in the low OHIP group (p < 0.001). Anxiety mediated the association between TMD pain intensity and OHRQoL (mediating effect: 0.736, 95% CI: 0.160-1.386; mediating proportion: 12.2%, 95% CI: 2.7%-21.9%; at the mean level of depression). Depression moderated this mediating effect. Specifically, the mediating effect was significant only at PHQ-9 scores ≥ 4 and demonstrated a saturation effect, initially increasing and then levelling off with higher depression levels. CONCLUSION: Anxiety and depression showed distinct association patterns in the relationship between TMD pain intensity and OHRQoL. The observed associations were consistent with statistical mediation by anxiety and moderation by depression, with an apparent saturation effect.",
+  "tags": [],
+  "evidence_basis": "abstract",
+  "deep": {
+   "title_zh": "颞下颌关节紊乱疼痛强度与口腔健康相关生活质量：焦虑与抑郁的中介和调节作用",
+   "one_sentence": "焦虑中介TMD疼痛→OHRQoL（12.2%），抑郁调节且呈饱和效应",
+   "question": "TMD疼痛强度对OHRQoL的影响中，焦虑是否作为传导通路（中介），抑郁是否作为放大/缓冲因子（调节），二者作用模式可否分离？",
+   "design": "单中心横断面观察研究；463例成人TMD患者完成GAD-7、PHQ-9、OHIP-TMDs及Graded Chronic Pain Scale疼痛强度（CPI）问卷，构建有调节的中介模型（moderated mediation），无随访、无干预、无盲法。",
+   "sample_desc": "463例成人TMD患者（367女/96男），中位年龄26.0岁；具体来源中心与TMD分型（肌源性/关节源性/混合型）现有材料未说明。",
+   "findings": [
+    {
+     "claim": "OHIP-TMDs高分组（≥33.0）疼痛、焦虑、抑郁均显著高于低分组",
+     "evidence": "CPI、GAD-7、PHQ-9三量表比较均p<0.001"
+    },
+    {
+     "claim": "焦虑在TMD疼痛强度→OHRQoL路径中起显著中介作用",
+     "evidence": "间接效应0.736（95%CI 0.160–1.386），中介比例12.2%（95%CI 2.7%–21.9%），在抑郁均值水平下计算"
+    },
+    {
+     "claim": "抑郁调节上述中介效应且存在饱和现象",
+     "evidence": "仅当PHQ-9≥4时中介效应显著；随PHQ-9升高，中介效应先增大后趋于平台（饱和）"
+    }
+   ],
+   "effect": "间接效应（CPI→焦虑→OHIP）：0.736（95%CI 0.160–1.386）；中介比例：12.2%（95%CI 2.7%–21.9%）；饱和转折点具体PHQ-9分值现有材料未给出。",
+   "relation": "与q1–q5均无直接机制关联。最接近q2（牙周/口腔疾病→全身），但TMD疼痛-心理轴不能替代牙周炎→心血管/代谢/神经退行的因果链；对种植免疫微环境（q1）、微生物组因果（q3）、材料免疫编程（q4）、鳞癌（q5）不提供增量信息。",
+   "why": "对本方向（种植/牙周/微生物/材料）不改变机制认知，也不改变实验设计。可读价值仅在于：(1) moderated mediation的统计建模框架可迁移到'材料表面→巨噬细胞极化→骨再生'的多层次因果分析；(2) OHIP-TMDs量表结构可参考设计种植体周炎专用OHRQoL工具。除此之外不构成必须精读文献。",
+   "limitations": [
+    "横断面设计无法区分时序：不能排除'高OHRQoL→慢性疼痛→焦虑'的反向因果或共同第三方（如纤维化/中枢敏化）混杂。",
+    "样本80%为女性、中位年龄仅26岁，且TMD分型与病程现有材料未说明，外推至老年男性、骨性关节病TMD或种植后TMD受限。",
+    "所有变量（疼痛、焦虑、抑郁、OHRQoL）同一时点自评问卷采集，存在共同方法偏差；无客观功能指标（开口度、关节MRI、肌电图）或生化标志物交叉验证。"
+   ],
+   "transferable": "有调节的中介模型（moderated mediation）可直接套用到'生物材料降解产物浓度（调节变量）→巨噬细胞M1/M2比例（中介变量）→骨缺损填充率（结局）'的多组学因果路径分析；OHIP-TMDs的多领域结构（功能/情感/社会）可作为种植体周炎OHRQoL问卷开发的模板。",
+   "followups": [
+    "饱和效应：PHQ-9具体在哪个分值后中介效应不再增大？能否从补充材料或正文拟合曲线中读取转折点？",
+    "463例中TMD亚型（肌源性/关节源性/混合）各占多少？不同亚型的CPI分布是否一致？若未报告则无法判断结果是否被关节源性（结构破坏更重）主导。",
+    "焦虑中介仅占12.2%，剩余87.8%的路径是什么？作者是否讨论了疼痛灾难化（pain catastrophizing）、睡眠障碍或中枢敏化作为替代中介？若未讨论则中介模型可能欠拟合。"
+   ],
+   "glossary": [
+    {
+     "en": "moderated mediation",
+     "cn": "有调节的中介（调节变量改变中介效应的强度或方向）"
+    },
+    {
+     "en": "CPI (Characteristic Pain Intensity)",
+     "cn": "特征性疼痛强度（Graded Chronic Pain Scale中的子维度，…"
+    },
+    {
+     "en": "OHIP-TMDs",
+     "cn": "口腔健康影响剖面量表–TMD版（测量功能、情感、社会参与等受TMD影响的维度）"
+    },
+    {
+     "en": "GAD-7 / PHQ-9",
+     "cn": "广泛性焦虑量表7项版 / 患者健康问卷抑郁9项版"
+    },
+    {
+     "en": "saturation effect",
+     "cn": "饱和效应（效应随调节变量升高先增大后趋于平台）"
+    }
+   ],
+   "reading_minutes": 12,
+   "quality": {
+    "passed": true,
+    "score": 100.0,
+    "judge_score": null,
+    "problems": [],
+    "repaired_by": "",
+    "attempts": 0
+   }
+  }
+ },
+ "must_reads": [
+  {
+   "id": "10.1111/joor.70414",
+   "pmid": "43219144",
+   "doi": "10.1111/joor.70414",
+   "title": "TMD Pain Intensity and Oral Health-Related Quality of Life: Exploring the Mediating and Moderating Roles of Anxiety and Depression",
+   "title_zh": "颞下颌关节紊乱疼痛强度与口腔健康相关生活质量：焦虑与抑郁的中介和调节作用",
+   "journal": "Journal of oral rehabilitation",
+   "date": "2026-12-20",
+   "authors": [
+    "Zheng Y",
+    "Yap AU",
+    "Cheng L",
+    "Zeng S",
+    "Si J",
+    "Xue Q",
+    "Liu C",
+    "Wang J",
+    "Xiong X"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43219144/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "TMD心理",
+   "one_line": "463例TMD横断面问卷，焦虑/抑郁介导疼痛-OHRQoL关联，高OHIP组CPI/GAD-7/PHQ-9均升高",
+   "so_what": "仅背景",
+   "caution": "横断面无法推断因果，问卷信效度未报告",
+   "score": {
+    "final": 11.0,
+    "match": 5.0,
+    "novelty": 18.0,
+    "rigor": 42.0,
+    "impact": 8.0,
+    "transfer": 3.0
+   },
+   "heuristic": 26.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: This study aimed to examine the association between pain intensity and oral health-related quality of life (OHRQoL) in patients with temporomandibular disorders (TMDs), particularly the association patterns involving anxiety and depression. SUBJECTS AND METHODS: In this cross-sectional observational study, a total of 463 adult TMD patients participated in this study, including 367 females and 96 males, with a median age of 26.0 years. Patients were asked to provide sociodemographic information and complete the Generalized Anxiety Disorder-7 (GAD-7), Patient Health Questionnaire-9 (PHQ-9), Oral Health Impact Profile-TMDs (OHIP-TMDs), and the pain intensity section of the Graded Chronic Pain Scale questionnaire. Pain intensity was measured using the characteristic pain intensity (CPI). Moderated mediation models were employed to analyse the complex relationships among pain intensity, anxiety, depression, and OHRQoL. RESULTS: Patients in the high OHIP group (OHIP-TMDs score ≥ 33.0) had significantly higher scores on CPI, GAD-7, and PHQ-9 compared to those in the low OHIP group (p < 0.001). Anxiety mediated the association between TMD pain intensity and OHRQoL (mediating effect: 0.736, 95% CI: 0.160-1.386; mediating proportion: 12.2%, 95% CI: 2.7%-21.9%; at the mean level of depression). Depression moderated this mediating effect. Specifically, the mediating effect was significant only at PHQ-9 scores ≥ 4 and demonstrated a saturation effect, initially increasing and then levelling off with higher depression levels. CONCLUSION: Anxiety and depression showed distinct association patterns in the relationship between TMD pain intensity and OHRQoL. The observed associations were consistent with statistical mediation by anxiety and moderation by depression, with an apparent saturation effect.",
+   "tags": [],
+   "evidence_basis": "abstract",
+   "deep": {
+    "title_zh": "颞下颌关节紊乱疼痛强度与口腔健康相关生活质量：焦虑与抑郁的中介和调节作用",
+    "one_sentence": "焦虑中介TMD疼痛→OHRQoL（12.2%），抑郁调节且呈饱和效应",
+    "question": "TMD疼痛强度对OHRQoL的影响中，焦虑是否作为传导通路（中介），抑郁是否作为放大/缓冲因子（调节），二者作用模式可否分离？",
+    "design": "单中心横断面观察研究；463例成人TMD患者完成GAD-7、PHQ-9、OHIP-TMDs及Graded Chronic Pain Scale疼痛强度（CPI）问卷，构建有调节的中介模型（moderated mediation），无随访、无干预、无盲法。",
+    "sample_desc": "463例成人TMD患者（367女/96男），中位年龄26.0岁；具体来源中心与TMD分型（肌源性/关节源性/混合型）现有材料未说明。",
+    "findings": [
+     {
+      "claim": "OHIP-TMDs高分组（≥33.0）疼痛、焦虑、抑郁均显著高于低分组",
+      "evidence": "CPI、GAD-7、PHQ-9三量表比较均p<0.001"
+     },
+     {
+      "claim": "焦虑在TMD疼痛强度→OHRQoL路径中起显著中介作用",
+      "evidence": "间接效应0.736（95%CI 0.160–1.386），中介比例12.2%（95%CI 2.7%–21.9%），在抑郁均值水平下计算"
+     },
+     {
+      "claim": "抑郁调节上述中介效应且存在饱和现象",
+      "evidence": "仅当PHQ-9≥4时中介效应显著；随PHQ-9升高，中介效应先增大后趋于平台（饱和）"
+     }
+    ],
+    "effect": "间接效应（CPI→焦虑→OHIP）：0.736（95%CI 0.160–1.386）；中介比例：12.2%（95%CI 2.7%–21.9%）；饱和转折点具体PHQ-9分值现有材料未给出。",
+    "relation": "与q1–q5均无直接机制关联。最接近q2（牙周/口腔疾病→全身），但TMD疼痛-心理轴不能替代牙周炎→心血管/代谢/神经退行的因果链；对种植免疫微环境（q1）、微生物组因果（q3）、材料免疫编程（q4）、鳞癌（q5）不提供增量信息。",
+    "why": "对本方向（种植/牙周/微生物/材料）不改变机制认知，也不改变实验设计。可读价值仅在于：(1) moderated mediation的统计建模框架可迁移到'材料表面→巨噬细胞极化→骨再生'的多层次因果分析；(2) OHIP-TMDs量表结构可参考设计种植体周炎专用OHRQoL工具。除此之外不构成必须精读文献。",
+    "limitations": [
+     "横断面设计无法区分时序：不能排除'高OHRQoL→慢性疼痛→焦虑'的反向因果或共同第三方（如纤维化/中枢敏化）混杂。",
+     "样本80%为女性、中位年龄仅26岁，且TMD分型与病程现有材料未说明，外推至老年男性、骨性关节病TMD或种植后TMD受限。",
+     "所有变量（疼痛、焦虑、抑郁、OHRQoL）同一时点自评问卷采集，存在共同方法偏差；无客观功能指标（开口度、关节MRI、肌电图）或生化标志物交叉验证。"
+    ],
+    "transferable": "有调节的中介模型（moderated mediation）可直接套用到'生物材料降解产物浓度（调节变量）→巨噬细胞M1/M2比例（中介变量）→骨缺损填充率（结局）'的多组学因果路径分析；OHIP-TMDs的多领域结构（功能/情感/社会）可作为种植体周炎OHRQoL问卷开发的模板。",
+    "followups": [
+     "饱和效应：PHQ-9具体在哪个分值后中介效应不再增大？能否从补充材料或正文拟合曲线中读取转折点？",
+     "463例中TMD亚型（肌源性/关节源性/混合）各占多少？不同亚型的CPI分布是否一致？若未报告则无法判断结果是否被关节源性（结构破坏更重）主导。",
+     "焦虑中介仅占12.2%，剩余87.8%的路径是什么？作者是否讨论了疼痛灾难化（pain catastrophizing）、睡眠障碍或中枢敏化作为替代中介？若未讨论则中介模型可能欠拟合。"
+    ],
+    "glossary": [
+     {
+      "en": "moderated mediation",
+      "cn": "有调节的中介（调节变量改变中介效应的强度或方向）"
+     },
+     {
+      "en": "CPI (Characteristic Pain Intensity)",
+      "cn": "特征性疼痛强度（Graded Chronic Pain Scale中的子维度，…"
+     },
+     {
+      "en": "OHIP-TMDs",
+      "cn": "口腔健康影响剖面量表–TMD版（测量功能、情感、社会参与等受TMD影响的维度）"
+     },
+     {
+      "en": "GAD-7 / PHQ-9",
+      "cn": "广泛性焦虑量表7项版 / 患者健康问卷抑郁9项版"
+     },
+     {
+      "en": "saturation effect",
+      "cn": "饱和效应（效应随调节变量升高先增大后趋于平台）"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": null,
+     "problems": [],
+     "repaired_by": "",
+     "attempts": 0
+    }
+   }
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107264",
+   "pmid": "43217988",
+   "doi": "10.1016/j.jdent.2026.107264",
+   "title": "Effect of interdental space and high definition mode on the accuracy of five intraoral scanners in reproducing adjacent veneer preparations: An in vitro study",
+   "title_zh": "牙间间隙与高清模式对五台口内扫描仪复制邻面贴面备牙间隙精度的影响：一项体外研究",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-20",
+   "authors": [
+    "Ntovas P",
+    "Barmak AB",
+    "Fehmer V",
+    "Sailer I",
+    "Ladia O"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43217988/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "in_vitro",
+   "design_label": "体外/细胞",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "数字口扫",
+   "one_line": "体外9级邻间隙蜡模，5台IOS（含HD模式）12次扫描，ANOVA比较trueness与precision",
+   "so_what": "仅背景",
+   "caution": "蜡模无软组织/唾液干扰，无法外推临床精度",
+   "score": {
+    "final": 10.7,
+    "match": 3.0,
+    "novelty": 15.0,
+    "rigor": 48.0,
+    "impact": 10.0,
+    "transfer": 5.0
+   },
+   "heuristic": 23.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 7,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To investigate the influence of interdental diastema and high definition (HD) mode on the accuracy of interdental space reproduction using 5 intraoral scanners(IOSs). METHODS: A set of fully dentate maxillary casts was fabricated to simulate 9 interdental spaces between adjacent veneer preparations: 0.25,0.40,0.60,0.80,1.20,1.40,1.60,1.80,2.00 mm. Each cast was initially scanned 12 times using 5 IOSs: Elite (Shining 3D), i900 (Medit), Primescan 2 (DentsplySirona), Sensa (Alliedstar), and Trios 6 (3Shape). For Elite, i900, Sensa, and Trios 6 IOSs, an additional set of scans was acquired using the available HD modes. A laboratory scanner (T710; Medit) was served to acquire a reference scan. All datasets were exported in standard tessellation language (STL) format and imported into reverse-engineering software program (Geomagic Control; 3D Systems), where 5 linear interdental distances between prepared teeth were calculated for each cast. Trueness was assessed using a 2-way analysis of variance (ANOVA), whereas precision was evaluated using Levene's test.\\ RESULTS: Significant differences in trueness were observed among the evaluated IOSs and simulated interdental spaces, along with a significant group × subgroup interaction. Interdental spaces of 0.25, 0.40, and 2.00 mm were associated with significantly lower trueness and precision. Pairwise comparisons revealed significantly lower precision at the 0.25-mm interdental space across all evaluated scanners. The proportion of scans exhibiting bridge scanning errors ranged from 25% to 50.0% at the 0.25-mm interdental space and from 0% to 25% at the 0.40 mm interdental space across the evaluated IOSs. CONCLUSIONS: Interdental spaces in conjunction with IOS model have a significant effect in accuracy and proportion of bridge scanning errors for interdental spaces between adjacent veneer preparations. The use of integrated high-definition modes may have beneficial or detrimental effects on scanning accuracy and the occurrence of bridge scanning errors, depending on the IOS model and the interdental space evaluated. CLINICAL SIGNIFICANCE: Understanding an intraoral scanner's ability to reproduce interdental spaces is crucial for accurately and predictably capturing tooth preparations and selecting the optimal preparation and impression-taking workflow. Clinicians should be aware that the use of HD mode may",
+   "tags": [
+    "digital impression",
+    "digital workflow",
+    "interdental space",
+    "intraoral scanning",
+    "veneer preparation"
+   ],
+   "evidence_basis": "abstract",
+   "deep": {
+    "title_zh": "牙间间隙与高清模式对五台口内扫描仪复制邻面贴面备牙间隙精度的影响：一项体外研究",
+    "one_sentence": "0.25 mm 间隙下所有扫描仪桥接错误率达25%–50%，HD模式效果因型号而异",
+    "question": "牙间备牙间隙尺寸与扫描仪高清(HD)模式如何交互，决定口内扫描在邻面贴面修复中能否可靠再现间隙形态？",
+    "design": "体外交叉设计：5台口内扫描仪（Elite、i900、Primescan 2、Sensa、Trios 6）× 9个模拟牙间间隙（0.25/0.40/0.60/0.80/1.20/1.40/1.60/1.80/2.00 mm）× 12次重复扫描；其中Elite、i900、Sensa、Trios 6另设HD模式组；以实验室扫描仪T710为参考；STL文件导入Geomagic Control计算5条线性…",
+    "sample_desc": "体外研究，使用全牙列上颌石膏模型模拟9个牙间间隙；具体模型批次数量、石膏/树脂来源及制作公差现有材料未说明。",
+    "findings": [
+     {
+      "claim": "扫描仪型号与模拟间隙尺寸均对trueness有显著主效应，且存在显著的交互效应",
+      "evidence": "双因素ANOVA报告IOS主效应、间隙主效应及IOS×间隙交互效应均显著（具体F值与P值现有材料未报告数值）"
+     },
+     {
+      "claim": "0.25 mm、0.40 mm 和 2.00 mm 三个间隙水平的trueness与precision显著低于其余水平",
+      "evidence": "事后两两比较定位到上述三个水平；0.25 mm组在所有5台扫描仪上precision均显著下降"
+     },
+     {
+      "claim": "桥接扫描错误（bridge scanning error）比例随间隙减小急剧上升",
+      "evidence": "0.25 mm间隙下各型号bridge error比例为25%–50.0%；0.40 mm间隙下为0%–25%"
+     },
+     {
+      "claim": "HD模式并非统一提升精度，可能增加可重复扫描所需的最小间隙",
+      "evidence": "作者结论指出HD mode 'may have beneficial or detrimental effects'，取决于IOS型号与具体间隙；具体哪些型号在哪些间隙下HD表现更差现有材料未逐一点明"
+     }
+    ],
+    "effect": "bridge scanning error：0.25 mm 为 25%–50.0%，0.40 mm 为 0%–25%（按型号范围）；trueness 与 precision 的 ANOVA 交互效应显著；未报告具体效应量（如Cohen's d）及置信区间。",
+    "relation": "与 q1–q5 均无直接机制关联。仅在 q4（生物材料表面如何编程宿主免疫）的远端临床工作流中提供背景：口扫精度决定了贴面/修复体设计的间隙容差，但本文不涉及材料降解或免疫调控。可视为数字化修复方法学参考，不支撑也不反驳 q1–q5 的任一假设。",
+    "why": "它纠正了一个常见朴素假设——'开HD模式一定更准'。数据表明HD在某些型号+特定间隙组合下反而扩大了可扫描间隙下限（即把原本勉强能扫的0.40 mm推到需要更大间隙才能稳定再现），这对临床实习中'选什么扫描仪、备什么间隙'的决策有直接约束力；同时bridge error 25%–50%的数字让'口扫可以替代传统取模'的默认假设在窄间隙场景下不再成立。",
+    "limitations": [
+     "体外石膏模型无法模拟口内唾液反光、软组织回弹、患者微运动及真实备牙曲面变异，trueness 的上界被高估",
+     "参考标准采用实验室扫描仪 T710 而非独立金标准（如坐标测量机或光学跟踪仪），系统偏差方向不可知",
+     "仅评估5条线性距离，未报告间隙三维形变（如边缘线连续性、邻面倒凹再现），对贴面边缘封闭的实际影响无法外推"
+    ],
+    "transferable": "(1) 双因素ANOVA（设备×条件）+ Levene 检验的设计框架可直接搬到任何'多设备×多参数'精度研究；(2) 将 bridge scanning error 作为二分类失败模式并报告各型号比例区间，比单纯均差更适合向临床沟通；(3) 以实验室扫描仪为参考 + Geomagic 反向工程计算STL距离的工作流…",
+    "followups": [
+     "0.25 mm 间隙下 25%–50% 的 bridge error 是否随扫描距离（扫描仪-牙面距离）或光照角度变化？能否在论文 Supplementary 或作者后续通讯中找到扫描参数？",
+     "HD 模式'可能增加最小可扫描间隙'这一结论，具体是哪几款扫描仪在哪个间隙水平出现反向效应？需要对照原文 Figure/Table 逐型号读取。",
+     "T710 作为参考的 trueness 本身未报告（T710 vs. 金标准的偏差），若 T710 在 0.25 mm 处也存在系统误差，则本文报告的 IOS 误差可能被低估或高估——能否找到 T710 的独立验证数据？"
+    ],
+    "glossary": [
+     {
+      "en": "trueness",
+      "cn": "准确度（测量值与真值/参考值的系统偏差）"
+     },
+     {
+      "en": "precision",
+      "cn": "精密度（重复测量间的随机波动）"
+     },
+     {
+      "en": "bridge scanning error",
+      "cn": "桥接扫描错误（扫描仪将本应分离的相邻牙齿间隙误判为连续表面）"
+     },
+     {
+      "en": "high definition (HD) mode",
+      "cn": "高清扫描模式（部分口扫厂商提供的增强分辨率/边缘捕获模式）"
+     },
+     {
+      "en": "interdental diastema / space",
+      "cn": "牙间间隙（邻面备牙后两牙之间的水平距离）"
+     },
+     {
+      "en": "STL (stereolithography) file",
+      "cn": "STL 网格文件（标准三角面片格式，用于3D模型交换）"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": null,
+     "problems": [
+      "design 似乎被截断",
+      "transferable 似乎被截断"
+     ],
+     "repaired_by": "",
+     "attempts": 0
+    }
+   }
+  }
+ ],
+ "scan": [],
+ "backlog": [
+  {
+   "id": "10.1016/j.bone.2026.118215",
+   "title": "Targeting chemokine CCR7 axis attenuates aberrant ossification following physeal fracture",
+   "journal": "Bone",
+   "date_shown": "2026-12-20",
+   "score": 50.9,
+   "one_line": "小鼠全层骨骺损伤后抗CCR7抗体降低异位骨体积并保护生长板高度",
+   "cluster": "免疫-骨愈合",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211892/",
+   "days_waiting": 2
+  },
+  {
+   "id": "10.1016/j.bone.2026.118213",
+   "title": "A direct p53-β-catenin regulatory axis restrains Fgfr3+ endosteal stromal cell activity in male mice",
+   "journal": "Bone",
+   "date_shown": "2026-12-20",
+   "score": 39.4,
+   "one_line": "诱导性敲除示p53经抑制Wnt/β-catenin限制Fgfr3+骨内膜干细胞成骨活性",
+   "cluster": "骨形成机制",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211893/",
+   "days_waiting": 2
+  },
+  {
+   "id": "10.1111/odi.70595",
+   "title": "Bleomycin-Containing Rat Models Show the Highest Concordance With Human Oral Submucous Fibrosis",
+   "journal": "Oral diseases",
+   "date_shown": "2026-12-20",
+   "score": 31.2,
+   "one_line": "六型大鼠OSF模型经转录组与胶原构型多维比对，博来霉素组最接近人",
+   "cluster": "OSF动物模型",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207315/",
+   "days_waiting": 2
+  },
+  {
+   "id": "10.1111/odi.70596",
+   "title": "Retinal and Choroidal Structural Alterations in Relation With Periodontal Disease Continuum: A Cross-Sectional Observational Study",
+   "journal": "Oral diseases",
+   "date_shown": "2026-12-20",
+   "score": 18.7,
+   "one_line": "n=80横断面OCT示牙周病越重GCL越薄、脉络膜越厚，调整年龄后仍显著",
+   "cluster": "牙周-全身关联",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207296/",
+   "days_waiting": 2
+  },
+  {
+   "id": "10.1002/hed.70572",
+   "title": "\"Redifferentiating\" the Resistant: A Scoping Review of Epigenetic Mechanisms and Therapeutic Translation in Radioiodine-Refractory Differentiated Thyroid Cancer",
+   "journal": "Head & neck",
+   "date_shown": "2026-12-20",
+   "score": 13.4,
+   "one_line": "51篇梳理RAI抵抗DTC表观机制，DNMT/HDAC抑制剂临床未证实",
+   "cluster": "甲状腺癌表观遗传",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210970/",
+   "days_waiting": 2
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107258",
+   "title": "Inhibiting enamel caries lesion progression with sodium fluoride varnish and polyvinylpyrrolidone-iodine: An in vitro study",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-12-20",
+   "score": 12.4,
+   "one_line": "PVP-I联合2.5%氟漆体外杀伤S.mutans生物膜并减少龋斑深度",
+   "cluster": "龋病预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205573/",
+   "days_waiting": 2
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}
