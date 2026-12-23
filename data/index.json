@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-22T10:50:31+08:00",
- "latest": "2026-12-22",
+ "updated_at": "2026-12-23T09:38:00+08:00",
+ "latest": "2026-12-23",
  "days": [
+  {
+   "date": "2026-12-23",
+   "must_title": "Investigating a novel antimicrobial technology that inhibits biofilm formation in models of periodontal dysbiosis",
+   "must_title_zh": "Remora抑制牙周多物种dysbiosis生物膜",
+   "cluster": "微生物组-生物膜",
+   "count": 8,
+   "ai": true
+  },
   {
    "date": "2026-12-22",
    "must_title": "TMD Pain Intensity and Oral Health-Related Quality of Life: Exploring the Mediating and Moderating Roles of Anxiety and Depression",

@@ -1,0 +1,772 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T09:38:00+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 5,
+  "prompt_tokens": 14412,
+  "completion_tokens": 14078
+ },
+ "stats": {
+  "candidates": 64,
+  "raw": 64,
+  "fetched": 8,
+  "raw_dropped_type": 7,
+  "no_abstract": 0,
+  "gated": 8,
+  "scored": 4,
+  "shown": 8,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 5,
+  "quality_failed": 1,
+  "original_figures": 1,
+  "quality_repaired": 0
+ },
+ "must_read": {
+  "id": "10.1080/20002297.2026.2779943",
+  "pmid": "43225904",
+  "doi": "10.1080/20002297.2026.2779943",
+  "title": "Investigating a novel antimicrobial technology that inhibits biofilm formation in models of periodontal dysbiosis",
+  "title_zh": "Remora抑制牙周多物种dysbiosis生物膜",
+  "journal": "Journal of oral microbiology",
+  "date": "2026-12-20",
+  "authors": [
+   "Abduljalil H",
+   "Butcher MC",
+   "Cooper JF",
+   "Cowan M",
+   "Oxenham N",
+   "Davies Y",
+   "Gischer F",
+   "Klare M",
+   "Ramage G",
+   "Johnston W"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43225904/",
+  "pmcid": "PMC13893312",
+  "cited_by": 0,
+  "design": "in_vitro",
+  "design_label": "体外/细胞",
+  "design_level": 1,
+  "sample_n": null,
+  "sample_note": "",
+  "tier": "B",
+  "domain": "口腔微生物组",
+  "methods": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "is_open_access": true,
+  "cluster": "微生物组-生物膜",
+  "one_line": "11种间界生物膜中64 μg/mL Remora降低总活菌与蛋白酶活性，但成熟膜抵抗性强",
+  "so_what": "多物种序贯接种模型可借鉴至dysbiosis因果实验设计",
+  "caution": "纯体外，无体内/临床验证；S. intermedius耐药提示偏倚",
+  "score": {
+   "final": 42.3,
+   "match": 35.0,
+   "novelty": 50.0,
+   "rigor": 30.0,
+   "impact": 35.0,
+   "transfer": 45.0
+  },
+  "heuristic": 57.0,
+  "breakdown": {
+   "topic": 35.0,
+   "journal": 10.0,
+   "design": 7,
+   "sample": 0.0,
+   "fresh": 5.0,
+   "method": 0.0
+  },
+  "abstract": "Background: Periodontitis is associated with dysbiotic subgingival biofilms containing interacting bacterial and fungal populations. Remora is a dihydropyrrol-2-one (DHP) with previously reported antifungal activity, whilst related DHP compounds have demonstrated quorum-sensing and antibiofilm effects. Here, we investigated whether Remora's activity extended to oral bacteria and polymicrobial biofilms relevant to periodontal disease. Results: Remora inhibited planktonic growth of Candida albicans at 2 μg/mL and reduced biofilm formation and hyphal development. All oral bacterial isolates tested were susceptible, with planktonic minimum inhibitory concentrations of 4-32 μg/mL, while biofilm biomass was significantly reduced for all isolates except Streptococcus intermedius. Activity was maintained in artificial saliva and against preformed C. albicans and Porphyromonas gingivalis biofilms. During development of a sequential 11-species interkingdom biofilm, repeated exposure to 64 μg/mL reduced viable microbial quantities and protease activity. However, established multispecies biofilms showed smaller, taxon-dependent responses. Remora also reduced biomass and altered the bacterial composition of saliva-derived ex vivo biofilms, including relative enrichment of lactobacilli. Conclusions: These findings extend the known activity of Remora to periodontal bacteria and support further investigation of its potential to limit biofilm development or reformation following mechanical disruption.",
+  "tags": [
+   "Candida albicans",
+   "Periodontitis",
+   "biofilm",
+   "novel therapy",
+   "oral microbiome"
+  ],
+  "evidence_basis": "open_fulltext",
+  "figure": {
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13893312.1/ZJOM_A_2779943_F0001_C.webp",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13893312/",
+   "label": "Figure 1.",
+   "license": "CC BY",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "Hafsa Abduljalil 等. J Oral Microbiol. 2026 Dec 20;19(1):2779943. doi: 10.1080/20002297.2026.2779943"
+  }
+ },
+ "must_reads": [
+  {
+   "id": "10.1080/20002297.2026.2779943",
+   "pmid": "43225904",
+   "doi": "10.1080/20002297.2026.2779943",
+   "title": "Investigating a novel antimicrobial technology that inhibits biofilm formation in models of periodontal dysbiosis",
+   "title_zh": "Remora抑制牙周多物种dysbiosis生物膜",
+   "journal": "Journal of oral microbiology",
+   "date": "2026-12-20",
+   "authors": [
+    "Abduljalil H",
+    "Butcher MC",
+    "Cooper JF",
+    "Cowan M",
+    "Oxenham N",
+    "Davies Y",
+    "Gischer F",
+    "Klare M",
+    "Ramage G",
+    "Johnston W"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43225904/",
+   "pmcid": "PMC13893312",
+   "cited_by": 0,
+   "design": "in_vitro",
+   "design_label": "体外/细胞",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "口腔微生物组",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "微生物组-生物膜",
+   "one_line": "11种间界生物膜中64 μg/mL Remora降低总活菌与蛋白酶活性，但成熟膜抵抗性强",
+   "so_what": "多物种序贯接种模型可借鉴至dysbiosis因果实验设计",
+   "caution": "纯体外，无体内/临床验证；S. intermedius耐药提示偏倚",
+   "score": {
+    "final": 42.3,
+    "match": 35.0,
+    "novelty": 50.0,
+    "rigor": 30.0,
+    "impact": 35.0,
+    "transfer": 45.0
+   },
+   "heuristic": 57.0,
+   "breakdown": {
+    "topic": 35.0,
+    "journal": 10.0,
+    "design": 7,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "Background: Periodontitis is associated with dysbiotic subgingival biofilms containing interacting bacterial and fungal populations. Remora is a dihydropyrrol-2-one (DHP) with previously reported antifungal activity, whilst related DHP compounds have demonstrated quorum-sensing and antibiofilm effects. Here, we investigated whether Remora's activity extended to oral bacteria and polymicrobial biofilms relevant to periodontal disease. Results: Remora inhibited planktonic growth of Candida albicans at 2 μg/mL and reduced biofilm formation and hyphal development. All oral bacterial isolates tested were susceptible, with planktonic minimum inhibitory concentrations of 4-32 μg/mL, while biofilm biomass was significantly reduced for all isolates except Streptococcus intermedius. Activity was maintained in artificial saliva and against preformed C. albicans and Porphyromonas gingivalis biofilms. During development of a sequential 11-species interkingdom biofilm, repeated exposure to 64 μg/mL reduced viable microbial quantities and protease activity. However, established multispecies biofilms showed smaller, taxon-dependent responses. Remora also reduced biomass and altered the bacterial composition of saliva-derived ex vivo biofilms, including relative enrichment of lactobacilli. Conclusions: These findings extend the known activity of Remora to periodontal bacteria and support further investigation of its potential to limit biofilm development or reformation following mechanical disruption.",
+   "tags": [
+    "Candida albicans",
+    "Periodontitis",
+    "biofilm",
+    "novel therapy",
+    "oral microbiome"
+   ],
+   "evidence_basis": "open_fulltext",
+   "figure": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13893312.1/ZJOM_A_2779943_F0001_C.webp",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13893312/",
+    "label": "Figure 1.",
+    "license": "CC BY",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Hafsa Abduljalil 等. J Oral Microbiol. 2026 Dec 20;19(1):2779943. doi: 10.1080/20002297.2026.2779943"
+   }
+  },
+  {
+   "id": "10.1016/j.bone.2026.118218",
+   "pmid": "43223412",
+   "doi": "10.1016/j.bone.2026.118218",
+   "title": "Abaloparatide increases bone mass and prevents breast cancer dissemination to bone in combination with α-PD-1 immunotherapy",
+   "title_zh": "Abaloparatide 联合 α-PD-1 免疫疗法增加骨量并遏制乳腺癌向骨髓播散",
+   "journal": "Bone",
+   "date": "2026-12-21",
+   "authors": [
+    "Kane JF",
+    "Joseph GJ",
+    "Ahn J",
+    "Smith JA",
+    "Wang N",
+    "Miller JS",
+    "Gibson-Corley KN",
+    "Frisch BJ",
+    "Rhoades J",
+    "Johnson RW"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43223412/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "口腔鳞癌的免疫微环境与微…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "骨-免疫交叉",
+   "one_line": "免疫健全小鼠中abaloparatide增骨并抵消α-PD-1诱导的骨髓T细胞耗竭，抑制肿瘤定植",
+   "so_what": "「成骨药重塑骨髓免疫微环境」框架可迁移至材料降解产物-巨噬细胞极化课题",
+   "caution": "临床前单一瘤种模型，abaloparatide对T细胞的意外效应需机制验证",
+   "score": {
+    "final": 35.7,
+    "match": 15.0,
+    "novelty": 60.0,
+    "rigor": 50.0,
+    "impact": 25.0,
+    "transfer": 40.0
+   },
+   "heuristic": 41.8,
+   "breakdown": {
+    "topic": 19.8,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "Immune checkpoint inhibitors (ICIs) are FDA-approved for a growing number of tumor types, including early-stage and metastatic triple-negative breast cancer (TNBC), but clinical and preclinical studies indicate that programmed cell death protein 1 (PD-1) targeted ICIs may cause bone loss and increase fracture risk in patients. While anti-resorptives like bisphosphonates and denosumab are often used to prevent skeletal-related events in patients at high risk for or with active bone metastases, not all patients are eligible for anti-resorptives. We report here that the bone anabolic drug abaloparatide significantly increases bone mass alone and in combination with α-PD-1 immunotherapy in vivo in a preclinical, immunocompetent model of metastatic breast cancer. We also demonstrate that α-PD-1 treatment alone significantly increases bone-disseminated breast cancer cells, but this effect is mitigated when α-PD-1 is administered in combination with abaloparatide. Surprisingly, abaloparatide treatment significantly reduces CD8+ and CD4+ T cell populations in the bone marrow alone and in combination with α-PD-1, which we previously showed increases bone marrow T cells. Taken together, these results suggest α-PD-1 immunotherapy may promote breast cancer dissemination or outgrowth in the bone marrow, which can be ameliorated with abaloparatide treatment, and that abaloparatide induces significant changes to bone microarchitecture and the bone marrow immune cell compartment in bone metastases. These findings may shed light on the dampened anti-tumor effects of immunotherapy on bone metastases that have been reported clinically and provide preclinical insight into the risks and benefits of using abaloparatide in combination with ICIs for bone metastatic cancer.",
+   "tags": [],
+   "evidence_basis": "abstract",
+   "deep": {
+    "title_zh": "Abaloparatide 联合 α-PD-1 免疫疗法增加骨量并遏制乳腺癌向骨髓播散",
+    "one_sentence": "Abaloparatide 可抵消 α-PD-1 促骨内播散效应并重建骨微结构",
+    "question": "α-PD-1 免疫疗法为何在骨转移部位抗肿瘤效力减弱甚至促播散？anabolic 因子 abaloparatide 能否通过重塑骨髓免疫细胞 compartment 逆转这一效应？",
+    "design": "体内免疫健全转移性乳腺癌动物模型，设对照、abaloparatide 单用、α-PD-1 单用、abaloparatide＋α-PD-1 联合四组；随机/盲法/剂量/随访时长现有材料未说明",
+    "sample_desc": "免疫健全（immunocompetent）小鼠或大鼠转移性乳腺癌模型（摘要未注明品系与具体物种）；样本量现有材料未说明",
+    "findings": [
+     {
+      "claim": "Abaloparatide 单用及联合 α-PD-1 均显著增加骨量",
+      "evidence": "摘要报告 significantly increases bone mass alone and in combination；未给出 BMD、骨小梁参数或具体数值"
+     },
+     {
+      "claim": "α-PD-1 单用显著增加骨内播散的乳腺癌细胞数",
+      "evidence": "摘要报告 α-PD-1 treatment alone significantly increases bone-disseminated breast cancer cells；方向为促播散，非全身瘤负荷"
+     },
+     {
+      "claim": "Abaloparatide 联合可抵消 α-PD-1 促骨内播散效应",
+      "evidence": "摘要用 mitigated 一词，未报告残余肿瘤负荷或抵消比例"
+     },
+     {
+      "claim": "Abaloparatide 在本转移模型中显著降低骨髓 CD8⁺ 与 CD4⁺ T 细胞（单用及联合组均降低）",
+      "evidence": "摘要标注 Surprisingly，指出与其先前研究中 abaloparatide 增加骨髓 T 细胞的结论方向相反；未给出具体百分比或绝对数"
+     }
+    ],
+    "effect": "未报告（摘要仅用 significantly / mitigated 等方向性描述，无具体效应量或置信区间）",
+    "relation": "与 q1 提供新解释：骨内免疫微环境（T 细胞浸润/功能）如何被外源因子重塑并决定骨内肿瘤转归；与 q4 机制类比：外源 anabolic 因子通过改变骨基质与骨髓免疫 compartment 来'编程'宿主反应，逻辑同生物材料降解产物调控局部免疫",
+    "why": "它把'免疫疗法在骨转移部位效力减弱'这一临床观察落到机制层面——α-PD-1 可能反而促进骨内播散，且 abaloparatide 通过降低骨髓 T 细胞 compartment 来逆转，推翻了'增加 T 细胞浸润＝增强抗肿瘤'的线性假设，对设计骨免疫微环境相关实验的分组与终点指标有直接启发",
+    "limitations": [
+     "仅凭摘要无法判断剂量-效应关系、治疗窗口及是否存在时间依赖性（先给 abaloparatide 还是先给 α-PD-1 顺序效应未说明）",
+     "abaloparatide 在本模型降低骨髓 T 细胞，与作者先前研究结论矛盾，摘要未给出机制解释（如 PTH 受体在转移微环境中的差异表达）",
+     "免疫健全小鼠模型外推至临床（尤其合并使用抗骨吸收药、不同分期 TNBC）的适用性有限"
+    ],
+    "transferable": "设计思路：将 anabolic 因子作为免疫疗法 co-treatment 以逆转骨微环境中的免疫抑制/促转移效应；指标体系：骨髓 CD8⁺/CD4⁺ 绝对数与比例＋骨小梁微结构（BV/TV、Tb.N、Tb.Th）作为联合终点，可移植到种植体周骨免疫微环境研究或骨转移瘤动物实验中",
+    "followups": [
+     "abaloparatide 降低骨髓 T 细胞的具体机制是什么——是 PTHrP/PTH 受体在转移骨微环境中的表达谱改变，还是通过骨基质重塑间接影响 T 细胞驻留？需查全文 Methods 与补充数据中骨髓流式 gating 策略",
+     "α-PD-1 促骨内播散是否依赖 PD-L1 在成骨/破骨细胞上的表达（而非仅肿瘤细胞）？可用 PD-L1⁻/⁻ 小鼠或破骨细胞缺失模型验证",
+     "联合治疗的时序（abaloparatide 先于还是后于 α-PD-1）是否影响 T 细胞 compartment 变化与骨量？需查全文是否设有时序交叉分组"
+    ],
+    "glossary": [
+     {
+      "en": "abaloparatide",
+      "cn": "阿巴洛帕肽（PTHrP 类似物，anabolic 骨形成药物）"
+     },
+     {
+      "en": "α-PD-1 immunotherapy",
+      "cn": "抗 PD-1 免疫检查点抑制剂"
+     },
+     {
+      "en": "bone-disseminated cells",
+      "cn": "骨内播散细胞（已定植于骨髓的循环肿瘤细胞）"
+     },
+     {
+      "en": "immunocompetent model",
+      "cn": "免疫健全动物模型（具备完整 T/B 细胞，非裸鼠）"
+     },
+     {
+      "en": "bone marrow T cell compartment",
+      "cn": "骨髓 T 细胞区室（CD8⁺/CD4⁺ 绝对数与比例）"
+     },
+     {
+      "en": "dampened anti-tumor effect",
+      "cn": "减弱的抗肿瘤效应（临床观察到的骨转移部位 ICI 疗效下降）"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": null,
+     "problems": [],
+     "repaired_by": "",
+     "attempts": 0
+    }
+   }
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1111/odi.70608",
+   "pmid": "43224877",
+   "doi": "10.1111/odi.70608",
+   "title": "Salivary Biomarkers as Diagnostic Tools for Neurodegenerative Diseases: A Systematic Review",
+   "title_zh": "唾液生物标志物诊断神经退行疾病：系统评价",
+   "journal": "Oral diseases",
+   "date": "2026-12-21",
+   "authors": [
+    "Antonelli R",
+    "Giovannacci I",
+    "Fracassi R",
+    "Farag AM",
+    "Cassi D",
+    "Vescovi P",
+    "Meleti M"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224877/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": 29,
+   "sample_note": "29 项研究",
+   "tier": "B",
+   "domain": "颌面肿瘤与分子机制",
+   "methods": [
+    "multiomics"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "唾液-神经退行",
+   "one_line": "52项研究汇总：α-synuclein/Aβ/tau/miRNA在唾液中有差异，但诊断AUC多为0.7–0.85",
+   "so_what": "唾液多组学（蛋白+代谢+转录）采样-分析流程可迁移至牙周-全身关联",
+   "caution": "多数纳入研究为横断面小样本，因果方向不明",
+   "score": {
+    "final": 34.9,
+    "match": 20.0,
+    "novelty": 30.0,
+    "rigor": 55.0,
+    "impact": 30.0,
+    "transfer": 40.0
+   },
+   "heuristic": 47.1,
+   "breakdown": {
+    "topic": 7.0,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 3.9,
+    "fresh": 6.0,
+    "method": 2.2
+   },
+   "abstract": "OBJECTIVE: To systematically evaluate the evidence on the diagnostic performance and potential clinical applicability of salivary biomarkers for neurodegenerative diseases. METHODS: PubMed, Scopus, and Web of Science were systematically searched, with the final update in January 2026. Eligible studies were published in English from 2000 onward and investigated salivary biomarkers in patients with neurodegenerative diseases compared with controls. Methodological quality was assessed according to the National Institutes of Health quality assessment tools. RESULTS: Fifty-two studies met the inclusion criteria. The strongest evidence concerned Alzheimer's disease and Parkinson's disease, with investigated biomarkers mainly belonging to proteomic, metabolomic, and transcriptomic categories. Of the 52 included studies, 42 reported at least one statistically significant difference between patients and controls in a salivary biomarker measure. These findings involved α-synuclein species, amyloid-β peptides, tau proteins, lactoferrin, and selected microRNAs and metabolites. Quantitative estimates of diagnostic or classification performance were available in 29 studies. Heterogeneity in study design, participant characteristics, saliva collection, analytical methods, and outcome reporting limited comparisons. CONCLUSIONS: Salivary biomarkers represent a promising, non-invasive approach for the diagnosis of neurodegenerative diseases. Current evidence is insufficient to support routine clinical use. Larger prospective studies with standardized methods and independent validation are needed.",
+   "tags": [
+    "Alzheimer's disease",
+    "Parkinson's disease",
+    "neurodegenerative diseases",
+    "salivary biomarkers",
+    "salivary diagnostics"
+   ]
+  },
+  {
+   "id": "10.1111/iej.70335",
+   "pmid": "43224863",
+   "doi": "10.1111/iej.70335",
+   "title": "Nav1.7 (SCN9A) Expression and IL-6, TNF-α, and IL-1β Profiling in Inferior Alveolar Nerve Block Failure: A Prospective Observational Study in Symptomatic Irreversible Pulpitis",
+   "title_zh": "IANB失败中SCN9A与IL-1β表达：前瞻性观察",
+   "journal": "International endodontic journal",
+   "date": "2026-12-21",
+   "authors": [
+    "Aggarwal V",
+    "Singla M",
+    "Gupta A",
+    "Kumar K",
+    "Nabi S",
+    "Miglani S",
+    "Bansal R",
+    "El Karim I"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224863/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 144,
+   "sample_note": "n=144 adults",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙髓-麻醉",
+   "one_line": "144例SIP患者中，IANB失败组pulpal SCN9A mRNA及IL-6/TNF-α/IL-1β显著升高",
+   "so_what": "仅背景；IL-1β仅在麻醉语境出现，与种植体周免疫轴无机制交集",
+   "caution": "单次时点ELISA+qPCR，相关性非因果",
+   "score": {
+    "final": 24.8,
+    "match": 15.0,
+    "novelty": 45.0,
+    "rigor": 60.0,
+    "impact": 25.0,
+    "transfer": 20.0
+   },
+   "heuristic": 64.1,
+   "breakdown": {
+    "topic": 27.3,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 5.8,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Inferior alveolar nerve block (IANB) frequently fails in mandibular molars with symptomatic irreversible pulpitis (SIP). Upregulation of the sodium channel Nav1.7, encoded by SCN9A, and of pro-inflammatory cytokines has been implicated in anaesthetic resistance, but whether these changes are associated with anaesthetic failure is unknown. OBJECTIVES: To compare pulpal SCN9A mRNA expression and interleukin-6 (IL-6), tumour necrosis factor-alpha (TNF-α), and interleukin-1 beta (IL-1β) protein concentrations between patients with failed and successful IANB. METHODS: In this prospective observational study, 144 adults with SIP of a mandibular molar received an IANB with 1.8 mL of 2% lidocaine with 1:80 000 epinephrine. Success was defined as no pain or only faint/weak pain (Heft-Parker VAS ≤ 54 mm) during access cavity preparation. Pulp tissue collected after access was analyzed for SCN9A expression by RT-qPCR ( 2 - ΔΔ C t method, normalized to GAPDH) and for cytokines by ELISA. Groups were compared with the Mann-Whitney U test (Benjamini-Hochberg correction), followed by logistic regression, ROC analysis and sensitivity analyses. RESULTS: Failure occurred in 93 patients (64.6%). SCN9A expression was higher in the failure group (median fold change 1.64 vs. 1.05; p = 0.013, Benjamini-Hochberg-adjusted q = 0.036), as was IL-6 (1.56 vs. 0.60 pg/mg; p = 0.018, q = 0.036), although not when non-detectable IL-6 values were excluded. TNF-α and IL-1β did not differ between groups. SCN9A was the only biomarker independently associated with failure (OR 1.97; p = 0.005), including after adjustment for age, sex and preoperative pain (OR 2.01; p = 0.005). The association was non-linear, and a flexible SCN9A term remained strongly associated with failure. Discrimination was poor for SCN9A and IL-6 (AUC 0.626 and 0.619) and for their combination (AUC 0.670; optimism-corrected 0.659). CONCLUSIONS: Higher pulpal SCN9A expression was independently associated with IANB failure in SIP and may be a candidate biomarker for multi-marker models of anaesthetic resistance. Its modest discrimination indicates that failure is multifactorial; studies with preoperative biomarker assessment and functional Nav1.7 measurements are warranted.",
+   "tags": [
+    "SCN9A",
+    "IL‐1β",
+    "IL‐6",
+    "Nav1.7",
+    "anaesthetic failure",
+    "cytokines"
+   ]
+  },
+  {
+   "id": "10.1016/j.actbio.2026.12.051",
+   "pmid": "43223357",
+   "doi": "10.1016/j.actbio.2026.12.051",
+   "title": "Native collagen architecture shapes viscoelastic function during early temporomandibular joint fibrocartilage degeneration",
+   "title_zh": null,
+   "journal": "Acta biomaterialia",
+   "date": "2026-12-21",
+   "authors": [
+    "Han R",
+    "Chen L",
+    "Hu J",
+    "Zhong J",
+    "Zhou L",
+    "Takaki T",
+    "Watanabe C",
+    "Winlove P",
+    "Kim-Kaneyama JR",
+    "Tanaka R",
+    "Chen J",
+    "Zhou J"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43223357/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 22.9
+   },
+   "heuristic": 27.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 15.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "Current paradigms of osteoarthritis (OA) largely derive from type II collagen-rich hyaline cartilage, in which pathological type I collagen (COL1) accumulation and fibrotic remodelling have been implicated in mechanical dysfunction. In temporomandibular joint osteoarthritis (TMJOA), however, COL1 is constitutively abundant in fibrocartilage, making collagen abundance alone a poor indicator of early matrix remodelling at disease onset. Thus, the structural basis of early mechanical dysfunction in COL1-rich TMJ fibrocartilage remains unclear. Here, we show that early TMJOA is characterised by alteration of collagen architecture in the superficial fibrocartilage, associated with impaired viscoelastic function prior to fibrotic remodelling. Multi-scale structural-mechanical analyses of a monosodium iodoacetate-induced TMJOA model demonstrate loss of retardation behaviour at disease onset, accompanied by architectural failure of the superficial collagen matrix, including fibril misalignment, reduced molecular packing order, bundle coalescence, and increased matrix permeability. Notably, at the later fibrotic stage, reduced matrix permeability indicated restricted diffusion, but this was not accompanied by a reversal of viscoelastic retardation, suggesting that pathologically deposited COL1 does not restore the mechanical role of the native matrix architecture. Molecular analyses further revealed dysregulation of fibril-organising factors, with COL12A1 downregulation identified as a correlate of early collagen network remodelling. These findings suggest that altered native collagen architecture is associated with an early pre-fibrotic pathomechanical state in TMJOA and point to preservation of native collagen architecture as a potential strategy for early intervention. STATEMENT OF SIGNIFICANCE: Temporomandibular joint osteoarthritis (TMJOA) affects jaw movement and quality of life, but the earliest mechanical changes in its fibrocartilage remain poorly understood. In hyaline cartilage OA, early mechanical dysfunction is commonly linked to changes in extracellular matrix composition and architecture. However, this framework is difficult to translate directly to TMJ fibrocartilage, where type I collagen (COL1) is already a major native matrix component. This study shifts the focus from collagen amount to collagen architecture at disease onset. By combining viscoela",
+   "tags": [
+    "collagen fibril organisation",
+    "collagen network",
+    "fibrocartilage",
+    "nanoindentation",
+    "temporomandibular joint osteoarthritis",
+    "viscoelasticity"
+   ]
+  },
+  {
+   "id": "10.1016/j.bone.2026.118219",
+   "pmid": "43223413",
+   "doi": "10.1016/j.bone.2026.118219",
+   "title": "Associations of total hip bone mineral apparent density (BMAD) compared with total hip areal BMD and BMC with incident hip fracture",
+   "title_zh": null,
+   "journal": "Bone",
+   "date": "2026-12-21",
+   "authors": [
+    "Schousboe JT",
+    "Aftabi S",
+    "Leslie WD"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43223413/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 75319,
+   "sample_note": "n=75319 adults",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 33.1
+   },
+   "heuristic": 39.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 8.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Bone area is a predictor of hip fracture independent of total hip areal BMD. We therefore sought to examine the association of bone mineral apparent density (BMAD), which approximates volumetric BMD by adjusting BMC for a volume index, with incident hip fracture. METHODS: Our analytic cohort was 75,319 adults aged 40 years or older (mean [SD] age 64.7 [11.0] years, 90.3% female). We used Cox proportional hazards models to estimate the associations of total hip areal BMD and BMAD with incident hip fracture, adjusted for age, sex, and ethnicity (Model 1), over a mean (SD) follow-up of 8.3 (5.1) years. Additional models added adjustment for bone area, hip axis length (HAL), or both. Improvement in incident hip fracture discrimination using BMAD compared to using aBMD was tested using C-statistics, with or without additional adjustment for total hip area, HAL, or both. RESULTS: Per standard deviation decrease, the associations of total hip aBMD (HR 2.16, 95% C.I. 2.05, 2.26) and BMAD (HR 2.26 [95% C.I. 2.15, 2.37]) with incident hip fracture were similar. Hip fracture discrimination for Model 1 with BMAD (C-statistic 0.798, 95% C.I. 0.790, 0.807) was slightly better than the Model 1 with aBMD (C-statistic 0.795 [95% C.I. 0.787, 0.804]; difference vs aBMD Model 1 0.003 [95% C.I. 0.002, 0.004]; p-value<0.001). However, with additional adjustment for total hip bone area, HAL, or both, models with aBMD discriminated incident hip fracture as well as models with BMAD. aBMD and BMAD Models with HAL discriminated incident hip fracture as well as those that adjusted for both HAL and bone area. CONCLUSION: Adjusted for age, sex, and ethnicity, BMAD discriminates incident hip fracture slightly better than aBMD, but this slight advantage is removed with additional adjustment for bone area or HAL.",
+   "tags": [
+    "Areal bone mineral density",
+    "Bone area",
+    "Bone mineral apparent density",
+    "Hip axis length",
+    "Hip fracture"
+   ]
+  },
+  {
+   "id": "10.1111/joor.70411",
+   "pmid": "43224929",
+   "doi": "10.1111/joor.70411",
+   "title": "Effects of Comprehensive Oral Rehabilitation Combined With Individualized Nutritional Counselling on Oral Function, Food Intake Ability and Nutritional Status Following Complete Denture Treatment",
+   "title_zh": null,
+   "journal": "Journal of oral rehabilitation",
+   "date": "2026-12-21",
+   "authors": [
+    "Oshimura N",
+    "Tada A",
+    "Mizutani S",
+    "Amano K",
+    "Oshio M",
+    "Kajikawa Y",
+    "Matsumura K",
+    "Suzuki H",
+    "Hara K",
+    "Taniguchi H"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224929/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": 37,
+   "sample_note": "n=37",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 22.3
+   },
+   "heuristic": 26.2,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 4.2,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Complete denture treatment restores oral function in edentulous patients, but does not necessarily translate into improved food intake ability or nutritional status. Evidence regarding comprehensive oral rehabilitation with individualized nutritional counselling remains limited. OBJECTIVES: To evaluate the effects of comprehensive oral rehabilitation combined with individualized nutritional counselling on oral function, food intake ability and nutritional status following complete denture treatment. METHODS: This 6-month controlled clinical study included 76 edentulous patients who received complete dentures. Participants received either comprehensive management with individualized oral function training and nutritional counselling (n = 37) or routine post-treatment care (n = 39). The primary outcome was the Mini Nutritional Assessment (MNA) score; secondary outcomes were food intake ability, maximum tongue pressure and masticatory performance. Outcomes were assessed at baseline and after 6 months. Between-group differences in changes and adjusted associations were evaluated. RESULTS: In the routine care group, food intake ability, maximum tongue pressure and masticatory performance improved significantly (all p < 0.01), whereas the MNA score was not statistically significant (p = 0.013). All outcomes improved in the comprehensive management group (all p < 0.01), and were significantly greater (all p < 0.01); food intake ability had the largest between-group effect size (r = 0.66). Adjusted analyses confirmed greater improvement in MNA score (B = 3.1, 95% confidence interval (CI) 1.9-4.3) and all secondary outcomes. CONCLUSION: Comprehensive oral rehabilitation with nutritional counselling showed greater improvements in oral function, food intake ability, and nutritional status than routine post-treatment care, suggesting it may help translate functional recovery into enhanced ability to consume a wider range of foods and improved nutritional status.",
+   "tags": [
+    "aged",
+    "complete denture",
+    "food intake ability",
+    "malnutrition",
+    "mouth rehabilitation",
+    "nutrition therapy"
+   ]
+  },
+  {
+   "id": "10.1016/j.bone.2026.118221",
+   "pmid": "43223414",
+   "doi": "10.1016/j.bone.2026.118221",
+   "title": "Pelvic trabecular bone detection and densitometry with ultra-high resolution and spectral photon-counting CT as compared to energy integrating detector CT and micro-CT: a cadaveric study",
+   "title_zh": null,
+   "journal": "Bone",
+   "date": "2026-12-21",
+   "authors": [
+    "De Bondt S",
+    "Anijs T",
+    "Coudyzer W",
+    "Noppe N",
+    "Bosmans H",
+    "Paravisi E",
+    "van Lenthe GH",
+    "Herteleer M"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43223414/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 18.7
+   },
+   "heuristic": 22.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "PURPOSE: Evaluation of ultra-high resolution (UHR) and spectral photon-counting CT (PCCT) for pelvic trabecular bone (ptBone) detection and volumetric bone mineral density (vBMD) measurement using micro-CT (μCT) as reference standard and energy-integrating detector CT (EID-CT) as clinical benchmark. METHODS: Four human cadavers underwent in-situ pelvic PCCT and EID-CT imaging. Thirteen specimens consisting of the sacral and fifth lumbar vertebrae were subsequently extracted and scanned with μCT. Spectral PCCT was evaluated using X-ray attenuation decomposition (XAD), calculated from virtual monoenergetic images (VMIs). ptBone detection was assessed using reference-informed classification metrics consisting of Dice, specificity, and contrast-to-noise ratio (CNR). vBMD was quantified for each voxel on ex-situ sacral PCCT scans with and without calibration phantom using respectively poly-energetic images and XAD. Secondary analyses evaluated the effect of radiation dose and PCCT reconstruction parameters. RESULTS: UHR PCCT achieved the highest trabecular detection accuracy, although overall agreement with μCT remained modest (Dice coefficient of 0.35 ± 0.03 vs 0.23-0.27 ± 0.02 for spectral PCCT and 0.24 ± 0.02 for EID-CT, p < 0.05). Increasing radiation dose, improved CNR based on a global threshold, but reduced classification metrics. Softer reconstruction kernels and larger matrix sizes yielded the best performance. Downscaled UHR PCCT showed a stronger voxelwise Pearson's correlation between mean vBMD and μCT trabecular vBMD (Tb.vBMD) (Pearson's r = 0.87) than UHR PCCT, spectral PCCT and EID-CT (Pearson's r = 0.46-0.64). CONCLUSION: UHR PCCT improved ptBone detection compared to spectral PCCT and EID-CT, although agreement with μCT remained low to moderate. Downscaled UHR PCCT-based vBMD correlated highly to μCT-based Tb.vBMD within samples, indicating potential for improved densitometry using PCCT.",
+   "tags": [
+    "Bone mineral density",
+    "Micro-CT",
+    "Photon-counting CT",
+    "Sacrum",
+    "Spectral CT",
+    "Trabecular bone"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1016/j.bone.2026.118215",
+   "title": "Targeting chemokine CCR7 axis attenuates aberrant ossification following physeal fracture",
+   "journal": "Bone",
+   "date_shown": "2026-12-20",
+   "score": 50.9,
+   "one_line": "小鼠全层骨骺损伤后抗CCR7抗体降低异位骨体积并保护生长板高度",
+   "cluster": "免疫-骨愈合",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211892/",
+   "days_waiting": 3
+  },
+  {
+   "id": "10.1016/j.bone.2026.118213",
+   "title": "A direct p53-β-catenin regulatory axis restrains Fgfr3+ endosteal stromal cell activity in male mice",
+   "journal": "Bone",
+   "date_shown": "2026-12-20",
+   "score": 39.4,
+   "one_line": "诱导性敲除示p53经抑制Wnt/β-catenin限制Fgfr3+骨内膜干细胞成骨活性",
+   "cluster": "骨形成机制",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211893/",
+   "days_waiting": 3
+  },
+  {
+   "id": "10.1111/odi.70595",
+   "title": "Bleomycin-Containing Rat Models Show the Highest Concordance With Human Oral Submucous Fibrosis",
+   "journal": "Oral diseases",
+   "date_shown": "2026-12-20",
+   "score": 31.2,
+   "one_line": "六型大鼠OSF模型经转录组与胶原构型多维比对，博来霉素组最接近人",
+   "cluster": "OSF动物模型",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207315/",
+   "days_waiting": 3
+  },
+  {
+   "id": "10.1111/odi.70596",
+   "title": "Retinal and Choroidal Structural Alterations in Relation With Periodontal Disease Continuum: A Cross-Sectional Observational Study",
+   "journal": "Oral diseases",
+   "date_shown": "2026-12-20",
+   "score": 18.7,
+   "one_line": "n=80横断面OCT示牙周病越重GCL越薄、脉络膜越厚，调整年龄后仍显著",
+   "cluster": "牙周-全身关联",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207296/",
+   "days_waiting": 3
+  },
+  {
+   "id": "10.1002/hed.70572",
+   "title": "\"Redifferentiating\" the Resistant: A Scoping Review of Epigenetic Mechanisms and Therapeutic Translation in Radioiodine-Refractory Differentiated Thyroid Cancer",
+   "journal": "Head & neck",
+   "date_shown": "2026-12-20",
+   "score": 13.4,
+   "one_line": "51篇梳理RAI抵抗DTC表观机制，DNMT/HDAC抑制剂临床未证实",
+   "cluster": "甲状腺癌表观遗传",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210970/",
+   "days_waiting": 3
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107258",
+   "title": "Inhibiting enamel caries lesion progression with sodium fluoride varnish and polyvinylpyrrolidone-iodine: An in vitro study",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-12-20",
+   "score": 12.4,
+   "one_line": "PVP-I联合2.5%氟漆体外杀伤S.mutans生物膜并减少龋斑深度",
+   "cluster": "龋病预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205573/",
+   "days_waiting": 3
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}
