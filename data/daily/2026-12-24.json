@@ -1,0 +1,871 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T09:46:07+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 7,
+  "prompt_tokens": 17272,
+  "completion_tokens": 19965
+ },
+ "stats": {
+  "candidates": 104,
+  "raw": 103,
+  "fetched": 20,
+  "raw_dropped_type": 9,
+  "no_abstract": 0,
+  "gated": 20,
+  "scored": 16,
+  "shown": 10,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 7,
+  "quality_failed": 1,
+  "original_figures": 0,
+  "quality_repaired": 0
+ },
+ "must_read": {
+  "id": "10.1016/j.joen.2026.12.007",
+  "pmid": "43228098",
+  "doi": "10.1016/j.joen.2026.12.007",
+  "title": "Distinct MMP Functions Drive Osteoclast Responses in Root Resorption via PDLF-Macrophage Crosstalk",
+  "title_zh": "MMP-2/9分化管理PDLF-巨噬细胞串扰驱动破骨",
+  "journal": "Journal of endodontics",
+  "date": "2026-12-22",
+  "authors": [
+   "Zadeh FA",
+   "Ali A",
+   "Wang Z",
+   "Tyrrell PN",
+   "Kishen A"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228098/",
+  "pmcid": "",
+  "cited_by": 0,
+  "design": "animal",
+  "design_label": "动物实验",
+  "design_level": 2,
+  "sample_n": null,
+  "sample_note": "",
+  "tier": "B",
+  "domain": "种植与骨再生",
+  "methods": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "is_open_access": false,
+  "cluster": "牙周-骨吸收",
+  "one_line": "PDLF-巨噬细胞共培养+大鼠延迟再植，首次区分MMP-2与MMP-9在破骨分化中的独立通路。",
+  "so_what": "PDLF-MΦ共培养模型可直接迁移到q1种植体周炎骨吸收机制。",
+  "caution": "体外共培养浓度非生理、动物再植≠种植体周",
+  "score": {
+   "final": 68.4,
+   "match": 82.0,
+   "novelty": 72.0,
+   "rigor": 65.0,
+   "impact": 65.0,
+   "transfer": 78.0
+  },
+  "heuristic": 46.6,
+  "breakdown": {
+   "topic": 21.6,
+   "journal": 10.0,
+   "design": 9,
+   "sample": 0.0,
+   "fresh": 6.0,
+   "method": 0.0
+  },
+  "abstract": "INTRODUCTION: External inflammatory root resorption compromises the survival of replanted teeth. Matrix metalloproteinases (MMPs) are implicated in periodontal ligament fibroblast (PDLF)-macrophage (MΦ) interactions that regulate osteoclastogenesis during root resorption; however, the distinct biological roles of individual MMPs remain poorly understood. This study investigated the potentially divergent roles of MMP-2 and MMP-9 in osteoclastogenesis using an in vitro PDLF-MΦ coculture model and evaluated their tissue distribution and abundance in a rat model of delayed tooth replantation, complemented by computational analyses of inflammatory and resorptive molecular signatures. METHODS: Cytokine and protease expression in PDLF-MΦ cocultures was analyzed using principal component analysis, linear discriminant analysis, and K-means clustering. Cocultures received selective MMP-2 or -9 inhibitors under unstimulated, inflammatory, resorptive, and combined conditions. Osteoclastogenesis was assessed after 7 days by tartrate-resistant acid phosphatase (TRAP) staining and MMP levels by enzyme-linked immunosorbent assay (ELISA). Immunofluorescence (IF) assessed MMP-2 and -9 distribution in specimens from a rat delayed tooth replantation study in the presence and absence of nanoparticle treatment. RESULTS: MMP-2 and -9 clustered separately across experimental conditions. MMP-9 inhibition significantly suppressed osteoclastogenesis under inflammatory, resorptive, and combined conditions (P < 0.05). MMP-2 inhibition enhanced osteoclast formation under unstimulated and combined conditions, with no detectable effects under inflammatory or resorptive conditions (P < 0.05). MMP-9 expression was elevated at resorption sites and significantly reduced following nanoparticle treatment (P < 0.05), whereas MMP-2 expression remained unchanged across tissue regions and treatment groups. CONCLUSIONS: Integrated in silico, in vitro, and in vivo analyses demonstrate distinct and potentially opposing roles for MMP-2 and -9 in root resorption. The findings suggest that MMP-9 promotes osteoclastogenesis, while showing that MMP-2 restrains it. MMP-9 localization to resorption lacunae supports further investigation of its inhibition as a therapy for external inflammatory root resorption.",
+  "tags": [],
+  "evidence_basis": "abstract"
+ },
+ "must_reads": [
+  {
+   "id": "10.1016/j.joen.2026.12.007",
+   "pmid": "43228098",
+   "doi": "10.1016/j.joen.2026.12.007",
+   "title": "Distinct MMP Functions Drive Osteoclast Responses in Root Resorption via PDLF-Macrophage Crosstalk",
+   "title_zh": "MMP-2/9分化管理PDLF-巨噬细胞串扰驱动破骨",
+   "journal": "Journal of endodontics",
+   "date": "2026-12-22",
+   "authors": [
+    "Zadeh FA",
+    "Ali A",
+    "Wang Z",
+    "Tyrrell PN",
+    "Kishen A"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228098/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "animal",
+   "design_label": "动物实验",
+   "design_level": 2,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周-骨吸收",
+   "one_line": "PDLF-巨噬细胞共培养+大鼠延迟再植，首次区分MMP-2与MMP-9在破骨分化中的独立通路。",
+   "so_what": "PDLF-MΦ共培养模型可直接迁移到q1种植体周炎骨吸收机制。",
+   "caution": "体外共培养浓度非生理、动物再植≠种植体周",
+   "score": {
+    "final": 68.4,
+    "match": 82.0,
+    "novelty": 72.0,
+    "rigor": 65.0,
+    "impact": 65.0,
+    "transfer": 78.0
+   },
+   "heuristic": 46.6,
+   "breakdown": {
+    "topic": 21.6,
+    "journal": 10.0,
+    "design": 9,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "INTRODUCTION: External inflammatory root resorption compromises the survival of replanted teeth. Matrix metalloproteinases (MMPs) are implicated in periodontal ligament fibroblast (PDLF)-macrophage (MΦ) interactions that regulate osteoclastogenesis during root resorption; however, the distinct biological roles of individual MMPs remain poorly understood. This study investigated the potentially divergent roles of MMP-2 and MMP-9 in osteoclastogenesis using an in vitro PDLF-MΦ coculture model and evaluated their tissue distribution and abundance in a rat model of delayed tooth replantation, complemented by computational analyses of inflammatory and resorptive molecular signatures. METHODS: Cytokine and protease expression in PDLF-MΦ cocultures was analyzed using principal component analysis, linear discriminant analysis, and K-means clustering. Cocultures received selective MMP-2 or -9 inhibitors under unstimulated, inflammatory, resorptive, and combined conditions. Osteoclastogenesis was assessed after 7 days by tartrate-resistant acid phosphatase (TRAP) staining and MMP levels by enzyme-linked immunosorbent assay (ELISA). Immunofluorescence (IF) assessed MMP-2 and -9 distribution in specimens from a rat delayed tooth replantation study in the presence and absence of nanoparticle treatment. RESULTS: MMP-2 and -9 clustered separately across experimental conditions. MMP-9 inhibition significantly suppressed osteoclastogenesis under inflammatory, resorptive, and combined conditions (P < 0.05). MMP-2 inhibition enhanced osteoclast formation under unstimulated and combined conditions, with no detectable effects under inflammatory or resorptive conditions (P < 0.05). MMP-9 expression was elevated at resorption sites and significantly reduced following nanoparticle treatment (P < 0.05), whereas MMP-2 expression remained unchanged across tissue regions and treatment groups. CONCLUSIONS: Integrated in silico, in vitro, and in vivo analyses demonstrate distinct and potentially opposing roles for MMP-2 and -9 in root resorption. The findings suggest that MMP-9 promotes osteoclastogenesis, while showing that MMP-2 restrains it. MMP-9 localization to resorption lacunae supports further investigation of its inhibition as a therapy for external inflammatory root resorption.",
+   "tags": [],
+   "evidence_basis": "abstract"
+  },
+  {
+   "id": "10.1111/eos.70186",
+   "pmid": "43230726",
+   "doi": "10.1111/eos.70186",
+   "title": "C-C motif chemokine ligand 5/C-C chemokine receptor type 5 axis in periodontal and peri-implant health and disease: A scoping review of expression, regulation, function, and translational evidence",
+   "title_zh": "C-C基序趋化因子配体5/C-C趋化因子受体5轴在牙周与种植体周健康及疾病中的表达、调控、功能与转化证据：范围综述",
+   "journal": "European journal of oral sciences",
+   "date": "2026-12-23",
+   "authors": [
+    "Monteiro DLA",
+    "Hasuike A",
+    "Koca Ünsal B",
+    "Barać M",
+    "Asa'ad F",
+    "Liu Y",
+    "Brigi C",
+    "Chuquimez-Ventura CV",
+    "Thomas JT",
+    "Babalola AE",
+    "Chaurasia A"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230726/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": 58,
+   "sample_note": "58 项研究",
+   "tier": "B",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "牙周/种植免疫",
+   "one_line": "梳理58项研究，将CCL5/CCR5定位为白细胞招募与骨重塑的免疫协调轴，非成熟靶点。",
+   "so_what": "为q1提供chemokine轴框架，暴露种植体周纵向与干预证据空白。",
+   "caution": "种植体周与纵向进展证据极少，结论外推有限",
+   "score": {
+    "final": 64.6,
+    "match": 78.0,
+    "novelty": 50.0,
+    "rigor": 58.0,
+    "impact": 55.0,
+    "transfer": 68.0
+   },
+   "heuristic": 62.9,
+   "breakdown": {
+    "topic": 31.2,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 4.7,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "The C-C motif chemokine ligand 5 (CCL5/regulated on activation, normal T cell expressed and secreted) axis has been implicated in periodontal and peri-implant diseases. In this scoping review, we charted 58 studies identified through searches of three electronic databases supplemented by citation network searching across human, animal, ex vivo, and in vitro studies. The findings were organized into five domains: expression, immune cell dynamics, genetic and epigenetic regulation, clinical correlates, and biomarker/therapeutic potential, with tissue destruction and repair emerging as crosscutting themes. Across these domains, the CCL5/CCR5 axis has consistently emerged as an immunoregulatory coordinator of leukocyte recruitment, inflammatory network organization, and bone remodeling processes rather than as a mature clinical biomarker or therapeutic target. Evidence has been heavily concentrated on established periodontitis and its early translational stages, whereas gingivitis, peri-implant diseases, longitudinal disease progression, and axis-specific interventions have rarely been investigated. Emerging evidence suggests that CCL5 functions within structurally organized fibroblast- and epithelial-centered immune niches, providing a network-level framework that helps to explain the heterogeneous findings observed across studies. Overall, the diagnostic and therapeutic value of the CCL5/CCR5 axis remains preliminary and requires validation through longitudinal, biomarker-driven, and intervention-focused studies. Future studies should move beyond single-molecule associations toward the network level and translational investigations.",
+   "tags": [
+    "CCL5",
+    "CCR5",
+    "RANTES",
+    "biomarker",
+    "chemokine",
+    "periodontitis"
+   ],
+   "evidence_basis": "abstract",
+   "deep": {
+    "title_zh": "C-C基序趋化因子配体5/C-C趋化因子受体5轴在牙周与种植体周健康及疾病中的表达、调控、功能与转化证据：范围综述",
+    "one_sentence": "CCL5/CCR5轴是牙周及种植体周免疫协调器而非成熟靶点，转化证据仍处初步阶段",
+    "question": "CCL5/CCR5轴在牙周及种植体周疾病中究竟是驱动免疫-骨重塑因果网络的核心节点，还是伴随炎症的旁路现象？其表达调控能否支撑生物标志物或干预靶点的转化定位？",
+    "design": "范围综述（scoping review）：检索3个电子数据库并补充引文网络检索，纳入58篇人体、动物、离体及体外研究，按表达、免疫细胞动力学、遗传与表观调控、临床关联、生物标志物/治疗潜力5个主题域组织，组织破坏与修复为交叉主题",
+    "sample_desc": "58篇文献（跨人体、动物、离体、体外）；各来源具体样本量、分组、随访现有材料未说明",
+    "findings": [
+     {
+      "claim": "CCL5/CCR5轴的核心角色是白细胞募集、炎症网络组织与骨重塑的免疫协调器，而非成熟的临床生物标志物或治疗靶点",
+      "evidence": "58篇文献跨5个主题域的一致归纳；作者以'rather than as a mature clinical biomarker or therapeutic target'定调"
+     },
+     {
+      "claim": "CCL5在结构化的成纤维细胞与上皮为中心的免疫微区（immune niche）中发挥功能，构成网络水平框架来解释跨研究异质性结果",
+      "evidence": "摘要提出'emerging evidence suggests CCL5 functions within structurally organized fibroblast- and epithelial-centered immune niches'，作为解释heterogeneous findings的新机制框架"
+     },
+     {
+      "claim": "现有证据高度集中于已建立期牙周炎及其早期转化阶段；牙龈炎、种植体周疾病、纵向疾病进展及轴特异性干预研究极少",
+      "evidence": "摘要明确'gingivitis, peri-implant diseases, longitudinal disease progression, and axis-specific interventions have rarely been investigated'"
+     },
+     {
+      "claim": "CCL5/CCR5轴的诊断与治疗价值仍属初步，需纵向、标志物驱动及干预导向的研究进一步验证",
+      "evidence": "作者将当前证据定位为'preliminary'，并指出未来应超越单分子关联走向网络水平与转化研究"
+     }
+    ],
+    "effect": "未报告（摘要无数值效应量、置信区间或定量统计）",
+    "relation": "主要关联q1与q4。对q1提供新解释：CCL5/CCR5作为网络级免疫协调器，可能统一巨噬细胞极化、白细胞募集与骨重塑的异质性结局，提示种植体周炎转归不由单一细胞因子决定而由免疫微区拓扑决定。对q4提供迁移视角：'成纤维细胞-上皮免疫微区'框架可类比于生物材料表面诱导的局部免疫编程，但本综述未直接涉及材料降解产物。对q2关联有限（未涉及全身疾病通路）。",
+    "why": "把CCL5/CCR5从'单分子-疾病关联'层面提升到'免疫微区网络协调'层面，给临床背景研究生一个可操作的机制框架：种植体周/牙周炎中白细胞募集与骨重塑的异质性，可能源于CCL5在不同组织微区（成纤维细胞中心 vs 上皮中心）中的空间排布差异，而非简单的表达高低。这直接改变实验设计思路——从qPCR看表达量转向空间共定位与单细胞解析。",
+    "limitations": [
+     "作者承认：证据集中于已建立期牙周炎，种植体周疾病、纵向进展与轴特异性干预几乎空白，无法支撑临床转化结论",
+     "58篇跨人体/动物/离体/体外，模型与读点异质性强，scoping review无法做定量meta整合，'一致结论'更多是叙事归纳而非统计汇总",
+     "摘要未提及是否纳入单细胞/空间转录组数据，'免疫微区'框架仍标注为'emerging'，缺乏高分辨率空间验证，机制推断强度有限"
+    ],
+    "transferable": "①5个主题域（表达→免疫细胞动力学→遗传/表观调控→临床关联→标志物/治疗潜力）的递进组织框架，可直接套用到自己写种植体周或牙周免疫微环境系统综述/网状Meta的结构设计；②'免疫微区'概念可指导后续单细胞/空间转录组实验：关注成纤维细胞-上皮-免疫细胞（巨噬细胞、中性粒细胞）的空间共定位与CCL5/CCR5共表达网…",
+    "followups": [
+     "58篇中涉及种植体周（peri-implant）而非单纯牙周炎的文献具体有几篇？使用的动物模型种属、种植体材质/表面、植入时间点是哪些？",
+     "'成纤维细胞-上皮免疫微区'的空间排布在哪些原始研究中给出？是否有空间转录组、多重免疫荧光或共聚焦共定位数据？分辨率与细胞类型标注方法是什么？",
+     "轴特异性干预（如CCR5拮抗剂maraviroc）在牙周/种植体周动物模型中的剂量、给药时间窗及骨计量学/微血管结局如何？是否出现免疫抑制相关并发症？"
+    ],
+    "glossary": [
+     {
+      "en": "CCL5 (RANTES)",
+      "cn": "C-C基序趋化因子配体5（调节性活化正常T细胞表达与分泌因子）"
+     },
+     {
+      "en": "CCR5",
+      "cn": "C-C趋化因子受体5"
+     },
+     {
+      "en": "scoping review",
+      "cn": "范围综述（系统检索文献但无需严格质量评估，旨在绘制研究全景）"
+     },
+     {
+      "en": "immune niche",
+      "cn": "免疫微区（特定细胞类型在空间上形成的结构化免疫互动单元）"
+     },
+     {
+      "en": "peri-implant disease",
+      "cn": "种植体周疾病"
+     },
+     {
+      "en": "dysbiosis",
+      "cn": "菌群失调"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": null,
+     "problems": [
+      "transferable 似乎被截断"
+     ],
+     "repaired_by": "",
+     "attempts": 0
+    }
+   }
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1016/j.jdent.2026.107272",
+   "pmid": "43228085",
+   "doi": "10.1016/j.jdent.2026.107272",
+   "title": "Marginal Adaptation of Bulk-Fill Resin Composites: A Network Meta-Analysis of Randomized Clinical Trials",
+   "title_zh": null,
+   "journal": "Journal of dentistry",
+   "date": "2026-12-22",
+   "authors": [
+    "Hatipoğlu Ö",
+    "Güney EN",
+    "Par M",
+    "Hatipoğlu FP"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228085/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "材料与生物材料",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "材料与生物材料",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 38.6
+   },
+   "heuristic": 45.4,
+   "breakdown": {
+    "topic": 9.2,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 2.2
+   },
+   "abstract": "OBJECTIVES: To compare marginal adaptation across bulk-fill composite material classes using a Bayesian ordinal network meta-analysis (NMA) of randomized clinical evidence. METHODS: Randomized clinical trials reporting FDI marginal-adaptation scores were identified through PubMed, Scopus, and Web of Science. The five ordered FDI categories were synthesized at the material-class level using a Bayesian flexible hierarchical proportional-odds network meta-analysis of aggregated counts, with follow-up selected closest to 24 months. Risk of bias was assessed using RoB 2, and confidence in estimates using a provisional CINeMA-informed assessment. Sensitivity analyses examined missing data, model assumptions, follow-up, and within-patient dependence. RESULTS: Of 23 eligible studies, 17 (2,122 evaluated restorations) contributed to a seven-class network. Flowable bulk-fill (FBF) had lower odds of worse FDI scores than conventional sculptable composite (OR 0.24; 95% CrI 0.06-0.82) and sculptable bulk-fill (OR 0.25; 95% CrI 0.06-0.90), whereas self-adhesive bulk-fill had higher odds than FBF (OR 9.34; 95% CrI 2.14-43.40). FBF had the most favorable mean rank (1.67), a 54.5% probability of ranking first, and a conventional SUCRA of 88.8%, although ranking uncertainty remained. Only 9 of 2,122 restorations (0.42%) had clinically unacceptable scores (FDI 4-5). Confidence was low for five comparisons and very low for 16. Approximate clustering-adjusted sensitivity analyses widened uncertainty for key contrasts. CONCLUSION: Although ordinal differences were observed, the evidence was insufficient to establish clinically meaningful differences or equivalence among material classes. Rankings should be interpreted cautiously given sparse comparisons, low confidence, and potential within-patient dependence. CLINICAL RELEVANCE: Clinically unacceptable marginal adaptation was uncommon near two years; observed differences mainly reflected shifts within the acceptable FDI range rather than restoration failure.",
+   "tags": [
+    "FDI criteria",
+    "Network meta-analysis",
+    "Randomized Clinical Trials",
+    "bulk-fill resin composites",
+    "marginal adaptation"
+   ]
+  },
+  {
+   "id": "10.1111/cdoe.70153",
+   "pmid": "43228960",
+   "doi": "10.1111/cdoe.70153",
+   "title": "Exploring Factors Influencing the Oral Health of Children in Care and Care Leavers: A Qualitative Study",
+   "title_zh": null,
+   "journal": "Community dentistry and oral epidemiology",
+   "date": "2026-12-22",
+   "authors": [
+    "Erwin J",
+    "Wheat H",
+    "Doughty J",
+    "Axford N",
+    "Kaddour S",
+    "Witton R",
+    "Shawe J",
+    "Short D",
+    "Paisi M"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228960/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": 15,
+   "sample_note": "n=15 children",
+   "tier": "B",
+   "domain": "儿童口腔与预防",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "儿童口腔与预防",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 26.6
+   },
+   "heuristic": 31.3,
+   "breakdown": {
+    "topic": 6.1,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 3.2,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Care-experienced children and young people (CYP), including children in care and care leavers, are a particularly disadvantaged population group experiencing significant oral health inequalities. They have poorer oral health than their peers and greater difficulty in accessing dental services. The study aimed to explore factors influencing their oral health behaviours, dental access and dental experience, with suggestions for improvements in each area. METHODS: A qualitative research study was conducted utilising semi-structured online or face-to-face interviews and focus groups. Participants included 15 children in care in Southwest England and, nationally, 20 care leavers, 15 foster carers and 50 professionals (social workers, personal advisors, specialist nurses and dental health professionals). Reflexive thematic analysis was applied to the data. RESULTS: Interpretation of the data generated two overarching themes. The first reflected CYP's dependence on adults for developing oral health behaviours and accessing dental care. This included the influence of diet, the level of oral health guidance provided and parental neglect of professional dental care. The second theme was the multi-layered, often concurrent complexities affecting access to routine oral care. This included competing priorities when leaving care, previous traumatic experiences affecting dental visits, the importance of trusted and proactive carers and practitioners in facilitating access, inflexible responses to missed appointments and difficulties maintaining continuity during transitions in care. Suggested interventions included improving access to dental care and oral health education, strengthening oral health within care planning, increasing advocacy and funding for relevant dental services and training dental professionals to better meet the needs of children in care and care leavers. CONCLUSIONS: This group experiences significant oral health inequalities due to childhood disadvantages and circumstances associated with being in care that impact them into adulthood. The findings highlight how young people leaving care can face challenges in managing their oral health independently. Future research should explore the feasibility and appetite for introducing the interventions suggested and help prioritise the next steps.",
+   "tags": [
+    "access to healthcare",
+    "care leavers",
+    "care‐experienced",
+    "health inequalities",
+    "health inequities",
+    "health promotion"
+   ]
+  },
+  {
+   "id": "10.1016/j.bone.2026.118220",
+   "pmid": "43228175",
+   "doi": "10.1016/j.bone.2026.118220",
+   "title": "International Delphi consensus on unified terminology and diagnostic criteria for bone marrow edema syndrome, transient osteoporosis of the hip, and regional migratory osteoporosis",
+   "title_zh": null,
+   "journal": "Bone",
+   "date": "2026-12-22",
+   "authors": [
+    "Grøvle L",
+    "Hasvik E",
+    "Anagnostakos K",
+    "Barvencik F",
+    "Beckmann J",
+    "Borgen TT",
+    "Braun-Moscovici Y",
+    "Böhle S",
+    "Costarella L",
+    "Crotti C",
+    "Dailiana Z",
+    "Eshed I"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228175/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 26.3
+   },
+   "heuristic": 31.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "Evidence suggests that patients diagnosed with bone marrow edema syndrome (BMES), transient osteoporosis of the hip (TOH), regional migratory osteoporosis (RMO), and variants share largely overlapping demographic and clinical characteristics and may represent a single clinical entity. A web-based Delphi consensus survey was undertaken to establish an international expert consensus on a unified terminology and standardized diagnostic criteria for these entities. Authors of relevant publications and clinical researchers who had participated in a recent prospective study on BMES were invited as experts. Survey items were generated based on comprehensive literature reviews. Consensus criteria were defined a priori, with full consensus defined as a median score ≥4 (scale 1-5) and an interquartile range (IQR) ≤1. In the final panel, comprising 42 authors of relevant publications and 6 clinical researchers, full consensus was achieved in the first Delphi round regarding the grouping of TOH, RMO, and BMES under a single unified diagnosis, with 77.1% of participants responding \"agree\" or \"strongly agree\". A clear majority of the panel (68.8%) selected BMES as the preferred term, whereas 16.7% selected transient osteoporosis, 12.5% chose other terms, and 2.1% expressed no preference. There was also consensus that to diagnose BMES, the following criteria must all be met: 1) Spontaneous pain in the hip, knee, ankle, or foot; 2) MRI evidence of bone marrow edema; and 3) The absence of alternative explanations. As the evidence base evolves, these preliminary consensus-based criteria should be refined, updated, and formally validated.",
+   "tags": [
+    "Bone marrow edema syndrome",
+    "Delphi studies",
+    "Diagnostic criteria",
+    "Expert consensus",
+    "Regional migratory osteoporosis",
+    "Terminology"
+   ]
+  },
+  {
+   "id": "10.1016/j.oraloncology.2026.108289",
+   "pmid": "43227617",
+   "doi": "10.1016/j.oraloncology.2026.108289",
+   "title": "De-intensification of postoperative radiotherapy in HNSCC by omitting contralateral elective neck irradiation - final results of the prospective, multicentric DIREKHT trial",
+   "title_zh": "头颈癌对侧颈部预防照射省略5年结局",
+   "journal": "Oral oncology",
+   "date": "2026-12-22",
+   "authors": [
+    "Frei C",
+    "Balermpas P",
+    "von der Grün J",
+    "Rödel C",
+    "Hautmann MG",
+    "Steger F",
+    "Hehr T",
+    "Stromberger C",
+    "Budach V",
+    "Beck M",
+    "Schymalla M",
+    "Kocik L"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43227617/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 140,
+   "sample_note": "n=140 patients",
+   "tier": "A",
+   "domain": "颌面肿瘤与分子机制",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "头颈肿瘤放疗",
+   "one_line": "前瞻性多中心II期(n=140)验证对侧颈部预防照射可省略，5年局部区域复发率6%",
+   "so_what": "仅背景，不涉及免疫微环境或微生物组介导的治疗抵抗",
+   "caution": "n=140偏小，DFS/OS需更大样本确认",
+   "score": {
+    "final": 20.8,
+    "match": 12.0,
+    "novelty": 35.0,
+    "rigor": 58.0,
+    "impact": 48.0,
+    "transfer": 8.0
+   },
+   "heuristic": 43.4,
+   "breakdown": {
+    "topic": 1.6,
+    "journal": 15.0,
+    "design": 15,
+    "sample": 5.7,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "INTRODUCTION: The DIREKHT trial is a prospective, multicentre phase II trial investigating de-intensified, risk-adapted radiation. 5-year rates for tumour control and dysphagia are presented. MATERIALS AND METHODS: Patients with newly diagnosed, non-metastatic HNSCC following surgery who had the following tumour stages (TNM 7th edition) were eligible for omission of contralateral elective neck irradiation in the study: Oral cavity, oropharynx (pT1-3, pN0-2b) with a maximum of three ipsilateral lymph node metastases. The primary objective is to evaluate long-term tumour control, as well as using the EAT-10 questionnaire and CTCAE v4.0, the risk of dysphagia following de-intensified radiotherapy. RESULTS: Median Follow-Up time was 62.5 months. A total of 140 patients (N = 51: OSCC, N = 89: OPSCC) were included in the analysis. At five years, the overall incidence of locoregional recurrence was 6.0% (95% CI [1.9; 9.9]). The cumulative incidence of locoregional recurrence in non-irradiated or dose-reduced regions was 3.0% (95%-CI [0.1; 5.8]), DFS was 84.1% (95% CI [78.0; 90.6]) and OS was 88.4% (95%-CI [83.0; 94.1]). At 6 months, 76.8% (73/95) of patients had grade 0-1 dysphagia (median EAT-10: 6), while 23.2% (22/95) with grade ≥2 had a median EAT-10 of 21. Dysphagia continued to decrease over time: After 53 months, only 15.2% (10/66) had grade 2 (median EAT-10: 19.5), with no cases of grade 3; 84.8% (56/66) had grade 0-1 dysphagia (median EAT-10: 5). CONCLUSION: Omitting contralateral neck irradiation in a predefined patient group is associated with high long term locoregional tumour control, low dysphagia rates, and stable quality of life.",
+   "tags": [
+    "De-intensified radiotherapy",
+    "Head and neck squamous cell carcinoma",
+    "Postoperative radiotherapy",
+    "Quality of life"
+   ]
+  },
+  {
+   "id": "10.1111/eos.70181",
+   "pmid": "43230716",
+   "doi": "10.1111/eos.70181",
+   "title": "Machine learning-based diagnostic prediction models for oral conditions: A scoping review",
+   "title_zh": "口腔疾病ML诊断预测模型范围综述",
+   "journal": "European journal of oral sciences",
+   "date": "2026-12-23",
+   "authors": [
+    "Lopes IM",
+    "Silvestre-Barbosa Y",
+    "Castro VT",
+    "Di Carvalho L",
+    "Reis PEDD",
+    "Ferreira EB",
+    "Leite AF",
+    "Guerra ENS"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230716/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": 8323,
+   "sample_note": "n=8323 patients",
+   "tier": "B",
+   "domain": "方法与交叉",
+   "methods": [
+    "ml"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "ML诊断",
+   "one_line": "纳入124项研究、约100万例，DL占57%，龋/口腔癌/牙周为主，识别方法学缺口。",
+   "so_what": "q1/q3中ML多组学整合的方法学模板可借鉴。",
+   "caution": "描述性映射，无独立验证、偏倚未逐篇评估",
+   "score": {
+    "final": 46.7,
+    "match": 35.0,
+    "novelty": 55.0,
+    "rigor": 62.0,
+    "impact": 40.0,
+    "transfer": 55.0
+   },
+   "heuristic": 47.5,
+   "breakdown": {
+    "topic": 10.3,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 8.0,
+    "fresh": 7.0,
+    "method": 2.2
+   },
+   "abstract": "This scoping review mapped the use of machine learning (ML) in diagnostic prediction models for oral conditions. It was conducted in accordance with the recommendations of the JBI manual for evidence synthesis and reported according to Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews. Searches were performed in PubMed/MEDLINE, EMBASE, Web of Science, Institute of Electrical and Electronics Engineers Xplore Digital Library, arXiv, Google Scholar and reference lists. A total of 124 studies involving approximately 1,008,323 patients were included. Most originated from Asia, followed by North America and Europe, with publications increasing markedly after 2020. Dental caries, oral cancer and periodontal diseases were the most frequently investigated conditions. Clinical data and imaging were the main predictors. Deep learning (DL) accounted for 57.3% of studies, classical ML for 32.3% and hybrid (DL and ML) approaches for 10.5%. Convolutional neural networks predominated among DL models, whereas logistic regression, random forest, support vector machine and XGBoost were the most common classical algorithms. Internal validation was reported in 88.7% of studies, whereas external validation was uncommon (6.5%). Reference standards were incompletely described in 41.9% of studies, and only 13.7% followed established reporting guidelines. Despite rapid expansion, ML-based applications in oral health remain challenged by methodological heterogeneity, limited external validation, incomplete reporting and geographic concentration.",
+   "tags": [
+    "artificial intelligence",
+    "computer‐assisted",
+    "diagnosis",
+    "machine learning",
+    "mouth diseases",
+    "scoping review"
+   ]
+  },
+  {
+   "id": "10.1038/s41368-026-00477-w",
+   "pmid": "43228739",
+   "doi": "10.1038/s41368-026-00477-w",
+   "title": "Differential balance of subepithelial CD8+ T-cell subsets between reticular and erosive oral lichen planus: PD-1+KLRG1- resident memory T cells and PD-1-KLRG1+ non-resident memory T cells",
+   "title_zh": "OLP网状/糜烂型CD8+ T亚群空间分型",
+   "journal": "International journal of oral science",
+   "date": "2026-12-22",
+   "authors": [
+    "Su Y",
+    "Tsushima F",
+    "Nishii N",
+    "Daroonpan P",
+    "Hamagaki M",
+    "Ishimaru N",
+    "Harada H",
+    "Azuma M"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228739/",
+   "pmcid": "7338060",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "牙周与宿主免疫",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "口腔黏膜免疫",
+   "one_line": "网状型以PD-1+KLRG1-驻留记忆CD8+ T为主，糜烂型以PD-1-KLRG1+非驻留记忆型为主",
+   "so_what": "多色免疫荧光+定量组织成像法可直接迁移至种植体周/OSCC免疫微环境",
+   "caution": "仅33例，无纵向随访，未与临床转归关联",
+   "score": {
+    "final": 41.8,
+    "match": 32.0,
+    "novelty": 55.0,
+    "rigor": 45.0,
+    "impact": 40.0,
+    "transfer": 68.0
+   },
+   "heuristic": 35.8,
+   "breakdown": {
+    "topic": 8.8,
+    "journal": 15.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "Oral lichen planus (OLP) is characterized by dense band-like subepithelial T-cell infiltration and presents as two common clinical types: reticular and erosive. However, immunological differences in T cells, particularly CD8+ T cells (CD8Ts) between these two types remain unclear. We investigated characteristic molecules associated with tissue-resident memory T cells (TRM), exhausted T cells, and effector memory T cells (TEM) using multiplex immunofluorescence and a quantitative tissue imaging system. In total, 14 reticular and 19 erosive OLP cases, clinically and pathologically well defined, were included. Reticular OLP exhibited more abundant CD8T infiltration and a higher proportion of CD8Ts, whereas erosive OLP contained more abundant non-T cells in the upper band-like zone. We identified two representative CD8T subsets in OLP lesions. In reticular OLP, the predominant phenotype was CD69+CD127+PD-1+KLRG1-, located in the central band-like zone, excluding the upper lamina propria. Among PD-1+ CD8Ts, the terminally exhausted PD-1+TCF-1- fraction was predominant. By contrast, in erosive OLP, the predominant phenotype was CD69-CD103-CD127-PD-1-KLRG1+, distributed throughout the entire band-like zone, including the upper region near the basement membrane. Granzyme B+ CD8Ts were more abundant and scattered throughout the band-like zone in erosive OLP. These findings demonstrate distinct CD8T profiles in two OLP types, with predominance of exhausted TRM-like CD8Ts in reticular OLP and TEM-like CD8Ts in erosive OLP. The differential CD8T subsets may be closely associated with clinical manifestations. Our findings provide new insights into the differential accumulation of CD8Ts in the band-like zone between reticular and erosive OLP.",
+   "tags": [
+    "Humans",
+    "Lichen Planus, Oral",
+    "CD8-Positive T-Lymphocytes",
+    "Memory T Cells",
+    "Female",
+    "Programmed Cell Death 1 Receptor"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107266",
+   "pmid": "43228091",
+   "doi": "10.1016/j.jdent.2026.107266",
+   "title": "The RICP classification of complete-arch digital implant impressions: a principle-based framework for optical reconstruction, mechanical indexing, metrological calibration and photogrammetric positioning",
+   "title_zh": null,
+   "journal": "Journal of dentistry",
+   "date": "2026-12-22",
+   "authors": [
+    "Mangano FG"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228091/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 28.9
+   },
+   "heuristic": 34.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To propose a principle-based classification of complete-arch digital implant impression methods, distinguishing mechanisms that reconstruct, preserve, calibrate or determine the three-dimensional (3D) relationships between implants. METHODS: A critical narrative appraisal of methodological, experimental and clinical publications concerning intraoral optical scanning, scan body (SB) geometry, continuous scanning, mechanical indexing, metrologically characterised reference structures and photogrammetry informed the framework. Technologies were classified by the predominant source of spatial information; secondary mechanisms and verification procedures were recorded separately. This conceptual synthesis was neither a systematic review nor a formal consensus exercise. RESULTS: The RICP framework comprises four principal classes: R, Optical Reconstruction; I, Mechanical Indexing; C, Metrological Calibration; and P, Photogrammetric Positioning. Class R was subdivided by the geometric strategy for registration: R0, conventional reconstruction; R1, continuity-driven reconstruction; R2, geometry-coded reconstruction; R3, centripetal reconstruction; and R4, relocated reconstruction. Class I relies on an uncalibrated physical index, whereas Class C uses measured reference geometry. Class P encompasses extraoral, intraoral and mobile-device-based photogrammetric workflows. Several mechanisms may coexist; calibration, repeatability assessment and independent validation are not interchangeable. CONCLUSIONS: RICP offers a mechanism-based vocabulary for describing complete-arch implant impression technologies without relying on commercial names or SB morphology. It may aid the interpretation of accuracy studies, guide verification and inform comparative research. Its inter-rater reproducibility and clinical usefulness have not yet been formally evaluated. CLINICAL SIGNIFICANCE: The same horizontal SB configuration may facilitate optical registration, reduce metrological uncertainty or both. Distinguishing the primary positioning mechanism from secondary verification may help clinicians interpret manufacturers' claims and understand why an apparently reproducible scan does not necessarily guarantee accurate implant coordinates or passive prosthetic fit.",
+   "tags": [
+    "Complete-arch implant impression",
+    "calibration",
+    "conceptual classification",
+    "intraoral scanning",
+    "mechanical indexing",
+    "photogrammetry"
+   ]
+  },
+  {
+   "id": "10.1186/s40729-026-00749-4",
+   "pmid": "43231358",
+   "doi": "10.1186/s40729-026-00749-4",
+   "title": "Thermal response during dental implant insertion: effects of implant system, bone-surrogate density, and osteotomy preparation-an in vitro study",
+   "title_zh": "种植体植入热响应：系统、骨密度与预备方式（体外）",
+   "journal": "International journal of implant dentistry",
+   "date": "2026-12-21",
+   "authors": [
+    "Schlicht R",
+    "Stoilov L",
+    "Marder M",
+    "Stark H",
+    "Enkling N",
+    "Meister J",
+    "Kraus D",
+    "Stoilov M"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43231358/",
+   "pmcid": "12385616",
+   "cited_by": 0,
+   "design": "in_vitro",
+   "design_label": "体外/细胞",
+   "design_level": 1,
+   "sample_n": 40,
+   "sample_note": "n=40",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": true,
+   "cluster": "种植手术",
+   "one_line": "聚氨酯泡沫上比较Ti/Zr种植体植入温度，标准预备Ti组超45 °C。",
+   "so_what": "仅背景",
+   "caution": "泡沫非骨、体外无免疫/生物学读数",
+   "score": {
+    "final": 18.8,
+    "match": 18.0,
+    "novelty": 22.0,
+    "rigor": 32.0,
+    "impact": 28.0,
+    "transfer": 15.0
+   },
+   "heuristic": 52.6,
+   "breakdown": {
+    "topic": 26.2,
+    "journal": 10.0,
+    "design": 7,
+    "sample": 4.3,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "PURPOSE: This study characterized the thermal response during insertion of two clinically used titanium and zirconia implant systems and evaluated the effects of bone-surrogate density and osteotomy preparation. METHODS: Eighty titanium and zirconia implants (n = 40 each) were inserted into polyurethane foam blocks of 25 or 35 pounds per cubic foot (PCF) in eight groups (n = 10 each). Standard, undersized, or oversized osteotomies were prepared. The prepared osteotomies were saline-wetted during thermal equilibration. Implants were inserted at 25 rpm under standardized axial preload. Interface temperature was continuously recorded by infrared thermography; maximum torque was documented. RESULTS: Temperatures significantly exceeded 45 °C after standard titanium preparation at both densities, undersized titanium preparation at 25 PCF, and undersized zirconia preparation at 35 PCF. Under manufacturer-standard preparation, the titanium system produced higher temperatures than the zirconia system at both densities (p < 0.001). The adjusted between-system difference was not significant at 25 PCF, whereas the zirconia system showed an 8.9 °C higher estimated temperature at 35 PCF (p < 0.001). Smaller osteotomies generated more heat, particularly at 35 PCF. Maximum torque correlated with temperature (r = 0.960; p < 0.001). CONCLUSIONS: Thermal response during implant insertion was system-dependent and strongly influenced by bone-surrogate density, osteotomy preparation, and insertion resistance. Implant-specific, density-adapted preparation protocols may therefore reduce thermal loading.",
+   "tags": [
+    "Dental implants",
+    "Infrared thermography",
+    "Osteotomy preparation",
+    "Titanium implants",
+    "Zirconia implants"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1016/j.bone.2026.118215",
+   "title": "Targeting chemokine CCR7 axis attenuates aberrant ossification following physeal fracture",
+   "journal": "Bone",
+   "date_shown": "2026-12-20",
+   "score": 50.9,
+   "one_line": "小鼠全层骨骺损伤后抗CCR7抗体降低异位骨体积并保护生长板高度",
+   "cluster": "免疫-骨愈合",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211892/",
+   "days_waiting": 4
+  },
+  {
+   "id": "10.1016/j.bone.2026.118213",
+   "title": "A direct p53-β-catenin regulatory axis restrains Fgfr3+ endosteal stromal cell activity in male mice",
+   "journal": "Bone",
+   "date_shown": "2026-12-20",
+   "score": 39.4,
+   "one_line": "诱导性敲除示p53经抑制Wnt/β-catenin限制Fgfr3+骨内膜干细胞成骨活性",
+   "cluster": "骨形成机制",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211893/",
+   "days_waiting": 4
+  },
+  {
+   "id": "10.1111/odi.70595",
+   "title": "Bleomycin-Containing Rat Models Show the Highest Concordance With Human Oral Submucous Fibrosis",
+   "journal": "Oral diseases",
+   "date_shown": "2026-12-20",
+   "score": 31.2,
+   "one_line": "六型大鼠OSF模型经转录组与胶原构型多维比对，博来霉素组最接近人",
+   "cluster": "OSF动物模型",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207315/",
+   "days_waiting": 4
+  },
+  {
+   "id": "10.1111/odi.70596",
+   "title": "Retinal and Choroidal Structural Alterations in Relation With Periodontal Disease Continuum: A Cross-Sectional Observational Study",
+   "journal": "Oral diseases",
+   "date_shown": "2026-12-20",
+   "score": 18.7,
+   "one_line": "n=80横断面OCT示牙周病越重GCL越薄、脉络膜越厚，调整年龄后仍显著",
+   "cluster": "牙周-全身关联",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207296/",
+   "days_waiting": 4
+  },
+  {
+   "id": "10.1002/hed.70572",
+   "title": "\"Redifferentiating\" the Resistant: A Scoping Review of Epigenetic Mechanisms and Therapeutic Translation in Radioiodine-Refractory Differentiated Thyroid Cancer",
+   "journal": "Head & neck",
+   "date_shown": "2026-12-20",
+   "score": 13.4,
+   "one_line": "51篇梳理RAI抵抗DTC表观机制，DNMT/HDAC抑制剂临床未证实",
+   "cluster": "甲状腺癌表观遗传",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210970/",
+   "days_waiting": 4
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107258",
+   "title": "Inhibiting enamel caries lesion progression with sodium fluoride varnish and polyvinylpyrrolidone-iodine: An in vitro study",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-12-20",
+   "score": 12.4,
+   "one_line": "PVP-I联合2.5%氟漆体外杀伤S.mutans生物膜并减少龋斑深度",
+   "cluster": "龋病预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205573/",
+   "days_waiting": 4
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}

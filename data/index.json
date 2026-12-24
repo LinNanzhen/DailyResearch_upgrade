@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-23T09:38:00+08:00",
- "latest": "2026-12-23",
+ "updated_at": "2026-12-24T09:46:07+08:00",
+ "latest": "2026-12-24",
  "days": [
+  {
+   "date": "2026-12-24",
+   "must_title": "Distinct MMP Functions Drive Osteoclast Responses in Root Resorption via PDLF-Macrophage Crosstalk",
+   "must_title_zh": "MMP-2/9分化管理PDLF-巨噬细胞串扰驱动破骨",
+   "cluster": "牙周-骨吸收",
+   "count": 10,
+   "ai": true
+  },
   {
    "date": "2026-12-23",
    "must_title": "Investigating a novel antimicrobial technology that inhibits biofilm formation in models of periodontal dysbiosis",
