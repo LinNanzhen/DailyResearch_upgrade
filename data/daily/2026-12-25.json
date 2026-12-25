@@ -1,0 +1,850 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T09:38:50+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 7,
+  "prompt_tokens": 19120,
+  "completion_tokens": 21755
+ },
+ "stats": {
+  "candidates": 230,
+  "raw": 226,
+  "fetched": 19,
+  "raw_dropped_type": 14,
+  "no_abstract": 0,
+  "gated": 19,
+  "scored": 12,
+  "shown": 10,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 7,
+  "quality_failed": 1,
+  "original_figures": 0,
+  "quality_repaired": 0
+ },
+ "must_read": {
+  "id": "10.1002/jper.70238",
+  "pmid": "43237341",
+  "doi": "10.1002/jper.70238",
+  "title": "Neutrophil phenotypic heterogeneity in peri-implant crevicular fluid across healthy implants, mucositis, and peri-implantitis",
+  "title_zh": "种植体龈沟液中中性粒细胞表型异质性",
+  "journal": "Journal of periodontology",
+  "date": "2026-12-24",
+  "authors": [
+   "Chuquimez-Ventura CV",
+   "Montuori ACM",
+   "Pantigozo-Morán FL",
+   "Da Silva JC",
+   "Huamán-Mendoza AA",
+   "Argôlo G",
+   "Neves VCM",
+   "Costa DL",
+   "Holzhausen M"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43237341/",
+  "pmcid": "",
+  "cited_by": 0,
+  "design": "cross_sectional",
+  "design_label": "横断面",
+  "design_level": 3,
+  "sample_n": 50,
+  "sample_note": "n=50 samples",
+  "tier": "B",
+  "domain": "种植与骨再生",
+  "methods": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "is_open_access": false,
+  "cluster": "种植体周免疫",
+  "one_line": "50例PICF流式分型揭示三型种植体周中性粒细胞激活谱差异",
+  "so_what": "PICF中性粒细胞分型可直接嵌入q1免疫微环境课题设计",
+  "caution": "横断面、H组仅12例，无法推断因果",
+  "score": {
+   "final": 63.4,
+   "match": 82.0,
+   "novelty": 55.0,
+   "rigor": 42.0,
+   "impact": 48.0,
+   "transfer": 78.0
+  },
+  "heuristic": 57.8,
+  "breakdown": {
+   "topic": 26.2,
+   "journal": 10.0,
+   "design": 10,
+   "sample": 4.6,
+   "fresh": 7.0,
+   "method": 0.0
+  },
+  "abstract": "BACKGROUND: The purpose of this study is to characterize and compare neutrophil phenotypic profiles in peri-implant crevicular fluid (PICF) across peri-implant health (H), mucositis (M), and peri-implantitis (PI), with particular emphasis on activation-associated markers. METHODS: This cross-sectional study initially included 60 PICF samples, with 20 samples allocated to each group: peri-implant health (H), mucositis (M), and peri-implantitis (PI). After predefined flow-cytometry quality-control and event-count criteria were applied, 50 samples were evaluable for the final analyses (H, n = 12; M, n = 20; PI, n = 18). Neutrophils were identified by CD15+CD16+ expression, and phenotypic profiles were characterized according to surface markers CD11b+CD16+ and CD62L+CD16+. Gene expression of pro-inflammatory (IL-1β, CCL3) and regulatory markers (CD206) was assessed by RT-PCR. Statistical analyses (Kruskal-Wallis test with Dunn's post-hoc correction and Spearman correlation) were used to evaluate differences in neutrophil phenotypic marker frequencies and their associations with clinical parameters. RESULTS: The peri-implantitis group showed a significantly higher frequency of viable neutrophils and CD11b+CD16+ neutrophils compared with healthy and mucositis groups (p < 0.05). In contrast, CD62L+CD16+ neutrophils were more prevalent in H than in M and PI groups (p < 0.05). RT-PCR revealed upregulation of IL-1β and CCL3 and downregulation of CD206 in PI compared with H groups (p < 0.05). The CD11b+CD16+ neutrophil frequency showed a positive correlation with probing depth, clinical attachment level, and visible plaque index. CONCLUSION: This study provides the first phenotypic identification of neutrophil subtypes in PICF. The predominance of CD11b+CD16+ in the peri-implantitis group supports their role in chronic inflammation, while higher levels of CD62L+CD16+ neutrophils in the healthy group suggests a regulatory function contributing to homeostasis, indicating distinct immune profiles across peri-implant conditions.",
+  "tags": [
+   "flow cytometry",
+   "neutrophil phenotype",
+   "peri‐implant crevicular fluid",
+   "peri‐implant diseases"
+  ],
+  "evidence_basis": "abstract"
+ },
+ "must_reads": [
+  {
+   "id": "10.1002/jper.70238",
+   "pmid": "43237341",
+   "doi": "10.1002/jper.70238",
+   "title": "Neutrophil phenotypic heterogeneity in peri-implant crevicular fluid across healthy implants, mucositis, and peri-implantitis",
+   "title_zh": "种植体龈沟液中中性粒细胞表型异质性",
+   "journal": "Journal of periodontology",
+   "date": "2026-12-24",
+   "authors": [
+    "Chuquimez-Ventura CV",
+    "Montuori ACM",
+    "Pantigozo-Morán FL",
+    "Da Silva JC",
+    "Huamán-Mendoza AA",
+    "Argôlo G",
+    "Neves VCM",
+    "Costa DL",
+    "Holzhausen M"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237341/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": 50,
+   "sample_note": "n=50 samples",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "种植体周免疫",
+   "one_line": "50例PICF流式分型揭示三型种植体周中性粒细胞激活谱差异",
+   "so_what": "PICF中性粒细胞分型可直接嵌入q1免疫微环境课题设计",
+   "caution": "横断面、H组仅12例，无法推断因果",
+   "score": {
+    "final": 63.4,
+    "match": 82.0,
+    "novelty": 55.0,
+    "rigor": 42.0,
+    "impact": 48.0,
+    "transfer": 78.0
+   },
+   "heuristic": 57.8,
+   "breakdown": {
+    "topic": 26.2,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 4.6,
+    "fresh": 7.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: The purpose of this study is to characterize and compare neutrophil phenotypic profiles in peri-implant crevicular fluid (PICF) across peri-implant health (H), mucositis (M), and peri-implantitis (PI), with particular emphasis on activation-associated markers. METHODS: This cross-sectional study initially included 60 PICF samples, with 20 samples allocated to each group: peri-implant health (H), mucositis (M), and peri-implantitis (PI). After predefined flow-cytometry quality-control and event-count criteria were applied, 50 samples were evaluable for the final analyses (H, n = 12; M, n = 20; PI, n = 18). Neutrophils were identified by CD15+CD16+ expression, and phenotypic profiles were characterized according to surface markers CD11b+CD16+ and CD62L+CD16+. Gene expression of pro-inflammatory (IL-1β, CCL3) and regulatory markers (CD206) was assessed by RT-PCR. Statistical analyses (Kruskal-Wallis test with Dunn's post-hoc correction and Spearman correlation) were used to evaluate differences in neutrophil phenotypic marker frequencies and their associations with clinical parameters. RESULTS: The peri-implantitis group showed a significantly higher frequency of viable neutrophils and CD11b+CD16+ neutrophils compared with healthy and mucositis groups (p < 0.05). In contrast, CD62L+CD16+ neutrophils were more prevalent in H than in M and PI groups (p < 0.05). RT-PCR revealed upregulation of IL-1β and CCL3 and downregulation of CD206 in PI compared with H groups (p < 0.05). The CD11b+CD16+ neutrophil frequency showed a positive correlation with probing depth, clinical attachment level, and visible plaque index. CONCLUSION: This study provides the first phenotypic identification of neutrophil subtypes in PICF. The predominance of CD11b+CD16+ in the peri-implantitis group supports their role in chronic inflammation, while higher levels of CD62L+CD16+ neutrophils in the healthy group suggests a regulatory function contributing to homeostasis, indicating distinct immune profiles across peri-implant conditions.",
+   "tags": [
+    "flow cytometry",
+    "neutrophil phenotype",
+    "peri‐implant crevicular fluid",
+    "peri‐implant diseases"
+   ],
+   "evidence_basis": "abstract"
+  },
+  {
+   "id": "10.1038/s41368-026-00475-y",
+   "pmid": "43234849",
+   "doi": "10.1038/s41368-026-00475-y",
+   "title": "Biologically oriented approaches to orthodontic relapse: pharmacological, biomaterial, and laser-assisted interventions",
+   "title_zh": "生物学导向的正畸复发防治：药物、生物材料与激光辅助干预策略",
+   "journal": "International journal of oral science",
+   "date": "2026-12-23",
+   "authors": [
+    "Xu J",
+    "Liu F",
+    "Wang T",
+    "Tang J",
+    "Yang X",
+    "Bai D",
+    "Song Y",
+    "Han X",
+    "Guo Y"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43234849/",
+   "pmcid": "10531851",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "生物材料表面/降解产物如…",
+   "methods": [
+    "organoid"
+   ],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": true,
+   "cluster": "生物材料表面/降解产物如…",
+   "one_line": "综述：药物/生物材料/EV/激光可靶向PDL胶原记忆与骨改建失衡以减少实验性复发。",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 43.7
+   },
+   "heuristic": 51.4,
+   "breakdown": {
+    "topic": 18.2,
+    "journal": 15.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 2.2
+   },
+   "abstract": "Post-orthodontic relapse remains a major challenge for long-term treatment stability despite the routine use of mechanical retention, which provides positional support during tissue remodeling but does not directly modulate the biological processes contributing to post-treatment instability. This review synthesizes biologically oriented strategies to mitigate relapse, framing the major biological drivers as periodontal ligament collagen memory, bone remodeling imbalance, insufficient sutural maturation, and dysregulated inflammation. We highlight pharmacological interventions, biomaterial-based delivery systems, extracellular vesicle-based approaches, and adjunctive laser technologies that may modulate periodontal and alveolar remodeling or reduce experimental relapse. Ultimately, the integration of stimuli-responsive materials and organ-on-a-chip technology may provide new opportunities to develop biologically informed retention strategies that complement conventional mechanical approaches and improve orthodontic stability.",
+   "tags": [
+    "Humans",
+    "Biocompatible Materials",
+    "Recurrence",
+    "Bone Remodeling",
+    "Laser Therapy"
+   ],
+   "evidence_basis": "abstract",
+   "deep": {
+    "title_zh": "生物学导向的正畸复发防治：药物、生物材料与激光辅助干预策略",
+    "one_sentence": "综述：药物/生物材料/EV/激光可靶向PDL胶原记忆与骨改建失衡以减少实验性复发。",
+    "question": "正畸复发究竟由哪几条生物学通路（PDL胶原记忆、骨改建失衡、骨缝未成熟、炎症失调）驱动，以及哪些非机械干预能在分子层面改写这些通路从而稳定矫治结果？",
+    "design": "叙述性综述，将干预归为四类（药理学、生物材料递送、细胞外囊泡、辅助激光），无原始实验分组/对照/随访设计",
+    "sample_desc": "现有材料未说明（综述，未报告纳入研究数、动物品系或细胞模型）",
+    "findings": [
+     {
+      "claim": "正畸复发的生物学驱动可归纳为四个层面：PDL胶原记忆、骨改建失衡、骨缝成熟不足、炎症失调",
+      "evidence": "作者将四者并列为'major biological drivers'，作为全文分类框架"
+     },
+     {
+      "claim": "药物、生物材料递送系统、EV、激光四类干预'可能'调控牙周/牙槽骨改建或减少实验性复发",
+      "evidence": "摘要使用'may modulate'与'reduce experimental relapse'，暗示证据主要来自动物或离体实验，尚无人体RCT"
+     },
+     {
+      "claim": "刺激响应型材料叠加器官芯片有望实现生物学导向的保持策略",
+      "evidence": "作为'未来方向'提出，未给出已实现的原型数据"
+     }
+    ],
+    "effect": "未报告（综述未提供原始效应量或置信区间）",
+    "relation": "与 q4 交叉最紧：生物材料递送系统如何'编程'宿主骨/软组织再生结局在此被具体化为正畸牙槽骨改建场景；与 q1 弱关联——'dysregulated inflammation'作为四大驱动之一，提示炎症轴（含IL-1β）在骨改建失衡中的角色，但对象是正畸而非种植体周炎",
+    "why": "它把正畸复发从'戴保持器=力学的延续'拉回'生物学记忆与改建窗口'的框架，四驱动模型（胶原记忆/骨改建/骨缝/炎症）对理解任何骨改建结局（含种植骨结合）都有迁移价值；organ-on-a-chip + stimuli-responsive material 的组合提示了未来实验设计的一个可行范式，比单纯体外培养更接近生理",
+    "limitations": [
+     "仅基于摘要：无法判断是否对PDL胶原记忆（成纤维细胞表观遗传 vs 基质沉积速率）有机制层面的区分，还是停留在描述性罗列",
+     "'may modulate / reduce experimental relapse'措辞暴露证据层级偏低——大概率是啮齿动物或离体骨块实验，缺乏灵长类或人体数据，外推至临床保持方案存疑",
+     "四类干预并列但缺乏统一终点（复发角度？骨密度？炎症因子谱？），读者难以横向比较各策略的真实效果量"
+    ],
+    "transferable": "①四驱动归因框架可直接搬到种植骨结合失败分析（把'骨结合不佳'拆成胶原记忆/骨改建失衡/骨缝（此处对应骨-种植体界面）成熟度/炎症四块分别归因）；②organ-on-a-chip + 刺激响应型材料的实验设计范式可迁移到 q4 课题（用芯片模拟骨改建微环境，测试材料降解产物对巨噬细胞极化的剂量-时间响应）；③将EV（…",
+    "followups": [
+     "PDL'胶原记忆'的分子基础是什么——是成纤维细胞表观遗传锁定（H3K27me3位点）还是III型胶原沉积速率下降？需查该文引用的原始实验（大概率是大鼠PDL压缩模型）",
+     "四类干预中哪类有至少一项前瞻性动物实验给出量化复发角度（mm或°）及对照组数值？摘要未报，需进全文看是否附森林图或汇总表",
+     "'insufficient sutural maturation'在正畸牙槽骨中的证据强度如何——是否引用了骨缝（suture）vs 牙槽骨（alveolar bone）改建速率差异的影像学数据（CBCT微骨结构），还是仅凭组织学切片推断？"
+    ],
+    "glossary": [
+     {
+      "en": "periodontal ligament collagen memory",
+      "cn": "牙周膜胶原记忆（PDL纤维在矫治力移除后倾向回弹至原位的生物学'惯性'）"
+     },
+     {
+      "en": "stimuli-responsive material",
+      "cn": "刺激响应型生物材料（可响应pH/酶/力等局部信号而改变释放或降解速率）"
+     },
+     {
+      "en": "organ-on-a-chip",
+      "cn": "器官芯片（微流控仿生器件，模拟牙周/骨微环境用于体外验证）"
+     },
+     {
+      "en": "extracellular vesicle-based approach",
+      "cn": "细胞外囊泡（外泌体）介导干预"
+     },
+     {
+      "en": "alveolar remodeling",
+      "cn": "牙槽骨改建（正畸力下破骨/成骨偶联的骨重塑过程）"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": null,
+     "problems": [
+      "transferable 似乎被截断"
+     ],
+     "repaired_by": "",
+     "attempts": 0
+    }
+   }
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1016/j.jdent.2026.107274",
+   "pmid": "43234143",
+   "doi": "10.1016/j.jdent.2026.107274",
+   "title": "Association of restorative interval and treatment quality with treatment outcome after primary root canal treatment: a retrospective cohort study",
+   "title_zh": null,
+   "journal": "Journal of dentistry",
+   "date": "2026-12-23",
+   "authors": [
+    "Patel S",
+    "Schwartz K",
+    "Finkelman M",
+    "Karp T",
+    "DeLuca S",
+    "Fida Z",
+    "Ptak D"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43234143/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 689,
+   "sample_note": "n=689 teeth",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙体牙髓与龋病",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 40.5
+   },
+   "heuristic": 47.7,
+   "breakdown": {
+    "topic": 9.2,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 7.6,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To evaluate the association of the restorative interval and of combined endodontic and restorative quality with treatment outcome after primary nonsurgical root canal treatment (NS-RCT). METHODS: In this retrospective cohort, 689 teeth in 546 patients received primary NS-RCT followed by a permanent full-coverage restoration, with at least one year of radiographic follow-up. Endodontic and restoration quality were graded at completion of each phase and combined into four groups. Failure was a composite of extraction, retreatment, surgery, signs of vertical root fracture, an enlarging lesion, or a persistent periapical index ≥3; success was tooth retention with none of these. Hierarchical binary logistic regression accounted for within-patient clustering and adjusted for age, sex, tooth type, arch, quality group, intracanal posts, preoperative periapical status, and days to restoration. RESULTS: Overall success was 67.9%. Group success was 81.2% (sound/sound), 56.8% (sound/poor), 64.5% (poor/sound), and 36.1% (poor/poor); groups 2 and 3 did not differ (P=.879). A longer restorative interval was independently associated with lower odds of success (adjusted OR 0.76 per 90 days, 95% CI 0.70-0.84), as was a preoperative periapical index ≥3 (P<.0001). CONCLUSIONS: Longer intervals to definitive restoration and a deficiency in either the endodontic or the restorative phase were each independently associated with lower odds of treatment success. Because the interim restoration was not recorded, the interval reflects elapsed time to the definitive restoration, not time without a coronal seal, and may reflect the interval itself, the circumstances that prolong it, or both. CLINICAL SIGNIFICANCE: In this teaching-clinic cohort, a longer interval to definitive full-coverage restoration and a deficiency in either the endodontic or the restorative phase were each independently associated with lower odds of treatment success. Because interim restorations were not recorded, the interval measures elapsed time rather than time with an unsealed canal. The findings are associative and are consistent with, but do not demonstrate, a benefit of timely placement of a well-sealed definitive restoration.",
+   "tags": [
+    "Cohort studies",
+    "Coronal restoration",
+    "Periapical index",
+    "Restorative interval",
+    "Root canal treatment",
+    "Treatment outcome"
+   ]
+  },
+  {
+   "id": "10.1111/joor.70412",
+   "pmid": "43235236",
+   "doi": "10.1111/joor.70412",
+   "title": "Number of Teeth as a Mediator Between Socioeconomic Conditions and Dietary Intake in Older Adults: A Cross-Sectional Study",
+   "title_zh": null,
+   "journal": "Journal of oral rehabilitation",
+   "date": "2026-12-23",
+   "authors": [
+    "Yoshihara A",
+    "Suwama K",
+    "Odajima A",
+    "Kabasawa K",
+    "Ito Y",
+    "Minagawa R",
+    "Takano K",
+    "Mori H",
+    "Iwasaki M",
+    "Tanaka J",
+    "Nohono K",
+    "Liu X"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43235236/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 511,
+   "sample_note": "n=511 adults",
+   "tier": "B",
+   "domain": "儿童口腔与预防",
+   "methods": [
+    "causal"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "儿童口腔与预防",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 37.8
+   },
+   "heuristic": 44.5,
+   "breakdown": {
+    "topic": 4.1,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 7.2,
+    "fresh": 6.0,
+    "method": 2.2
+   },
+   "abstract": "OBJECTIVE: To examine whether the number of remaining teeth mediates the associations of household income, educational attainment and living status with fruit and total vegetable intake among older adults. METHODS: We conducted a cross-sectional analysis of 11 511 adults aged ≥ 65 years in the Uonuma cohort study in Japan. Fruit and total vegetable intake were assessed using a validated food frequency questionnaire. Mediation analyses estimated natural direct and indirect effects through the number of remaining teeth, adjusting for age, sex, smoking status and other socioeconomic variables as appropriate. Self-reported chewing ability was examined as an alternative mediator in a sensitivity analysis. RESULTS: The number of remaining teeth mediated the associations of household income with total vegetable intake (natural indirect effect [NIE] odds ratio [OR], 0.987; 95% confidence interval [CI], 0.979-0.995) and fruit intake (OR, 0.991; 95% CI, 0.984-0.998). An indirect association was also observed between educational attainment and total vegetable intake (OR, 0.982; 95% CI, 0.973-0.992), but not fruit intake. The indirect effects were small, and no evidence of mediation was observed for living status. Analyses using chewing ability as an alternative mediator yielded similarly small indirect effects. CONCLUSIONS: Tooth retention may partly account for the observed associations of socioeconomic conditions with dietary intake among older adults, although the indirect effects were small. Because the data were cross-sectional, the direction and causal nature of these associations remain uncertain.",
+   "tags": [
+    "epidemiology",
+    "fruit",
+    "number of remaining teeth",
+    "socioeconomic and living conditions",
+    "vegetables"
+   ]
+  },
+  {
+   "id": "10.1111/eos.70187",
+   "pmid": "43230706",
+   "doi": "10.1111/eos.70187",
+   "title": "Surface and color responses to simulated hygiene protocols and flexural strength of conventional, milled, and three-dimensional-printed denture base resins",
+   "title_zh": "清洁方案对三类义齿基托表面/色/弯强度的影响",
+   "journal": "European journal of oral sciences",
+   "date": "2026-12-23",
+   "authors": [
+    "Vaitsman ATM",
+    "Amaral-Sá TD",
+    "Aquino PLM",
+    "de Carvalho WR",
+    "Cavalcante LMA",
+    "Fonseca EM"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230706/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": 150,
+   "sample_note": "n=150 specimens",
+   "tier": "B",
+   "domain": "口腔微生物组",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "材料-义齿",
+   "one_line": "150枚试样90次模拟清洁：粗糙度受材料主效应，Ivotion色差最大(ΔE≈3.5)",
+   "so_what": "仅背景，纯物理性能测试，与q1-q5无关联",
+   "caution": "体外加速老化、无临床使用时长外推",
+   "score": {
+    "final": 12.0,
+    "match": 5.0,
+    "novelty": 15.0,
+    "rigor": 48.0,
+    "impact": 10.0,
+    "transfer": 4.0
+   },
+   "heuristic": 29.6,
+   "breakdown": {
+    "topic": 1.8,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 5.8,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "Daily hygiene procedures are essential for denture biofilm control but may affect the performance of denture base resins. This study evaluated the surface roughness and color change of denture base resins subjected to simulated hygiene protocols and independently compared their flexural strength. A total of 150 specimens from six conventional, computer-aided design/computer-aided manufacturing-milled, and three-dimensional-printed resins were evaluated. Surface roughness and color change were assessed in 90 specimens (n = 15 ) subjected to 90 simulated hygiene cycles using distilled water, alkaline peroxide tablets, or 1% sodium hypochlorite, combined with mechanical brushing. Flexural strength was evaluated in 60 specimens (n = 10 ) without hygiene exposure. Changes in surface roughness were significantly affected by material and hygiene protocol, without a significant interaction. Color change showed a significant material × protocol interaction, with Ivotion Base exhibiting mean color differences of 3.48 after alkaline peroxide and 3.45 after sodium hypochlorite. Flexural strength ranged from 45.4 ± 3.6 MPa for PrintaX to 135.5 ± 18.6 MPa for Vipi Wave. These findings emphasize the importance of material-specific characteristics when evaluating the mechanical properties of denture base resins and their responses to hygiene procedures.",
+   "tags": [
+    "computer‐aided design",
+    "dental materials",
+    "disinfection",
+    "mechanical phenomena",
+    "polymethyl methacrylate"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107270",
+   "pmid": "43228087",
+   "doi": "10.1016/j.jdent.2026.107270",
+   "title": "Medium-term clinical performance of resin-bonded monolithic zirconia occlusal veneers: a retrospective study",
+   "title_zh": null,
+   "journal": "Journal of dentistry",
+   "date": "2026-12-22",
+   "authors": [
+    "Fabbri G",
+    "Ruggiero G",
+    "Blatz MB",
+    "Zarone F",
+    "Sorrentino R"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228087/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 96,
+   "sample_note": "n=96 records",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "种植与骨再生",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 40.4
+   },
+   "heuristic": 47.5,
+   "breakdown": {
+    "topic": 12.2,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 5.3,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To describe medium-term clinical performance of resin-bonded monolithic zirconia occlusal veneers. METHODS: This retrospective study included 220 veneer records in 28 patients treated for tooth wear (2014-2023) with increased occlusal vertical dimension and provision of splints. Kaplan-Meier survival and exact binomial confidence intervals (CIs) were estimated descriptively. A sensitivity analysis excluded four unresolved repeated-tooth entries. RESULTS: Median follow-up was 48 months (interquartile range: 24-96; range: 12-120). Minimum occlusal thickness <1 mm and residual enamel <50% were recorded in 215 (97.7%) and 209 (95.0%) entries, respectively; 204 (92.7%) met both criteria. One root fracture occurred at 108 months. Recorded success was 99.5% (219/220), with 100% descriptive five-year Kaplan-Meier survival (96 records in 14 patients reached five years). No debonding or zirconia fracture was documented. One patient experienced failure (3.6%; 95% CI: 0.09-18.35%). Sensitivity analysis did not materially alter the results. CONCLUSIONS: Resin-bonded monolithic zirconia occlusal veneers showed favourable recorded medium-term clinical performance in this tooth-wear rehabilitation cohort. CLINICAL SIGNIFICANCE: Monolithic zirconia occlusal veneers may be a conservative option for selected posterior teeth with limited residual enamel. These favourable outcomes require prospective confirmation with standardised measurements and patient-level follow-up.",
+   "tags": [
+    "Occlusal veneers",
+    "Partial coverage restorations",
+    "Resin bonding",
+    "Retrospective studies",
+    "Tooth preservation",
+    "Zirconia"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107268",
+   "pmid": "43228090",
+   "doi": "10.1016/j.jdent.2026.107268",
+   "title": "Effectiveness of a motivational interviewing-based intervention on mothers' oral health behaviors and dental plaque in preschool children: a quasi-experimental study",
+   "title_zh": null,
+   "journal": "Journal of dentistry",
+   "date": "2026-12-22",
+   "authors": [
+    "Patiwikraiwong P",
+    "Kallawicha K"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228090/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": 30,
+   "sample_note": "n=30",
+   "tier": "B",
+   "domain": "儿童口腔与预防",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "儿童口腔与预防",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 39.7
+   },
+   "heuristic": 46.7,
+   "breakdown": {
+    "topic": 7.6,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 4.0,
+    "fresh": 5.0,
+    "method": 2.2
+   },
+   "abstract": "BACKGROUND: Early childhood caries (ECC) remains a significant public health problem, particularly in low-resource settings. This study evaluated the effectiveness of a motivational interviewing (MI)-based oral health education program in improving mothers' knowledge, attitudes, and practices (KAP) and reducing dental plaque among their preschool children. METHODS: A quasi-experimental two-group pretest-posttest study was conducted among 60 mothers of children aged 3-5 years in Pattani Province, Thailand. Participants were recruited into an intervention group (n = 30) or a comparison group (n = 30). The intervention group received MI-based counseling over 6 weeks. Mothers' KAP and their children's dental plaque levels were assessed using structured questionnaires and clinical oral examinations. Within-group changes from baseline to 12 weeks were assessed using the Wilcoxon signed-rank test, and between-group differences in 12-week scores and change scores (Δ = 12-week score - baseline score) were assessed using the Mann-Whitney U test. RESULTS: The intervention group demonstrated significant improvements in KAP. Median knowledge scores increased from 6.00 to 9.00, attitude scores from 23.00 to 28.00, and practice scores from 26.00 to 31.00 (all p < 0.001). Children's median dental plaque (DI-S) score decreased from 2.83 to 0.92 in the intervention group (p < 0.001), whereas no significant change was observed in the comparison group (p = 0.183). CONCLUSION: The MI-based program was associated with improved maternal oral health behaviors and children's oral hygiene. However, the non-randomized, single-district-per-condition design warrants cautious interpretation and confirmation in multi-site randomized studies. CLINICAL SIGNIFICANCE: Motivational interviewing (MI)-based oral health education was associated with improvements in mothers' oral health knowledge, attitudes, and practices and with reduced dental plaque accumulation among their preschool children. Integrating MI into community-based oral health promotion and routine primary dental care may strengthen caregiver engagement and improve oral hygiene in preschool children.",
+   "tags": [
+    "Dental plaque",
+    "Motivational interviewing",
+    "Oral health education",
+    "Preschool children"
+   ]
+  },
+  {
+   "id": "10.1111/eos.70189",
+   "pmid": "43230718",
+   "doi": "10.1111/eos.70189",
+   "title": "Lignin-based materials in dentin biomodification and adhesive dentistry: A scoping review and evidence-gap map",
+   "title_zh": null,
+   "journal": "European journal of oral sciences",
+   "date": "2026-12-23",
+   "authors": [
+    "Rifane TO",
+    "de Girão JVS",
+    "Mota ALM",
+    "Rodrigues AKDS",
+    "Santiago SL"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230718/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": 66,
+   "sample_note": "n=66 records",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "牙体牙髓与龋病",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 38.8
+   },
+   "heuristic": 45.7,
+   "breakdown": {
+    "topic": 14.9,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 4.9,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "This scoping review mapped how lignin and lignin-derived materials have been investigated in dentin biomodification and adhesive dentistry and identified evidence gaps relevant to translation. The protocol was registered in Open Science Framework, and the review followed JBI guidance and PRISMA extension for scoping reviews. MEDLINE/PubMed, Embase, Scopus, Web of Science, SciELO, BVS, Google Scholar, and reference lists were searched through July 2026 without language or date restrictions. The search identified 66 records; after removal of 17 duplicates, 49 were screened, 44 were excluded at title/abstract level, and five full-text reports were assessed, with no full-text exclusions. Five in vitro studies were, therefore, included. Lignin was delivered in phosphoric acid, as a post-etch dentin pretreatment, with ethylenediaminetetraacetic acid (EDTA) before glass-fiber post cementation or within experimental adhesives, including lignin-capped silver nanoparticles. Low-concentration formulations were associated with improved aging stability, reduced interfacial leakage, and collagen-related changes, whereas higher concentrations could impair polymerization. EDTA-lignin preserved intraradicular bond strength during aging, although superiority over untreated cementation was inconsistent. Antibacterial activity was demonstrated only for lignin-capped silver nanoparticles. The evidence remains heterogeneous, exclusively in vitro and partly derived from an overlapping research network, precluding clinical recommendations.",
+   "tags": [
+    "collagen",
+    "cross‐linking reagents",
+    "dental bonding",
+    "dental materials",
+    "nanoparticles"
+   ]
+  },
+  {
+   "id": "10.1038/s41368-026-00478-9",
+   "pmid": "43234838",
+   "doi": "10.1038/s41368-026-00478-9",
+   "title": "Bridging immunology and nanotechnology: reshaping the landscape of oral and maxillofacial disease therapy",
+   "title_zh": null,
+   "journal": "International journal of oral science",
+   "date": "2026-12-23",
+   "authors": [
+    "Cai X",
+    "Sun J",
+    "Cui Y",
+    "Yu M",
+    "Chen L",
+    "Liang S",
+    "Zhi C",
+    "Wei R",
+    "Zhang H",
+    "Liu H",
+    "Zhang S",
+    "Li C"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43234838/",
+   "pmcid": "8359928",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "A",
+   "domain": "口腔微生物组",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": true,
+   "cluster": "口腔微生物组",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 34.3
+   },
+   "heuristic": 40.3,
+   "breakdown": {
+    "topic": 9.3,
+    "journal": 15.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "The oral mucosa is a highly specialized immune interface that maintains a dynamic balance between tolerance to commensal microorganisms and harmless antigens and effective defense against infection, tissue injury, and malignant transformation. This physiological immune homeostasis is closely linked to the maintenance of oral health, and its disruption contributes to a broad spectrum of oral and maxillofacial diseases, including inflammatory disorders, oral potentially malignant disorders, oral cancer, and oral manifestations of systemic diseases. However, therapeutic restoration of mucosal immune homeostasis remains challenging because of continuous salivary clearance, limited tissue penetration, complex epithelial and stromal interactions, and the context-dependent nature of immune responses. In this review, we outline a framework for nanomaterial-enabled immunomodulation across four interconnected levels, local barrier and tissue remodeling, innate immune reprogramming, adaptive immune modulation, and microbiota-directed intervention. Particular emphasis is placed on how nanomaterials can selectively target and modulate them to restore dysregulated mucosal immune homeostasis and thereby treat oral and maxillofacial diseases. We further highlight key translational challenges, including durability and context dependence of immune modulation, model relevance, biosafety, manufacturability, and long-term ecological stability, and propose future directions toward stage-aware, spatially restricted, and function-oriented nanoplatforms capable of restoring rather than broadly suppressing mucosal immune homeostasis.",
+   "tags": [
+    "Humans",
+    "Mouth Diseases",
+    "Nanotechnology",
+    "Immunity, Mucosal",
+    "Nanostructures",
+    "Mouth Mucosa"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107269",
+   "pmid": "43228086",
+   "doi": "10.1016/j.jdent.2026.107269",
+   "title": "Evidence Gap Map and Appraisal of Systematic Reviews on Deep Caries Management in Vital Primary Teeth",
+   "title_zh": "活髓乳牙深龋治疗系统评价的证据缺口图谱",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-22",
+   "authors": [
+    "Agag YM",
+    "Waly NG",
+    "Elkhadem A",
+    "Nagi P"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228086/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": 3628,
+   "sample_note": "n=3628 records",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "儿童龋-方法",
+   "one_line": "47篇SR经AMSTAR-2评级，指出乳牙深龋领域SR质量普遍极低、缺口显著",
+   "so_what": "EGM方法框架可迁移至q1/q4领域做证据缺口梳理",
+   "caution": "meta-review仅描述现状，无新数据",
+   "score": {
+    "final": 17.3,
+    "match": 12.0,
+    "novelty": 25.0,
+    "rigor": 58.0,
+    "impact": 18.0,
+    "transfer": 20.0
+   },
+   "heuristic": 34.7,
+   "breakdown": {
+    "topic": 1.7,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 8.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To map and appraise existing systematic reviews and meta-analyses on the management of deep caries in vital primary teeth and to identify gaps in evidence synthesis. DATA: A total of 3,628 records were identified from electronic and supplementary searches. SOURCES: A comprehensive search of three electronic databases was conducted without language or publication year restrictions. Additional sources included hand-searching reference lists, ProQuest Dissertations, and Google Scholar. A priori protocol was registered in the Open Science Framework (OSF; DOI: 10.17605/OSF.IO/EC894). STUDY SELECTION: Following a two-stage screening process, 47 systematic reviews met the inclusion criteria. The methodological quality of the included studies was assessed using the AMSTAR-2 tool. CONCLUSIONS: Most systematic reviews on deep caries management in vital primary teeth were of critically low quality. These findings highlight significant gaps in evidence synthesis and emphasize the need for well-conducted, high-quality systematic reviews to support reliable clinical decision-making. CLINICAL SIGNIFICANCE: Although dental caries in primary teeth remains highly prevalent, the available evidence on deep caries management is limited by the low quality and heterogeneity of existing systematic reviews. By identifying high-confidence evidence and key gaps, this study supports clinicians in prioritizing the most reliable data for evidence-based decision-making in paediatric dental practice.",
+   "tags": []
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1016/j.bone.2026.118215",
+   "title": "Targeting chemokine CCR7 axis attenuates aberrant ossification following physeal fracture",
+   "journal": "Bone",
+   "date_shown": "2026-12-20",
+   "score": 50.9,
+   "one_line": "小鼠全层骨骺损伤后抗CCR7抗体降低异位骨体积并保护生长板高度",
+   "cluster": "免疫-骨愈合",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211892/",
+   "days_waiting": 5
+  },
+  {
+   "id": "10.1016/j.bone.2026.118213",
+   "title": "A direct p53-β-catenin regulatory axis restrains Fgfr3+ endosteal stromal cell activity in male mice",
+   "journal": "Bone",
+   "date_shown": "2026-12-20",
+   "score": 39.4,
+   "one_line": "诱导性敲除示p53经抑制Wnt/β-catenin限制Fgfr3+骨内膜干细胞成骨活性",
+   "cluster": "骨形成机制",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211893/",
+   "days_waiting": 5
+  },
+  {
+   "id": "10.1111/odi.70595",
+   "title": "Bleomycin-Containing Rat Models Show the Highest Concordance With Human Oral Submucous Fibrosis",
+   "journal": "Oral diseases",
+   "date_shown": "2026-12-20",
+   "score": 31.2,
+   "one_line": "六型大鼠OSF模型经转录组与胶原构型多维比对，博来霉素组最接近人",
+   "cluster": "OSF动物模型",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207315/",
+   "days_waiting": 5
+  },
+  {
+   "id": "10.1111/odi.70596",
+   "title": "Retinal and Choroidal Structural Alterations in Relation With Periodontal Disease Continuum: A Cross-Sectional Observational Study",
+   "journal": "Oral diseases",
+   "date_shown": "2026-12-20",
+   "score": 18.7,
+   "one_line": "n=80横断面OCT示牙周病越重GCL越薄、脉络膜越厚，调整年龄后仍显著",
+   "cluster": "牙周-全身关联",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207296/",
+   "days_waiting": 5
+  },
+  {
+   "id": "10.1002/hed.70572",
+   "title": "\"Redifferentiating\" the Resistant: A Scoping Review of Epigenetic Mechanisms and Therapeutic Translation in Radioiodine-Refractory Differentiated Thyroid Cancer",
+   "journal": "Head & neck",
+   "date_shown": "2026-12-20",
+   "score": 13.4,
+   "one_line": "51篇梳理RAI抵抗DTC表观机制，DNMT/HDAC抑制剂临床未证实",
+   "cluster": "甲状腺癌表观遗传",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210970/",
+   "days_waiting": 5
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107258",
+   "title": "Inhibiting enamel caries lesion progression with sodium fluoride varnish and polyvinylpyrrolidone-iodine: An in vitro study",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-12-20",
+   "score": 12.4,
+   "one_line": "PVP-I联合2.5%氟漆体外杀伤S.mutans生物膜并减少龋斑深度",
+   "cluster": "龋病预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205573/",
+   "days_waiting": 5
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}
