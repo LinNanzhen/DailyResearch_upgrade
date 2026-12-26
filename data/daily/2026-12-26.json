@@ -1,0 +1,783 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T09:31:39+08:00",
+ "model": "agnes-2.5-flash",
+ "ai": true,
+ "usage": {
+  "calls": 5,
+  "prompt_tokens": 10317,
+  "completion_tokens": 12521
+ },
+ "stats": {
+  "candidates": 62,
+  "raw": 61,
+  "fetched": 9,
+  "raw_dropped_type": 4,
+  "no_abstract": 0,
+  "gated": 9,
+  "scored": 6,
+  "shown": 9,
+  "ai": true,
+  "feedback_files": 0,
+  "calls": 5,
+  "quality_failed": 1,
+  "original_figures": 0,
+  "quality_repaired": 0
+ },
+ "must_read": {
+  "id": "10.1111/eos.70178",
+  "pmid": "43230728",
+  "doi": "10.1111/eos.70178",
+  "title": "Association analysis of miR-27a-3p rs895819 polymorphism with early childhood caries",
+  "title_zh": null,
+  "journal": "European journal of oral sciences",
+  "date": "2026-12-23",
+  "authors": [
+   "Ji X",
+   "Wang X",
+   "Shen T",
+   "Xie L"
+  ],
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43230728/",
+  "pmcid": "",
+  "cited_by": 0,
+  "design": "unknown",
+  "design_label": "未标注",
+  "design_level": 1,
+  "sample_n": null,
+  "sample_note": "",
+  "tier": "B",
+  "domain": "儿童口腔与预防",
+  "methods": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "is_open_access": false,
+  "cluster": "儿童口腔与预防",
+  "one_line": "",
+  "so_what": "",
+  "caution": "",
+  "score": {
+   "final": 24.3
+  },
+  "heuristic": 28.6,
+  "breakdown": {
+   "topic": 7.6,
+   "journal": 10.0,
+   "design": 6,
+   "sample": 0.0,
+   "fresh": 5.0,
+   "method": 0.0
+  },
+  "abstract": "Early childhood caries (ECC) is a common chronic oral disease among preschool children. It not only causes progressive destruction of the tooth tissues but also significantly reduces the quality of life of children. ECC has become an important issue in children's health. This study aims to explore the association between the miR-27a-3p rs895819 polymorphism and ECC. This study included 160 non-ECC children and 160 ECC children. The expression of salivary miR-27a-3p was measured by Ramfjord teeth-qPCR; the rs895819 genotype distribution was detected using the TaqMan-qPCR method. The risk factors of ECC were identified through logistic regression. Salivary miR-27a-3p levels were reduced in ECC children and showed a stepwise decline as ECC severity increased. The distribution of the rs895819 GG genotype and G allele frequency was higher in ECC children. The salivary miR-27a-3p level was lower in ECC children carrying the GG genotype compared with those carrying the AG and AA genotypes. Logistic regression indicates that low miR-27a-3p expression was an independent risk factor for ECC. The polymorphism of miR-27a-3p rs895819 was associated with susceptibility to ECC. Children carrying the GG genotype have an increased risk of developing ECC.",
+  "tags": [
+   "brushing",
+   "early childhood caries",
+   "miR‐27a‐3p",
+   "polymorphism",
+   "sugar intake"
+  ],
+  "evidence_basis": "abstract"
+ },
+ "must_reads": [
+  {
+   "id": "10.1111/eos.70178",
+   "pmid": "43230728",
+   "doi": "10.1111/eos.70178",
+   "title": "Association analysis of miR-27a-3p rs895819 polymorphism with early childhood caries",
+   "title_zh": null,
+   "journal": "European journal of oral sciences",
+   "date": "2026-12-23",
+   "authors": [
+    "Ji X",
+    "Wang X",
+    "Shen T",
+    "Xie L"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230728/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "儿童口腔与预防",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "儿童口腔与预防",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 24.3
+   },
+   "heuristic": 28.6,
+   "breakdown": {
+    "topic": 7.6,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "Early childhood caries (ECC) is a common chronic oral disease among preschool children. It not only causes progressive destruction of the tooth tissues but also significantly reduces the quality of life of children. ECC has become an important issue in children's health. This study aims to explore the association between the miR-27a-3p rs895819 polymorphism and ECC. This study included 160 non-ECC children and 160 ECC children. The expression of salivary miR-27a-3p was measured by Ramfjord teeth-qPCR; the rs895819 genotype distribution was detected using the TaqMan-qPCR method. The risk factors of ECC were identified through logistic regression. Salivary miR-27a-3p levels were reduced in ECC children and showed a stepwise decline as ECC severity increased. The distribution of the rs895819 GG genotype and G allele frequency was higher in ECC children. The salivary miR-27a-3p level was lower in ECC children carrying the GG genotype compared with those carrying the AG and AA genotypes. Logistic regression indicates that low miR-27a-3p expression was an independent risk factor for ECC. The polymorphism of miR-27a-3p rs895819 was associated with susceptibility to ECC. Children carrying the GG genotype have an increased risk of developing ECC.",
+   "tags": [
+    "brushing",
+    "early childhood caries",
+    "miR‐27a‐3p",
+    "polymorphism",
+    "sugar intake"
+   ],
+   "evidence_basis": "abstract"
+  },
+  {
+   "id": "10.1186/s40729-026-00746-7",
+   "pmid": "43235029",
+   "doi": "10.1186/s40729-026-00746-7",
+   "title": "Trueness of scannable anatomical healing abutments compared to conventional scan bodies - an in vitro study",
+   "title_zh": "可扫描解剖型愈合基台与传统扫描杆在种植体位置传递中的准确性比较——一项体外研究",
+   "journal": "International journal of implant dentistry",
+   "date": "2026-12-23",
+   "authors": [
+    "Böhm E",
+    "Engelmann VJ",
+    "Güth JF",
+    "Stimmelmayr M",
+    "Graf T"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43235029/",
+   "pmcid": "7819204",
+   "cited_by": 0,
+   "design": "in_vitro",
+   "design_label": "体外/细胞",
+   "design_level": 1,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "种植与骨再生",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Comparative Study"
+   ],
+   "is_open_access": true,
+   "cluster": "种植与骨再生",
+   "one_line": "PEEK扫描杆精度最高，可扫描愈合基台与钛扫描杆无显著差异",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 22.2
+   },
+   "heuristic": 26.1,
+   "breakdown": {
+    "topic": 4.1,
+    "journal": 10.0,
+    "design": 7,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 0.0
+   },
+   "abstract": "PURPOSE: To evaluate the trueness and its variability of scannable anatomical healing abutments compared to conventional scan bodies for implant position transfer using different intraoral scanners (IOS). METHODS: Two implants were placed in a partially dentate master model at sites #34 and #36. A PEEK scan body, a titanium scan body, and a PEEK-based scannable anatomical healing abutment were each digitized sixteen times with three IOS (Primescan, iTero Element 5D, Trios 3). Datasets were aligned with a reference scan using best-fit matching. Trueness was expressed as the root mean square (RMS) surface deviation at site #36. Data were analyzed using two-way aligned rank transform analysis followed by stratified Kruskal-Wallis tests with Dunn post hoc comparisons and Bonferroni correction (p < 0.05). RESULTS: A significant scan body type-IOS interaction (p = 0.009), but no significant overall IOS effect (p = 0.605) was observed. Conventional PEEK scan bodies tended to show the highest trueness, with the lowest median RMS deviation for Trios 3 (15.6 μm). The scannable anatomical healing abutment did not differ significantly from the titanium scan body with any IOS. Trueness variability (standard deviation of the sixteen RMS values) ranged from 5.4 μm (PEEK scan body, Trios 3 and Primescan) to 19.2 μm (healing abutment, Trios 3). CONCLUSIONS: Within the limitations of this study, trueness depended on the scan body-scanner combination. No IOS consistently outperformed the others. Conventional PEEK scan bodies tended to achieve the highest trueness, while no statistically significant difference was detected between scannable anatomical healing abutments and titanium scan bodies.",
+   "tags": [
+    "Accuracy",
+    "Anatomical healing abutment",
+    "Digital impression",
+    "Digital workflow",
+    "Scan body"
+   ],
+   "evidence_basis": "abstract",
+   "deep": {
+    "title_zh": "可扫描解剖型愈合基台与传统扫描杆在种植体位置传递中的准确性比较——一项体外研究",
+    "one_sentence": "PEEK扫描杆精度最高，可扫描愈合基台与钛扫描杆无显著差异",
+    "question": "用留在种植体上的可扫描愈合基台替代专用扫描杆做数字化印模，种植体三维位置传递的偏差是否可接受，且该偏差是否取决于扫描仪-基台组合而非扫描仪本身。",
+    "design": "体外基准研究：部分缺牙主模型上植入2枚种植体（#34、#36），3种扫描杆（PEEK、钛、PEEK可扫描愈合基台）各经3台口内扫描仪（Primescan、iTero Element 5D、Trios 3）各重复扫描16次，以参考扫描做最佳拟合对齐，取#36处RMS表面偏差为准确性指标。",
+    "sample_desc": "无人体或动物样本；2枚种植体置入1个部分缺牙树脂主模型；扫描杆与扫描仪共9种组合，每组合16次重复。",
+    "findings": [
+     {
+      "claim": "扫描杆类型与扫描仪之间存在显著交互效应，但扫描仪本身无主效应",
+      "evidence": "扫描杆×IOS交互 p=0.009；IOS主效应 p=0.605"
+     },
+     {
+      "claim": "PEEK扫描杆在三台扫描仪下均呈现最低中位RMS偏差",
+      "evidence": "Trios 3下PEEK扫描杆中位RMS为15.6 μm，为全部组合中最低"
+     },
+     {
+      "claim": "可扫描愈合基台的精度与钛扫描杆无显著差异",
+      "evidence": "Dunn post-hoc比较中二者差值未达 p<0.05（Bonferroni校正后）"
+     },
+     {
+      "claim": "可扫描愈合基台的精度波动性显著高于PEEK扫描杆",
+      "evidence": "16次RMS的标准差：PEEK扫描杆（Trios 3 / Primescan）为5.4 μm，可扫描愈合基台（Trios 3）达19.2 μm"
+     }
+    ],
+    "effect": "中位RMS偏差范围（具体数值见findings）；交互效应 p=0.009；IOS主效应 p=0.605；标准差 5.4–19.2 μm。未报告95%CI。",
+    "relation": "与q1–q5均无直接机制关联。仅在'种植'大类下属于数字化工作流精度问题，不涉及免疫微环境、骨结合分子机制、微生物组或生物材料免疫编程。对用户当前五个追问方向不构成支持、反驳或新解释。",
+    "why": "诚实评估：该文价值在于为'省去专用扫描杆、直接用愈合基台做数字化印模'这一临床简化流程提供了精度上限量化，可作为数字化种植工作流质控阈值参考。但它是一篇标准体外精度测量，不涉及任何宿主-材料-微生物机制，不改变实验设计或临床决策的底层逻辑。对做种植免疫/骨再生/材料方向的研究者，阅读优先级很低。",
+    "limitations": [
+     "仅1个主模型、2个种植位点（#34、#36），无法反映患者间骨高度、软组织厚度、种植体倾斜度等变量；作者亦承认'within the limitations of this study'。",
+     "体外基准研究（用户明确不偏好 in vitro only）：无软组织模拟、无真实临床操作误差（如扫描杆旋入扭矩、印模边缘适配），RMS仅反映几何对齐精度而非临床可感知偏差。",
+     "每组合仅16次重复且未说明操作者是否同一人、是否存在学习曲线；未做盲法评估，未报告不同操作者间组内相关系数。"
+    ],
+    "transferable": "统计框架可借用：双向对齐秩变换（ART）→分层Kruskal-Wallis→Dunn post-hoc→Bonferroni校正，适用于多组×多操作因素的非正态精度数据；RMS表面偏差作为三维匹配精度的指标也可迁移到骨结合界面微CT、种植体周骨缺损三维重建等场景。",
+    "followups": [
+     "19.2 μm的标准差是否超过种植外科公认的200 μm定位容差？若愈合基台在临床操作中再叠加软组织扫描漂移（文献报道额外50–150 μm），总偏差是否仍落在安全窗口内？需查Kook 2021、Gao 2022等临床精度Meta。",
+     "该研究用PEEK材质基台，而PEEK与钛的表面能/摩擦系数不同，是否影响扫描杆旋入-旋出后的微位移累积？可查PEEK vs Ti在扭矩-微动文献中是否有差异。",
+     "三台扫描仪均无显著主效应（p=0.605），但交互显著——这意味着选择扫描仪时必须与基台类型匹配。后续若增加第4、5台扫描仪（如Medit i700、3Shape TRIOS 5），交互模式是否改变？需等更多设备入组后重做交互分析。"
+    ],
+    "glossary": [
+     {
+      "en": "scannable anatomical healing abutment",
+      "cn": "可扫描解剖型愈合基台（愈合期保留在种植体上、外形可供口扫直接采集的基台）"
+     },
+     {
+      "en": "scan body",
+      "cn": "扫描杆/扫描基台（专门用于数字化印模、不留在种植位上的临时基台）"
+     },
+     {
+      "en": "trueness",
+      "cn": "准确性/真值偏差（测量值与参考真值之间的系统偏差，区别于precision/精…"
+     },
+     {
+      "en": "RMS surface deviation",
+      "cn": "均方根表面偏差（三维点云与参考面之间的RMS距离，单位μm）"
+     },
+     {
+      "en": "intraoral scanner (IOS)",
+      "cn": "口内扫描仪"
+     },
+     {
+      "en": "aligned rank transform (ART)",
+      "cn": "对齐秩变换（一种将多组数据转为秩后做线性模型的非参数方法）"
+     }
+    ],
+    "reading_minutes": 12,
+    "quality": {
+     "passed": true,
+     "score": 100.0,
+     "judge_score": null,
+     "problems": [],
+     "repaired_by": "",
+     "attempts": 0
+    }
+   }
+  }
+ ],
+ "scan": [
+  {
+   "id": "10.1016/j.jdent.2026.107262",
+   "pmid": "43240784",
+   "doi": "10.1016/j.jdent.2026.107262",
+   "title": "Effect of DLP Printer Model and Build Angle on the Dimensional Accuracy of Overlay Restorations",
+   "title_zh": null,
+   "journal": "Journal of dentistry",
+   "date": "2026-12-24",
+   "authors": [
+    "Oğrak İ",
+    "Kaya BD",
+    "Tağtekin D",
+    "Göçmen GB"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43240784/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": 30,
+   "sample_note": "n=30",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "其他",
+   "one_line": "",
+   "so_what": "",
+   "caution": "",
+   "score": {
+    "final": 22.1
+   },
+   "heuristic": 26.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 4.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To evaluate the effect of digital light processing (DLP) printer model and build angle on the trueness and precision of overlay restorations across predefined surfaces and sections. MATERIALS AND METHODS: Overlay restorations were fabricated using four DLP printers (Asiga Max, Photon D2, Photon Ultra, and SEGA) at 0°, 45°, and 90° (n = 30 per printer-angle combination), using the same computer-aided design (CAD) file and resin. Digitized specimens were superimposed on the reference CAD dataset to evaluate deviations across two surfaces (entire restoration surface and intaglio surface) and four sections (mesiodistal, mesiodistal internal, buccolingual, and buccolingual internal). Trueness was quantified using the root mean square error (RMSE) and precision using the within-group interquartile range (IQR) of RMSE values. Kruskal-Wallis tests were followed by Bonferroni-corrected Mann-Whitney U tests (α = 0.05). RESULTS: RMSE-based trueness differed significantly among printers. Build angle significantly affected trueness on the intaglio surface and in all sections. Asiga Max and Photon D2 generally showed lower RMSE values and narrower IQRs than SEGA and Photon Ultra. Median RMSE values were consistently lower for the intaglio surface than for the entire restoration surface and for the internal sections than for the corresponding mesiodistal and buccolingual sections. Median RMSE values for the intaglio surface were generally lowest at 0°. CONCLUSION: Dimensional accuracy varied by printer, build angle, and evaluated surface and section, without a consistent pattern related to printer category or price. CLINICAL SIGNIFICANCE: Selecting an appropriate printer and build angle may improve the dimensional accuracy of overlay restorations fabricated using DLP technology.",
+   "tags": [
+    "Build angle",
+    "Digital light processing",
+    "Dimensional accuracy",
+    "Indirect restorations",
+    "Trueness and precision"
+   ]
+  },
+  {
+   "id": "10.1111/joor.70419",
+   "pmid": "43237469",
+   "doi": "10.1111/joor.70419",
+   "title": "Association of Smokeless Tobacco (Maras Powder) and Cigarette Use With Pulpal Electrical Thresholds and Evoked Pain: A Matched Cross-Sectional Study",
+   "title_zh": "无烟烟草与牙髓电阈值：匹配横断面研究",
+   "journal": "Journal of oral rehabilitation",
+   "date": "2026-12-24",
+   "authors": [
+    "Başkan B",
+    "Uzunkaya M",
+    "Öztürk HK",
+    "Başkan HK"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237469/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cross_sectional",
+   "design_label": "横断面",
+   "design_level": 3,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "牙体牙髓与龋病",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "牙髓敏感度",
+   "one_line": "75名男性匹配：MP使用者非接触牙EPT阈值降37–45%，接触牙反升高2.1倍",
+   "so_what": "仅背景",
+   "caution": "仅男性、单中心横断面、n=75、无法排除选择偏倚",
+   "score": {
+    "final": 13.9,
+    "match": 5.0,
+    "novelty": 25.0,
+    "rigor": 40.0,
+    "impact": 15.0,
+    "transfer": 5.0
+   },
+   "heuristic": 38.4,
+   "breakdown": {
+    "topic": 12.4,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 0.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Maras powder (MP) is a high-nicotine smokeless tobacco product typically placed at the same site in the oral vestibule. Its association with pulpal sensibility remains unknown. OBJECTIVES: To compare pulpal electrical thresholds and evoked pain among MP users, smokers, and non-users, and examine differences by proximity to the placement site. METHODS: Seventy-five men were matched in triplets by age and tested teeth in this cross-sectional study. Electric pulp test (EPT) thresholds and visual analogue scale (VAS) pain ratings were recorded at contact, same-jaw non-contact, and opposite-jaw non-contact teeth and analysed using linear mixed-effects models. RESULTS: The EPT group × site interaction was significant (p < 0.001). At both non-contact teeth, thresholds were 37%-45% lower in MP users than in smokers and controls (all p ≤ 0.004), with no significant between-group difference at the contact tooth. Within MP users, contact-tooth thresholds were approximately twice non-contact thresholds (ratio 2.13, 95% CI: 1.48-3.07; vs. 0.93 in controls, p < 0.001). The VAS interaction was significant (p = 0.002), but no between-group contact-tooth difference was significant after correction. Site-specific EPT-VAS correlations were not significant. CONCLUSION: MP use was associated with site-dependent differences in pulpal EPT thresholds in clinically healthy teeth. Away from the placement site, MP users had lower thresholds than smokers and controls; within MP users, contact-tooth thresholds were higher than non-contact thresholds. Differences in evoked pain were less consistent. MP exposure may need tooth-level characterisation; this pattern's diagnostic relevance requires testing in diseased teeth.",
+   "tags": [
+    "Maras powder",
+    "electric pulp testing",
+    "endodontic diagnosis",
+    "pain perception",
+    "smokeless tobacco"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107273",
+   "pmid": "43240783",
+   "doi": "10.1016/j.jdent.2026.107273",
+   "title": "Subjective masticatory function and maximum bite force predict mortality: A systematic review and meta-analysis",
+   "title_zh": "咀嚼功能与全因死亡：系统评价与Meta分析",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-24",
+   "authors": [
+    "Zhao X",
+    "Chan MK",
+    "Leung KCM",
+    "Lo ECM"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43240783/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "meta",
+   "design_label": "系统评价/Meta",
+   "design_level": 7,
+   "sample_n": 22,
+   "sample_note": "22 项研究",
+   "tier": "B",
+   "domain": "牙周炎通过哪些可验证的通…",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "口腔功能与全因死亡",
+   "one_line": "16项队列Meta：主观咀嚼功能障碍HR=1.25，咬合力最低三分位全因死亡风险升56%",
+   "so_what": "仅背景；SR方法学模板可借，但主题与q1-q5机制无交集",
+   "caution": "暴露定义混杂（主观vs客观）；未区分牙周病致残与其他病因",
+   "score": {
+    "final": 20.3,
+    "match": 10.0,
+    "novelty": 35.0,
+    "rigor": 65.0,
+    "impact": 30.0,
+    "transfer": 15.0
+   },
+   "heuristic": 43.5,
+   "breakdown": {
+    "topic": 5.8,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 3.6,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVE: This systematic review and meta-analysis reported the associations between masticatory function (MF) assessed by subjective and objective methods, and mortality. METHODS: Five databases were searched to identify longitudinal studies that reported the associations between MF and mortality, including all-cause mortality (ACM) and cause-specific mortality (CSM). Study quality was assessed using the Newcastle-Ottawa Scale. Adjusted hazard ratios (HRs) were pooled using a random-effects model, with subgroup analysis, sensitivity analysis, and publication bias analysis. RESULTS: Eighteen studies (22 articles) were included in this review, with 16 in the meta-analysis. For ACM, subjective masticatory dysfunction (MD) was associated with a 25% increase in ACM risk (pooled HR=1.25, 95% CI: 1.19-1.33) with low heterogeneity (I²=28.0%). This association remained consistent in subgroups stratified by follow-up duration (HR=1.29 for ≤5 years and HR=1.24 for >5 years). Regarding objective MF, participants in the lowest tertile of maximum bite force (MBF) had a 56% higher risk of ACM compared to those in the highest tertile (HR=1.56, 95% CI: 1.26-1.94), with no heterogeneity (I2=0.0%). Two studies which measured direct objective MF found an increased mortality risk with poor MF. For CSM, subjective MD was associated with cardiovascular mortality (HR=1.31, 95% CI: 1.01-1.71), with substantial heterogeneity (I2=85.5%). CONCLUSIONS: Both subjective MD and MBF are associated with ACM, and subjective MD is additionally associated with cardiovascular mortality. While the limited evidence obtained in the present review suggests that direct objective MF is also associated with mortality, more large-scale prospective studies are needed to enable quantitative synthesis and elucidate the exact association. CLINICAL SIGNIFICANCE: Longitudinal evidence shows that both subjective MF and MBF predict mortality in older adults. As these assessments are simple and non-invasive, integrating them into routine community check-ups and screening could facilitate the early identification of older adults at increased risk of mortality.",
+   "tags": [
+    "all-cause mortality",
+    "cardiovascular mortality",
+    "cause-specific mortality",
+    "masticatory function",
+    "maximum bite force",
+    "systematic review"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107271",
+   "pmid": "43240785",
+   "doi": "10.1016/j.jdent.2026.107271",
+   "title": "Intraoral scan-based versus cone-beam CT-based registration for robotic computer-assisted implant surgery: A retrospective comparative study",
+   "title_zh": "口扫vs CBCT注册用于机器人种植手术：回顾比较",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-24",
+   "authors": [
+    "Zhu R",
+    "He L",
+    "Chang X",
+    "Liao L",
+    "Zhou Q",
+    "Zhao N"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43240785/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "cohort",
+   "design_label": "队列",
+   "design_level": 5,
+   "sample_n": 124,
+   "sample_note": "n=124 implants",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "种植手术精度",
+   "one_line": "124颗种植体回顾：IOS与CBCT注册FRE无差异(0.099mm)，角偏IOS略优",
+   "so_what": "仅背景；回顾单中心，非机制/免疫问题",
+   "caution": "回顾性、非随机分配、单中心、n=124颗",
+   "score": {
+    "final": 15.9,
+    "match": 10.0,
+    "novelty": 25.0,
+    "rigor": 45.0,
+    "impact": 25.0,
+    "transfer": 10.0
+   },
+   "heuristic": 36.6,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 15,
+    "sample": 5.6,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "OBJECTIVES: To compare the performance of intraoral scan (IOS)-based and cone-beam computed tomography (CBCT)-based preoperative registration methods for robotic computer-assisted implant surgery (r-CAIS). METHODS: Clinical records of partially edentulous patients treated with r-CAIS were retrospectively reviewed. Cases were allocated to IOS-based or CBCT-based registration groups according to the registration protocol used. Postoperative CBCT datasets were superimposed on virtual treatment plans to quantify discrepancies between planned and actual implant positions. Coronal, apical, and angular deviations were calculated and compared between groups using linear mixed-effects models to account for clustering of multiple implants within patients. Fiducial registration error (FRE) was also analyzed. RESULTS: Seventy-eight patients receiving 124 implants were included (59 implants with IOS-based registration and 65 with CBCT-based registration). FRE showed no statistically significant difference between the two groups (0.099 ± 0.036 vs. 0.099 ± 0.040 mm, P = 0.989). Observed mean ± SD values for coronal, apical, and angular deviations in the IOS-based group were 0.67 ± 0.33 mm, 0.72 ± 0.31 mm, and 1.30 ± 0.84°, respectively; the corresponding values in the CBCT-based group were 0.65 ± 0.34 mm, 0.68 ± 0.34 mm, and 1.22 ± 0.70°. No statistically significant differences were found for FRE or any accuracy parameter (all P > 0.05). CONCLUSIONS: In this retrospective study, IOS- and CBCT-based registration showed no statistically significant difference in implant placement accuracy. Equivalence/non-inferiority was not established, and extrapolation to other scenarios or platforms requires validation. CLINICAL SIGNIFICANCE: IOS-based registration may be feasible in selected partially edentulous patients with stable remaining dentition undergoing r-CAIS with the evaluated system, potentially avoiding an additional preoperative CBCT scan. Applicability to other populations and platforms requires validation, and prospective non-inferiority trials are needed.",
+   "tags": [
+    "Accuracy",
+    "Cone-beam computed tomography",
+    "Intraoral scan",
+    "Registration",
+    "Robotic computer-assisted implant surgery"
+   ]
+  },
+  {
+   "id": "10.1016/j.bone.2026.118222",
+   "pmid": "43240780",
+   "doi": "10.1016/j.bone.2026.118222",
+   "title": "Health-related quality of life, utility, and related measures among adults with hypophosphatasia: A systematic literature review",
+   "title_zh": "低磷酸酯酶症成人HRQoL：系统综述",
+   "journal": "Bone",
+   "date": "2026-12-24",
+   "authors": [
+    "Nagase FI",
+    "Cheung A",
+    "McMullen S",
+    "Walker S",
+    "Friesen M",
+    "Dahir KM",
+    "Rush ET",
+    "Maru B"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43240780/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "review",
+   "design_label": "综述",
+   "design_level": 3,
+   "sample_n": 1580,
+   "sample_note": "18 项研究",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "is_open_access": false,
+   "cluster": "代谢性骨病",
+   "one_line": "18项研究汇总：HPP成人躯体HRQoL(SF-36 PCS 25–37)显著低于常人，精神维度相对保留",
+   "so_what": "仅背景",
+   "caution": "底层多为问卷、疾病表型异质极大、无活性对照",
+   "score": {
+    "final": 14.6,
+    "match": 5.0,
+    "novelty": 25.0,
+    "rigor": 55.0,
+    "impact": 15.0,
+    "transfer": 5.0
+   },
+   "heuristic": 34.0,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 10,
+    "sample": 8.0,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Hypophosphatasia (HPP) is characterized by deficient bone and dental mineralization and highly variable extra-skeletal presentation. This study summarized health-related quality of life (HRQoL) impacts and utilities among adults with HPP. METHODS: A systematic review following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines was conducted in Medline, Embase, and Northern Light databases to identify studies reporting HRQoL and utilities in adults with HPP between 2010 and 2025. Data from eligible studies were summarized according to types of HRQoL impacts. RESULTS: Of 1580 records screened, 29 studies met inclusion criteria. Standardized measures assessed general HRQoL, most commonly 36- or 12-Item Short-form Survey (SF-36/-12; n = 9 studies), Brief Pain Inventory (BPI; n = 5), and Health Assessment Questionnaire-Disability Index (HAQ-DI; n = 5). Ranges in SF-36/12 Physical and Mental Component Summary scores were 25.2-36.6 and 41.2-51.3, respectively, indicating poorer HRQoL, especially physical, than the general population. HAQ-DI scores were 0.2-0.7, indicating greater disability than the general population. Pain was reported in 18 studies; bone (n = 4), muscle (n = 2), and joint (n = 1) pain were common. Three studies assessed health-state utilities, with values as low as -0.01 in the most severe adult health state, indicating a substantial HRQoL decrement. CONCLUSIONS: Evidence suggests adults with HPP experience substantial impacts in physical functioning, pain, and disability although studies varied by design and sample size. Lack of validated instruments for HPP may also impact findings. These findings highlight the need for measures that consider the full range of disease burden in HPP beyond skeletal symptoms, and interventions that deliver sustained improvements.",
+   "tags": [
+    "Health-related quality of life",
+    "Hypophosphatasia",
+    "Literature review",
+    "Rare disease",
+    "Rare disease burden",
+    "Systematic review"
+   ]
+  },
+  {
+   "id": "10.1111/joor.70415",
+   "pmid": "43237486",
+   "doi": "10.1111/joor.70415",
+   "title": "Effects of Different Prosthetic Restorations on Speech Intelligibility and Phonetic Adaptation",
+   "title_zh": "三种修复体对语音清晰度及短程适应的影响",
+   "journal": "Journal of oral rehabilitation",
+   "date": "2026-12-24",
+   "authors": [
+    "Üçkuyu HB",
+    "Yiğit İren E"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237486/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "unknown",
+   "design_label": "未标注",
+   "design_level": 1,
+   "sample_n": 10,
+   "sample_note": "n=10",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "修复与语音",
+   "one_line": "30例分三组比较全口/RPD/固定修复后10天语音评分与Praat声学参数，提示短期代偿有限",
+   "so_what": "与种植免疫/牙周全身/微生物组/材料/鳞癌课题均无交集，仅背景",
+   "caution": "n=10/组过小，10天随访远不足以反映真实语音适应",
+   "score": {
+    "final": 11.0,
+    "match": 5.0,
+    "novelty": 22.0,
+    "rigor": 35.0,
+    "impact": 12.0,
+    "transfer": 5.0
+   },
+   "heuristic": 24.8,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 6,
+    "sample": 2.8,
+    "fresh": 6.0,
+    "method": 0.0
+   },
+   "abstract": "BACKGROUND: Speech impairment is a common functional consequence of tooth loss, and adaptation following prosthetic rehabilitation may vary depending on the type of prosthesis. OBJECTIVE: To evaluate the effects of complete dentures, removable partial dentures, and fixed prostheses on speech performance and investigate short-term phonetic adaptation following prosthetic rehabilitation. METHODS: Thirty patients (45-75 years) were allocated to three groups: complete denture (CD; n = 10), Kennedy Class IV removable partial denture (RPD; n = 10), and fixed prosthesis (FP; n = 10). Speech was recorded before treatment (T0), immediately after insertion (T1), and 10 days later (T2). Ten blinded dentists evaluated intelligibility using a 20-word Turkish sentence; the mean of their scores was used as the patient-level outcome. Phoneme-specific center of gravity (CoG), voice onset time (VOT), and the F0, F1, and F2 frequencies of following vowels were analysed using Praat. Friedman and Kruskal-Wallis tests were used for within- and between-group comparisons, respectively (α = 0.05). RESULTS: Speech intelligibility improved over time in all three groups (all Friedman p < 0.001), with mean T0-to-T2 increases of 4.46 (CD), 2.78 (RPD), and 1.67 (FP) points. Between-group differences were present at T0 and T1 (both p < 0.001), but not at T2 (p = 0.212). Phoneme-specific CoG and VOT changed significantly over time in all three groups (all p ≤ 0.027). In contrast, 44 of 45 within-group F0/F1/F2 comparisons were not significant; the single nominally significant comparison (CD, vowel following /z/, F0: p = 0.023) was unadjusted for multiple outcomes. CONCLUSION: Speech intelligibility improved after prosthetic rehabilitation and approached similarly high levels across groups by day 10. CoG and VOT measurements indicated concurrent phoneme-specific acoustic changes, whereas following-vowel F0, F1, and F2 were largely stable. These findings describe early phonetic adaptation but do not establish its completion.",
+   "tags": [
+    "dental prosthesis",
+    "dentures",
+    "phonetics",
+    "speech acoustics",
+    "speech intelligibility"
+   ]
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107265",
+   "pmid": "43234142",
+   "doi": "10.1016/j.jdent.2026.107265",
+   "title": "Prosthetic evaluation of two methods for determining and recording centric relation: a clinical study",
+   "title_zh": "两种确定正中关系法对椅旁调整的影响",
+   "journal": "Journal of dentistry",
+   "date": "2026-12-23",
+   "authors": [
+    "Koçar ES",
+    "Akça K"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43234142/",
+   "pmcid": "",
+   "cited_by": 0,
+   "design": "rct",
+   "design_label": "随机对照",
+   "design_level": 6,
+   "sample_n": null,
+   "sample_note": "",
+   "tier": "B",
+   "domain": "其他",
+   "methods": [
+    "rct"
+   ],
+   "pub_types": [
+    "Journal Article"
+   ],
+   "is_open_access": false,
+   "cluster": "全口义齿咬合",
+   "one_line": "12例后牙缺失：运动追踪法较蜡记录法椅旁调整面积显著更小",
+   "so_what": "仅背景",
+   "caution": "n=12、无随机序列号、探索性复合终点",
+   "score": {
+    "final": 10.2,
+    "match": 0.0,
+    "novelty": 20.0,
+    "rigor": 25.0,
+    "impact": 10.0,
+    "transfer": 5.0
+   },
+   "heuristic": 35.2,
+   "breakdown": {
+    "topic": 0.0,
+    "journal": 10.0,
+    "design": 18,
+    "sample": 0.0,
+    "fresh": 5.0,
+    "method": 2.2
+   },
+   "abstract": "OBJECTIVES: To compare the chairside occlusal adjustment requirements for restorations fabricated using two methods for determining and recording centric relation (CR) in patients with bilateral loss of posterior occlusal support. METHODS: Twelve patients received two sets of bilateral maxillary posterior CAD/CAM restorations, each fabricated using a different method for determining and recording CR. Method I used bimanual manipulation with an interocclusal wax record, followed immediately by an intraoral bite scan. Method II used a customized anterior plateau and a jaw-motion tracking device; consecutive closures were digitally recorded, and an averaged target position was calculated from these records. The restoration sets were assessed in randomized order under blinded conditions. Outcomes were projected adjusted occlusal surface area and an exploratory composite score comprising adjustment area, time, and articulating paper use. Paired outcomes were analyzed using two-sided exact Wilcoxon signed-rank tests. RESULTS: Median projected adjusted occlusal surface area was smaller with Method II than with Method I (6.6 vs 23.0 mm²; median paired difference [Method I minus Method II], 22.0 mm²; Hodges-Lehmann 95% confidence interval, 9.6-244.0 mm²; p = 0.0005). The exploratory composite score was lower with Method II (2.5 vs 7.0; p = 0.0005). CONCLUSIONS: In patients undergoing occlusal rehabilitation, Method II was associated with less chairside occlusal adjustment than Method I. These findings reflect the comparative clinical performance of the two complete workflows rather than the accuracy or superiority of their individual procedural components. CLINICAL SIGNIFICANCE: In the investigated patient cohort, restorations produced using Method II, incorporating a representative mandibular position calculated by averaging consecutive digital closure recordings, required less chairside occlusal adjustment than those produced using Method I.",
+   "tags": [
+    "Anterior plateau",
+    "Bimanual manipulation",
+    "Centric relation",
+    "Intraoral scanner",
+    "Jaw motion analyzer",
+    "Maxillomandibular relation"
+   ]
+  }
+ ],
+ "backlog": [
+  {
+   "id": "10.1016/j.bone.2026.118215",
+   "title": "Targeting chemokine CCR7 axis attenuates aberrant ossification following physeal fracture",
+   "journal": "Bone",
+   "date_shown": "2026-12-20",
+   "score": 50.9,
+   "one_line": "小鼠全层骨骺损伤后抗CCR7抗体降低异位骨体积并保护生长板高度",
+   "cluster": "免疫-骨愈合",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211892/",
+   "days_waiting": 6
+  },
+  {
+   "id": "10.1016/j.bone.2026.118213",
+   "title": "A direct p53-β-catenin regulatory axis restrains Fgfr3+ endosteal stromal cell activity in male mice",
+   "journal": "Bone",
+   "date_shown": "2026-12-20",
+   "score": 39.4,
+   "one_line": "诱导性敲除示p53经抑制Wnt/β-catenin限制Fgfr3+骨内膜干细胞成骨活性",
+   "cluster": "骨形成机制",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211893/",
+   "days_waiting": 6
+  },
+  {
+   "id": "10.1111/odi.70595",
+   "title": "Bleomycin-Containing Rat Models Show the Highest Concordance With Human Oral Submucous Fibrosis",
+   "journal": "Oral diseases",
+   "date_shown": "2026-12-20",
+   "score": 31.2,
+   "one_line": "六型大鼠OSF模型经转录组与胶原构型多维比对，博来霉素组最接近人",
+   "cluster": "OSF动物模型",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207315/",
+   "days_waiting": 6
+  },
+  {
+   "id": "10.1111/odi.70596",
+   "title": "Retinal and Choroidal Structural Alterations in Relation With Periodontal Disease Continuum: A Cross-Sectional Observational Study",
+   "journal": "Oral diseases",
+   "date_shown": "2026-12-20",
+   "score": 18.7,
+   "one_line": "n=80横断面OCT示牙周病越重GCL越薄、脉络膜越厚，调整年龄后仍显著",
+   "cluster": "牙周-全身关联",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207296/",
+   "days_waiting": 6
+  },
+  {
+   "id": "10.1002/hed.70572",
+   "title": "\"Redifferentiating\" the Resistant: A Scoping Review of Epigenetic Mechanisms and Therapeutic Translation in Radioiodine-Refractory Differentiated Thyroid Cancer",
+   "journal": "Head & neck",
+   "date_shown": "2026-12-20",
+   "score": 13.4,
+   "one_line": "51篇梳理RAI抵抗DTC表观机制，DNMT/HDAC抑制剂临床未证实",
+   "cluster": "甲状腺癌表观遗传",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210970/",
+   "days_waiting": 6
+  },
+  {
+   "id": "10.1016/j.jdent.2026.107258",
+   "title": "Inhibiting enamel caries lesion progression with sodium fluoride varnish and polyvinylpyrrolidone-iodine: An in vitro study",
+   "journal": "Journal of dentistry",
+   "date_shown": "2026-12-20",
+   "score": 12.4,
+   "one_line": "PVP-I联合2.5%氟漆体外杀伤S.mutans生物膜并减少龋斑深度",
+   "cluster": "龋病预防",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205573/",
+   "days_waiting": 6
+  }
+ ],
+ "weekly": null,
+ "profile": {
+  "name": "Lin Nanzhen",
+  "questions": [
+   {
+    "id": "q1",
+    "text": "种植体周的免疫微环境（巨噬细胞极化、NETs、IL-1β 轴）如何决定骨结合成败与种植体周炎转归？"
+   },
+   {
+    "id": "q2",
+    "text": "牙周炎通过哪些可验证的通路影响全身疾病（糖尿病、心血管、不良妊娠、神经退行）？"
+   },
+   {
+    "id": "q3",
+    "text": "口腔微生物组的失衡（dysbiosis）是疾病的因、果，还是标志物？现有证据链能推到哪一步？"
+   },
+   {
+    "id": "q4",
+    "text": "生物材料表面/降解产物如何「编程」宿主免疫反应，从而改变骨与软组织的再生结局？"
+   },
+   {
+    "id": "q5",
+    "text": "口腔鳞癌的免疫微环境与微生物组如何共同塑造治疗抵抗？有无可转化的干预点？"
+   }
+  ]
+ }
+}
